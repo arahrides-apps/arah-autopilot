@@ -1,48 +1,40 @@
 {
- "elapsed_min": 17.9,
+ "elapsed_min": 20.6,
  "times": {
   "post deal": {
-   "count": 3,
-   "secs": 494
+   "count": 6,
+   "secs": 571
   },
   "reels": {
    "count": 1,
-   "secs": 330
+   "secs": 477
   },
   "search wikimedia": {
-   "count": 145,
-   "secs": 129
-  },
-  "post spotlight": {
-   "count": 3,
-   "secs": 111
+   "count": 203,
+   "secs": 160
   },
   "search openverse": {
-   "count": 245,
-   "secs": 86
-  },
-  "search pixabay": {
-   "count": 245,
-   "secs": 84
-  },
-  "post place": {
-   "count": 1,
-   "secs": 62
+   "count": 308,
+   "secs": 158
   },
   "post guide": {
    "count": 2,
-   "secs": 46
+   "secs": 135
   },
-  "post deposits": {
-   "count": 1,
-   "secs": 19
+  "search pixabay": {
+   "count": 309,
+   "secs": 91
+  },
+  "post spotlight": {
+   "count": 2,
+   "secs": 40
   },
   "search unsplash": {
    "count": 45,
    "secs": 15
   },
   "render pictures": {
-   "count": 55,
+   "count": 54,
    "secs": 12
   },
   "art director checks": {
@@ -52,13 +44,13 @@
  },
  "ai": {
   "ok": 0,
-  "fail": 111,
+  "fail": 108,
   "limit": 0,
   "streak": 15,
-  "secs": 19
+  "secs": 15
  },
  "run": "draft",
  "days_done": [
-  "2026-12-02"
+  "2026-12-03"
  ]
 }
