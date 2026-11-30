@@ -1140,12 +1140,12 @@
  },
  "2026-11-15_0600_place": {
   "status": "skipped",
-  "at": "2026-11-29T23:54:48.194743-05:00",
+  "at": "2026-11-30T00:00:42.211801-05:00",
   "note": "missed its window"
  },
  "2026-11-15_0800_trip": {
   "status": "skipped",
-  "at": "2026-11-29T23:54:48.194743-05:00",
+  "at": "2026-11-30T00:00:42.211801-05:00",
   "note": "missed its window"
  },
  "2026-11-15_1000_experience": {
@@ -1929,6 +1929,17 @@
  "2026-11-29_2200_deal": {
   "status": "published",
   "at": "2026-11-29T22:03:54.502420-05:00",
+  "media_id": "webhook",
+  "permalink": ""
+ },
+ "2026-11-29_0200_deal": {
+  "status": "rejected",
+  "at": "2026-11-30T00:00:42.211801-05:00",
+  "note": "not approved in time"
+ },
+ "2026-11-30_0000_deal": {
+  "status": "published",
+  "at": "2026-11-30T00:00:42.211801-05:00",
   "media_id": "webhook",
   "permalink": ""
  }
