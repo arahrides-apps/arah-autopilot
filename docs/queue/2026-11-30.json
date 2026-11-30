@@ -304,6 +304,8 @@
    "type": "deposits",
    "flags": [
     "Number plate visible (kept sharp on purpose)",
+    "Slide photo (food): Photo by Xaymacan, Wikimedia Commons (CC BY-SA 4.0)",
+    "Left out a photo that could not be checked: Suzuki Baleno: US$100 deposit. From US$57 a day. Hatchback. ",
     "Left out 3 slide(s) with no matching photo",
     "3 of 4 slides have photos"
    ],
@@ -314,8 +316,8 @@
     "media/2026-11-30/2026-11-30_1400_deposits_4.jpg"
    ],
    "photo": {
-    "id": "local:arah_listing_251_1_toyota-vitz",
-    "name": "arah_listing_251_1_toyota-vitz",
+    "id": "local:arah_listing_185_2_2022-toyota-corolla",
+    "name": "arah_listing_185_2_2022-toyota-corolla",
     "source": "local",
     "credit": "Arah Rides"
    },
@@ -325,18 +327,27 @@
     "name": "Kingston, Jamaica",
     "id": "109489972411518"
    },
-   "caption": "Low deposit cars in Jamaica 🔑\n\n• Toyota Vitz: deposit US$100, from US$55 a day\n• Suzuki Baleno: deposit US$100, from US$57 a day\n• Toyota Corolla: deposit US$100, from US$65 a day\n• Toyota Corolla Touring: deposit US$100, from US$75 a day\n\nDecember dates are filling fast. Lock in your car now.\nThe deposit is released after you return the car, under the rental terms. Base daily rates; holiday dates can differ.\nVehicles shown may differ from the one you rent.\n\n🎄🔥 Holiday Black Friday + Cyber Monday: up to US$40 off with code PureCyber at checkout. Last day! Conditions apply.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental in Kingston, Jamaica | Pickup at Norman Manley Airport\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#KingstonJamaica #JamaicaRentalCar #RentJamaican #VisitJamaica #CarRentalJamaica",
-   "hook_line": "Low deposit: Toyota Vitz, just US$100",
+   "caption": "Low deposit cars in Jamaica 🔑\n\n• Toyota Vitz: deposit US$100, from US$55 a day\n• Suzuki Baleno: deposit US$100, from US$57 a day\n• Toyota Corolla: deposit US$100, from US$65 a day\n• Toyota Corolla Touring: deposit US$100, from US$75 a day\n\nDecember dates are filling fast. Lock in your car now.\nThe deposit is released after you return the car, under the rental terms. Base daily rates; holiday dates can differ.\nVehicles shown may differ from the one you rent.\n\n🎄🔥 Holiday Black Friday + Cyber Monday: up to US$40 off with code PureCyber at checkout. Last day! Conditions apply.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental in Kingston, Jamaica | Pickup at Norman Manley Airport\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Retired electrician, Wikimedia Commons (CC0); Photo by Xaymacan, Wikimedia Commons (CC BY-SA 4.0); Photo by Obi on Unsplash\n\n#KingstonJamaica #RentACarJamaica #ArahRides #TravelJamaica #JamaicaItinerary",
+   "hook_line": "Low deposit: Toyota Corolla, just US$100",
    "beat_lines": [
     "Toyota Vitz: US$100 deposit.",
     "Toyota Corolla: US$100 deposit."
    ],
+   "photos_extra": [
+    {
+     "id": "wikimedia:155227562",
+     "name": "wikimedia-155227562"
+    }
+   ],
    "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/88af8b41dfd0a90a.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/7cd8881f9823079f.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/1c2f11623e350aca.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/6a4c79785124ad15.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/60d91e5e52f4e0e6.jpg"
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/7013588aae92a57f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/84dcdd9fa7342b83.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/cea56e5218a7c7db.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/17dfe6b4e7792661.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/1493430d79cc1064.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/e6e6f20296fffe0d.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/7fe4213376e42cdf.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/unsplash/8d0355ffeea5d675.jpg"
    ],
    "status": "pending"
   },
@@ -388,15 +399,16 @@
    "slot": "2026-11-30T18:00:00-05:00",
    "type": "deal",
    "flags": [
-    "Left out a photo that did not match: Pick up where you land. Kingston, Norman Manley, Montego Bay",
-    "Left out a photo that did not match: Pick up where you land. Kingston, Norman Manley, Montego Bay",
-    "Left out a photo that did not match: Pick up where you land. Kingston, Norman Manley, Montego Bay",
-    "Left out a photo that did not match: Pick up where you land. Kingston, Norman Manley, Montego Bay",
-    "Slide photo (culture): Dubdem • Música • Design • Sound System (CC BY, via Openverse)",
-    "Number plate visible (kept sharp on purpose)",
-    "Slide photo (culture): Photo by Emmylou Mai, Wikimedia Commons (CC BY-SA 4.0)",
+    "Left out a photo that could not be checked: Pick up where you land. Kingston, Norman Manley, Montego Bay",
+    "Slide photo matched to 'montego bay Jamaica street': Photo by Oleg Yunakov, Wikimedia Commons (CC BY-SA 4.0)",
+    "Slide photo (culture): Photo by Musicxpertz, Wikimedia Commons (CC BY-SA 4.0)",
+    "Left out a photo that could not be checked: Know the price before you land. Holiday rates: cars from US$",
     "Left out 1 slide(s) with no matching photo",
-    "3 of 4 slides have photos"
+    "Stock photo of the Hyundai Tucson (same make and model as on the site)",
+    "Slide photo (culture): Photo by Ymnes, Wikimedia Commons (CC0)",
+    "Left out 1 slide(s) with no matching photo",
+    "3 of 4 slides have photos",
+    "Goes out as a Reel (sale video (Drive clip))."
    ],
    "images": [
     "media/2026-11-30/2026-11-30_1800_deal_1.jpg",
@@ -411,34 +423,40 @@
     "name": "Norman Manley International Airport",
     "id": "583154638527853"
    },
-   "caption": "Hyundai Tucson from US$120 a day 🚗\n\nSecurity deposit: US$300.\nSUV. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\n🎄🔥 Holiday Black Friday + Cyber Monday: up to US$40 off with code PureCyber at checkout. Last day! Conditions apply.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Emmylou Mai, Wikimedia Commons (CC BY-SA 4.0)\n\n#NormanManleyAirport #CarRentalJamaica #DiscoverTheRealJamaica #JamaicaTravel #TravelJamaica",
+   "caption": "Hyundai Tucson from US$120 a day 🚗\n\nSecurity deposit: US$300.\nSUV. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\n🎄🔥 Holiday Black Friday + Cyber Monday: up to US$40 off with code PureCyber at checkout. Last day! Conditions apply.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Mustafa Nagi, Wikimedia Commons (CC BY-SA 4.0); Photo by Retired electrician, Wikimedia Commons (CC0); Photo by Ymnes, Wikimedia Commons (CC0)\n\n#NormanManleyAirport #JamaicaCarRental #DiscoverTheRealJamaica #JamaicaItinerary #SelfDriveJamaica",
    "beat_lines": [
     "The price.",
     "The deposit."
    ],
    "photos_extra": [
     {
-     "id": "openverse:b0645410-e780-4a7e-a830-1e474125ecbd",
-     "name": "openverse-b0645410-e780-4a7e-a830-1e474125ecbd"
+     "id": "wikimedia:148666036",
+     "name": "wikimedia-148666036"
     },
     {
-     "id": "wikimedia:49307182",
-     "name": "wikimedia-49307182"
+     "id": "wikimedia:69613689",
+     "name": "wikimedia-69613689"
+    },
+    {
+     "id": "wikimedia:72737023",
+     "name": "wikimedia-72737023"
     }
    ],
    "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/0bd7e3b622b9f394.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/3a7fbaecd7340096.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b3b53cc2e4c80f5b.jpg"
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/eb866660e9d5e60f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/f0310bb70d56f19f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/ddf3e655b2eed7e4.jpg"
    ],
    "_deal_k": 11,
    "photo": {
-    "id": "local:arah_listing_166_2_2024-hyundai-tucson",
-    "name": "arah_listing_166_2_2024-hyundai-tucson",
-    "source": "local",
-    "credit": "Arah Rides"
+    "id": "wikimedia:89166156",
+    "name": "wikimedia-89166156",
+    "source": "wikimedia",
+    "credit": "Photo by Mustafa Nagi, Wikimedia Commons (CC BY-SA 4.0)"
    },
-   "status": "pending"
+   "status": "pending",
+   "reel_kind": "sale video (Drive clip)",
+   "reel": "media/2026-11-30/2026-11-30_1800_deal.mp4"
   },
   {
    "id": "2026-11-30_2000_spotlight",
