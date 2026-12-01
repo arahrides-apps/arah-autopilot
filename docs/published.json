@@ -1990,5 +1990,16 @@
   "at": "2026-11-30T22:02:54.113130-05:00",
   "media_id": "webhook",
   "permalink": ""
+ },
+ "2026-11-30_1400_deposits": {
+  "status": "skipped",
+  "at": "2026-12-01T00:04:08.590485-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-01_0000_deal": {
+  "status": "published",
+  "at": "2026-12-01T00:04:08.590485-05:00",
+  "media_id": "webhook",
+  "permalink": ""
  }
 }
