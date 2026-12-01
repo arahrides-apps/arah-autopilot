@@ -1,71 +1,64 @@
 {
- "elapsed_min": 26.1,
+ "elapsed_min": 22.6,
  "times": {
-  "reels": {
-   "count": 4,
-   "secs": 541
-  },
-  "post deposits": {
-   "count": 2,
-   "secs": 376
-  },
-  "search wikimedia": {
-   "count": 310,
-   "secs": 266
-  },
   "post deal": {
-   "count": 8,
-   "secs": 213
-  },
-  "post spotlight": {
-   "count": 6,
-   "secs": 201
-  },
-  "search pixabay": {
-   "count": 410,
-   "secs": 146
+   "count": 3,
+   "secs": 839
   },
   "search openverse": {
-   "count": 410,
-   "secs": 125
+   "count": 266,
+   "secs": 541
   },
-  "post place": {
-   "count": 2,
-   "secs": 94
+  "reels": {
+   "count": 1,
+   "secs": 230
+  },
+  "search wikimedia": {
+   "count": 175,
+   "secs": 158
   },
   "post guide": {
    "count": 2,
+   "secs": 139
+  },
+  "post spotlight": {
+   "count": 3,
+   "secs": 115
+  },
+  "search pixabay": {
+   "count": 268,
    "secs": 80
   },
-  "post journey": {
+  "post deposits": {
    "count": 1,
-   "secs": 36
-  },
-  "render pictures": {
-   "count": 110,
-   "secs": 25
+   "secs": 22
   },
   "search unsplash": {
-   "count": 43,
-   "secs": 16
+   "count": 45,
+   "secs": 15
+  },
+  "render pictures": {
+   "count": 55,
+   "secs": 12
+  },
+  "post moment": {
+   "count": 1,
+   "secs": 0
   },
   "art director checks": {
-   "count": 4,
+   "count": 1,
    "secs": 0
   }
  },
  "ai": {
   "ok": 0,
-  "fail": 105,
+  "fail": 111,
   "limit": 0,
   "streak": 15,
-  "secs": 21
+  "secs": 16
  },
- "run": "redo",
+ "run": "draft",
  "days_done": [
-  "2026-11-30",
-  "2026-12-01",
-  "2026-12-02",
-  "2026-12-03"
+  "2026-12-04"
  ]
 }
