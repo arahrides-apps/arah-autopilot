@@ -488,12 +488,22 @@ class DayBuilder:
              (r"faith's pen", "roadside food stalls"), (r"cave|grotto", "a cave"), (r"bamboo", "a road lined with tall bamboo"), (r"lovers' leap", "high sea cliffs"),
              (r"mystic mountain", "a forest chairlift or bobsled"), (r"dolphin", "dolphins"), (r"park", "a park")]
 
-    def _guide_photo(self, post, s):
+    def _guide_photo(self, post, s, cover=False):
         """A photo of exactly this stop: searched by the place name (own library first, then Wikimedia, Openverse, Pixabay...),
         and the AI must say yes, it shows this place and this kind of place (a waterfall for a falls, a beach for a beach). Up to 4 tries."""
         from . import vision as V
         words = [w for w in re.findall(r"[a-z']+", s["name"].lower()) if len(w) > 3 and w not in ("beach", "river", "falls", "great", "house", "park", "estate", "national", "rafting")][:2] or [s["name"].lower()]
         kind = next((k for rx, k in self.KINDS if re.search(rx, s["name"].lower() + " " + s.get("what", "").lower())), "this place")
+        # what the photo should look like: CLIP picks, of several real photos of the place, the one that fits this best
+        self.pk._looks = s.get("looks") or (f"a stunning wide travel photo of {s['name']}, Jamaica: {s.get('what', '')}" if cover
+                                            else f"a photo of {s['name']} in Jamaica: {kind}. {s.get('what', '')}")
+        try:
+            return self._guide_photo_try(post, s, words, kind)
+        finally:
+            self.pk._looks = None
+
+    def _guide_photo_try(self, post, s, words, kind):
+        from . import vision as V
         for q in (s["q"], f"{s['name']} Jamaica", s["name"]):
             for _ in range(2):
                 ph = self.pk.scene(q, s["name"], strict=True, words=words)
@@ -547,7 +557,7 @@ class DayBuilder:
             title = re.sub(r"^\d+", str(n), g["title"]) if re.match(r"^\d+ ", g["title"]) else g["title"]
             sub = re.sub(r"\b\d+ (stops|drives)\b", lambda m: f"{n} {m.group(1)}", g["sub"])
             first = got[0][1]
-            cover = self._guide_photo(post, got[0][0]) or first
+            cover = self._guide_photo(post, got[0][0], cover=True) or first
             self.photo_flags(post, cover)
             for s, ph in got:
                 if ph is not cover:
@@ -751,7 +761,8 @@ class DayBuilder:
                     out.append((T.slide(len(pages) + i + 1, total, h, b, alt=bool(i % 2), cta=(i == len(slides) - 1)), 1350))
         else:
             out = story.build(self, post, typ, pages)
-        out[0] = (T.swipe(out[0][0]), out[0][1])
+        if "SWIPE" not in out[0][0]:                     # covers that already carry a SWIPE badge do not get a second one
+            out[0] = (T.swipe(out[0][0]), out[0][1])
         post["alt"] = (post.get("alt") or "") + " (carousel: swipe for more)"
         return out
 

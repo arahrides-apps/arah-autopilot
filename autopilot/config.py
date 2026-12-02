@@ -68,6 +68,12 @@ def write_stats(extra=None):
     d = {"elapsed_min": round((time.time() - (_T0[0] or time.time())) / 60, 1),
          "times": {k: {"count": v[0], "secs": round(v[1])} for k, v in sorted(TIMES.items(), key=lambda kv: -kv[1][1])},
          "ai": {k: (round(v) if isinstance(v, float) else v) for k, v in g.items() if k != "why"}}
+    try:
+        from . import clipcheck as _CL, plates as _PL
+        d["clip"] = {"checked": _CL.STATS["checked"], "refused": _CL.STATS["refused"], "why": _CL.STATS["why"]}
+        d["plates"] = dict(_PL.STATS)
+    except Exception:
+        pass
     d.update(extra or {})
     try: (Q.DOCS / "run_stats.json").write_text(json.dumps(d, indent=1))
     except Exception: pass

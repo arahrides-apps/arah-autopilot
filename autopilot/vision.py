@@ -1,7 +1,7 @@
 """Recognise what an unplaced photo shows (no GPS) by comparing it with word descriptions of Jamaican places, food and scenes
 (CLIP zero-shot), and with photos you have already labelled. Needs torch + transformers, which only the Index workflow installs.
 Without them every function returns None and the indexer simply leaves the photo unplaced."""
-import logging
+import logging, re
 from pathlib import Path
 log = logging.getLogger("vision")
 
@@ -157,8 +157,12 @@ def ai_provider():
     """('gemini', key) or ('anthropic', key) or (None, None). Gemini is used whenever a Gemini key exists (GEMINI_API_KEY, GOOGLE_API_KEY,
     or a Gemini key saved under ANTHROPIC_API_KEY: they start with 'AIza')."""
     import os
-    g = (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY") or "").strip()
-    a = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
+    def tidy(v):                       # a key pasted with quotes, "NAME=" in front, or a line break: keep only the key itself
+        v = (v or "").strip().strip("'\"")
+        m = re.search(r"AIza[0-9A-Za-z_\-]{20,}", v)
+        return m.group(0) if m else re.sub(r"\s+", "", v.split("=", 1)[-1] if re.match(r"^[A-Z_]+=", v) else v)
+    g = tidy(os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY"))
+    a = tidy(os.environ.get("ANTHROPIC_API_KEY"))
     if g:
         return "gemini", g
     if a.startswith("AIza"):
@@ -215,9 +219,9 @@ def _ask(parts, max_tokens=600):
             raise RuntimeError(f"Claude key rejected ({r.status_code}): {r.text[:100]}")
         STATS["ok"] += 1
         return "".join(b.get("text", "") for b in r.json()["content"])
-    gparts = [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(x).decode()}} if isinstance(x, bytes) else {"text": x} for x in parts]
+    gparts = [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(x).decode()}} if isinstance(x, bytes) else {"text": str(x)} for x in parts]
     # Every Gemini model has its own free-tier limit, so when one is used up (429) the next one answers.
-    models = [m for m in ([os.environ.get("GEMINI_MODEL")] + GEMINI_MODELS) if m and m not in _GDEAD]
+    models = [m for m in ([os.environ.get("GEMINI_MODEL")] + gemini_models(key)) if m and m not in _GDEAD]
     import time
     from . import config as _C
     for rnd in range(2):
@@ -227,48 +231,45 @@ def _ask(parts, max_tokens=600):
                 continue
             if _REST.get(m, 0) > time.time():                             # this model said "too many this minute": let it rest
                 busy = True; continue
-            for think in (True, False):
-                gen = {"maxOutputTokens": max(max_tokens, 2048), "temperature": 0}   # newer Gemini models think before answering: room for both
-                if think:
-                    gen["thinkingConfig"] = {"thinkingBudget": 0}          # answer straight away (thinking would eat the reply's tokens)
+            for gen in _gen_configs(m, max_tokens):                        # fastest setting first; if the model refuses it, plain settings
                 try:
-                    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", timeout=45,
+                    r = requests.post(f"{_GAPI}/models/{m}:generateContent", timeout=45,
                                       headers={"x-goog-api-key": key, "content-type": "application/json"},
                                       json={"contents": [{"role": "user", "parts": gparts}], "generationConfig": gen})
-                except Exception:
-                    STATS["fail"] += 1; break
-                if r.status_code == 400 and think and "thinking" in r.text.lower():
-                    continue                                              # this model has no thinking setting: ask again without it
+                except Exception as e:
+                    _gerr(m, f"{type(e).__name__}: {e}", key); STATS["fail"] += 1; break
+                if r.status_code == 400 and gen.get("thinkingConfig"):
+                    _gerr(m, f"400 {r.text}", key); continue                # refused the thinking setting: ask again without it
                 if r.status_code in (404, 403):
-                    _GDEAD.add(m); break                                  # model not available for this key: never ask it again this run
+                    _gerr(m, f"{r.status_code} {r.text}", key); _GDEAD.add(m); break   # model not available for this key: never ask it again this run
                 if r.status_code in (429, 500, 503):
-                    STATS["limit"] += 1
+                    STATS["limit"] += 1; _gerr(m, f"{r.status_code} {r.text}", key)
                     if "PerDay" in r.text or "per day" in r.text.lower():
                         _GDEAD.add(m)                                     # used up for today
                     else:
                         _REST[m] = time.time() + 20; busy = True          # busy this minute: other models answer meanwhile
                     break                                                 # try the next model
                 if r.status_code >= 400:
-                    STATS["fail"] += 1
-                    if r.status_code in (400, 401) and "key" in r.text.lower():
-                        raise RuntimeError(f"Gemini key rejected ({r.status_code}): {r.text[:100]}")
+                    STATS["fail"] += 1; _gerr(m, f"{r.status_code} {r.text}", key)
+                    if r.status_code in (400, 401) and re.search(r"API key not valid|API_KEY_INVALID|API keys are not supported|expired", r.text, re.I):
+                        raise RuntimeError(f"Gemini key rejected ({r.status_code}): {_clean_err(r.text, key)}")
                     break
                 c = (r.json().get("candidates") or [{}])[0]
                 txt = "".join(x.get("text", "") for x in (c.get("content") or {}).get("parts", []) if not x.get("thought"))
                 if not txt.strip():
                     STATS["empty"] = STATS.get("empty", 0) + 1
                     continue                                              # empty reply (thinking used it all up): ask again the other way
-                STATS["ok"] += 1
+                STATS["ok"] += 1; STATS["model"] = m
                 return txt
-        if models and all(m in _GDEAD for m in models):                   # every model's free daily limit is used up: stop asking (no more waiting)
-            _BROKEN.append("the free Gemini daily limit is used up for today"); break
+        if models and all(m in _GDEAD for m in models):                   # every model refused or is used up: stop asking (no more waiting)
+            _BROKEN.append(STATS.get("last_error") or "the free Gemini daily limit is used up for today"); break
         if rnd == 1 or not busy or _C.out_of_time(margin=120):
             break                                                         # only a busy model is worth waiting for, and only once
         wait = max(1.0, min(15.0, min([_REST.get(m, 0) for m in models if m not in _GDEAD] or [0]) - time.time()))
         time.sleep(wait)                                                  # every model busy this minute: wait for the first to be free, then one more round
         STATS["waited"] = STATS.get("waited", 0) + wait
     STATS["fail"] += 1
-    raise RuntimeError("Gemini did not answer (rate limit or error)")
+    raise RuntimeError("Gemini did not answer: " + (STATS.get("last_error") or "no model available"))
 
 def search_web(prompt, max_tokens=1500):
     """Gemini with Google Search: used to FIND things online (e.g. the Wikimedia Commons photo files of a named place).
@@ -277,20 +278,20 @@ def search_web(prompt, max_tokens=1500):
     prov, key = ai_provider()
     if prov != "gemini":
         return None
-    for m in ("gemini-2.5-flash", "gemini-flash-latest", "gemini-2.0-flash"):
+    for m in [x for x in gemini_models(key) if "lite" not in x][:3] or gemini_models(key)[:3]:
         if m in _GDEAD:
             continue
         try:
-            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", timeout=90,
+            r = requests.post(f"{_GAPI}/models/{m}:generateContent", timeout=90,
                               headers={"x-goog-api-key": key, "content-type": "application/json"},
                               json={"contents": [{"role": "user", "parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
-                                    "generationConfig": {"maxOutputTokens": max_tokens, "temperature": 0}})
-        except Exception:
-            continue
+                                    "generationConfig": {"maxOutputTokens": max(max_tokens, 2048)}})
+        except Exception as e:
+            _gerr(m, f"{type(e).__name__}: {e}", key); continue
         if r.status_code in (404, 403):
-            _GDEAD.add(m); continue
+            _gerr(m, f"{r.status_code} {r.text}", key); _GDEAD.add(m); continue
         if r.status_code >= 400:
-            STATS["limit" if r.status_code == 429 else "fail"] += 1; continue
+            _gerr(m, f"{r.status_code} {r.text}", key); STATS["limit" if r.status_code == 429 else "fail"] += 1; continue
         c = (r.json().get("candidates") or [{}])[0]
         txt = "".join(x.get("text", "") for x in (c.get("content") or {}).get("parts", []) if not x.get("thought"))
         if txt.strip():
@@ -298,10 +299,75 @@ def search_web(prompt, max_tokens=1500):
             return txt
     return None
 
-GEMINI_MODELS = ["gemini-flash-latest", "gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-2.5-flash-lite", "gemini-2.0-flash", "gemini-2.0-flash-lite"]
+_GAPI = "https://generativelanguage.googleapis.com/v1beta"
+# Known model names, newest first. Google renames models often (the 2.x models were shut down in 2026), so each run also asks
+# Google which models this key can use (gemini_models) and tries those first.
+GEMINI_MODELS = ["gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3-flash-preview",
+                 "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite"]
 _GDEAD = set()
 _REST = {}
+_GLIST = []
 STATS = {"ok": 0, "fail": 0, "limit": 0}
+
+def _clean_err(text, key=""):
+    """A short, safe error text: the key is never written anywhere."""
+    t = str(text or "")
+    if key:
+        t = t.replace(key, "<key>")
+    t = re.sub(r"AIza[0-9A-Za-z_\-]{10,}", "<key>", t)
+    if "{" in t:
+        try:
+            import json as _j
+            e = _j.loads(t[t.index("{"):]).get("error", {})
+            if e.get("message"):
+                head = t.split(" ", 1)[0] if t[:3].isdigit() else ""
+                t = f"{head} {e.get('status', '')}: {e['message']}".strip()
+        except Exception:
+            pass
+    return re.sub(r"\s+", " ", t)[:180]
+
+def _gerr(model, text, key):
+    STATS["last_error"] = f"{model} → {_clean_err(text, key)}"
+    errs = STATS.setdefault("errors", [])
+    if STATS["last_error"] not in errs and len(errs) < 8:
+        errs.append(STATS["last_error"])
+
+def _gen_configs(model, max_tokens):
+    """Ways to ask, fastest first. Gemini 3 models take a thinking level, 2.5 a thinking budget; every model works with neither."""
+    base = {"maxOutputTokens": max(max_tokens, 2048)}                    # room for the model's own thinking plus the answer
+    if re.match(r"gemini-(3|flash|pro)", model):
+        return [dict(base, thinkingConfig={"thinkingLevel": "minimal"}), dict(base, thinkingConfig={"thinkingLevel": "low"}), base]
+    if model.startswith("gemini-2.5"):
+        return [dict(base, thinkingConfig={"thinkingBudget": 0}), base]
+    return [base]
+
+def gemini_models(key):
+    """The Flash models this key can use, best first (asked once per run), then the known names as a fallback."""
+    if _GLIST:
+        return _GLIST
+    import requests
+    found = []
+    try:
+        r = requests.get(f"{_GAPI}/models", params={"pageSize": 200}, headers={"x-goog-api-key": key}, timeout=20)
+        if r.status_code == 200:
+            for mm in r.json().get("models", []):
+                n = mm.get("name", "").split("/")[-1]
+                if "generateContent" not in (mm.get("supportedGenerationMethods") or []) or "flash" not in n or not n.startswith("gemini-"):
+                    continue
+                if re.search(r"image|tts|audio|live|embed|robot|computer|native|thinking-exp|learnlm|banana|veo|imagen", n):
+                    continue
+                found.append(n)
+        else:
+            _gerr("model list", f"{r.status_code} {r.text}", key)
+    except Exception as e:
+        _gerr("model list", f"{type(e).__name__}: {e}", key)
+    def rank(n):
+        v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+        return (-(float(v.group(1)) if v else 0.0), bool(re.search(r"preview|exp|-\d{2,}", n)), "lite" in n, n)
+    found = sorted(set(found), key=rank)[:6]
+    _GLIST.extend(found + [m for m in GEMINI_MODELS if m not in found][: (3 if found else 9)])
+    STATS["models"] = ", ".join(_GLIST[:4])
+    return _GLIST
 
 def status():
     """One line for the review page: which AI ran, how many checks it answered, and why it stopped if it did."""
@@ -309,7 +375,7 @@ def status():
         return "AI photo checks OFF: add GEMINI_API_KEY in GitHub Settings → Secrets → Actions"
     s = f"{ai_name()} checks answered {STATS['ok']}"
     if _BROKEN:
-        return s + f" · AI SWITCHED OFF this run, key not working ({_BROKEN[0][:90]}): only photos tagged with the subject were used"
+        return s + f" · AI off this run ({_BROKEN[0][:150]}); the open-source checks and the stricter photo rules were used"
     if STATS["fail"] or STATS["limit"]:
         s += f", not answered {STATS['fail']} (busy {STATS['limit']}x): photos it could not check were left out"
     return s
@@ -443,6 +509,9 @@ def shows(path, want, model=None):
          "a different place or a generic view when the words name a specific place, animals or birds the words do not mention, "
          "snow, autumn leaves, pine forests, deserts or anything that could not be Jamaica, people who do not match (a white family for a Jamaican family, "
          "no child when the words say daughter or son), or anything only loosely related. "
+         "Also answer no if anyone is smoking or there are drugs, if a car has a gift bow or stands in a dealership, showroom or motor show, "
+         "if it is a close-up of a plant, flower or insect the words do not mention, if it shows a place in another country (another Rick's Cafe, "
+         "another Seven Mile Beach), or if it is a drawing, a map or an old photo. "
          'Reply with ONLY JSON: {"yes": true|false}')
     try:
         txt = ask([_jpeg(path, 800), q], 100) or ""

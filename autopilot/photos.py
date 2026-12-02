@@ -82,6 +82,22 @@ def text_ok(text, month):
     """True when a photo's own words (name, description, tags) are fine to use now: nothing historical, no drawings, no event from another time of year."""
     return not TH.JUNK.search(text or "") and not TH.out_of_season(text, month)
 
+MODEL_ALIASES = {"hrv": ["hrv", "vezel"], "corollaaxio": ["axio", "corollaaxio"], "corollafielder": ["fielder"], "xl7": ["xl7"], "cx5": ["cx5"],
+                 "rav4": ["rav4"], "crv": ["crv"]}
+OTHER_MODELS = {"hrv": r"e:?\s?n|ens1|enp1|zr-?v|cr-?v|wr-?v|xr-?v|br-?v", "corolla": r"corolla cross|cross\b|axio|fielder", "vitara": r"grand vitara|brezza",
+                "tucson": r"\bn line\b", "cerato": r"forte koup", "fit": r"\bfit ev\b"}
+
+def model_named(model, text):
+    """The photo's own words name exactly this model (Honda HR-V: 'HR-V' or 'Vezel', never the e:NS1 or the CR-V)."""
+    t = re.sub(r"[^a-z0-9]", "", (text or "").lower())
+    make, _, name = model.lower().partition(" ")
+    key = re.sub(r"[^a-z0-9]", "", name)
+    names = MODEL_ALIASES.get(key) or [key]
+    if not any(n in t for n in names):
+        return False
+    other = next((rx for k, rx in OTHER_MODELS.items() if k in key), None)
+    return not (other and re.search(other, (text or "").lower()))
+
 def is_inland(*texts):
     return bool(INLAND.search(" ".join(t for t in texts if t)))
 
@@ -433,6 +449,11 @@ class WikimediaSource:
         hits = [h for h in hits if place_match(place, h)] or hits[:1]
         out = []
         for title in hits[:1]:
+            x = http_json("https://en.wikipedia.org/w/api.php", headers=self.UA, params={      # the article must be about the place in Jamaica
+                "action": "query", "format": "json", "titles": title, "prop": "extracts", "exintro": 1, "explaintext": 1})
+            intro = " ".join(v.get("extract", "") for v in (x.get("query", {}).get("pages") or {}).values())
+            if "jamaica" not in intro.lower() or re.search(r"casablanca|morocco|cayman|australia", intro[:400], re.I):
+                log.info("Wikipedia article '%s' is not about the Jamaican %s: its photos are not used", title, place); continue
             d = http_json("https://en.wikipedia.org/w/api.php", headers=self.UA, params={
                 "action": "query", "format": "json", "titles": title, "generator": "images", "gimlimit": 40,
                 "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 1800})
@@ -547,6 +568,8 @@ class Picker:
             import time as _t; _t0 = _t.time()
             try:
                 self._sc[k] = web.search(query, self.rng)
+                for _i in self._sc[k]:
+                    _i.setdefault("q", query)               # what it was searched for: used when the photo is checked
                 st[0] += 1; st[1] += len(self._sc[k])
                 _C.tick("search " + web.name, _t.time() - _t0)
             except Exception as e:
@@ -637,6 +660,12 @@ class Picker:
                     log.info("skip %s: Claude says it is not Jamaica", item["id"]); return None
             except Exception as e:
                 log.warning("Jamaica check failed, photo left out: %s", e); return None
+        if src.name not in ("drive", "local"):
+            reason = self._web_photo_problem(dest, item, kind, extra)
+            if reason:
+                log.info("skip %s: %s", item["id"], reason); self.__dict__.setdefault("refused", {})[reason] = self.__dict__.setdefault("refused", {}).get(reason, 0) + 1
+                return None
+            dest = self._no_plates(dest)                                  # number plates on web photos are faded out
         hv = L.dhash(dest)
         why = self.led.blocked(["name:" + item["name"], item["id"]], hv, self.today, self.cfg)
         if why:
@@ -658,6 +687,55 @@ class Picker:
             self.__dict__.setdefault("credits", {})[ph.path] = ph.credit
         self.led.record(ph.keys(), ph.hash, self.today, ph.source, ph.series)      # every photo handed out is marked used at once, from any source, so no post can pick it again
         return ph
+
+    CAR_NOT = re.compile(r"dealer|showroom|show ?room|for sale|motor ?show|auto ?show|car ?show|\bexpo\b|exhibition|\bsalon\b|\bgiias\b|\biims\b|"
+                         r"\blaunch|unveil|ribbon|\bbow\b|\bgift\b|handover|taxi|\bcab\b|uber|police|ambulance|\brace\b|racing|rally|tuning|modified|drift|"
+                         r"concept|prototype|e:\s?n|\bens1\b|\benp1\b", re.I)
+
+    def _web_photo_problem(self, path, item, kind, extra=None):
+        """Every photo from the web, whatever the post: None when it may be used, else the reason it is left out.
+        1. words: nothing about smoking or drugs, no dealership / motor show / bow / taxi car, nothing from another country
+        2. without the AI: a non-car photo must name a place in Jamaica in its own title or description (not just 'rasta' or 'reggae')
+        3. the open-source CLIP check looks at the photo itself (smoking, gift bows, showrooms, plant or insect close-ups, drawings, text)"""
+        own = re.sub(r"^.*?\((?:photo from the Wikipedia article '[^']*'|found by Gemini)\)\s*", "", item.get("text", ""))
+        meta = " ".join([item.get("name", ""), own, str((extra or {}).get("credit", ""))])
+        if TH.JUNK.search(meta):
+            return "its description mentions something we never show (smoking, drugs ...)"
+        if kind == "car" and self.CAR_NOT.search(meta):
+            return "a dealership, show, taxi or concept car photo"
+        from . import vision as _V
+        if kind != "car" and not _V.ai_on():
+            if not TH.JA_PLACE.search(own) and not item.get("article"):
+                return "without the AI check, its own title or description must name a place in Jamaica"
+            if TH.NOT_JAMAICA.search(own):
+                return "its description names another country"
+        try:
+            from . import clipcheck as _CL
+            why = _CL.refuse(str(path), about=" ".join([item.get("q", ""), own, getattr(self, "_looks", "") or ""]), car=(kind == "car"))
+            if why:
+                return f"the photo check says: {why}"
+        except Exception as e:
+            log.warning("CLIP check skipped: %s", e)
+        return None
+
+    def _no_plates(self, path):
+        """Web photos only: any number plate is faded out (the user's own Drive photos stay exactly as they are)."""
+        if not self.cfg["photos"].get("fade_web_plates", True):
+            return path
+        out = Path(str(path).replace(".jpg", "_np.jpg"))
+        if out.exists():
+            return out
+        try:
+            from . import plates as _PL
+            im = Image.open(path)
+            im2, n = _PL.fade(im)
+            if not n:
+                return path
+            im2.save(out, quality=92)
+            return out
+        except Exception as e:
+            log.warning("plate check skipped: %s", e)
+            return path
 
     INTERIOR = re.compile(r"interior|console|dashboard|dash\b|steering|seats?\b|cabin|boot|trunk|cargo|screen|gear|odometer|rear view|back seat", re.I)
 
@@ -764,7 +842,8 @@ class Picker:
                     return not ys or max(ys) >= min_year
                 good = [i for i in items if min(i.get("w", 9999), i.get("h", 9999)) >= self.cfg["photos"]["min_short_side"] * 0.8
                         and i["id"] not in self.tried and not self.led.blocked(["name:" + i["name"], i["id"]], None, self.today, self.cfg)
-                        and all(n in i.get("text", "").lower() for n in need) and not self.BAD_CAR.search(i.get("text", "")) and _year_ok(i.get("text", ""))]
+                        and all(n in i.get("text", "").lower() for n in need) and model_named(model, i.get("text", ""))
+                        and not self.BAD_CAR.search(i.get("text", "")) and not self.CAR_NOT.search(i.get("text", "")) and _year_ok(i.get("text", ""))]
                 for it in good[:8]:
                     self.tried.add(it["id"])
                     p = self._load(web, it, "car", ["Stock photo of the %s (same make and model as on the site)" % model],
@@ -847,7 +926,17 @@ class Picker:
         dead = (" · stopped early (limit or error): " + ", ".join(sorted(self._dead))) if self._dead else ""
         from . import vision as _V
         claude = (f"{_V.ai_name()} photo checks ON" if _V.ai_on() else "AI photo checks OFF: add your Gemini key as a GitHub secret named GEMINI_API_KEY (Settings → Secrets → Actions) and check the workflow files pass it")
-        return f"Run check · photos used {self.loaded} · {src}{dead} · {_V.status()}"
+        extra = ""
+        try:
+            from . import clipcheck as _CL, plates as _PL
+            if _CL.status(): extra += " · " + _CL.status()
+            if _PL.STATS["plates"]: extra += f" · number plates faded on {_PL.STATS['plates']} web photos"
+        except Exception:
+            pass
+        ref = getattr(self, "refused", {})
+        if ref:
+            extra += " · web photos left out: " + ", ".join(f"{v}× {k}" for k, v in sorted(ref.items(), key=lambda kv: -kv[1])[:4])
+        return f"Run check · photos used {self.loaded} · {src}{dead} · {_V.status()}{extra}"
 
     def topic(self, query, words=None):
         """A web photo of people, food or an activity (a dad and his daughter, jerk chicken, rafting) when no Jamaica-tagged photo exists.
@@ -978,20 +1067,44 @@ class Picker:
                     continue
                 cands.append(i)
             cands.sort(key=lambda i: (0 if i.get("article") else 1, -(i.get("year") or 0)))
+            got = []
             for it in cands[:10]:
                 self.tried.add(it["id"])
                 self._lenient = ai                          # people at the place are welcome; the AI checks it looks like Jamaica
                 try:
-                    ph = self._load(web, it, "scenery", ["Photo of %s found online (%s), checked by AI" % (place, web.name)],
+                    ph = self._load(web, it, "scenery", ["Photo of %s found online (%s)" % (place, web.name)],
                                     {"credit": it.get("credit", ""), "text": it.get("text", "")})
                 finally:
                     self._lenient = False
                 if ph:
                     ph.flags.append("Place named in the photo's own title or article")
-                    self._place_mode = False
-                    return ph
+                    got.append(ph)
+                    if len(got) >= 3:
+                        break
+            if got:
+                self._place_mode = False
+                return self._best_of(got, place)
         self._place_mode = False
         return None
+
+    def _best_of(self, got, place):
+        """Of several real photos of a place, keep the one that shows it best (CLIP compares each with a description of the place);
+        the others go back to the pool."""
+        if len(got) == 1:
+            return got[0]
+        try:
+            from . import clipcheck as _CL
+            looks = getattr(self, "_looks", None) or f"a beautiful travel photo of {place}, Jamaica"
+            ranked = _CL.best([g.path for g in got], looks)
+            best_path = ranked[0][0]
+        except Exception:
+            best_path = got[0].path
+        win = next(g for g in got if g.path == best_path)
+        for g in got:
+            if g is not win:
+                self.led.release(g.id, g.name, self.today.isoformat())
+                self.led.data["photos"].pop(g.id, None)
+        return win
 
     def _scene(self, query, place=None, ok=None, strict=False, words=None):
         """Scenery photo for a place: own labelled photos of that place first, then strictly checked web photos, then any own scenery."""

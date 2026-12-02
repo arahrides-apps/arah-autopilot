@@ -10,6 +10,15 @@ JA = re.compile(r"jamaica|jamaican|kingston|montego|negril|ocho rios|port antoni
                 r"falmouth|runaway bay|discovery bay|bluefields|whitehouse|hope gardens|nine mile|rio grande|somerset falls|winnifred|pelican bar|lovers leap|cockpit|accompong|"
                 r"sangster|norman manley|ian fleming|rose hall|hip strip|devon|jah|dancehall|ska\b", re.I)
 
+# Places only (no culture words like reggae, rasta or jerk, which also describe photos taken far from Jamaica).
+# Without the AI, a web photo's own title or description must name one of these.
+JA_PLACE = re.compile(r"jamaica|kingston|montego|negril|ocho rios|port antonio|portland parish|blue mountains? (?:jamaica|peak)|treasure beach|dunn'?s river|"
+                      r"blue hole|st\.? ann|mandeville|black river|ys falls|bamboo avenue|holland bamboo|reach falls|mayfield falls|martha brae|"
+                      r"rick'?s caf[eé] negril|doctor'?s cave|devon house|emancipation park|port royal|hellshire|lime cay|boston bay|frenchman'?s cove|fern gully|"
+                      r"konoko|mystic mountain|appleton|trench town|falmouth|runaway bay|discovery bay|bluefields|hope gardens|nine mile|rio grande|"
+                      r"somerset falls|winnifred|pelican bar|lovers'? leap|cockpit country|accompong|sangster|norman manley|ian fleming|rose hall|hip strip|"
+                      r"st\.? (?:elizabeth|james|mary|thomas|catherine|andrew|ann)|westmoreland|trelawny|clarendon|manchester parish|hanover", re.I)
+
 ATTRACTIONS = {
     "kingston": ["Kingston Art Walk", "downtown Kingston skyline", "Emancipation Park Kingston", "Devon House Kingston", "Bob Marley Museum Kingston", "Trench Town Kingston",
                  "Hope Gardens Kingston", "Port Royal Jamaica", "Lime Cay Kingston", "National Gallery Jamaica", "Blue Mountains Kingston view"],
@@ -151,4 +160,4 @@ def slide_queries(text):
 
 
 # A photo from the web whose own title or credit names somewhere else is never used, whatever Claude says.
-NOT_JAMAICA = re.compile(r"\b(usa|u\.s\.a|united states|america|california|fresno|florida|miami|new york|texas|hawaii|mexico|cancun|bahamas|cuba|dominican|punta cana|barbados|trinidad|aruba|puerto rico|haiti|st\.? lucia|antigua|grenada|cayman|costa rica|belize|brazil|colombia|canada|toronto|england|london|uk|africa|nigeria|ghana|kenya|india|thailand|bali|indonesia|philippines|vietnam|australia|spain|italy|france|greece|maldives|fiji)\b", re.I)
+NOT_JAMAICA = re.compile(r"\b(usa|u\.s\.a|united states|america|california|fresno|florida|miami|new york|texas|hawaii|mexico|cancun|bahamas|cuba|dominican|punta cana|barbados|trinidad|aruba|puerto rico|haiti|st\.? lucia|antigua|grenada|cayman|costa rica|belize|brazil|colombia|canada|toronto|england|london|uk|africa|nigeria|ghana|kenya|india|thailand|bali|indonesia|philippines|vietnam|australia|spain|italy|france|greece|maldives|fiji|morocco|casablanca|marrakesh|ukraine|kyiv|kiev|russia|moscow|petersburg|china|beijing|shanghai|guangzhou|shenzhen|hong kong|taiwan|japan|tokyo|osaka|korea|seoul|germany|berlin|munich|netherlands|amsterdam|belgium|switzerland|austria|poland|czech|hungary|romania|portugal|lisbon|ireland|scotland|wales|sweden|norway|denmark|finland|turkey|istanbul|egypt|israel|dubai|emirates|saudi|qatar|pakistan|malaysia|singapore|new zealand|argentina|chile|peru|venezuela|panama|guatemala|honduras|nicaragua|el salvador|ecuador|bolivia|uruguay|curacao|bonaire|martinique|guadeloupe|st\.? martin|sint maarten|virgin islands|bermuda|turks|caicos|guyana|suriname|zanzibar|tanzania|south africa|senegal|ethiopia|las vegas|los angeles|chicago|boston, ma|atlanta|orlando|key west)\b", re.I)
