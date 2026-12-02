@@ -1,56 +1,91 @@
 {
- "elapsed_min": 16.7,
+ "elapsed_min": 23.1,
  "times": {
-  "post deal": {
-   "count": 6,
-   "secs": 466
-  },
   "reels": {
+   "count": 4,
+   "secs": 391
+  },
+  "post deal": {
+   "count": 11,
+   "secs": 345
+  },
+  "post deposits": {
    "count": 1,
-   "secs": 416
-  },
-  "search openverse": {
-   "count": 292,
-   "secs": 108
-  },
-  "search pixabay": {
-   "count": 292,
-   "secs": 91
+   "secs": 328
   },
   "search wikimedia": {
-   "count": 183,
-   "secs": 84
-  },
-  "post guide": {
-   "count": 2,
-   "secs": 72
+   "count": 386,
+   "secs": 249
   },
   "post spotlight": {
+   "count": 3,
+   "secs": 186
+  },
+  "search openverse": {
+   "count": 484,
+   "secs": 153
+  },
+  "post place": {
    "count": 2,
-   "secs": 35
+   "secs": 112
+  },
+  "search pixabay": {
+   "count": 484,
+   "secs": 110
   },
   "render pictures": {
-   "count": 53,
-   "secs": 13
+   "count": 96,
+   "secs": 20
   },
   "search unsplash": {
-   "count": 8,
-   "secs": 2
+   "count": 45,
+   "secs": 11
+  },
+  "post moment": {
+   "count": 1,
+   "secs": 0
   },
   "art director checks": {
-   "count": 1,
+   "count": 4,
    "secs": 0
   }
  },
  "ai": {
   "ok": 0,
-  "fail": 111,
+  "fail": 162,
   "limit": 0,
+  "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
+  "last_error": "gemini-flash-lite-latest \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
+  "errors": [
+   "gemini-3.8-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
+   "gemini-3.7-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
+   "gemini-3.6-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
+   "gemini-3.5-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
+   "gemini-3.5-flash-lite \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
+   "gemini-3.1-flash-lite \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
+   "gemini-3-flash-preview \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
+   "gemini-flash-latest \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog"
+  ],
   "streak": 15,
-  "secs": 17
+  "secs": 18
  },
- "run": "draft",
+ "clip": {
+  "checked": 109,
+  "refused": 7,
+  "why": {
+   "plant close-up": 4,
+   "drawing": 3
+  }
+ },
+ "plates": {
+  "photos": 102,
+  "plates": 20
+ },
+ "run": "redo",
  "days_done": [
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
   "2026-12-05"
  ]
 }
