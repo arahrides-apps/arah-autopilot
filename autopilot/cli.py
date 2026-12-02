@@ -89,6 +89,9 @@ def main(argv=None):
                 shutil.rmtree(Q.DOCS / "media" / f.stem, ignore_errors=True); f.unlink(); n += 1
         for f in (Q.DOCS / "decisions").glob("*.json"):
             if f.stem[:10] < str(keep): f.unlink()
+        from .reel import clean_work_files
+        for d in (Q.DOCS / "media").glob("*"):
+            if d.is_dir(): clean_work_files(d)              # old Reel working files (caption frames ...) left by earlier versions
         Q.write_index([], now.isoformat()); print("pruned", n, "old days")
     elif a.cmd == "status":
         pub = Q.published(); posts = Q.all_posts(); dec = Q.decisions()

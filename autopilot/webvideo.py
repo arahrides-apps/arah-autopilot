@@ -292,6 +292,14 @@ def find(queries, text, date, want=2, used=(), strict=False):
         fr = _frame(dest, CACHE / (dest.stem + ".jpg"))
         if not fr:
             continue
+        if not h["own"]:                                        # open-source photo check on two frames of every web clip (smoking, showrooms, drawings ...)
+            try:
+                from . import clipcheck as _CL
+                fr2 = _frame(dest, CACHE / (dest.stem + "_b.jpg"), at=max(0.5, h.get("duration", 6) * 0.6))
+                if any(_CL.refuse(str(x), about=qq + " " + text) for x in (fr, fr2) if x):
+                    continue
+            except Exception as e:
+                log.warning("clip check skipped: %s", e) if "log" in globals() else None
         if ai:                                                  # the AI must say yes; no answer = not used
             if not h["own"]:
                 if strict and not V.jamaica_gate(str(fr), key):

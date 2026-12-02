@@ -1,5 +1,12 @@
 """Hook Reels: built from the post's real photos, not its slides.
 
+How they are made (all open source, no paid video service):
+  - camera moves: every photo gets a smooth, eased push-in / pull-out / pan rendered frame by frame with OpenCV (sub-pixel
+    precise, so no shaking like ffmpeg's zoompan), then encoded with ffmpeg
+  - captions: designed in HTML and animated word by word (each word rises and pops in, the punchline in a yellow box),
+    captured frame by frame in the headless Chrome the posts are already rendered with, then laid over the video
+  - text stays inside Instagram's safe area (clear of the name / caption block at the bottom and the buttons on the right)
+
 What makes them stop the scroll (the patterns that do well on Reels right now):
   - a hook line on screen in the first second, bigger than everything else
   - fast cuts (about 1.3 s a shot) with movement on every shot: push in, pull out, pan
@@ -28,46 +35,122 @@ def _brand():
     logo = f"<img src='{hl}' style='width:120px;display:block;margin:0 auto 10px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.4))'>" if hl else ""
     return f"<div class=brand style='top:{70 if hl else 150}px'>{logo}ARAHRIDES.COM</div>"
 
-def _caption_html(text, hook, idx, total):
+CAP_TOP_HOOK, CAP_TOP = 600, 1010          # inside Instagram's safe area (its own name / caption / buttons cover the bottom ~400 px)
+CAP_H = 560                                 # height of the animated caption band
+STEP, POP = 0.07, 0.26                      # a new word every 0.07 s; each word takes 0.26 s to land
+
+def _words_html(text, hook):
     words = H.escape(text).split(" ")
-    # highlight the last two words in yellow (the punchline), like the bold caption templates on Reels
-    cut = max(1, len(words) - 2)
-    body = " ".join(words[:cut]) + (" <span class=hl>" + " ".join(words[cut:]) + "</span>" if len(words) > 1 else "")
-    size = 104 if hook else 82
-    top = 760 if hook else 1080
+    cut = max(1, len(words) - 2)            # the last two words are the punchline: yellow box, like the bold caption templates on Reels
+    spans = [f"<span class=w>{w}</span>" for w in words[:cut]]
+    if len(words) > 1:
+        spans.append("<span class='w hl'>" + " ".join(words[cut:]) + "</span>")
+    size = 104 if hook else 84
+    if len(text) > 34: size = int(size * 0.86)
+    return " ".join(spans), size
+
+def _caption_html(text, hook, idx, total):
+    """Animated caption band (transparent): words rise into place one after another. window.setT(t) poses it at time t."""
+    body, size = _words_html(text, hook)
+    return f"""<!doctype html><html><head><meta charset=utf-8><style>*{{margin:0;box-sizing:border-box}}
+body{{width:{W}px;height:{CAP_H}px;background:transparent;font-family:'Poppins','Inter','Arial Black',sans-serif;position:relative;overflow:hidden}}
+.cap{{position:absolute;left:90px;right:90px;top:50%;transform:translateY(-50%);text-align:center;color:{C};font-weight:800;font-size:{size}px;line-height:1.12;letter-spacing:-1px;
+ text-shadow:0 3px 0 rgba(0,0,0,.55),0 0 2px rgba(0,0,0,.6),0 0 24px rgba(0,0,0,.65),0 0 60px rgba(0,0,0,.35)}}
+.w{{display:inline-block;opacity:0;will-change:transform}}
+.hl{{color:{K};background:{Y};text-shadow:none;padding:2px 18px 6px;border-radius:18px;margin-top:8px}}
+</style></head><body><div class=cap>{body}</div>
+<script>window.setT=function(t){{document.querySelectorAll('.w').forEach(function(el,i){{
+ var q=Math.min(1,Math.max(0,(t-i*{STEP})/{POP})); var e=1-Math.pow(1-q,3);
+ var o=q<1?1+2.4*Math.pow(q-1,3)+1.4*Math.pow(q-1,2):1;
+ el.style.opacity=Math.min(1,q*1.6); el.style.transform='translateY('+((1-e)*46)+'px) scale('+(0.82+0.18*o)+')';}});}};window.setT(0);</script>
+</body></html>"""
+
+def _frame_html(hook, idx, total):
+    """Static layer of a shot (transparent): soft shade behind the caption, the brand line, and the progress dots."""
+    top = CAP_TOP_HOOK if hook else CAP_TOP
     dots = "" if hook else "".join(f"<i class='{'on' if i == idx else ''}'></i>" for i in range(total))
     return f"""<!doctype html><html><head><meta charset=utf-8><style>*{{margin:0;box-sizing:border-box}}
 body{{width:{W}px;height:{HH}px;background:transparent;font-family:'Poppins','Inter','Arial Black',sans-serif;position:relative;overflow:hidden}}
-.shade{{position:absolute;left:0;right:0;top:{top - 260}px;height:900px;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.42),rgba(0,0,0,0) 70%)}}
-.cap{{position:absolute;left:70px;right:70px;top:{top}px;text-align:center;color:{C};font-weight:900;font-size:{size}px;line-height:1.08;
- text-shadow:0 6px 0 rgba(0,0,0,.55),0 0 28px rgba(0,0,0,.55);-webkit-text-stroke:3px rgba(0,0,0,.65);letter-spacing:-1px}}
-.hl{{color:{K};background:{Y};-webkit-text-stroke:0;text-shadow:none;padding:0 14px;border-radius:16px;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
+.shade{{position:absolute;left:0;right:0;top:{top - 220}px;height:{CAP_H + 440}px;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.52),rgba(0,0,0,0) 70%)}}
+.top{{position:absolute;left:0;right:0;top:0;height:360px;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0))}}
 .brand{{position:absolute;left:0;right:0;top:150px;text-align:center;color:{C};font-weight:800;font-size:34px;letter-spacing:6px;text-shadow:0 3px 12px rgba(0,0,0,.6)}}
-.dots{{position:absolute;left:0;right:0;top:1540px;display:flex;gap:14px;justify-content:center}}
-.dots i{{width:16px;height:16px;border-radius:50%;background:rgba(255,255,255,.45)}}.dots i.on{{background:{Y};width:46px;border-radius:10px}}
-</style></head><body><div class=shade></div>{_brand()}<div class=cap>{body}</div><div class=dots>{dots}</div></body></html>"""
+.dots{{position:absolute;left:0;right:0;top:{top + CAP_H + 30}px;display:flex;gap:14px;justify-content:center}}
+.dots i{{width:16px;height:16px;border-radius:50%;background:rgba(255,255,255,.5)}}.dots i.on{{background:{Y};width:46px;border-radius:10px}}
+</style></head><body><div class=top></div><div class=shade></div>{_brand()}<div class=dots>{dots}</div></body></html>"""
 
 def render_captions(lines, outdir):
+    """-> list of (static layer png, animated caption frame pattern, frame count, y position) per line."""
     from .render import page
     outdir = Path(outdir); outdir.mkdir(parents=True, exist_ok=True); out = []
-    pg = page(W, HH)
+    pg = page(W, HH); pc = page(W, CAP_H)
     try:
         for i, t in enumerate(lines):
-            f = outdir / f"cap_{i}.png"
-            pg.set_content(_caption_html(t, i == 0, i - 1, len(lines) - 1)); pg.wait_for_timeout(120)
-            pg.screenshot(path=str(f), omit_background=True); out.append(f)
+            hook = i == 0
+            f = outdir / f"frame_{i}.png"
+            pg.set_content(_frame_html(hook, i - 1, len(lines) - 1)); pg.wait_for_timeout(60)
+            pg.screenshot(path=str(f), omit_background=True)
+            pc.set_content(_caption_html(t, hook, i - 1, len(lines) - 1)); pc.wait_for_timeout(80)
+            n_words = len(t.split())
+            anim = min(1.1, (n_words - 1) * STEP + POP)               # every word has landed by then
+            frames = max(2, int(anim * FPS) + 2)
+            for k in range(frames):
+                pc.evaluate(f"window.setT({k / FPS:.4f})")
+                pc.screenshot(path=str(outdir / f"cap_{i}_{k:03d}.png"), omit_background=True)
+            out.append((f, str(outdir / f"cap_{i}_%03d.png"), frames, CAP_TOP_HOOK if hook else CAP_TOP))
     finally:
-        pg.close()
+        pg.close(); pc.close()
     return out
 
-MOVES = [  # (zoom expression, x expression, y expression) over N frames: push in, pull out, pan right, pan left, push to top
-    ("1.0+0.14*on/N", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
-    ("1.16-0.14*on/N", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
-    ("1.14", "(iw-iw/zoom)*on/N", "ih/2-(ih/zoom/2)"),
-    ("1.14", "(iw-iw/zoom)*(1-on/N)", "ih/2-(ih/zoom/2)"),
-    ("1.0+0.12*on/N", "iw/2-(iw/zoom/2)", "(ih-ih/zoom)*0.25"),
+# ---- camera moves: rendered with OpenCV, eased, sub-pixel smooth
+KB = [  # (zoom from, zoom to, x from, x to, y from, y to): x / y = where the frame sits in the room the zoom leaves (0 left/top, 1 right/bottom)
+    (1.00, 1.16, .5, .5, .5, .45),        # push in
+    (1.16, 1.00, .5, .5, .45, .5),        # pull out
+    (1.14, 1.14, .12, .88, .5, .5),       # pan right
+    (1.14, 1.14, .88, .12, .5, .5),       # pan left
+    (1.10, 1.14, .5, .5, .85, .25),       # tilt up
 ]
-TRANS = ["fadewhite", "slideleft", "zoomin", "smoothup", "slideright", "circleopen"]
+
+def _ease(t):
+    import math
+    return 0.5 - 0.5 * math.cos(math.pi * t)          # slow start, slow finish: the move feels like a camera, not a slideshow
+
+def kb_shot(photo, out, dur, move, fps=None):
+    """One photo -> a smooth moving shot (mp4, 1080x1920)."""
+    import cv2, numpy as np
+    fps = fps or FPS
+    im = cv2.imread(str(photo), cv2.IMREAD_COLOR)
+    if im is None:
+        from PIL import Image
+        im = cv2.cvtColor(np.asarray(Image.open(photo).convert("RGB")), cv2.COLOR_RGB2BGR)
+    h, w = im.shape[:2]
+    ar = W / HH
+    cw, ch = (h * ar, h) if w / h > ar else (w, w / ar)       # the 9:16 window that covers the photo
+    k = (W * 1.25) / cw                                        # work at 1.25x the output size: sharp, and fast
+    if k < 1:
+        im = cv2.resize(im, (max(1, int(w * k)), max(1, int(h * k))), interpolation=cv2.INTER_AREA)
+        h, w = im.shape[:2]; cw, ch = cw * k, ch * k
+    z0, z1, x0, x1, y0, y1 = move
+    n = max(2, int(round(dur * fps)))
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{HH}", "-r", str(fps), "-i", "-",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(out)]
+    pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    try:
+        for f in range(n):
+            t = _ease(f / (n - 1))
+            z = z0 + (z1 - z0) * t
+            ww, hh = cw / z, ch / z
+            left = (w - ww) * (x0 + (x1 - x0) * t)
+            top = (h - hh) * (y0 + (y1 - y0) * t)
+            sx, sy = W / ww, HH / hh
+            M = np.float32([[sx, 0, -left * sx], [0, sy, -top * sy]])
+            pr.stdin.write(cv2.warpAffine(im, M, (W, HH), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).tobytes())
+    finally:
+        pr.stdin.close(); pr.wait(timeout=300)
+    if pr.returncode != 0:
+        raise RuntimeError("ffmpeg could not encode the camera move")
+    return out
+
+TRANS = ["fadeblack", "slideleft", "smoothup", "slideright", "fade", "smoothleft"]      # clean cuts (no white flashes or circle wipes)
 
 DEFER = None        # a list while add_reels collects Reels: their ffmpeg jobs then run 3-4 at a time instead of one by one
 
@@ -94,26 +177,36 @@ BEAT = 60 / BPM
 
 def make_hook_reel(photos, lines, end_img, out, seed=0, hook_s=3 * BEAT, beat_s=2 * BEAT, end_s=4 * BEAT, T=0.2, max_shots=5):
     """7-10 second Reel that loops: hook (1.5 s) + up to 4 fast shots (1 s each, video clips 2 s) + end card (2 s) whose background
-    is the opening shot, so when Instagram replays it the loop is seamless and people watch twice."""
-    """photos: real photo files (any size). lines: [hook, caption 1, caption 2, ...] (one per photo). end_img: the post's last slide (call to action)."""
+    is the opening shot, so when Instagram replays it the loop is seamless and people watch twice.
+    photos: real photo files or video clips. lines: [hook, caption 1, caption 2, ...] (one per shot). end_img: the branded end card."""
     n = min(len(photos), len(lines), max_shots)
     photos, lines = [Path(p) for p in photos[:n]], [_clean(l) for l in lines[:n]]
     out = Path(out); out.parent.mkdir(parents=True, exist_ok=True)
     caps = render_captions(lines, out.parent / (out.stem + "_caps"))
     rng = random.Random(seed)
     durs = [hook_s + T] + [beat_s + T] * (n - 1) + [end_s + T]          # + T: the crossfade overlap, so every cut lands exactly on the beat
-    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
     isvid = [p.suffix.lower() in (".mp4", ".mov", ".webm") for p in photos]
-    if isvid[0] and n > 1:                                   # video clips get a little longer on screen
-        pass
     for i in range(n):
         if isvid[i]:
             durs[i] = max(durs[i], 4 * BEAT + T)                   # a real clip gets 2 s (4 beats)
+    moves = KB[1:]; rng.shuffle(moves); moves = [KB[0]] + moves      # the hook always pushes in
+    shots = {}
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(3) as ex:                             # the camera moves are rendered side by side
+        futs = {i: ex.submit(kb_shot, photos[i], out.parent / f"{out.stem}_shot{i}.mp4", durs[i] + 0.1, moves[i % len(moves)])
+                for i in range(n) if not isvid[i]}
+        for i, fu in futs.items():
+            shots[i] = fu.result()
+    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+    for i in range(n):
+        if isvid[i]:
             cmd += ["-ss", "0.5", "-t", f"{durs[i]:.2f}", "-i", str(photos[i])]
         else:
-            cmd += ["-loop", "1", "-t", f"{durs[i]:.2f}", "-framerate", str(FPS), "-i", str(photos[i])]
+            cmd += ["-i", str(shots[i])]
     for i in range(n):
-        cmd += ["-loop", "1", "-t", f"{durs[i]:.2f}", "-framerate", str(FPS), "-i", str(caps[i])]
+        cmd += ["-loop", "1", "-t", f"{durs[i]:.2f}", "-framerate", str(FPS), "-i", str(caps[i][0])]
+    for i in range(n):
+        cmd += ["-framerate", str(FPS), "-i", caps[i][1]]
     cmd += ["-loop", "1", "-t", f"{durs[-1]:.2f}", "-framerate", str(FPS), "-i", str(end_img)]
     bg = out.parent / (out.stem + "_loopbg.jpg")                     # the opening shot, blurred, behind the end card: the replay flows straight back into it
     if isvid[0]:
@@ -131,18 +224,16 @@ def make_hook_reel(photos, lines, end_img, out, seed=0, hook_s=3 * BEAT, beat_s=
     if music:
         cmd += ["-ss", "12", "-i", str(music)]                  # skip the slow intro: start where the beat is going
     f = []
-    moves = MOVES[:]; rng.shuffle(moves); moves = [MOVES[0]] + moves      # the hook always pushes in
     for i in range(n):
-        N = int(durs[i] * FPS); z, x, y = (m.replace("/N", f"/{N}") for m in moves[i % len(moves)])
         if isvid[i]:                                         # a real video clip: fill the frame, keep its own motion
             f.append(f"[{i}:v]fps={FPS},scale={W}:{HH}:force_original_aspect_ratio=increase,crop={W}:{HH},setsar=1,eq=contrast=1.05:saturation=1.1,"
                      f"tpad=stop_mode=clone:stop_duration=3,trim=duration={durs[i]:.2f},setpts=PTS-STARTPTS[p{i}]")
-        else:
-            f.append(f"[{i}:v]scale={int(W*1.25)}:{int(HH*1.25)}:force_original_aspect_ratio=increase,crop={int(W*1.25)}:{int(HH*1.25)},setsar=1,"
-                     f"zoompan=z='{z}':x='{x}':y='{y}':d=1:s={W}x{HH}:fps={FPS},eq=contrast=1.06:saturation=1.12,trim=duration={durs[i]:.2f},setpts=PTS-STARTPTS[p{i}]")
-        f.append(f"[{n + i}:v]format=rgba,fade=in:st=0.05:d=0.2:alpha=1,setpts=PTS-STARTPTS[c{i}]")
-        f.append(f"[p{i}][c{i}]overlay=x=0:y='if(lt(t,0.3),(0.3-t)*260,0)':shortest=1,format=yuv420p[b{i}]")
-    e = 2 * n
+        else:                                                # the photo's camera move, already rendered
+            f.append(f"[{i}:v]fps={FPS},setsar=1,eq=contrast=1.06:saturation=1.12,tpad=stop_mode=clone:stop_duration=1,trim=duration={durs[i]:.2f},setpts=PTS-STARTPTS[p{i}]")
+        f.append(f"[{n + i}:v]format=rgba,setpts=PTS-STARTPTS[s{i}]")
+        f.append(f"[{2 * n + i}:v]format=rgba,tpad=stop_mode=clone:stop_duration={durs[i]:.2f},trim=duration={durs[i]:.2f},setpts=PTS-STARTPTS[a{i}]")
+        f.append(f"[p{i}][s{i}]overlay=0:0:shortest=1[q{i}];[q{i}][a{i}]overlay=0:{caps[i][3]}:eof_action=repeat,format=yuv420p[b{i}]")
+    e = 3 * n
     ed = durs[-1]
     try:
         from PIL import Image as _I
@@ -160,9 +251,9 @@ def make_hook_reel(photos, lines, end_img, out, seed=0, hook_s=3 * BEAT, beat_s=
     total = sum(durs) - T * n
     cmd += ["-filter_complex", ";".join(f), "-map", f"[{last}]"]
     if music:
-        a = 2 * n + 2
+        a = 3 * n + 2
         cmd += ["-map", f"{a}:a", "-af", f"afade=t=in:d=0.4,afade=t=out:st={total - 0.8:.2f}:d=0.8", "-c:a", "aac", "-b:a", "160k"]
-    cmd += ["-t", f"{total:.2f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out)]
+    cmd += ["-t", f"{total:.2f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out)]
     if DEFER is not None:
         DEFER.append((cmd, out))
     else:

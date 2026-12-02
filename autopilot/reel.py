@@ -237,10 +237,7 @@ def add_reels(cfg, posts, date):
             elif _hook(p, Q.DOCS / rel, Q.DOCS / p["images"][-1], date):
                 pass
             else:
-                seed = int(hashlib.md5((str(date) + p["id"]).encode()).hexdigest()[:4], 16)
-                sty = ("dynamic", "punchy", "dynamic", "classic")[seed % 4]
-                make_reel([Q.DOCS / i for i in p["images"]], Q.DOCS / rel, per_slide=1.9 if sty == "punchy" else 2.4, style=sty)
-                p["reel_kind"] = "animated slideshow (%s)" % sty
+                continue                                 # not enough real photos or clips for a good Reel: it stays a carousel (no slideshow of text slides)
             p["reel"] = rel
             p.setdefault("flags", []).append("Goes out as a Reel (%s)." % p["reel_kind"])
         except Exception as e:
@@ -252,4 +249,16 @@ def add_reels(cfg, posts, date):
             if p.get("reel") and str(Q.DOCS / p["reel"]) in bad:
                 p.pop("reel", None); p["flags"] = [f for f in p.get("flags", []) if not f.startswith("Goes out as a Reel")]
                 notes.append("Reel for %s failed, stays a carousel" % p["id"])
+    clean_work_files(Q.DOCS / "media" / str(date))
     return notes
+
+def clean_work_files(folder):
+    """The Reel's working files (camera-move shots, caption frames, end card, loop background) are not kept in the repository."""
+    folder = Path(folder)
+    if not folder.exists():
+        return
+    for d in folder.glob("*_caps"):
+        shutil.rmtree(d, ignore_errors=True)
+    for pat in ("*_shot*.mp4", "*_loopbg.jpg", "*_end.png"):
+        for f in folder.glob(pat):
+            f.unlink(missing_ok=True)
