@@ -1,91 +1,80 @@
 {
- "elapsed_min": 23.1,
+ "elapsed_min": 40.2,
  "times": {
-  "reels": {
-   "count": 4,
-   "secs": 391
-  },
-  "post deal": {
-   "count": 11,
-   "secs": 345
-  },
-  "post deposits": {
+  "post place": {
    "count": 1,
-   "secs": 328
-  },
-  "search wikimedia": {
-   "count": 386,
-   "secs": 249
+   "secs": 1216
   },
   "post spotlight": {
+   "count": 1,
+   "secs": 692
+  },
+  "reels": {
    "count": 3,
-   "secs": 186
+   "secs": 395
+  },
+  "post deal": {
+   "count": 2,
+   "secs": 88
   },
   "search openverse": {
-   "count": 484,
-   "secs": 153
+   "count": 241,
+   "secs": 61
   },
-  "post place": {
-   "count": 2,
-   "secs": 112
+  "search wikimedia": {
+   "count": 110,
+   "secs": 51
   },
   "search pixabay": {
-   "count": 484,
-   "secs": 110
-  },
-  "render pictures": {
-   "count": 96,
-   "secs": 20
+   "count": 241,
+   "secs": 41
   },
   "search unsplash": {
    "count": 45,
+   "secs": 12
+  },
+  "art director checks": {
+   "count": 3,
    "secs": 11
+  },
+  "render pictures": {
+   "count": 28,
+   "secs": 7
   },
   "post moment": {
    "count": 1,
    "secs": 0
-  },
-  "art director checks": {
-   "count": 4,
-   "secs": 0
   }
  },
  "ai": {
-  "ok": 0,
-  "fail": 162,
+  "ok": 95,
+  "fail": 0,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
-  "last_error": "gemini-flash-lite-latest \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
+  "last_error": "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
   "errors": [
-   "gemini-3.8-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
-   "gemini-3.7-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
-   "gemini-3.6-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
-   "gemini-3.5-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
-   "gemini-3.5-flash-lite \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
-   "gemini-3.1-flash-lite \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
-   "gemini-3-flash-preview \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog",
-   "gemini-flash-latest \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.goog"
+   "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
+   "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
   ],
-  "streak": 15,
-  "secs": 18
+  "model": "gemini-3.8-flash",
+  "streak": 0,
+  "secs": 545,
+  "read": 25
  },
  "clip": {
-  "checked": 109,
-  "refused": 7,
-  "why": {
-   "plant close-up": 4,
-   "drawing": 3
-  }
+  "checked": 195,
+  "refused": 0,
+  "why": {}
  },
  "plates": {
-  "photos": 102,
-  "plates": 20
+  "photos": 11,
+  "plates": 0
  },
  "run": "redo",
  "days_done": [
-  "2026-12-02",
-  "2026-12-03",
   "2026-12-04",
-  "2026-12-05"
+  "2026-12-05",
+  "2026-12-06"
  ]
 }

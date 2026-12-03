@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-06",
+ "posts": [
+  {
+   "id": "2026-12-06_0000_deal",
+   "date": "2026-12-06",
+   "slot": "2026-12-06T00:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "Number plate visible (kept sharp on purpose)",
+    "2 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-06/2026-12-06_0000_deal_1.jpg",
+    "media/2026-12-06/2026-12-06_0000_deal_2.jpg",
+    "media/2026-12-06/2026-12-06_0000_deal_3.jpg",
+    "media/2026-12-06/2026-12-06_0000_deal_4.jpg",
+    "media/2026-12-06/2026-12-06_0000_deal_5.jpg"
+   ],
+   "_deal_k": 0,
+   "photo": {
+    "id": "local:arah_listing_239_2_jetour-t2",
+    "name": "arah_listing_239_2_jetour-t2",
+    "source": "local",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Jetour T2 from US$190 a day 🚗\n\nSecurity deposit: US$750.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "Jetour T2 rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "Jetour T2 from US$190 a day 🚗\n\nSecurity deposit: US$750.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#MontegoBayJamaica #CarRentalJamaica #DiscoverTheRealJamaica #VisitJamaica #SelfDriveJamaica",
+   "beat_lines": [
+    "From US$190 a day",
+    "Deposit US$750",
+    "Arrive in style.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/3d82c3693c42f897.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/3a4bcc9c10fc390d.jpg"
+   ],
+   "status": "pending"
+  }
+ ]
+}

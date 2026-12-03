@@ -278,6 +278,7 @@
   "place:142": "2026-11-29",
   "place:143": "2026-11-30",
   "place:147": "2026-12-05",
+  "place:149": "2026-12-05",
   "place:15": "2026-11-28",
   "place:151": "2026-11-30",
   "place:152": "2026-12-05",
@@ -310,10 +311,12 @@
   "place:215": "2026-11-30",
   "place:216": "2026-11-29",
   "place:217": "2026-12-01",
+  "place:218": "2026-12-05",
   "place:22": "2026-11-28",
   "place:222": "2026-11-30",
   "place:226": "2026-11-30",
   "place:227": "2026-11-30",
+  "place:228": "2026-12-05",
   "place:23": "2026-11-28",
   "place:231": "2026-11-29",
   "place:233": "2026-11-29",
@@ -331,6 +334,7 @@
   "place:261": "2026-12-02",
   "place:264": "2026-12-05",
   "place:265": "2026-11-29",
+  "place:267": "2026-12-05",
   "place:268": "2026-11-29",
   "place:27": "2026-11-28",
   "place:272": "2026-12-02",
@@ -395,6 +399,7 @@
   "place:79": "2026-11-30",
   "place:8": "2026-11-28",
   "place:80": "2026-12-05",
+  "place:84": "2026-12-05",
   "place:9": "2026-11-28",
   "place:92": "2026-11-30",
   "place:99": "2026-12-02",
@@ -503,7 +508,7 @@
   "poi:190": "2026-12-05",
   "poi:191": "2026-11-26",
   "poi:192": "2026-12-03",
-  "poi:193": "2026-11-26",
+  "poi:193": "2026-12-05",
   "poi:194": "2026-12-05",
   "poi:195": "2026-11-26",
   "poi:196": "2026-12-04",
@@ -519,7 +524,7 @@
   "poi:204": "2026-11-28",
   "poi:205": "2026-11-28",
   "poi:206": "2026-11-26",
-  "poi:207": "2026-11-26",
+  "poi:207": "2026-12-05",
   "poi:208": "2026-11-28",
   "poi:209": "2026-12-01",
   "poi:21": "2026-12-02",
@@ -546,7 +551,7 @@
   "poi:229": "2026-12-04",
   "poi:23": "2026-11-30",
   "poi:230": "2026-12-04",
-  "poi:231": "2026-11-26",
+  "poi:231": "2026-12-05",
   "poi:232": "2026-12-03",
   "poi:233": "2026-11-26",
   "poi:234": "2026-11-26",
@@ -564,7 +569,7 @@
   "poi:30": "2026-11-30",
   "poi:31": "2026-11-27",
   "poi:32": "2026-12-05",
-  "poi:33": "2026-11-26",
+  "poi:33": "2026-12-05",
   "poi:34": "2026-12-04",
   "poi:35": "2026-11-28",
   "poi:36": "2026-12-01",
@@ -597,15 +602,15 @@
   "poi:60": "2026-11-30",
   "poi:61": "2026-11-26",
   "poi:62": "2026-11-29",
-  "poi:63": "2026-11-26",
+  "poi:63": "2026-12-05",
   "poi:64": "2026-11-26",
   "poi:65": "2026-11-30",
   "poi:66": "2026-11-26",
   "poi:67": "2026-11-28",
   "poi:68": "2026-11-29",
-  "poi:69": "2026-11-26",
+  "poi:69": "2026-12-05",
   "poi:7": "2026-11-26",
-  "poi:70": "2026-11-26",
+  "poi:70": "2026-12-05",
   "poi:71": "2026-12-01",
   "poi:72": "2026-12-04",
   "poi:73": "2026-11-28",
@@ -706,6 +711,7 @@
   "qa:69": "2026-11-27",
   "qa:7": "2026-11-21",
   "qa:70": "2026-11-27",
+  "qa:71": "2026-12-05",
   "qa:72": "2026-11-29",
   "qa:74": "2026-12-03",
   "qa:75": "2026-12-05",
@@ -5341,26 +5347,6 @@
   },
   {
    "date": "2026-12-05",
-   "h": "34451119412aac89",
-   "id": "wikimedia-file:File:Park Crescent, Mandeville.jpg"
-  },
-  {
-   "date": "2026-12-05",
-   "h": "34451119412aac89",
-   "id": "wikimedia-file:File:Park Crescent, Mandeville.jpg"
-  },
-  {
-   "date": "2026-12-05",
-   "h": "622433378dcbda60",
-   "id": "wikimedia:148666187"
-  },
-  {
-   "date": "2026-12-05",
-   "h": "cd694d4d4dd319b6",
-   "id": "wikimedia:157290668"
-  },
-  {
-   "date": "2026-12-05",
    "h": "c6f5f5cfe8301d4d",
    "id": "local:arah_listing_177_2_2018-honda-grace"
   },
@@ -5368,31 +5354,6 @@
    "date": "2026-12-05",
    "h": "c6f5f5cfe8301d4d",
    "id": "local:arah_listing_177_2_2018-honda-grace"
-  },
-  {
-   "date": "2026-12-05",
-   "h": "7d1e86448ff06183",
-   "id": "local:arah_listing_95_2_2017-toyota-axio"
-  },
-  {
-   "date": "2026-12-05",
-   "h": "7d1e86448ff06183",
-   "id": "local:arah_listing_95_2_2017-toyota-axio"
-  },
-  {
-   "date": "2026-12-05",
-   "h": "3800897d66c4d0f1",
-   "id": "local:arah_b6_5_toyota-corolla-blue"
-  },
-  {
-   "date": "2026-12-05",
-   "h": "d5d5d1fcecf0f8fe",
-   "id": "wikimedia:182044434"
-  },
-  {
-   "date": "2026-12-05",
-   "h": "d5d5d1fcecf0f8fe",
-   "id": "wikimedia:182044434"
   },
   {
    "date": "2026-12-05",
@@ -5463,6 +5424,81 @@
    "date": "2026-12-05",
    "h": "68a8d8f2f0e090ba",
    "id": "wikimedia:148666065"
+  },
+  {
+   "date": "2026-12-05",
+   "h": "01109b030e472c86",
+   "id": "wikimedia-file:File:Mavis Bank Coffee Factory.jpg"
+  },
+  {
+   "date": "2026-12-05",
+   "h": "01109b030e472c86",
+   "id": "wikimedia-file:File:Mavis Bank Coffee Factory.jpg"
+  },
+  {
+   "date": "2026-12-05",
+   "h": "39e719f8f6656e39",
+   "id": "unsplash:r1nmJA6sXF8"
+  },
+  {
+   "date": "2026-12-05",
+   "h": "2f4f4e44f0e2f2fd",
+   "id": "wikimedia-file:File:Air jamaica building from the west.jpg"
+  },
+  {
+   "date": "2026-12-05",
+   "h": "2f4f4e44f0e2f2fd",
+   "id": "wikimedia-file:File:Air jamaica building from the west.jpg"
+  },
+  {
+   "date": "2026-12-05",
+   "h": "1b21138343490504",
+   "id": "pixabay:253616"
+  },
+  {
+   "date": "2026-12-05",
+   "h": "f4d69e17674b999b",
+   "id": "wikimedia:99878060"
+  },
+  {
+   "date": "2026-12-05",
+   "h": "f4d69e17674b999b",
+   "id": "wikimedia:99878060"
+  },
+  {
+   "date": "2026-12-05",
+   "h": "f4d69e17674b999b",
+   "id": "wikimedia:99878060"
+  },
+  {
+   "date": "2026-12-05",
+   "h": "2e1bc9c9f0fb3b3b",
+   "id": "local:arah_listing_66_1_2019-mazda-demio"
+  },
+  {
+   "date": "2026-12-05",
+   "h": "2e1bc9c9f0fb3b3b",
+   "id": "local:arah_listing_66_1_2019-mazda-demio"
+  },
+  {
+   "date": "2026-12-05",
+   "h": "9e679d93399d0f6b",
+   "id": "local:arah_b1_6_mazda2-red"
+  },
+  {
+   "date": "2026-12-06",
+   "h": "3035013130eeec73",
+   "id": "local:arah_listing_239_2_jetour-t2"
+  },
+  {
+   "date": "2026-12-06",
+   "h": "3035013130eeec73",
+   "id": "local:arah_listing_239_2_jetour-t2"
+  },
+  {
+   "date": "2026-12-06",
+   "h": "45003816f07b074e",
+   "id": "local:arah_listing_161_1_2017-bmw-3-series"
   }
  ],
  "lounge_design": "pass",
@@ -6702,6 +6738,11 @@
    "last_used": "2026-11-30",
    "source": "local"
   },
+  "local:arah_b1_6_mazda2-red": {
+   "first_used": "2026-12-05",
+   "last_used": "2026-12-05",
+   "source": "local"
+  },
   "local:arah_b1_8_honda-fit-silver": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
@@ -6800,11 +6841,6 @@
   "local:arah_b6_3_mg-red": {
    "first_used": "2026-11-27",
    "last_used": "2026-11-27",
-   "source": "local"
-  },
-  "local:arah_b6_5_toyota-corolla-blue": {
-   "first_used": "2026-12-05",
-   "last_used": "2026-12-05",
    "source": "local"
   },
   "local:arah_b6_7_toyota-corolla-lightblue": {
@@ -6965,6 +7001,11 @@
   "local:arah_listing_160_2_2016-honda-vezel-hrv": {
    "first_used": "2026-11-25",
    "last_used": "2026-11-25",
+   "source": "local"
+  },
+  "local:arah_listing_161_1_2017-bmw-3-series": {
+   "first_used": "2026-12-06",
+   "last_used": "2026-12-06",
    "source": "local"
   },
   "local:arah_listing_163_1_2025-kia-soluto": {
@@ -7232,6 +7273,11 @@
    "last_used": "2026-12-03",
    "source": "local"
   },
+  "local:arah_listing_239_2_jetour-t2": {
+   "first_used": "2026-12-06",
+   "last_used": "2026-12-06",
+   "source": "local"
+  },
   "local:arah_listing_242_2_gwm-haval-h6": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
@@ -7295,6 +7341,11 @@
   "local:arah_listing_65_2_2020-toyota-corolla": {
    "first_used": "2026-11-24",
    "last_used": "2026-11-24",
+   "source": "local"
+  },
+  "local:arah_listing_66_1_2019-mazda-demio": {
+   "first_used": "2026-12-05",
+   "last_used": "2026-12-05",
    "source": "local"
   },
   "local:arah_listing_67_2_2016-suzuki-vitara": {
@@ -7370,11 +7421,6 @@
   "local:arah_listing_95_1_2017-toyota-axio": {
    "first_used": "2026-11-22",
    "last_used": "2026-11-22",
-   "source": "local"
-  },
-  "local:arah_listing_95_2_2017-toyota-axio": {
-   "first_used": "2026-12-05",
-   "last_used": "2026-12-05",
    "source": "local"
   },
   "local:arah_listing_99_1_2023-toyota-corolla-cross": {
@@ -8702,6 +8748,11 @@
    "last_used": "2026-12-03",
    "source": "local"
   },
+  "name:arah_listing_239_2_jetour-t2": {
+   "first_used": "2026-12-06",
+   "last_used": "2026-12-06",
+   "source": "local"
+  },
   "name:arah_listing_242_2_gwm-haval-h6": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
@@ -8742,6 +8793,11 @@
    "last_used": "2026-11-29",
    "source": "local"
   },
+  "name:arah_listing_66_1_2019-mazda-demio": {
+   "first_used": "2026-12-05",
+   "last_used": "2026-12-05",
+   "source": "local"
+  },
   "name:arah_listing_67_2_2016-suzuki-vitara": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
@@ -8765,11 +8821,6 @@
   "name:arah_listing_91_2_2011-toyota-wish": {
    "first_used": "2026-11-22",
    "last_used": "2026-11-22",
-   "source": "local"
-  },
-  "name:arah_listing_95_2_2017-toyota-axio": {
-   "first_used": "2026-12-05",
-   "last_used": "2026-12-05",
    "source": "local"
   },
   "name:arah_listing_99_1_2023-toyota-corolla-cross": {
@@ -9427,11 +9478,6 @@
    "last_used": "2026-12-02",
    "source": "wikimedia"
   },
-  "name:wikimedia-148666187": {
-   "first_used": "2026-12-05",
-   "last_used": "2026-12-05",
-   "source": "wikimedia"
-  },
   "name:wikimedia-148666311": {
    "first_used": "2026-12-03",
    "last_used": "2026-12-03",
@@ -9450,11 +9496,6 @@
   "name:wikimedia-156521426": {
    "first_used": "2026-11-20",
    "last_used": "2026-11-20",
-   "source": "wikimedia"
-  },
-  "name:wikimedia-157290668": {
-   "first_used": "2026-12-05",
-   "last_used": "2026-12-05",
    "source": "wikimedia"
   },
   "name:wikimedia-157546001": {
@@ -9517,11 +9558,6 @@
    "last_used": "2026-12-05",
    "source": "wikimedia"
   },
-  "name:wikimedia-182044434": {
-   "first_used": "2026-12-05",
-   "last_used": "2026-12-05",
-   "source": "wikimedia"
-  },
   "name:wikimedia-190446670": {
    "first_used": "2026-12-05",
    "last_used": "2026-12-05",
@@ -9570,6 +9606,16 @@
   "name:wikimedia-39300470": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-3937381b82a7": {
+   "first_used": "2026-12-05",
+   "last_used": "2026-12-05",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-3e147ab16333": {
+   "first_used": "2026-12-05",
+   "last_used": "2026-12-05",
    "source": "wikimedia"
   },
   "name:wikimedia-42026307": {
@@ -9727,14 +9773,14 @@
    "last_used": "2026-12-02",
    "source": "wikimedia"
   },
+  "name:wikimedia-99878060": {
+   "first_used": "2026-12-05",
+   "last_used": "2026-12-05",
+   "source": "wikimedia"
+  },
   "name:wikimedia-ae7d0f48fab6": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
-   "source": "wikimedia"
-  },
-  "name:wikimedia-e5ae52d1f91b": {
-   "first_used": "2026-12-05",
-   "last_used": "2026-12-05",
    "source": "wikimedia"
   },
   "name:wikimedia-ebfa9ebede7f": {
@@ -9775,6 +9821,11 @@
   "pixabay:2103130": {
    "first_used": "2026-11-24",
    "last_used": "2026-11-24",
+   "source": "pixabay"
+  },
+  "pixabay:253616": {
+   "first_used": "2026-12-05",
+   "last_used": "2026-12-05",
    "source": "pixabay"
   },
   "pixabay:2977251": {
@@ -9947,6 +9998,11 @@
    "last_used": "2026-11-15",
    "source": "unsplash"
   },
+  "unsplash:r1nmJA6sXF8": {
+   "first_used": "2026-12-05",
+   "last_used": "2026-12-05",
+   "source": "unsplash"
+  },
   "unsplash:s-3Er2tcxso": {
    "first_used": "2026-11-14",
    "last_used": "2026-11-14",
@@ -10006,6 +10062,11 @@
    "first_used": "2026-11-14",
    "last_used": "2026-11-14",
    "source": "vip"
+  },
+  "wikimedia-file:File:Air jamaica building from the west.jpg": {
+   "first_used": "2026-12-05",
+   "last_used": "2026-12-05",
+   "source": "wikimedia"
   },
   "wikimedia-file:File:AnchorPriory20230605 095044txt.jpg": {
    "first_used": "2026-12-02",
@@ -10082,6 +10143,11 @@
    "last_used": "2026-12-03",
    "source": "wikimedia"
   },
+  "wikimedia-file:File:Mavis Bank Coffee Factory.jpg": {
+   "first_used": "2026-12-05",
+   "last_used": "2026-12-05",
+   "source": "wikimedia"
+  },
   "wikimedia-file:File:Montego Bay - Sam Sharpe Memorial.JPG": {
    "first_used": "2026-12-03",
    "last_used": "2026-12-03",
@@ -10095,11 +10161,6 @@
   "wikimedia-file:File:Negril-Beach.jpg": {
    "first_used": "2026-12-03",
    "last_used": "2026-12-03",
-   "source": "wikimedia"
-  },
-  "wikimedia-file:File:Park Crescent, Mandeville.jpg": {
-   "first_used": "2026-12-05",
-   "last_used": "2026-12-05",
    "source": "wikimedia"
   },
   "wikimedia-file:File:Port Royal Fort defenses.JPG": {
@@ -10497,11 +10558,6 @@
    "last_used": "2026-11-30",
    "source": "wikimedia"
   },
-  "wikimedia:148666187": {
-   "first_used": "2026-12-05",
-   "last_used": "2026-12-05",
-   "source": "wikimedia"
-  },
   "wikimedia:148666272": {
    "first_used": "2026-11-30",
    "last_used": "2026-11-30",
@@ -10565,11 +10621,6 @@
   "wikimedia:156521426": {
    "first_used": "2026-11-20",
    "last_used": "2026-11-20",
-   "source": "wikimedia"
-  },
-  "wikimedia:157290668": {
-   "first_used": "2026-12-05",
-   "last_used": "2026-12-05",
    "source": "wikimedia"
   },
   "wikimedia:157546001": {
@@ -10643,11 +10694,6 @@
    "source": "wikimedia"
   },
   "wikimedia:176185531": {
-   "first_used": "2026-12-05",
-   "last_used": "2026-12-05",
-   "source": "wikimedia"
-  },
-  "wikimedia:182044434": {
    "first_used": "2026-12-05",
    "last_used": "2026-12-05",
    "source": "wikimedia"
@@ -10970,6 +11016,11 @@
   "wikimedia:98537416": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
+   "source": "wikimedia"
+  },
+  "wikimedia:99878060": {
+   "first_used": "2026-12-05",
+   "last_used": "2026-12-05",
    "source": "wikimedia"
   }
  },
@@ -13761,18 +13812,33 @@
   },
   {
    "date": "2026-12-05",
-   "id": "local:arah_listing_95_2_2017-toyota-axio",
-   "s": "listing-95"
+   "id": "local:arah_listing_66_1_2019-mazda-demio",
+   "s": "listing-66"
   },
   {
    "date": "2026-12-05",
-   "id": "local:arah_listing_95_2_2017-toyota-axio",
-   "s": "listing-95"
+   "id": "local:arah_listing_66_1_2019-mazda-demio",
+   "s": "listing-66"
   },
   {
    "date": "2026-12-05",
-   "id": "local:arah_b6_5_toyota-corolla-blue",
-   "s": "toyota-corolla-blue"
+   "id": "local:arah_b1_6_mazda2-red",
+   "s": "mazda2-red"
+  },
+  {
+   "date": "2026-12-06",
+   "id": "local:arah_listing_239_2_jetour-t2",
+   "s": "listing-239"
+  },
+  {
+   "date": "2026-12-06",
+   "id": "local:arah_listing_239_2_jetour-t2",
+   "s": "listing-239"
+  },
+  {
+   "date": "2026-12-06",
+   "id": "local:arah_listing_161_1_2017-bmw-3-series",
+   "s": "listing-161"
   }
  ]
 }
