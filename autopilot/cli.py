@@ -92,7 +92,12 @@ def main(argv=None):
         from .reel import clean_work_files
         for d in (Q.DOCS / "media").glob("*"):
             if d.is_dir(): clean_work_files(d)              # old Reel working files (caption frames ...) left by earlier versions
-        Q.write_index([], now.isoformat()); print("pruned", n, "old days")
+        try:
+            import json as _j
+            keep_notes = _j.loads((Q.DOCS / "index.json").read_text()).get("notes", [])   # the last run's details stay until a new run replaces them
+        except Exception:
+            keep_notes = []
+        Q.write_index(keep_notes, now.isoformat()); print("pruned", n, "old days")
     elif a.cmd == "status":
         pub = Q.published(); posts = Q.all_posts(); dec = Q.decisions()
         for p in posts:

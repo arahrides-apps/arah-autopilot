@@ -665,7 +665,7 @@ class Picker:
             if reason:
                 log.info("skip %s: %s", item["id"], reason); self.__dict__.setdefault("refused", {})[reason] = self.__dict__.setdefault("refused", {}).get(reason, 0) + 1
                 return None
-            dest = self._no_plates(dest)                                  # number plates on web photos are faded out
+            dest = self._no_plates(dest)                                  # number plates on web photos are removed
         hv = L.dhash(dest)
         why = self.led.blocked(["name:" + item["name"], item["id"]], hv, self.today, self.cfg)
         if why:
@@ -703,6 +703,10 @@ class Picker:
             return "its description mentions something we never show (smoking, drugs ...)"
         if kind == "car" and self.CAR_NOT.search(meta):
             return "a dealership, show, taxi or concept car photo"
+        if kind == "car" and TH.NOT_JAMAICA.search(own) and "jamaica" not in own.lower():
+            return "taken in another country (foreign streets, plates, weather)"
+        if re.search(r"oleg yunakov", meta, re.I):
+            return "photographer whose photos were twice wrong for Jamaica"
         from . import vision as _V
         if kind != "car" and not _V.ai_on():
             if not TH.JA_PLACE.search(own) and not item.get("article"):
@@ -719,16 +723,16 @@ class Picker:
         return None
 
     def _no_plates(self, path):
-        """Web photos only: any number plate is faded out (the user's own Drive photos stay exactly as they are)."""
+        """Web photos only: any number plate is removed (the user's own Drive photos stay exactly as they are)."""
         if not self.cfg["photos"].get("fade_web_plates", True):
             return path
-        out = Path(str(path).replace(".jpg", "_np.jpg"))
+        out = Path(str(path).replace(".jpg", "_noplate.jpg"))
         if out.exists():
             return out
         try:
             from . import plates as _PL
             im = Image.open(path)
-            im2, n = _PL.fade(im)
+            im2, n = _PL.remove(im)                       # removed completely, not blurred
             if not n:
                 return path
             im2.save(out, quality=92)
@@ -930,7 +934,7 @@ class Picker:
         try:
             from . import clipcheck as _CL, plates as _PL
             if _CL.status(): extra += " · " + _CL.status()
-            if _PL.STATS["plates"]: extra += f" · number plates faded on {_PL.STATS['plates']} web photos"
+            if _PL.STATS["plates"]: extra += f" · {_PL.STATS['plates']} number plates removed from web photos"
         except Exception:
             pass
         ref = getattr(self, "refused", {})

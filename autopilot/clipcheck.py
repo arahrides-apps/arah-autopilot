@@ -175,6 +175,9 @@ BAD = {
     "old photo": "an old black and white historical photograph",
     "gun": "a photo of a gun or a police officer",
     "car show": "a photo of cars on display at a motor show or car exhibition with crowds",
+    "snow": "a photo of snow, ice or a cold winter street",
+    "animal close-up": "a close-up photo of a bird, a chicken, a pigeon, a goat or another animal",
+    "products": "a photo of packaged products, bags or jars on a shop shelf",
 }
 OK = [
     "a photo of a tropical beach with turquoise sea", "a photo of a waterfall in a forest", "a photo of a river in green hills",
@@ -194,6 +197,8 @@ CAR_BAD = {   # car photos are judged against other car photos, so a shiny new c
     "crash": "a photo of a damaged, crashed or rusty car",
     "race": "a photo of a race car or rally car with stickers",
     "people": "a photo of a group of people standing in front of a car",
+    "snow": "a photo of a car parked by piles of snow on a cold winter street",
+    "foreign street": "a photo of a car parked on a grey street in a cold European or Russian city",
 }
 CAR_OK = [
     "a photo of a car parked in a driveway", "a photo of a car parked on paving stones", "a photo of a car under a carport",
@@ -201,8 +206,11 @@ CAR_OK = [
     "a photo of a white car", "a photo of a red car", "a photo of a grey car", "a photo of a black car", "a photo of a blue car",
     "a photo of a car in front of a house", "a photo of the front of a car with its number plate", "a photo of an SUV outdoors",
     "a photo of a minibus or van", "a photo of a car interior with seats", "a photo of a car on a plain background",
+    "a photo of a car on a sunny tropical street with palm trees", "a photo of a car by the sea",
 ]
 ALLOW = {  # a post about these may show them
+    "animal close-up": r"\bbirds?\b|sanctuary|zoo|wildlife|animal|farm|dolphin|horse|crocodile|safari|parrot|hummingbird|doctor bird",
+    "products": r"\bshop|store|market|souvenir|gift|craft",
     "plant close-up": r"garden|flower|plant|botan|orchid|nature|farm|coffee|fruit|herb|ackee|callaloo|leaf|tea",
     "insect": r"butterfl|insect|wildlife|nature|sanctuary",
     "car show": r"motor show|car show|expo",
@@ -221,6 +229,10 @@ def refuse(path, about="", car=False):
         names = list(bad)
         i = max(range(len(labels)), key=lambda j: p[j])
         STATS["checked"] += 1
+        snow = probs(path, ["a photo taken in winter with snow on the ground", "a photo taken in warm sunny weather without snow"])[0]
+        if snow > 0.8:                                                  # Jamaica has no snow: a two-way question is far more reliable for this
+            STATS["checked"] += 1; STATS["refused"] += 1; STATS["why"]["snow"] = STATS["why"].get("snow", 0) + 1
+            return "snow"
         if i < len(names) and p[i] > (0.6 if car else 0.5):            # refused only when an unwanted description clearly fits best
             why = names[i]
             if ALLOW.get(why) and re.search(ALLOW[why], about or "", re.I):

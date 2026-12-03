@@ -240,6 +240,11 @@ def _ask(parts, max_tokens=600):
                     _gerr(m, f"{type(e).__name__}: {e}", key); STATS["fail"] += 1; break
                 if r.status_code == 400 and gen.get("thinkingConfig"):
                     _gerr(m, f"400 {r.text}", key); continue                # refused the thinking setting: ask again without it
+                if r.status_code == 402 or (r.status_code == 429 and re.search(r"prepayment|credits are depleted|billing", r.text, re.I)):
+                    _gerr(m, f"{r.status_code} {r.text}", key)              # the Google project is out of credit: no model will answer today
+                    _BROKEN.append("Google AI Studio says the prepaid credits for this Gemini key are used up (top up at ai.studio/projects)")
+                    STATS["fail"] += 1
+                    raise RuntimeError(_BROKEN[-1])
                 if r.status_code in (404, 403):
                     _gerr(m, f"{r.status_code} {r.text}", key); _GDEAD.add(m); break   # model not available for this key: never ask it again this run
                 if r.status_code in (429, 500, 503):

@@ -93,6 +93,8 @@ def _fits(post, ph, text):
     post.setdefault("flags", []).append(f"Left out a photo that {'did not match' if v is False else 'could not be checked'}: {text[:60]}")
     return False
 
+GETTING = re.compile(r"getting there|pick ?up (your car )?at|choose a road|drive yourself|from (mbj|kin|ocj)\b", re.I)
+
 CITIES = ["kingston", "montego bay", "ocho rios", "negril", "port antonio", "mandeville", "treasure beach", "falmouth", "black river", "spanish town",
           "runaway bay", "savanna-la-mar", "port royal", "portland", "st ann", "st elizabeth", "lucea", "morant bay", "may pen", "discovery bay", "oracabessa"]
 
@@ -125,8 +127,20 @@ def _matched(b, post, text, max_tries=8):
     Our own labelled Drive photos first, then every web source. Each candidate is checked by Claude against the words."""
     from . import themes as TH
     tries = 0
-    pq, tq = place_queries(text), TH.slide_queries(text)
-    if TH.FOOD.search(text or ""):
+    subj = post.get("subject_place")                       # the place the whole post is about
+    if subj and GETTING.search(text or ""):
+        ph = b.pk.theme_photo("road")                     # "getting there": a drive on a Jamaican road, not a photo of the airport town
+        if ph and _fits(post, ph, "a scenic drive on a road in Jamaica"):
+            post.setdefault("photos_extra", []).append({"id": ph.id, "name": ph.name})
+            post.setdefault("flags", []).append(f"Slide photo (the drive): {ph.credit or 'our own photo'}")
+            return ph
+    if subj and not re.match(r"what to order", text or "", re.I):
+        pq, tq = place_queries(subj), []                   # every other slide shows the place itself or its town / parish,
+        if not pq:                                         # never a town or a dish the generic words happen to mention
+            pq = [f"{subj} Jamaica"]
+    else:
+        pq, tq = place_queries(text), TH.slide_queries(text)
+    if TH.FOOD.search(text or "") and not subj:
         qs = tq + pq[:2]                 # a dish: show the dish (a photo of the town is not a photo of its shrimp)
     else:
         qs = pq + tq
@@ -141,7 +155,7 @@ def _matched(b, post, text, max_tries=8):
             ph = ph or b.pk.topic(q, w)                        # people, food, activities: widen the search beyond photos tagged 'Jamaica'
             if not ph:
                 break                                          # this search has nothing left: try the next one
-            if _fits(post, ph, text):
+            if _fits(post, ph, f"{subj}: {text}" if subj else text):
                 post.setdefault("photos_extra", []).append({"id": ph.id, "name": ph.name})
                 post.setdefault("flags", []).append(f"Slide photo matched to '{q}': {ph.credit or 'our own photo'}")
                 return ph
@@ -225,6 +239,8 @@ def _slides(b, post, cover, items, closer, own_photos=None, typ=None):
 def place_story(b, post, pages, kind, e, confirmed, credit):
     key, st = find_place(e["place"]) if confirmed else (None, None)
     pl = e["place"] if confirmed else None
+    if pl:
+        post["subject_place"] = pl + (f", {st['region']}" if st and st.get("region") else "")
     if not st:
         st = {"do": "Hills, villages and views you cannot see from a resort. Your own car means your own timetable.",
               "drive": "Pick up at Kingston, Norman Manley, Montego Bay offices, MBJ or OCJ and choose a road.",
@@ -453,6 +469,7 @@ def deposits_story(b, post, pages, e):
 
 def spotlight_story(b, post, pages, e):
     """Cover (a real photo of the place) + where + why go + getting there + price + book."""
+    post["subject_place"] = f"{e['name']}, {e['parish']}"
     where = f"{e['name']}, {e['parish']}." + (f" {e['about']}." if e.get("about") else "")
     items = [("Where it is.", where)] + ([("What to order.", e["eat"] + ".")] if e.get("eat") else []) + [("Why go.", SPOT_WHY.get(e["cat"], "A side of Jamaica most visitors never see.")),
              ("Getting there.", f"Pick up your car at {e['airport']} and drive yourself. Hours and fees can change, so check before you go."), price_slide(b)]

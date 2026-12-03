@@ -982,12 +982,21 @@ def run(cfg, picker=None, led=None, render=True, days=None):
             try: Q.write_index(sorted(set(notes)), now.isoformat())
             except Exception as e: log.warning("index not written: %s", e)
     notes += picker.notes
-    notes.append(picker.health() + (f" · {SWAPS[0]} planned posts became another type (no fitting photo)" if SWAPS[0] else ""))
-    try:
-        from . import music as _M, webvideo as _WV
-        notes.append(f"Run check · {_WV.status()}")
-    except Exception:
-        pass
+    if not any(n for _d, n in made):
+        # nothing to draft (every slot is filled): keep the last real run's details instead of a row of zeros
+        try:
+            import json as _j
+            old = _j.loads((Q.DOCS / "index.json").read_text()).get("notes", [])
+        except Exception:
+            old = []
+        notes = [n for n in old if n.startswith("Run check")] + [f"Run check · {now:%b %d %H:%M}: nothing new to draft, every slot is already filled"]
+    else:
+        notes.append(picker.health() + (f" · {SWAPS[0]} planned posts became another type (no fitting photo)" if SWAPS[0] else ""))
+        try:
+            from . import music as _M, webvideo as _WV
+            notes.append(f"Run check · {_WV.status()}")
+        except Exception:
+            pass
     try:
         freed = led.reconcile(now.date())
         if freed: log.info("gave back %d photos that were looked at but not used in any post", freed)
