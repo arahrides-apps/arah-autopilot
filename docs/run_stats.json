@@ -2,40 +2,36 @@
  "elapsed_min": 40.3,
  "times": {
   "post place": {
-   "count": 2,
-   "secs": 1549
+   "count": 1,
+   "secs": 930
+  },
+  "post spotlight": {
+   "count": 3,
+   "secs": 770
   },
   "post deal": {
    "count": 3,
-   "secs": 459
-  },
-  "post spotlight": {
-   "count": 1,
-   "secs": 346
+   "secs": 650
   },
   "search openverse": {
-   "count": 262,
-   "secs": 141
+   "count": 295,
+   "secs": 147
   },
   "search pixabay": {
-   "count": 262,
-   "secs": 77
+   "count": 295,
+   "secs": 95
   },
   "search wikimedia": {
-   "count": 127,
-   "secs": 72
+   "count": 143,
+   "secs": 66
   },
   "post deposits": {
    "count": 1,
-   "secs": 58
-  },
-  "search unsplash": {
-   "count": 45,
-   "secs": 14
+   "secs": 54
   },
   "render pictures": {
-   "count": 37,
-   "secs": 8
+   "count": 43,
+   "secs": 9
   },
   "art director checks": {
    "count": 1,
@@ -47,8 +43,8 @@
   }
  },
  "ai": {
-  "ok": 55,
-  "fail": 1,
+  "ok": 85,
+  "fail": 0,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
   "last_error": "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
@@ -60,19 +56,17 @@
   ],
   "model": "gemini-3.8-flash",
   "streak": 0,
-  "secs": 240,
-  "read": 21
+  "secs": 385,
+  "read": 46
  },
  "clip": {
-  "checked": 10,
-  "refused": 1,
-  "why": {
-   "showroom": 1
-  }
+  "checked": 23,
+  "refused": 0,
+  "why": {}
  },
  "plates": {
-  "photos": 9,
-  "plates": 1
+  "photos": 23,
+  "plates": 0
  },
  "run": "draft",
  "days_done": [
