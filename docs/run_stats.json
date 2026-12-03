@@ -1,80 +1,81 @@
 {
- "elapsed_min": 40.2,
+ "elapsed_min": 40.3,
  "times": {
   "post place": {
-   "count": 1,
-   "secs": 1216
+   "count": 2,
+   "secs": 1549
+  },
+  "post deal": {
+   "count": 3,
+   "secs": 459
   },
   "post spotlight": {
    "count": 1,
-   "secs": 692
-  },
-  "reels": {
-   "count": 3,
-   "secs": 395
-  },
-  "post deal": {
-   "count": 2,
-   "secs": 88
+   "secs": 346
   },
   "search openverse": {
-   "count": 241,
-   "secs": 61
-  },
-  "search wikimedia": {
-   "count": 110,
-   "secs": 51
+   "count": 262,
+   "secs": 141
   },
   "search pixabay": {
-   "count": 241,
-   "secs": 41
+   "count": 262,
+   "secs": 77
+  },
+  "search wikimedia": {
+   "count": 127,
+   "secs": 72
+  },
+  "post deposits": {
+   "count": 1,
+   "secs": 58
   },
   "search unsplash": {
    "count": 45,
-   "secs": 12
-  },
-  "art director checks": {
-   "count": 3,
-   "secs": 11
+   "secs": 14
   },
   "render pictures": {
-   "count": 28,
-   "secs": 7
+   "count": 37,
+   "secs": 8
   },
-  "post moment": {
+  "art director checks": {
+   "count": 1,
+   "secs": 0
+  },
+  "reels": {
    "count": 1,
    "secs": 0
   }
  },
  "ai": {
-  "ok": 95,
-  "fail": 0,
+  "ok": 55,
+  "fail": 1,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
   "last_error": "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
   "errors": [
    "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
    "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+   "gemini-3.7-flash \u2192 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   ],
   "model": "gemini-3.8-flash",
   "streak": 0,
-  "secs": 545,
-  "read": 25
+  "secs": 240,
+  "read": 21
  },
  "clip": {
-  "checked": 195,
-  "refused": 0,
-  "why": {}
+  "checked": 10,
+  "refused": 1,
+  "why": {
+   "showroom": 1
+  }
  },
  "plates": {
-  "photos": 11,
-  "plates": 0
+  "photos": 9,
+  "plates": 1
  },
- "run": "redo",
+ "run": "draft",
  "days_done": [
-  "2026-12-04",
-  "2026-12-05",
   "2026-12-06"
  ]
 }
