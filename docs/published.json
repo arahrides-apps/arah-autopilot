@@ -2101,5 +2101,15 @@
   "at": "2026-12-02T22:00:39.683226-05:00",
   "media_id": "webhook",
   "permalink": ""
+ },
+ "2026-12-02_1400_deposits": {
+  "status": "skipped",
+  "at": "2026-12-03T00:02:00.154651-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-02_1600_deal": {
+  "status": "skipped",
+  "at": "2026-12-03T00:02:00.154651-05:00",
+  "note": "not approved in time"
  }
 }
