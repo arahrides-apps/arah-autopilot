@@ -125,24 +125,24 @@
   "experience:9": "2026-11-18",
   "guide:0": "2026-12-05",
   "guide:1": "2026-12-06",
-  "guide:10": "2026-12-04",
+  "guide:10": "2026-12-06",
   "guide:11": "2026-12-04",
   "guide:12": "2026-12-05",
   "guide:13": "2026-12-05",
   "guide:14": "2026-12-05",
-  "guide:15": "2026-12-04",
+  "guide:15": "2026-12-06",
   "guide:16": "2026-12-05",
   "guide:17": "2026-12-05",
   "guide:18": "2026-12-04",
   "guide:19": "2026-12-05",
-  "guide:2": "2026-12-04",
+  "guide:2": "2026-12-06",
   "guide:20": "2026-12-06",
   "guide:21": "2026-12-05",
   "guide:22": "2026-12-04",
   "guide:23": "2026-12-05",
   "guide:24": "2026-12-05",
   "guide:3": "2026-12-06",
-  "guide:4": "2026-12-04",
+  "guide:4": "2026-12-06",
   "guide:5": "2026-12-05",
   "guide:6": "2026-12-06",
   "guide:7": "2026-12-05",
@@ -486,7 +486,7 @@
   "poi:152": "2026-11-28",
   "poi:153": "2026-12-01",
   "poi:154": "2026-11-30",
-  "poi:155": "2026-11-26",
+  "poi:155": "2026-12-06",
   "poi:156": "2026-11-26",
   "poi:157": "2026-12-02",
   "poi:158": "2026-12-06",
@@ -5625,6 +5625,46 @@
    "date": "2026-12-06",
    "h": "7b1a3cb3c6c8b146",
    "id": "local:arah_listing_173_2_2011-toyota-axio"
+  },
+  {
+   "date": "2026-12-06",
+   "h": "054e0d0787990bc7",
+   "id": "wikimedia:45629967"
+  },
+  {
+   "date": "2026-12-06",
+   "h": "8cd4e8c646b0d3ff",
+   "id": "wikimedia:146543085"
+  },
+  {
+   "date": "2026-12-06",
+   "h": "8cd4e8c646b0d3ff",
+   "id": "wikimedia:146543085"
+  },
+  {
+   "date": "2026-12-06",
+   "h": "caecf9fbeb77c383",
+   "id": "wikimedia:58967286"
+  },
+  {
+   "date": "2026-12-06",
+   "h": "fd0d9fdd292e1200",
+   "id": "wikimedia:146502000"
+  },
+  {
+   "date": "2026-12-06",
+   "h": "de2f2dcfce66e2f3",
+   "id": "openverse:b0645410-e780-4a7e-a830-1e474125ecbd"
+  },
+  {
+   "date": "2026-12-06",
+   "h": "de2f2dcfce66e2f3",
+   "id": "openverse:b0645410-e780-4a7e-a830-1e474125ecbd"
+  },
+  {
+   "date": "2026-12-06",
+   "h": "de2f2dcfce66e2f3",
+   "id": "openverse:b0645410-e780-4a7e-a830-1e474125ecbd"
   }
  ],
  "lounge_design": "pass",
@@ -6924,11 +6964,6 @@
    "last_used": "2026-11-28",
    "source": "local"
   },
-  "local:arah_b4_10_toyota-hiace-white": {
-   "first_used": "2026-12-06",
-   "last_used": "2026-12-06",
-   "source": "local"
-  },
   "local:arah_b4_2_honda-stepwgn-cream": {
    "first_used": "2026-11-18",
    "last_used": "2026-11-18",
@@ -6982,11 +7017,6 @@
   "local:arah_b6_3_mg-red": {
    "first_used": "2026-11-27",
    "last_used": "2026-11-27",
-   "source": "local"
-  },
-  "local:arah_b6_5_toyota-corolla-blue": {
-   "first_used": "2026-12-06",
-   "last_used": "2026-12-06",
    "source": "local"
   },
   "local:arah_b6_7_toyota-corolla-lightblue": {
@@ -7457,11 +7487,6 @@
   "local:arah_listing_251_1_toyota-vitz": {
    "first_used": "2026-12-03",
    "last_used": "2026-12-03",
-   "source": "local"
-  },
-  "local:arah_listing_252_1_nissan-sylphy": {
-   "first_used": "2026-12-06",
-   "last_used": "2026-12-06",
    "source": "local"
   },
   "local:arah_listing_252_2_nissan-sylphy": {
@@ -8694,11 +8719,6 @@
    "last_used": "2026-11-27",
    "source": "local"
   },
-  "name:arah_b6_5_toyota-corolla-blue": {
-   "first_used": "2026-12-06",
-   "last_used": "2026-12-06",
-   "source": "local"
-  },
   "name:arah_b7_10_toyota-corolla-touring-silver": {
    "first_used": "2026-11-26",
    "last_used": "2026-11-26",
@@ -8732,11 +8752,6 @@
   "name:arah_listing_117_2_2016-suzuki-vitara": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
-   "source": "local"
-  },
-  "name:arah_listing_119_1_2022-toyota-corolla": {
-   "first_used": "2026-12-06",
-   "last_used": "2026-12-06",
    "source": "local"
   },
   "name:arah_listing_120_2_2023-toyota-corolla-cross": {
@@ -9254,6 +9269,11 @@
    "last_used": "2026-11-30",
    "source": "openverse"
   },
+  "name:openverse-b0645410-e780-4a7e-a830-1e474125ecbd": {
+   "first_used": "2026-12-06",
+   "last_used": "2026-12-06",
+   "source": "openverse"
+  },
   "name:openverse-dbefeae0-c80f-4aef-bc2f-05d30f42a1a4": {
    "first_used": "2026-11-26",
    "last_used": "2026-11-26",
@@ -9629,11 +9649,6 @@
    "last_used": "2026-12-04",
    "source": "wikimedia"
   },
-  "name:wikimedia-137641728": {
-   "first_used": "2026-12-06",
-   "last_used": "2026-12-06",
-   "source": "wikimedia"
-  },
   "name:wikimedia-139270096": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
@@ -9677,6 +9692,11 @@
   "name:wikimedia-142590755": {
    "first_used": "2026-11-22",
    "last_used": "2026-11-22",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-146543085": {
+   "first_used": "2026-12-06",
+   "last_used": "2026-12-06",
    "source": "wikimedia"
   },
   "name:wikimedia-148666036": {
@@ -9854,11 +9874,6 @@
    "last_used": "2026-11-30",
    "source": "wikimedia"
   },
-  "name:wikimedia-49307182": {
-   "first_used": "2026-12-06",
-   "last_used": "2026-12-06",
-   "source": "wikimedia"
-  },
   "name:wikimedia-4fb77780fdb2": {
    "first_used": "2026-12-05",
    "last_used": "2026-12-05",
@@ -9907,6 +9922,11 @@
   "name:wikimedia-58833046": {
    "first_used": "2026-11-16",
    "last_used": "2026-11-16",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-58967286": {
+   "first_used": "2026-12-06",
+   "last_used": "2026-12-06",
    "source": "wikimedia"
   },
   "name:wikimedia-59695664": {
@@ -10047,6 +10067,11 @@
   "openverse:8c4b0443-8ba0-4213-9a69-c51cb416e81f": {
    "first_used": "2026-11-30",
    "last_used": "2026-11-30",
+   "source": "openverse"
+  },
+  "openverse:b0645410-e780-4a7e-a830-1e474125ecbd": {
+   "first_used": "2026-12-06",
+   "last_used": "2026-12-06",
    "source": "openverse"
   },
   "openverse:dbefeae0-c80f-4aef-bc2f-05d30f42a1a4": {
@@ -10654,11 +10679,6 @@
    "last_used": "2026-12-05",
    "source": "wikimedia"
   },
-  "wikimedia:137641728": {
-   "first_used": "2026-12-06",
-   "last_used": "2026-12-06",
-   "source": "wikimedia"
-  },
   "wikimedia:137999587": {
    "first_used": "2026-12-03",
    "last_used": "2026-12-03",
@@ -10767,6 +10787,16 @@
   "wikimedia:146496013": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
+   "source": "wikimedia"
+  },
+  "wikimedia:146502000": {
+   "first_used": "2026-12-06",
+   "last_used": "2026-12-06",
+   "source": "wikimedia"
+  },
+  "wikimedia:146543085": {
+   "first_used": "2026-12-06",
+   "last_used": "2026-12-06",
    "source": "wikimedia"
   },
   "wikimedia:146730761": {
@@ -11064,6 +11094,11 @@
    "last_used": "2026-12-05",
    "source": "wikimedia"
   },
+  "wikimedia:45629967": {
+   "first_used": "2026-12-06",
+   "last_used": "2026-12-06",
+   "source": "wikimedia"
+  },
   "wikimedia:45629968": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
@@ -11119,11 +11154,6 @@
    "last_used": "2026-11-29",
    "source": "wikimedia"
   },
-  "wikimedia:49307182": {
-   "first_used": "2026-12-06",
-   "last_used": "2026-12-06",
-   "source": "wikimedia"
-  },
   "wikimedia:50756733": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
@@ -11177,6 +11207,11 @@
   "wikimedia:58833046": {
    "first_used": "2026-11-16",
    "last_used": "2026-11-16",
+   "source": "wikimedia"
+  },
+  "wikimedia:58967286": {
+   "first_used": "2026-12-06",
+   "last_used": "2026-12-06",
    "source": "wikimedia"
   },
   "wikimedia:59623743": {

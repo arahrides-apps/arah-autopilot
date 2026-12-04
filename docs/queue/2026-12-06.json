@@ -265,6 +265,84 @@
    "status": "pending"
   },
   {
+   "id": "2026-12-06_1600_spotlight",
+   "date": "2026-12-06",
+   "slot": "2026-12-06T16:00:00-05:00",
+   "type": "spotlight",
+   "flags": [
+    "⚠ Art director check: Dark, underexposed foreground; Yellow text hard to read against background; Photo shows fence and rocks rather than an inviting beach to swim. Look closely before approving.",
+    "Left out a photo that did not show Reach Falls",
+    "Left out a photo that did not show Mystic Mountain",
+    "Left out a photo that did not show Dunn's River Falls",
+    "Left out a photo that did not show Dunn's River Falls",
+    "Left out a photo that did not show Blue Hole",
+    "Left out a photo that did not show Blue Hole",
+    "Photo of Bloody Bay found online (wikimedia)",
+    "Place named in the photo's own title or article",
+    "Slide photo matched to 'Bloody Bay Jamaica': Photo by Fulvio Barudoni, Wikimedia Commons (CC BY 3.0)",
+    "Left out a photo that did not match: Bloody Bay, Hanover: Why go. Clear water, soft sand and a sl",
+    "Slide photo (culture): Dubdem • Música • Design • Sound System (CC BY, via Openverse)",
+    "Left out 2 slide(s) with no matching photo",
+    "3 of 4 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-06/2026-12-06_1600_spotlight_1.jpg",
+    "media/2026-12-06/2026-12-06_1600_spotlight_2.jpg",
+    "media/2026-12-06/2026-12-06_1600_spotlight_3.jpg",
+    "media/2026-12-06/2026-12-06_1600_spotlight_4.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia:146543085",
+    "name": "wikimedia-146543085",
+    "source": "wikimedia",
+    "credit": "Photo by Cuban Boy, Wikimedia Commons (CC0)"
+   },
+   "copy_text": "Bloody Bay. Your next swim. 📍\n\nBloody Bay, Hanover.\nPick up your car at Montego Bay and drive there on your own time.",
+   "alt": "Bloody Bay, Hanover, Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "Bloody Bay. Your next swim. 📍\n\nBloody Bay, Hanover.\nPick up your car at Montego Bay and drive there on your own time.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Eswar1996, Wikimedia Commons (CC BY-SA 4.0); Photo by Jan Joseph George, Wikimedia Commons (CC BY-SA 4.0); Photo by Vanderflappentoast, Wikimedia Commons (CC BY-SA 4.0); Photo by Dr. Thomas Liptak, Wikimedia Commons (CC BY-SA 4.0); Photo by CaptJayRuffins, Wikimedia Commons (CC BY-SA 4.0); Photo by Thank You (23 Millions+) views, Wikimedia Commons (CC BY 2.0); Photo by Balou46, Wikimedia Commons (CC BY-SA 4.0); Photo by Diego Delso, Wikimedia Commons (CC BY-SA 4.0); Photo by Luca Aless, Wikimedia Commons (CC BY-SA 3.0); Photo by Cuban Boy, Wikimedia Commons (CC0); Photo by Fulvio Barudoni, Wikimedia Commons (CC BY 3.0); Dubdem • Música • Design • Sound System (CC BY, via Openverse)\n\n#SangsterAirport #MBJAirport #MontegoBayJamaica #AirportPickupJamaica #RentJamaican",
+   "subject_place": "Bloody Bay, Hanover",
+   "beat_lines": [
+    "Where it is.",
+    "Know the price before you land."
+   ],
+   "photos_extra": [
+    {
+     "id": "wikimedia:58967286",
+     "name": "wikimedia-58967286"
+    },
+    {
+     "id": "openverse:b0645410-e780-4a7e-a830-1e474125ecbd",
+     "name": "openverse-b0645410-e780-4a7e-a830-1e474125ecbd"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/bff5924713177580.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/9ab53a58ba35b606.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/266fc7f666b743de.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/3e1aebf681a7ccd1.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/88dd3e0863f80f40.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/1da932c843b633bb.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/d3718bb09932d1c3.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/14d8bf45b404e3e8.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b4c8a4afc86f045c.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/99601565913ab639.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/a62429884b4565f7.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/f14909bf61163836.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/806d2f501ea56f23.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/7b162d7c8a2f140a.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/499172b85156f79e.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/0689061c68654867.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/d609ee19fc665835.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/7b8c5c6bd7892832.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/openverse/4966392d8fb4911d.jpg"
+   ],
+   "status": "pending"
+  },
+  {
    "id": "2026-12-06_1800_spotlight",
    "date": "2026-12-06",
    "slot": "2026-12-06T18:00:00-05:00",

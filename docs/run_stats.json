@@ -1,41 +1,33 @@
 {
- "elapsed_min": 40.3,
+ "elapsed_min": 17.0,
  "times": {
-  "post place": {
-   "count": 1,
-   "secs": 930
-  },
   "post spotlight": {
-   "count": 3,
-   "secs": 770
-  },
-  "post deal": {
-   "count": 3,
-   "secs": 650
+   "count": 1,
+   "secs": 1011
   },
   "search openverse": {
-   "count": 295,
-   "secs": 147
+   "count": 203,
+   "secs": 69
   },
   "search pixabay": {
-   "count": 295,
-   "secs": 95
+   "count": 204,
+   "secs": 56
   },
   "search wikimedia": {
-   "count": 143,
-   "secs": 66
+   "count": 110,
+   "secs": 53
   },
-  "post deposits": {
-   "count": 1,
-   "secs": 54
-  },
-  "render pictures": {
-   "count": 43,
-   "secs": 9
+  "search unsplash": {
+   "count": 45,
+   "secs": 15
   },
   "art director checks": {
    "count": 1,
-   "secs": 0
+   "secs": 8
+  },
+  "render pictures": {
+   "count": 4,
+   "secs": 3
   },
   "reels": {
    "count": 1,
@@ -43,29 +35,26 @@
   }
  },
  "ai": {
-  "ok": 85,
+  "ok": 59,
   "fail": 0,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
   "last_error": "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
   "errors": [
-   "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
-   "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-   "gemini-3.7-flash \u2192 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+   "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level."
   ],
   "model": "gemini-3.8-flash",
   "streak": 0,
-  "secs": 385,
-  "read": 46
+  "secs": 305,
+  "read": 45
  },
  "clip": {
-  "checked": 23,
+  "checked": 27,
   "refused": 0,
   "why": {}
  },
  "plates": {
-  "photos": 23,
+  "photos": 27,
   "plates": 0
  },
  "run": "draft",
