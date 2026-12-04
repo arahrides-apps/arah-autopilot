@@ -1,33 +1,41 @@
 {
- "elapsed_min": 17.0,
+ "elapsed_min": 40.3,
  "times": {
+  "post deal": {
+   "count": 7,
+   "secs": 1787
+  },
   "post spotlight": {
    "count": 1,
-   "secs": 1011
+   "secs": 331
+  },
+  "post place": {
+   "count": 1,
+   "secs": 290
   },
   "search openverse": {
-   "count": 203,
-   "secs": 69
+   "count": 332,
+   "secs": 131
   },
   "search pixabay": {
-   "count": 204,
-   "secs": 56
+   "count": 332,
+   "secs": 107
   },
   "search wikimedia": {
-   "count": 110,
-   "secs": 53
+   "count": 147,
+   "secs": 71
   },
   "search unsplash": {
    "count": 45,
    "secs": 15
   },
+  "render pictures": {
+   "count": 47,
+   "secs": 12
+  },
   "art director checks": {
    "count": 1,
-   "secs": 8
-  },
-  "render pictures": {
-   "count": 4,
-   "secs": 3
+   "secs": 0
   },
   "reels": {
    "count": 1,
@@ -35,30 +43,37 @@
   }
  },
  "ai": {
-  "ok": 59,
+  "ok": 106,
   "fail": 0,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
   "last_error": "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
   "errors": [
-   "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level."
+   "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
+   "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
   ],
   "model": "gemini-3.8-flash",
   "streak": 0,
-  "secs": 305,
-  "read": 45
+  "secs": 580,
+  "read": 80
  },
  "clip": {
-  "checked": 27,
-  "refused": 0,
-  "why": {}
+  "checked": 56,
+  "refused": 15,
+  "why": {
+   "race": 1,
+   "drawing": 9,
+   "text": 4,
+   "showroom": 1
+  }
  },
  "plates": {
-  "photos": 27,
-  "plates": 0
+  "photos": 41,
+  "plates": 7
  },
  "run": "draft",
  "days_done": [
-  "2026-12-06"
+  "2026-12-07"
  ]
 }
