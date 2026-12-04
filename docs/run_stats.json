@@ -1,37 +1,33 @@
 {
- "elapsed_min": 40.3,
+ "elapsed_min": 40.8,
  "times": {
-  "post deal": {
-   "count": 7,
-   "secs": 1787
-  },
-  "post spotlight": {
-   "count": 1,
-   "secs": 331
-  },
   "post place": {
-   "count": 1,
-   "secs": 290
+   "count": 4,
+   "secs": 1607
+  },
+  "post deal": {
+   "count": 6,
+   "secs": 829
   },
   "search openverse": {
-   "count": 332,
-   "secs": 131
+   "count": 336,
+   "secs": 172
   },
   "search pixabay": {
-   "count": 332,
-   "secs": 107
+   "count": 337,
+   "secs": 112
   },
   "search wikimedia": {
-   "count": 147,
-   "secs": 71
+   "count": 168,
+   "secs": 83
   },
   "search unsplash": {
-   "count": 45,
+   "count": 41,
    "secs": 15
   },
   "render pictures": {
-   "count": 47,
-   "secs": 12
+   "count": 54,
+   "secs": 13
   },
   "art director checks": {
    "count": 1,
@@ -43,7 +39,7 @@
   }
  },
  "ai": {
-  "ok": 106,
+  "ok": 82,
   "fail": 0,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
@@ -55,22 +51,19 @@
   ],
   "model": "gemini-3.8-flash",
   "streak": 0,
-  "secs": 580,
-  "read": 80
+  "secs": 364,
+  "read": 54
  },
  "clip": {
-  "checked": 56,
-  "refused": 15,
+  "checked": 48,
+  "refused": 1,
   "why": {
-   "race": 1,
-   "drawing": 9,
-   "text": 4,
    "showroom": 1
   }
  },
  "plates": {
-  "photos": 41,
-  "plates": 7
+  "photos": 47,
+  "plates": 9
  },
  "run": "draft",
  "days_done": [
