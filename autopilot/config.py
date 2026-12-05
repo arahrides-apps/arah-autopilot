@@ -47,6 +47,16 @@ def start_clock(cfg):
     _DEADLINE[0] = time.time() + cfg.get("max_run_minutes", 40) * 60
     cfg["_deadline"] = _DEADLINE[0]; _T0[0] = time.time()
 
+_POST = [None]
+def start_post(secs):
+    """Each post gets a share of the run: after `secs` it stops searching the web and uses what it has."""
+    import time
+    _POST[0] = time.time() + secs if secs else None
+
+def post_over():
+    import time
+    return _POST[0] is not None and time.time() > _POST[0]
+
 def out_of_time(margin=0):
     import time
     return _DEADLINE[0] is not None and time.time() > _DEADLINE[0] - margin

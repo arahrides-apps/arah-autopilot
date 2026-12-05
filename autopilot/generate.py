@@ -868,7 +868,8 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
         if hhmm in skip or (past and not (cfg.get("draft_past_slots_today", True) and date == now.date())):
             continue
         import time as _tm
-        if config.out_of_time():
+        reserve = cfg.get("reels", {}).get("reserve_minutes", 8) * 60 if render else 0
+        if config.out_of_time(margin=reserve):          # minutes kept back so the day's Reels still get made
             break                                       # out of time: keep what this day has so far, the next run fills the rest
         typ = typ0; cur = (mom, left); is_promo = False
         if camp and idx in camp.get("deal_slots", []):
@@ -892,6 +893,7 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
         if typ == "deal": post["_deal_k"] = deal_k
         b.pk.picked = []
         pages = None; t = typ; _p0 = _tm.time()
+        config.start_post(cfg["photos"].get("max_seconds_per_post", 150))   # one post may not eat the whole run
         while pages is None:
             if t == "car_hero": pages = b.car_hero(post)
             elif t == "place": pages = b.place(post)
@@ -963,6 +965,7 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
         post["status"] = "pending"
         posts.append(post)
         config.tick("post " + post["type"], _tm.time() - _p0)
+        config.start_post(None)
     if render and jobs:
         _r0 = _tm.time(); render_all(jobs); config.tick("render pictures", _tm.time() - _r0, len(jobs))
         from . import reel

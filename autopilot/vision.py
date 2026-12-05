@@ -285,6 +285,14 @@ def search_web(prompt, max_tokens=1500):
     prov, key = ai_provider()
     if prov != "gemini":
         return None
+    import time as _t; _t0 = _t.time()
+    try:
+        return _search_web(prompt, max_tokens, key, requests)
+    finally:
+        from . import config as _CF; _CF.tick("gemini web search", _t.time() - _t0)
+
+
+def _search_web(prompt, max_tokens, key, requests):
     for m in [x for x in gemini_models(key) if "lite" not in x][:3] or gemini_models(key)[:3]:
         if m in _GDEAD:
             continue

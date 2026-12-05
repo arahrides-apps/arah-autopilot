@@ -212,7 +212,7 @@ def add_reels(cfg, posts, date):
     reel2.DEFER = []                                   # hook Reels are encoded together at the end, several at once
     from . import config as _C
     for p in pick:
-        if _C.out_of_time(margin=240):                  # little time left: the rest stay carousels (still fine to approve)
+        if _C.out_of_time(margin=150):                  # little time left: the rest stay carousels (still fine to approve)
             break
         rel = p["images"][0].rsplit("_", 1)[0] + ".mp4"
         try:

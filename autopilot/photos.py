@@ -212,7 +212,7 @@ def http_json(url, headers=None, params=None, timeout=25):
     r.raise_for_status()
     return r.json()
 
-def http_file(url, dest, timeout=60, max_mb=40):
+def http_file(url, dest, timeout=(8, 25), max_mb=40):        # a slow host is skipped, not waited on for a minute
     import requests
     with requests.get(url, stream=True, timeout=timeout) as r:
         r.raise_for_status()
@@ -491,7 +491,7 @@ class WikimediaSource:
 
     def fetch(self, item, dest):
         import requests
-        with requests.get(item["url"], headers=self.UA, stream=True, timeout=60) as r:
+        with requests.get(item["url"], headers=self.UA, stream=True, timeout=(8, 25)) as r:
             r.raise_for_status()
             Path(str(dest) + ".orig").parent.mkdir(parents=True, exist_ok=True)
             with open(str(dest) + ".orig", "wb") as f:
@@ -558,7 +558,7 @@ class Picker:
         k = (web.name, query)
         if k not in self._sc:
             from . import config as _C
-            if _C.out_of_time(margin=60):                 # out of time: no new searches, the run wraps up and saves
+            if _C.out_of_time(margin=60) or _C.post_over():   # out of time (the run, or this post's share of it): use what it has
                 return []
             st = self.stats.setdefault(web.name, [0, 0])
             if web.name == "unsplash":                     # the free key allows 50 searches an hour: at most 45 a run, most of them kept for place photos
@@ -629,10 +629,17 @@ class Picker:
         _m = self._meta(item.get("name", "")) or {}
         if NEVER_USE.search(" ".join([item.get("name", ""), item.get("text", ""), str(_m.get("about", "")), str(_m.get("series", ""))])):
             return None
+        if src.name not in ("drive", "local"):
+            reason = self._web_text_problem(item, kind, extra)   # words alone rule it out: no download needed
+            if reason:
+                log.info("skip %s: %s", item["id"], reason); self.__dict__.setdefault("refused", {})[reason] = self.__dict__.setdefault("refused", {}).get(reason, 0) + 1
+                return None
         dest = self.cache / src.name / (hashlib.md5(item["id"].encode()).hexdigest()[:16] + ".jpg")
         try:
             if not dest.exists():
+                import time as _t; _t0 = _t.time()
                 src.fetch(item, dest)
+                from . import config as _CF; _CF.tick("download " + src.name, _t.time() - _t0)
             im = Image.open(dest); w, h = im.size
         except Exception as e:
             log.warning("fetch failed %s: %s", item["id"], e); return None
@@ -698,6 +705,18 @@ class Picker:
         2. without the AI: a non-car photo must name a place in Jamaica in its own title or description (not just 'rasta' or 'reggae')
         3. the open-source CLIP check looks at the photo itself (smoking, gift bows, showrooms, plant or insect close-ups, drawings, text)"""
         own = re.sub(r"^.*?\((?:photo from the Wikipedia article '[^']*'|found by Gemini)\)\s*", "", item.get("text", ""))
+        try:
+            from . import clipcheck as _CL
+            why = _CL.refuse(str(path), about=" ".join([item.get("q", ""), own, getattr(self, "_looks", "") or ""]), car=(kind == "car"))
+            if why:
+                return f"the photo check says: {why}"
+        except Exception as e:
+            log.warning("CLIP check skipped: %s", e)
+        return None
+
+    def _web_text_problem(self, item, kind, extra=None):
+        """The checks that need only the photo's words (title, description, credit): done before it is downloaded."""
+        own = re.sub(r"^.*?\((?:photo from the Wikipedia article '[^']*'|found by Gemini)\)\s*", "", item.get("text", ""))
         meta = " ".join([item.get("name", ""), own, str((extra or {}).get("credit", ""))])
         if TH.JUNK.search(meta):
             return "its description mentions something we never show (smoking, drugs ...)"
@@ -713,13 +732,6 @@ class Picker:
                 return "without the AI check, its own title or description must name a place in Jamaica"
             if TH.NOT_JAMAICA.search(own):
                 return "its description names another country"
-        try:
-            from . import clipcheck as _CL
-            why = _CL.refuse(str(path), about=" ".join([item.get("q", ""), own, getattr(self, "_looks", "") or ""]), car=(kind == "car"))
-            if why:
-                return f"the photo check says: {why}"
-        except Exception as e:
-            log.warning("CLIP check skipped: %s", e)
         return None
 
     def _no_plates(self, path):
@@ -992,7 +1004,7 @@ class Picker:
         k = place.lower().strip()
         from . import config as _C
         self.__dict__.setdefault("_hints_asked", 0)
-        if k in self._hint_db or not _V.ai_on() or _C.out_of_time(margin=300) or self._hints_asked >= self.cfg["photos"].get("gemini_place_lookups_per_run", 25):
+        if k in self._hint_db or not _V.ai_on() or _C.out_of_time(margin=300) or _C.post_over() or self._hints_asked >= self.cfg["photos"].get("gemini_place_lookups_per_run", 25):
             return self._hint_db.get(k) or {}
         self._hints_asked += 1
         h = {"aliases": [], "queries": [], "files": []}
