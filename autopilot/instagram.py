@@ -38,7 +38,10 @@ class IG:
             p["alt_text"] = alt[:1000]
         return self._call("POST", f"{self.user}/media", **p)["id"]
     def post_reel(self, video_url, caption, meta=None):
-        cid = self._call("POST", f"{self.user}/media", media_type="REELS", video_url=video_url, caption=caption, share_to_feed="true")["id"]
+        extra = {}
+        if (meta or {}).get("_trial"):                 # a trial reel: shown to people who do not follow us first (Instagram API, since Dec 2025)
+            extra["trial_params"] = json.dumps({"graduation_strategy": meta["_trial"]})
+        cid = self._call("POST", f"{self.user}/media", media_type="REELS", video_url=video_url, caption=caption, share_to_feed="true", **extra)["id"]
         self.wait(cid, tries=60, pause=5)
         mid = self.publish(cid)
         return mid, self.permalink(mid)
@@ -116,11 +119,41 @@ class WebhookPoster:
         if getattr(self, "check_live", True):
             wait_live([video_url], self.s)
         body = {"id": (meta or {}).get("id", ""), "slot": (meta or {}).get("slot", ""), "caption": caption, "media_type": "REELS", "video_url": video_url, "image_count": 0,
-                "location_name": (meta or {}).get("location", {}).get("name", ""), "location_id": (meta or {}).get("location", {}).get("id", "")}
+                "location_name": (meta or {}).get("location", {}).get("name", ""), "location_id": (meta or {}).get("location", {}).get("id", ""),
+                # trial reel fields: in Make, a Router path "trial = yes" sends them with the Instagram 'Make an API call' module
+                "trial": "yes" if (meta or {}).get("_trial") else "no", "trial_graduation_strategy": (meta or {}).get("_trial") or "",
+                "trial_params": json.dumps({"graduation_strategy": meta["_trial"]}) if (meta or {}).get("_trial") else ""}
         r = self.s.post(self.url, json=body, timeout=60)
         if r.status_code >= 300:
             raise IGError(f"webhook {r.status_code} {r.text[:150]}")
         return "webhook", ""
+
+def trial_mode(cfg, p, pub, now):
+    """'SS_PERFORMANCE' / 'MANUAL' when this Reel goes out as a trial reel, else None.
+    Trial reels are shown to people who do not follow us first; with SS_PERFORMANCE Instagram shares a good one with our
+    followers by itself. Sale posts (car deals, deposits, promo) stay normal Reels so followers see them. Instagram allows
+    240 trial reels in 30 days, so we stop a little before that."""
+    tc = cfg.get("trial_reels", {})
+    if not tc.get("enabled") or p.get("promo") or p.get("type") in tc.get("skip_types", []):
+        return None
+    if p.get("trial") is False or p.get("trial_reel") is False:
+        return None
+    if len(_trial_log(now)) >= tc.get("max_30_days", 230):
+        return None
+    return tc.get("strategy", "SS_PERFORMANCE")
+
+def _trial_log(now, add=False):
+    """Times of the trial reels posted in the last 30 days (data/trial_reels.json)."""
+    from .config import ROOT
+    f = ROOT / "data" / "trial_reels.json"
+    try:
+        log_ = json.loads(f.read_text())
+    except Exception:
+        log_ = []
+    log_ = [t for t in log_ if dt.datetime.fromisoformat(t) > now - dt.timedelta(days=30)]
+    if add:
+        log_.append(now.isoformat()); f.parent.mkdir(parents=True, exist_ok=True); f.write_text(json.dumps(log_))
+    return log_
 
 def get_poster(cfg):
     if os.environ.get("POST_WEBHOOK_URL"):
@@ -201,7 +234,27 @@ def publish_due(cfg, ig=None, dry_run=False, max_posts=None, spacing=True):
                 log_.append(f"DRY RUN would post {p['id']} ({len(urls)} image(s))"); n += 1; continue
             as_ = (dec.get(p["id"]) or {}).get("as", "reel")
             if p.get("reel") and as_ != "carousel" and tries < 2 and cfg.get("reels", {}).get("publish_as_reel", False) and hasattr(ig, "post_reel"):
-                mid, link = ig.post_reel(base + p["reel"], cap_txt, meta=p)
+                trial = trial_mode(cfg, p, pub, now)
+                meta = dict(p, _trial=trial) if trial else p
+                poster = ig
+                if trial and isinstance(ig, WebhookPoster) and cfg.get("trial_reels", {}).get("direct_api", True):
+                    direct = IG(cfg)                     # trial reels go straight through the Instagram API when its token is set
+                    if direct.user and direct.token:
+                        poster = direct
+                try:
+                    mid, link = poster.post_reel(base + p["reel"], cap_txt, meta=meta)
+                except IGError as e:
+                    if poster is ig:
+                        raise
+                    log_.append(f"trial reel through the Instagram API failed ({str(e)[:120]}); sent through Make instead")
+                    mid, link = ig.post_reel(base + p["reel"], cap_txt, meta=meta)
+                if trial:
+                    _trial_log(now, add=True)
+                if p.get("outlier"):
+                    try:
+                        from . import outliers as _OL; _OL.mark_published(p["outlier"])
+                    except Exception:
+                        pass
             else:
                 mid, link = ig.post(urls, cap_txt, p.get("alt"), meta=p)
             pub[p["id"]] = {"status": "published", "at": now.isoformat(), "media_id": mid, "permalink": link}

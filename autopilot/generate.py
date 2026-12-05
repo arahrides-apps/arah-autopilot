@@ -18,8 +18,17 @@ EMOJI = {"review": "⭐", "trip": "🗺️", "experience": "✨", "car_hero": "�
 TYPE_TAG = {"experience": "#VisitJamaica", "car_hero": "#RoadTrip", "place": "#VisitJamaica", "qa": "#QandA", "tip": "#TravelTips", "brand": "#Jamaica", "engage": "#JamaicaVibes",
             "list": "#TravelJamaica", "chat": "#Winston", "carousel": "#VisitJamaica", "moment": "#Jamaica", "offer": "#Jamaica", "trust": "#Jamaica", "versus": "#Jamaica", "journey": "#JamaicaTravel", "spotlight": "#VisitJamaica", "deal": "#JamaicaCarRental", "deposits": "#JamaicaCarRental"}
 SWAPS = [0]           # planned posts that became another type this run (shown once, in the Run check line)
-FALLBACK = {"guide": "spotlight", "deal": "car_hero", "deposits": "carousel", "journey": "place", "spotlight": "place", "review": "trust", "car_hero": "brand", "place": "tip", "experience": "tip", "trip": "carousel"}
+FALLBACK = {"trend": "journey", "guide": "spotlight", "deal": "car_hero", "deposits": "carousel", "journey": "place", "spotlight": "place", "review": "trust", "car_hero": "brand", "place": "tip", "experience": "tip", "trip": "carousel"}
 BGS = ["green", "dark", "gold", "cream"]
+
+TREND_USED = set()                                    # outlier ideas already turned into a post in this run
+
+def _trend_waiting():
+    try:
+        from . import outliers as OL
+        return any(x[0] not in TREND_USED for x in OL.picked())
+    except Exception:
+        return False
 
 def _pick(rng, lst, n=1, avoid=()):
     pool = [t for t in lst if t.lower() not in [x.lower() for x in avoid]]
@@ -588,6 +597,23 @@ class DayBuilder:
             return pages
         return None
 
+    def trend(self, post):
+        """A Reel made from one of 'Today's outliers' you picked on the review page: the same format as a video that is
+        blowing up, in our own words, with real Jamaica photos and clips. Goes out as a trial reel."""
+        from . import outliers as OL
+        q = [x for x in OL.picked() if x[0] not in TREND_USED]
+        if not q:
+            return None
+        oid, idea = q[0]; TREND_USED.add(oid)
+        j = OL.journey_from(idea)
+        self.last = {"kind": "trend", "e": j}
+        post["outlier"] = oid; post["trial"] = True; post["hook_line"] = j["h"]
+        post["copy_text"] = f"{j['h']}\n\n" + "\n".join(f"{h} {t}" for h, t in j["beats"])
+        post["alt"] = f"Reel: {j.get('title') or j['h']}"
+        post["caption"] = self.cap(post, "journey", (j.get("caption") or post["copy_text"]), place=j.get("loc"))
+        post["flags"].append(f"Made from today's outliers: {idea.get('title', '')[:80]} ({idea.get('url', '')})")
+        return [(T.big(j["k"], j["h"], "Swipe for the story.", "green"), 1350)]
+
     def journey(self, post):
         """A short human story (fly down, book a car, visit grandma...) told as a swipeable post with a real Jamaica photo on every slide."""
         js = load_yaml("journeys.yaml")["journeys"]
@@ -849,6 +875,8 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             typ = "deal"; deal_k = camp["deal_slots"].index(idx)
         elif camp and idx == camp.get("deposit_slot") and date.toordinal() % 2 == 0:
             typ = "deposits"
+        elif idx in cfg.get("outliers", {}).get("slots", []) and _trend_waiting():
+            typ = "trend"                                  # an outlier idea you picked on the review page
         elif promo and idx in pslots:
             cur = (promo_mod.moment(promo, pslots.index(idx), date), 0); typ = "moment"; is_promo = True
         elif events and idx in ev_slots and date.weekday() in cfg.get("event_days", range(7)) and (ev_slots.index(idx) == 0 or len(events) > 1):
@@ -873,6 +901,7 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             elif t == "review": pages = b.review(post)
             elif t == "moment": pages = b.moment(post, *cur)
             elif t == "journey": pages = b.journey(post)
+            elif t == "trend": pages = b.trend(post)
             elif t == "spotlight": pages = b.spotlight(post)
             elif t == "guide": pages = b.guide(post)
             elif t == "deal": pages = b.deal(post, post.get("_deal_k", 0))

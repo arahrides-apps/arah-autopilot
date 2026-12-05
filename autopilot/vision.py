@@ -219,7 +219,8 @@ def _ask(parts, max_tokens=600):
             raise RuntimeError(f"Claude key rejected ({r.status_code}): {r.text[:100]}")
         STATS["ok"] += 1
         return "".join(b.get("text", "") for b in r.json()["content"])
-    gparts = [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(x).decode()}} if isinstance(x, bytes) else {"text": str(x)} for x in parts]
+    gparts = [x if isinstance(x, dict) else                                    # a ready part, e.g. {"file_data": {"file_uri": <YouTube link>}}
+              {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(x).decode()}} if isinstance(x, bytes) else {"text": str(x)} for x in parts]
     # Every Gemini model has its own free-tier limit, so when one is used up (429) the next one answers.
     models = [m for m in ([os.environ.get("GEMINI_MODEL")] + gemini_models(key)) if m and m not in _GDEAD]
     import time
@@ -239,6 +240,7 @@ def _ask(parts, max_tokens=600):
                 except Exception as e:
                     _gerr(m, f"{type(e).__name__}: {e}", key); STATS["fail"] += 1; break
                 if r.status_code == 400 and gen.get("thinkingConfig"):
+                    _BADCFG.add((m, str(gen["thinkingConfig"])))           # remembered: this model is never asked that way again this run
                     _gerr(m, f"400 {r.text}", key); continue                # refused the thinking setting: ask again without it
                 if r.status_code == 402 or (r.status_code == 429 and re.search(r"prepayment|credits are depleted|billing", r.text, re.I)):
                     _gerr(m, f"{r.status_code} {r.text}", key)              # the Google project is out of credit: no model will answer today
@@ -337,14 +339,19 @@ def _gerr(model, text, key):
     if STATS["last_error"] not in errs and len(errs) < 8:
         errs.append(STATS["last_error"])
 
+_BADCFG = set()
+
 def _gen_configs(model, max_tokens):
-    """Ways to ask, fastest first. Gemini 3 models take a thinking level, 2.5 a thinking budget; every model works with neither."""
+    """Ways to ask, fastest first. Gemini 3 models take a thinking level, 2.5 a thinking budget; every model works with neither.
+    A setting a model refused once is skipped for the rest of the run (no wasted second request on every check)."""
     base = {"maxOutputTokens": max(max_tokens, 2048)}                    # room for the model's own thinking plus the answer
-    if re.match(r"gemini-(3|flash|pro)", model):
-        return [dict(base, thinkingConfig={"thinkingLevel": "minimal"}), dict(base, thinkingConfig={"thinkingLevel": "low"}), base]
-    if model.startswith("gemini-2.5"):
-        return [dict(base, thinkingConfig={"thinkingBudget": 0}), base]
-    return [base]
+    if re.match(r"gemini-(3|4|flash|pro)", model):
+        out = [dict(base, thinkingConfig={"thinkingLevel": "minimal"}), dict(base, thinkingConfig={"thinkingLevel": "low"}), base]
+    elif model.startswith("gemini-2.5"):
+        out = [dict(base, thinkingConfig={"thinkingBudget": 0}), base]
+    else:
+        out = [base]
+    return [g for g in out if (model, str(g.get("thinkingConfig"))) not in _BADCFG] or [base]
 
 def gemini_models(key):
     """The Flash models this key can use, best first (asked once per run), then the known names as a fallback."""

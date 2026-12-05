@@ -539,7 +539,7 @@ def build(b, post, typ, pages):
         return deposits_story(b, post, pages, e)
     if typ == "spotlight":
         return spotlight_story(b, post, pages, e)
-    if typ == "journey":
+    if typ in ("journey", "trend"):
         return journey_story(b, post, pages, e)
     if typ == "versus":
         return versus_story(b, post, pages, e)
