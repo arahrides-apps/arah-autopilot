@@ -121,6 +121,30 @@ reels:
   video_reuse_days: 365            # a video clip or animated ad is never used again within a year
   publish_as_reel: true            # true = post the video as a Reel (Make has the Reel route). false = post the carousels instead
 
+# "Today's outliers" (every morning at 7 am): short videos in our niche getting far more views than their channel has
+# subscribers. Gemini watches each one and writes our own version; tap "Make this Reel" on the review page to have it built.
+outliers:
+  key_env: YOUTUBE_API_KEY         # free YouTube Data API v3 key (Google Cloud). Without it, a Gemini web search finds them (no view counts)
+  queries: ["Jamaica travel tips", "things to do in Jamaica", "Jamaica vlog", "Jamaica road trip", "Negril Jamaica", "Montego Bay Jamaica",
+            "Ocho Rios Jamaica", "Kingston Jamaica", "Port Antonio Jamaica", "Jamaican food", "driving in Jamaica", "renting a car in Jamaica",
+            "car rental tips", "Caribbean travel"]
+  days: 21                         # only videos from the last 3 weeks
+  min_views: 20000
+  min_ratio: 3                     # views at least 3x the channel's subscribers
+  max_seconds: 120                 # Reel-length videos only
+  per_day: 8                       # ideas studied each morning
+  slots: [5, 2]                    # posts that become your picked ideas: 18:00 first, then 07:00 (index in 'slots' above)
+  max_minutes: 20
+
+# Trial reels: shown to people who do not follow us first (Instagram API, since Dec 2025). SS_PERFORMANCE = Instagram
+# shares a trial reel with our followers by itself when it does well; MANUAL = you decide in the Instagram app.
+trial_reels:
+  enabled: true
+  strategy: SS_PERFORMANCE
+  skip_types: [deal, deposits, car_hero]   # car offers go to followers as normal Reels
+  max_30_days: 230                 # Instagram allows 240 trial reels in 30 days
+  direct_api: true                 # with an Instagram token (IG_USER_ID + IG_ACCESS_TOKEN secrets) trial reels go straight through the API
+
 photos:
   retired: [jamaica_cup, tennis]            # never use photos whose file name contains these (the Jamaica Cup tennis is over; remove the line to bring them back next year)
   reuse_days: 365                  # a photo (your Drive library or any web source) is never used again within a year
