@@ -32,10 +32,17 @@ dialog input{width:100%;padding:10px;border:1px solid var(--line);border-radius:
 dialog label{font-size:13px;color:var(--mut)}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#1A1F1C;color:#fff;padding:10px 16px;border-radius:10px;display:none;z-index:9}
 .empty{padding:40px 10px;text-align:center;color:var(--mut)}
+.ol{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 14px}.ol>summary{cursor:pointer;padding:12px 14px;font-weight:700;list-style:none}
+.ol>summary::-webkit-details-marker{display:none}.ol .grid{padding:0 12px 12px}
+.oc .th{position:relative;display:block}.oc .th img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.oc .num{position:absolute;left:8px;bottom:8px;background:#c1272d;color:#fff;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:700}
+.oc .body{padding:10px 12px 0;font-size:14px}.oc .body p{margin:6px 0}.oc ol{margin:4px 0 6px 18px;padding:0}.oc .mut{color:var(--mut);font-size:13px}
+.oc.make{border-color:var(--g);box-shadow:0 0 0 2px var(--g) inset}.oc.skip{opacity:.5}
 </style></head><body>
 <header><h1>Arah Rides · Review queue</h1><button id="refresh">Refresh</button><button id="gear">Settings</button></header>
 <main>
  <div id="notes"></div>
+ <div id="outliers"></div>
  <div class="tabs" id="tabs"></div>
  <div id="day"></div>
 </main>
@@ -53,7 +60,7 @@ const $=s=>document.querySelector(s);
 const LS={get:k=>{try{return localStorage.getItem(k)||""}catch(e){return ""}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 let S={repo:LS.get("repo"),branch:LS.get("branch")||"main",tok:LS.get("tok")};
 if(!S.repo){const h=location.hostname.match(/^(.+)\.github\.io$/),p=location.pathname.split("/")[1];if(h&&p)S.repo=h[1]+"/"+p}
-let IDX={posts:[],notes:[]},DEC={},PUB={},DAY=null;
+let IDX={posts:[],notes:[]},DEC={},PUB={},DAY=null,OUT=null;
 const toast=m=>{const t=$("#toast");t.textContent=m;t.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>t.style.display="none",2600)};
 const api=(path,opt={})=>fetch(`https://api.github.com/repos/${S.repo}/${path}`,{...opt,headers:{Accept:"application/vnd.github+json",...(S.tok?{Authorization:"Bearer "+S.tok}:{}),...(opt.headers||{})}});
 const dec64=s=>decodeURIComponent(escape(atob(s.replace(/\n/g,""))));
@@ -62,6 +69,7 @@ async function load(){
   const bust="?t="+Date.now();
   try{IDX=await (await fetch("index.json"+bust)).json()}catch(e){IDX={posts:[],notes:["Could not load the queue yet."]}}
   try{PUB=await (await fetch("published.json"+bust)).json()}catch(e){PUB={}}
+  try{OUT=await (await fetch("outliers/latest.json"+bust)).json()}catch(e){OUT=null}
   DEC={};
   if(S.repo){
     try{
@@ -78,6 +86,7 @@ function render(){
   const NN=(IDX.notes||[]);
   $("#notes").innerHTML=(S.tok&&S.repo?"":'<div class="note">Tap <b>Settings</b> and add your GitHub token so Approve works.</div>')+
     (NN.length?`<details style="margin:6px 0 10px;opacity:.7"><summary style="cursor:pointer;font-size:13px">Run details (${NN.length})</summary>${NN.map(n=>`<div class="note" style="font-size:13px">${esc(n)}</div>`).join("")}</details>`:"");
+  renderOutliers();
   const tz=(IDX.tz||"America/Jamaica"),iso=t=>new Intl.DateTimeFormat("en-CA",{timeZone:tz,year:"numeric",month:"2-digit",day:"2-digit"}).format(t);
   const today=iso(new Date()),last=iso(new Date(Date.now()+10*864e5));      // only today and the next 10 days are shown
   const days=[...new Set(IDX.posts.map(p=>p.date))].filter(d=>d>=today&&d<=last).sort();
@@ -93,14 +102,45 @@ function render(){
   document.querySelectorAll("textarea").forEach(t=>t.oninput=()=>cnt(t));
   document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=async()=>{const v=$("#t-"+b.dataset.copy).value;try{await navigator.clipboard.writeText(v);toast("Caption copied")}catch(e){const t=$("#t-"+b.dataset.copy);t.select();document.execCommand("copy");toast("Caption copied")}});
 }
-const SHOW_FLAG=/time has passed|Lounge photos|not on the site yet/i;   // only notes you can act on; the build notes stay in the data, not on the cards
+// ---- Today's outliers: videos blowing up in our niche, each rewritten as an Arah Rides Reel. "Make this Reel" queues it for the next draft.
+function renderOutliers(){
+  const box=$("#outliers"); if(!OUT||!(OUT.items||[]).length){box.innerHTML="";return}
+  const open=location.hash==="#outliers"||(box.querySelector("details")||{}).open;
+  const k=n=>n==null?"":n>=1e6?(n/1e6).toFixed(1)+"M":n>=1e3?Math.round(n/1e3)+"K":String(n);
+  const st=o=>{const d=DEC["outlier-"+o.id];return d?d.decision:"new"};
+  const picked=OUT.items.filter(o=>st(o)==="make").length;
+  box.innerHTML=`<details class="ol" ${open?"open":""}><summary>🔥 Today's outliers · ${OUT.items.length} ideas${picked?` · ${picked} picked`:""} <span class="mut" style="font-weight:400">(${esc(OUT.date)})</span></summary>
+  <div class="mut" style="padding:0 14px 10px">${esc(OUT.how||"")} Pick the ones you like: the next draft turns them into Reels (posted as trial reels).</div>
+  <div class="grid">${OUT.items.map(o=>{const a=(o.study||{}).arah||{},s=st(o);return `<div class="card oc ${s}">
+   <a class="th" href="${esc(o.url)}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(o.thumb)}" alt="">${o.views?`<span class="num">${k(o.views)} views · ${o.ratio}x their audience</span>`:""}</a>
+   <div class="body"><div class="mut">${esc(o.channel)} · ${esc(o.title)}</div>
+    <p><b>Why it works:</b> ${esc((o.study||{}).why)}</p>
+    <p><b>Our version${a.title?": "+esc(a.title):""}</b><br>🎬 “${esc(a.hook)}”</p>
+    <ol>${(a.lines||[]).map(l=>`<li>${esc(l.line)} <span class="mut">— ${esc(l.sub||l.place||"")}</span></li>`).join("")}</ol>
+    ${a.film_this?`<details><summary class="mut" style="cursor:pointer">Film it yourself</summary><p>${esc(a.film_this)}</p></details>`:""}
+   </div>
+   <div class="act"><button class="btn ok" data-o="make" data-oid="${o.id}" ${S.tok?"":"disabled"}>${s==="make"?"Picked ✓":"Make this Reel"}</button><button class="btn ghost" data-o="${s==="new"?"skip":"pending"}" data-oid="${o.id}" ${S.tok?"":"disabled"}>${s==="new"?"Skip":"Undo"}</button></div>
+  </div>`}).join("")}</div></details>`;
+  box.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>pickOutlier(b.dataset.oid,b.dataset.o));
+}
+async function pickOutlier(oid,decision){
+  const o=OUT.items.find(x=>x.id===oid),id="outlier-"+oid,path=`contents/docs/decisions/${id}.json`;let sha=DEC[id]&&DEC[id].sha;
+  const body={id,decision,idea:o,at:new Date().toISOString()};
+  for(let i=0;i<3;i++){
+    const r=await api(path,{method:"PUT",body:JSON.stringify({message:`${decision} ${id}`,content:enc64(JSON.stringify(body,null,1)),branch:S.branch,...(sha?{sha}:{})})});
+    if(r.ok){const j=await r.json();DEC[id]={...body,sha:j.content.sha};toast(decision==="make"?"Picked: the next draft makes this Reel":decision==="skip"?"Skipped":"Undone");renderOutliers();return}
+    if(r.status===409||r.status===422){const g=await api(path+"?ref="+S.branch);if(g.ok)sha=(await g.json()).sha;continue}
+    toast("GitHub says no: check your token in Settings");return
+  }
+}
+const SHOW_FLAG=/time has passed|Lounge photos|not on the site yet|Made from today's outliers/i;   // only notes you can act on; the build notes stay in the data, not on the cards
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function fmtDay(d,l){const x=new Date(d+"T12:00:00");return x.toLocaleDateString(undefined,l?{weekday:"long",month:"long",day:"numeric"}:{weekday:"short",month:"short",day:"numeric"})}
 function fmtTime(s){const m=s.match(/T(\d\d):(\d\d)/);let h=+m[1];return `${h%12||12}:${m[2]} ${h<12?"AM":"PM"}`}
 function card(p){
   const s=status(p),d=DEC[p.id],cap=(d&&d.caption)||p.caption,locked=s==="published",u=PUB[p.id]||{};
   return `<div class="card ${s}" id="c-${p.id}">${p.reel?`<div style="padding:8px 12px 0"><div class="chip" style="background:#c1272d;color:#fff;display:inline-block;margin-bottom:6px">🎬 REEL · ${esc(p.reel_kind||"")}</div><video src="${p.reel}" controls playsinline preload="metadata" style="width:100%;max-height:70vh;border-radius:10px;background:#000"></video><div style="font-size:12px;opacity:.7;padding:4px 0">This posts to Instagram as a Reel. The slides below are the same story.</div></div>`:""}<div class="imgs">${p.images.map(i=>`<img loading="lazy" src="${i}" alt="${esc(p.alt)}">`).join("")}</div>
-  <div class="meta"><span class="chip">${p.type.replace("_"," ")}</span>${p.reel?`<span class="chip" style="background:#c1272d;color:#fff">REEL</span>`:""}<span>${fmtTime(p.slot)}</span>${p.images.length>1?`<span>${p.images.length} slides</span>`:""}<span class="st ${s}">${s}</span></div>
+  <div class="meta"><span class="chip">${p.type.replace("_"," ")}</span>${p.reel?`<span class="chip" style="background:#c1272d;color:#fff">REEL</span>`:""}${p.reel&&p.trial_reel?`<span class="chip" title="Shown to people who don't follow us first; Instagram shares it with followers if it does well" style="background:#1A1F1C;color:#E8A93A">TRIAL</span>`:""}<span>${fmtTime(p.slot)}</span>${p.images.length>1?`<span>${p.images.length} slides</span>`:""}<span class="st ${s}">${s}</span></div>
   ${p.location&&p.location.name?`<div class="flags" style="color:#9fd6b0"><div style="list-style:none">📍 Location tag: ${esc(p.location.name)}${p.location.id?" (ID "+esc(p.location.id)+")":" (no ID: will post without a tag)"}</div></div>`:""}
   ${(()=>{const f=(p.flags||[]).filter(x=>SHOW_FLAG.test(x));return f.length?`<div class="flags">${f.map(x=>`<div style="list-style:none">${esc(x)}</div>`).join("")}</div>`:""})()}
   <textarea id="t-${p.id}" ${locked?"disabled":""}>${esc(cap)}</textarea><div class="cnt" id="n-${p.id}"></div>
