@@ -76,8 +76,13 @@ def youtube_outliers(cfg, seen):
             st = c.get("statistics", {})
             chans[c["id"]] = 0 if st.get("hiddenSubscriberCount") else int(st.get("subscriberCount", 0))
     out = []
+    off = re.compile(r"\bgta\b|grand theft|gameplay|gaming|video ?game|fortnite|minecraft|roblox|playstation|\bps5\b|xbox|\bmods?\b|cheat code|anime|prank|asmr", re.I)
+    near = re.compile(r"jamaica|caribbean|island|travel|trip|vacation|holiday|beach|resort|road|drive|driving|rental|rent a car|airport|tour|food|vlog|negril|montego|ocho rios|kingston|bahamas|barbados|cancun|mexico|tulum|hawaii|aruba", re.I)
     for v in vids:
         st, sn = v.get("statistics", {}), v["snippet"]
+        words = " ".join([sn.get("title", ""), sn.get("description", "")[:300], sn.get("channelTitle", ""), " ".join(sn.get("tags", [])[:15])])
+        if off.search(words) or not near.search(words):
+            continue                                       # games and off-topic videos that only matched a word in the search
         views = int(st.get("viewCount", 0)); subs = chans.get(sn["channelId"], 0)
         secs = _secs(v.get("contentDetails", {}).get("duration"))
         if views < oc.get("min_views", 20000) or not secs or secs > oc.get("max_seconds", 120):
