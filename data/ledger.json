@@ -128,26 +128,26 @@
   "guide:1": "2026-12-06",
   "guide:10": "2026-12-06",
   "guide:11": "2026-12-07",
-  "guide:12": "2026-12-05",
-  "guide:13": "2026-12-05",
+  "guide:12": "2026-12-08",
+  "guide:13": "2026-12-08",
   "guide:14": "2026-12-07",
   "guide:15": "2026-12-06",
-  "guide:16": "2026-12-05",
-  "guide:17": "2026-12-05",
+  "guide:16": "2026-12-08",
+  "guide:17": "2026-12-08",
   "guide:18": "2026-12-07",
-  "guide:19": "2026-12-05",
+  "guide:19": "2026-12-08",
   "guide:2": "2026-12-06",
   "guide:20": "2026-12-06",
   "guide:21": "2026-12-07",
   "guide:22": "2026-12-07",
-  "guide:23": "2026-12-05",
+  "guide:23": "2026-12-08",
   "guide:24": "2026-12-05",
   "guide:3": "2026-12-06",
   "guide:4": "2026-12-06",
-  "guide:5": "2026-12-05",
+  "guide:5": "2026-12-08",
   "guide:6": "2026-12-06",
   "guide:7": "2026-12-07",
-  "guide:8": "2026-12-05",
+  "guide:8": "2026-12-08",
   "guide:9": "2026-12-07",
   "hero:1": "2026-11-16",
   "hero:13": "2026-11-22",
@@ -261,6 +261,7 @@
   "place:101": "2026-12-02",
   "place:102": "2026-11-30",
   "place:104": "2026-12-07",
+  "place:105": "2026-12-08",
   "place:106": "2026-11-30",
   "place:108": "2026-11-30",
   "place:109": "2026-12-05",
@@ -280,6 +281,7 @@
   "place:129": "2026-12-06",
   "place:13": "2026-11-28",
   "place:130": "2026-12-06",
+  "place:131": "2026-12-08",
   "place:133": "2026-12-04",
   "place:135": "2026-12-05",
   "place:137": "2026-12-06",
@@ -291,14 +293,18 @@
   "place:145": "2026-12-07",
   "place:146": "2026-12-06",
   "place:147": "2026-12-05",
+  "place:148": "2026-12-08",
   "place:149": "2026-12-05",
   "place:15": "2026-11-28",
   "place:151": "2026-11-30",
   "place:152": "2026-12-05",
   "place:153": "2026-12-02",
+  "place:154": "2026-12-08",
   "place:155": "2026-12-02",
+  "place:156": "2026-12-08",
   "place:158": "2026-12-02",
   "place:16": "2026-11-28",
+  "place:160": "2026-12-08",
   "place:161": "2026-12-07",
   "place:162": "2026-12-05",
   "place:164": "2026-11-30",
@@ -316,17 +322,22 @@
   "place:18": "2026-11-28",
   "place:182": "2026-12-05",
   "place:183": "2026-12-05",
+  "place:184": "2026-12-08",
+  "place:186": "2026-12-08",
   "place:187": "2026-12-07",
   "place:188": "2026-12-06",
   "place:189": "2026-12-06",
   "place:19": "2026-11-29",
+  "place:192": "2026-12-08",
   "place:194": "2026-12-02",
+  "place:196": "2026-12-08",
   "place:198": "2026-12-06",
   "place:199": "2026-12-07",
   "place:2": "2026-11-28",
   "place:20": "2026-11-28",
   "place:200": "2026-12-02",
   "place:202": "2026-12-07",
+  "place:203": "2026-12-08",
   "place:204": "2026-11-29",
   "place:205": "2026-12-06",
   "place:206": "2026-12-07",
@@ -340,8 +351,10 @@
   "place:217": "2026-12-01",
   "place:218": "2026-12-05",
   "place:22": "2026-11-28",
+  "place:220": "2026-12-08",
   "place:221": "2026-12-07",
   "place:222": "2026-11-30",
+  "place:223": "2026-12-08",
   "place:225": "2026-12-07",
   "place:226": "2026-11-30",
   "place:227": "2026-11-30",
@@ -363,10 +376,13 @@
   "place:25": "2026-11-28",
   "place:250": "2026-12-06",
   "place:251": "2026-11-29",
+  "place:252": "2026-12-08",
   "place:253": "2026-12-07",
   "place:254": "2026-12-02",
   "place:255": "2026-12-06",
+  "place:256": "2026-12-08",
   "place:257": "2026-11-29",
+  "place:259": "2026-12-08",
   "place:26": "2026-11-29",
   "place:260": "2026-11-30",
   "place:261": "2026-12-02",
@@ -382,6 +398,7 @@
   "place:272": "2026-12-02",
   "place:273": "2026-12-05",
   "place:275": "2026-12-04",
+  "place:277": "2026-12-08",
   "place:28": "2026-11-28",
   "place:29": "2026-11-28",
   "place:3": "2026-11-28",
@@ -460,12 +477,12 @@
   "poi:104": "2026-12-05",
   "poi:105": "2026-12-02",
   "poi:106": "2026-12-04",
-  "poi:107": "2026-11-26",
+  "poi:107": "2026-12-08",
   "poi:108": "2026-12-07",
   "poi:109": "2026-12-05",
   "poi:11": "2026-11-28",
-  "poi:110": "2026-11-26",
-  "poi:111": "2026-11-26",
+  "poi:110": "2026-12-08",
+  "poi:111": "2026-12-08",
   "poi:112": "2026-11-28",
   "poi:113": "2026-12-06",
   "poi:114": "2026-11-28",
@@ -480,7 +497,7 @@
   "poi:122": "2026-12-03",
   "poi:123": "2026-12-03",
   "poi:124": "2026-11-29",
-  "poi:125": "2026-11-26",
+  "poi:125": "2026-12-08",
   "poi:126": "2026-11-28",
   "poi:127": "2026-12-02",
   "poi:128": "2026-12-06",
@@ -489,7 +506,7 @@
   "poi:130": "2026-11-27",
   "poi:131": "2026-12-07",
   "poi:132": "2026-12-04",
-  "poi:133": "2026-11-26",
+  "poi:133": "2026-12-08",
   "poi:134": "2026-12-02",
   "poi:135": "2026-12-05",
   "poi:136": "2026-11-28",
@@ -542,11 +559,11 @@
   "poi:179": "2026-11-28",
   "poi:18": "2026-12-07",
   "poi:180": "2026-12-03",
-  "poi:181": "2026-11-26",
-  "poi:182": "2026-11-26",
+  "poi:181": "2026-12-08",
+  "poi:182": "2026-12-08",
   "poi:183": "2026-11-28",
   "poi:184": "2026-12-05",
-  "poi:185": "2026-11-26",
+  "poi:185": "2026-12-08",
   "poi:186": "2026-12-02",
   "poi:187": "2026-12-03",
   "poi:188": "2026-12-07",
@@ -563,7 +580,7 @@
   "poi:198": "2026-11-28",
   "poi:199": "2026-12-06",
   "poi:2": "2026-12-05",
-  "poi:20": "2026-11-26",
+  "poi:20": "2026-12-08",
   "poi:200": "2026-11-27",
   "poi:201": "2026-11-28",
   "poi:202": "2026-12-03",
@@ -589,7 +606,7 @@
   "poi:220": "2026-11-28",
   "poi:221": "2026-12-07",
   "poi:222": "2026-12-03",
-  "poi:223": "2026-11-26",
+  "poi:223": "2026-12-08",
   "poi:224": "2026-12-03",
   "poi:225": "2026-11-28",
   "poi:226": "2026-11-30",
@@ -608,7 +625,7 @@
   "poi:238": "2026-11-30",
   "poi:24": "2026-12-07",
   "poi:25": "2026-11-28",
-  "poi:26": "2026-11-26",
+  "poi:26": "2026-12-08",
   "poi:27": "2026-11-29",
   "poi:28": "2026-12-02",
   "poi:29": "2026-12-07",
@@ -644,13 +661,13 @@
   "poi:56": "2026-12-02",
   "poi:57": "2026-12-02",
   "poi:58": "2026-12-04",
-  "poi:59": "2026-11-26",
+  "poi:59": "2026-12-08",
   "poi:6": "2026-12-02",
   "poi:60": "2026-11-30",
-  "poi:61": "2026-11-26",
+  "poi:61": "2026-12-08",
   "poi:62": "2026-11-29",
   "poi:63": "2026-12-05",
-  "poi:64": "2026-11-26",
+  "poi:64": "2026-12-08",
   "poi:65": "2026-11-30",
   "poi:66": "2026-12-06",
   "poi:67": "2026-11-28",
@@ -668,8 +685,8 @@
   "poi:78": "2026-11-29",
   "poi:79": "2026-11-28",
   "poi:8": "2026-11-27",
-  "poi:80": "2026-11-26",
-  "poi:81": "2026-11-26",
+  "poi:80": "2026-12-08",
+  "poi:81": "2026-12-08",
   "poi:82": "2026-11-28",
   "poi:83": "2026-12-04",
   "poi:84": "2026-11-30",
@@ -781,6 +798,7 @@
   "tip:100": "2026-11-30",
   "tip:103": "2026-11-29",
   "tip:107": "2026-12-07",
+  "tip:109": "2026-12-08",
   "tip:11": "2026-11-23",
   "tip:113": "2026-11-29",
   "tip:12": "2026-11-23",
@@ -5810,6 +5828,151 @@
    "date": "2026-12-07",
    "h": "3e13639b234d1113",
    "id": "wikimedia:28186468"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "ff1ebd23076d6b82",
+   "id": "local:arah_listing_110_1_2017-toyota-axio"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "ff1ebd23076d6b82",
+   "id": "local:arah_listing_110_1_2017-toyota-axio"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "7d1e86448ff06183",
+   "id": "local:arah_listing_95_2_2017-toyota-axio"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "989839672a189993",
+   "id": "wikimedia:136372450"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "989839672a189993",
+   "id": "wikimedia:136372450"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "34244000c966e666",
+   "id": "wikimedia:49307182"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "34244000c966e666",
+   "id": "wikimedia:49307182"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "34244000c966e666",
+   "id": "wikimedia:49307182"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "c51393d68cc8e1c3",
+   "id": "drive:1JcuFaPa7rYTc5hXSF9KupNg6zVGxAj_f"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "c51393d68cc8e1c3",
+   "id": "drive:1JcuFaPa7rYTc5hXSF9KupNg6zVGxAj_f"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "26ec8c9ccc8c98e1",
+   "id": "local:arah_listing_204_1_2022-suzuki-vitara"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "26ec8c9ccc8c98e1",
+   "id": "local:arah_listing_204_1_2022-suzuki-vitara"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "c3d26202545c6646",
+   "id": "local:arah_b6_2_suzuki-vitara-grey"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "339c9e87e4708e8f",
+   "id": "local:arah_listing_71_1_2019-nissan-xtrail"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "339c9e87e4708e8f",
+   "id": "local:arah_listing_71_1_2019-nissan-xtrail"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "1717d36f0b1b2db4",
+   "id": "wikimedia-file:File:BK Blue MBJ.jpg"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "1717d36f0b1b2db4",
+   "id": "wikimedia-file:File:BK Blue MBJ.jpg"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "2b1f23070d9f66cc",
+   "id": "wikimedia:12628601"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "2b1f23070d9f66cc",
+   "id": "wikimedia:12628601"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "8bd4164d4de5c604",
+   "id": "wikimedia-file:File:CaptainsBakery20231011 115948.jpg"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "8bd4164d4de5c604",
+   "id": "wikimedia-file:File:CaptainsBakery20231011 115948.jpg"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "8eb6d6c46b8e2f2f",
+   "id": "local:arah_listing_230_2_mg-zs"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "8eb6d6c46b8e2f2f",
+   "id": "local:arah_listing_230_2_mg-zs"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "989bccd8f0e18bc4",
+   "id": "local:arah_b5_11_mg-red"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "de8a0542d0844d49",
+   "id": "wikimedia:116802090"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "9352889a1ed386c5",
+   "id": "wikimedia-file:File:Claude Stuart Park sign 20231007 120855.jpg"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "9352889a1ed386c5",
+   "id": "wikimedia-file:File:Claude Stuart Park sign 20231007 120855.jpg"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "c0d2d7d5ce5862a5",
+   "id": "wikimedia-file:File:Cow patch 20230605 140614.jpg"
+  },
+  {
+   "date": "2026-12-08",
+   "h": "c0d2d7d5ce5862a5",
+   "id": "wikimedia-file:File:Cow patch 20230605 140614.jpg"
   }
  ],
  "lounge_design": "pass",
@@ -6202,6 +6365,11 @@
   "drive:1JNUSW_alRwOqraD8UYkEMGwrFS3q8lp6": {
    "first_used": "2026-11-14",
    "last_used": "2026-11-14",
+   "source": "drive"
+  },
+  "drive:1JcuFaPa7rYTc5hXSF9KupNg6zVGxAj_f": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "drive"
   },
   "drive:1Jt885iJi66Ly68o-6bcyb6QuLmzIhatg": {
@@ -7129,6 +7297,11 @@
    "last_used": "2026-11-27",
    "source": "local"
   },
+  "local:arah_b5_11_mg-red": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
+   "source": "local"
+  },
   "local:arah_b5_12_jetour-tan": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
@@ -7157,6 +7330,11 @@
   "local:arah_b6_11_toyota-corolla-cross-white": {
    "first_used": "2026-11-22",
    "last_used": "2026-11-22",
+   "source": "local"
+  },
+  "local:arah_b6_2_suzuki-vitara-grey": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "local"
   },
   "local:arah_b6_3_mg-red": {
@@ -7202,6 +7380,11 @@
   "local:arah_listing_109_2_2024-toyota-yaris-cross": {
    "first_used": "2026-11-28",
    "last_used": "2026-11-28",
+   "source": "local"
+  },
+  "local:arah_listing_110_1_2017-toyota-axio": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "local"
   },
   "local:arah_listing_110_2_2017-toyota-axio": {
@@ -7569,6 +7752,11 @@
    "last_used": "2026-11-25",
    "source": "local"
   },
+  "local:arah_listing_204_1_2022-suzuki-vitara": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
+   "source": "local"
+  },
   "local:arah_listing_205_1_2024-toyota-yaris-cross": {
    "first_used": "2026-11-29",
    "last_used": "2026-11-29",
@@ -7622,6 +7810,11 @@
   "local:arah_listing_230_1_mg-zs": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
+   "source": "local"
+  },
+  "local:arah_listing_230_2_mg-zs": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "local"
   },
   "local:arah_listing_234_1_toyota-corolla": {
@@ -7754,6 +7947,11 @@
    "last_used": "2026-11-30",
    "source": "local"
   },
+  "local:arah_listing_71_1_2019-nissan-xtrail": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
+   "source": "local"
+  },
   "local:arah_listing_71_2_2019-nissan-xtrail": {
    "first_used": "2026-11-25",
    "last_used": "2026-11-25",
@@ -7817,6 +8015,11 @@
   "local:arah_listing_95_1_2017-toyota-axio": {
    "first_used": "2026-11-22",
    "last_used": "2026-11-22",
+   "source": "local"
+  },
+  "local:arah_listing_95_2_2017-toyota-axio": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "local"
   },
   "local:arah_listing_99_1_2023-toyota-corolla-cross": {
@@ -8914,6 +9117,11 @@
    "last_used": "2026-11-25",
    "source": "local"
   },
+  "name:arah_listing_110_1_2017-toyota-axio": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
+   "source": "local"
+  },
   "name:arah_listing_111_2_2018-toyota-axio": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
@@ -9124,6 +9332,11 @@
    "last_used": "2026-11-25",
    "source": "local"
   },
+  "name:arah_listing_204_1_2022-suzuki-vitara": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
+   "source": "local"
+  },
   "name:arah_listing_205_1_2024-toyota-yaris-cross": {
    "first_used": "2026-11-29",
    "last_used": "2026-11-29",
@@ -9157,6 +9370,11 @@
   "name:arah_listing_230_1_mg-zs": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
+   "source": "local"
+  },
+  "name:arah_listing_230_2_mg-zs": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "local"
   },
   "name:arah_listing_234_1_toyota-corolla": {
@@ -9249,6 +9467,11 @@
    "last_used": "2026-12-07",
    "source": "local"
   },
+  "name:arah_listing_71_1_2019-nissan-xtrail": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
+   "source": "local"
+  },
   "name:arah_listing_71_2_2019-nissan-xtrail": {
    "first_used": "2026-11-25",
    "last_used": "2026-11-25",
@@ -9302,6 +9525,11 @@
   "name:blue_corolla_two_women_palms": {
    "first_used": "2026-11-15",
    "last_used": "2026-11-15",
+   "source": "drive"
+  },
+  "name:brown_suzuki_xl7": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "drive"
   },
   "name:c5c2ef6b-3516-4453-b451-8edf6ec7ee57": {
@@ -9864,6 +10092,11 @@
    "last_used": "2026-12-04",
    "source": "wikimedia"
   },
+  "name:wikimedia-136372450": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
+   "source": "wikimedia"
+  },
   "name:wikimedia-139270096": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
@@ -10069,6 +10302,11 @@
    "last_used": "2026-12-07",
    "source": "wikimedia"
   },
+  "name:wikimedia-2e61e3c7e768": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
+   "source": "wikimedia"
+  },
   "name:wikimedia-2f4d5f43a6c9": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
@@ -10107,6 +10345,11 @@
   "name:wikimedia-42026307": {
    "first_used": "2026-11-30",
    "last_used": "2026-11-30",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-49307182": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "wikimedia"
   },
   "name:wikimedia-4fb77780fdb2": {
@@ -10187,6 +10430,11 @@
   "name:wikimedia-69613689": {
    "first_used": "2026-11-30",
    "last_used": "2026-11-30",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-6aed2153b636": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "wikimedia"
   },
   "name:wikimedia-6b02fc4fe48f": {
@@ -10272,6 +10520,11 @@
   "name:wikimedia-ae7d0f48fab6": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-cdbdb48af2b0": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "wikimedia"
   },
   "name:wikimedia-e3cf2c195e2f": {
@@ -10584,6 +10837,11 @@
    "last_used": "2026-12-02",
    "source": "wikimedia"
   },
+  "wikimedia-file:File:BK Blue MBJ.jpg": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
+   "source": "wikimedia"
+  },
   "wikimedia-file:File:BLT Wikipedia Edit-a-thon at the National Gallery of Jamaica 23.jpg": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
@@ -10594,14 +10852,29 @@
    "last_used": "2026-12-03",
    "source": "wikimedia"
   },
+  "wikimedia-file:File:CaptainsBakery20231011 115948.jpg": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
+   "source": "wikimedia"
+  },
   "wikimedia-file:File:Chutes lobe22.jpg": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
    "source": "wikimedia"
   },
+  "wikimedia-file:File:Claude Stuart Park sign 20231007 120855.jpg": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
+   "source": "wikimedia"
+  },
   "wikimedia-file:File:ColumbusParkHighwayMarke20231003 124700.jpg": {
    "first_used": "2026-12-03",
    "last_used": "2026-12-03",
+   "source": "wikimedia"
+  },
+  "wikimedia-file:File:Cow patch 20230605 140614.jpg": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "wikimedia"
   },
   "wikimedia-file:File:Cristobal Columbus20231003 115330.jpg": {
@@ -10799,6 +11072,11 @@
    "last_used": "2026-11-30",
    "source": "wikimedia"
   },
+  "wikimedia:116802090": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
+   "source": "wikimedia"
+  },
   "wikimedia:118168479": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
@@ -10832,6 +11110,11 @@
   "wikimedia:125392518": {
    "first_used": "2026-11-27",
    "last_used": "2026-11-27",
+   "source": "wikimedia"
+  },
+  "wikimedia:12628601": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "wikimedia"
   },
   "wikimedia:126486858": {
@@ -10922,6 +11205,11 @@
   "wikimedia:136287068": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
+   "source": "wikimedia"
+  },
+  "wikimedia:136372450": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "wikimedia"
   },
   "wikimedia:137276673": {
@@ -11412,6 +11700,11 @@
   "wikimedia:45930929": {
    "first_used": "2026-11-29",
    "last_used": "2026-11-29",
+   "source": "wikimedia"
+  },
+  "wikimedia:49307182": {
+   "first_used": "2026-12-08",
+   "last_used": "2026-12-08",
    "source": "wikimedia"
   },
   "wikimedia:50756733": {
@@ -14545,6 +14838,71 @@
    "date": "2026-12-07",
    "id": "local:arah_listing_191_2_2017-mazda-demio",
    "s": "listing-191"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "local:arah_listing_110_1_2017-toyota-axio",
+   "s": "listing-110"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "local:arah_listing_110_1_2017-toyota-axio",
+   "s": "listing-110"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "local:arah_listing_95_2_2017-toyota-axio",
+   "s": "listing-95"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "drive:1JcuFaPa7rYTc5hXSF9KupNg6zVGxAj_f",
+   "s": "suzuki-xl7"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "drive:1JcuFaPa7rYTc5hXSF9KupNg6zVGxAj_f",
+   "s": "suzuki-xl7"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "local:arah_listing_204_1_2022-suzuki-vitara",
+   "s": "listing-204"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "local:arah_listing_204_1_2022-suzuki-vitara",
+   "s": "listing-204"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "local:arah_b6_2_suzuki-vitara-grey",
+   "s": "suzuki-vitara-grey"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "local:arah_listing_71_1_2019-nissan-xtrail",
+   "s": "listing-71"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "local:arah_listing_71_1_2019-nissan-xtrail",
+   "s": "listing-71"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "local:arah_listing_230_2_mg-zs",
+   "s": "listing-230"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "local:arah_listing_230_2_mg-zs",
+   "s": "listing-230"
+  },
+  {
+   "date": "2026-12-08",
+   "id": "local:arah_b5_11_mg-red",
+   "s": "mg-red"
   }
  ]
 }
