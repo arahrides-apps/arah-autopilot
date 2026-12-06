@@ -112,6 +112,7 @@ locations:
 
 reels:
   per_day: 7                      # Reels a day: 7 of 8 posts are video (Explore pushes Reels to people who do not follow us)
+  reserve_minutes: 12              # minutes kept free at the end of each run to build the day's Reels
   carousels_per_day: 1             # one swipeable post a day (the low-deposit list or a guide)
   clips: true                      # videos you drop in content/reels/ named clip_*.mp4 are used in Reels
   max_clip_mb: 250                 # biggest Drive video clip it will download
@@ -121,7 +122,7 @@ reels:
   video_reuse_days: 365            # a video clip or animated ad is never used again within a year
   publish_as_reel: true            # true = post the video as a Reel (Make has the Reel route). false = post the carousels instead
 
-# "Today's outliers" (every morning at 7 am): short videos in our niche getting far more views than their channel has
+# "Today's outliers" (every evening at 6 pm, ready for the nightly review): short videos in our niche getting far more views than their channel has
 # subscribers. Gemini watches each one and writes our own version; tap "Make this Reel" on the review page to have it built.
 outliers:
   key_env: YOUTUBE_API_KEY         # free YouTube Data API v3 key (Google Cloud). Without it, a Gemini web search finds them (no view counts)
@@ -135,6 +136,18 @@ outliers:
   per_day: 8                       # ideas studied each morning
   slots: [5, 2]                    # posts that become your picked ideas: 18:00 first, then 07:00 (index in 'slots' above)
   max_minutes: 20
+
+# Your own footage: phone clips you put in the Drive folder "Raw Footage" (inside the Arah Drive folder) are edited into Reels every
+# evening at 5 pm Jamaica time: pauses cut, word-by-word captions (Whisper), music, end card. Reels you love go in the folder "References":
+# the "Reel style" workflow has Gemini turn them into the house style (content/reel_style.yaml), which you approve on the review page.
+footage:
+  enabled: true
+  slots: [6, 3]                    # posts that become your edited clips: 20:00 first, then 11:00 (index in 'slots' above)
+  per_run: 4                       # clips edited per evening
+  max_seconds: 90                  # longest finished Reel from a talking clip
+  broll_seconds: 14                # scenery clips (nobody talking) are cut to their best 14 seconds
+  max_mb: 400                      # biggest clip it will download
+  whisper_model: small             # Whisper size for the captions: base (faster) or small (better with Jamaican accents)
 
 # Trial reels: shown to people who do not follow us first (Instagram API, since Dec 2025). SS_PERFORMANCE = Instagram
 # shares a trial reel with our followers by itself when it does well; MANUAL = you decide in the Instagram app.
