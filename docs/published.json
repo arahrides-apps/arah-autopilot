@@ -2284,5 +2284,16 @@
   "at": "2026-12-05T22:01:32.650270-05:00",
   "media_id": "webhook",
   "permalink": ""
+ },
+ "2026-12-05_1800_place": {
+  "status": "rejected",
+  "at": "2026-12-06T00:01:44.704092-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-06_0000_deal": {
+  "status": "published",
+  "at": "2026-12-06T00:01:44.704092-05:00",
+  "media_id": "webhook",
+  "permalink": ""
  }
 }
