@@ -31,6 +31,7 @@ jobs:
           sudo apt-get update -y && sudo apt-get install -y fonts-inter ffmpeg
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
+          bash scripts/fonts.sh                     # the Reel style's fonts (Poppins + Playfair Display, free Google Fonts)
       - name: Draft posts (photos, wording, images)
         timeout-minutes: 58                       # the run itself stops at 40 min to save; this is only a safety net
         env:

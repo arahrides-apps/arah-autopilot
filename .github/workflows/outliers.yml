@@ -1,10 +1,10 @@
 name: Today's outliers
-# Every morning at 7 am Jamaica time: the short videos in our niche that are blowing up (far more views than the channel
+# Every evening at 6 pm Jamaica time (ready for the nightly review): the short videos in our niche that are blowing up (far more views than the channel
 # has subscribers), each watched by Gemini and rewritten as an Arah Rides Reel. They show on the review page under
 # "Today's outliers"; tap "Make this Reel" and the next draft builds it (posted as a trial reel).
 on:
   schedule:
-    - cron: "0 12 * * *"        # 7:00 am Jamaica time
+    - cron: "0 23 * * *"        # 6:00 pm Jamaica time, the evening before
   workflow_dispatch: {}         # or press "Run workflow" any time
 concurrency:
   group: outliers
@@ -38,16 +38,3 @@ jobs:
           git config user.name "arah-autopilot"
           git config user.email "autopilot@users.noreply.github.com"
           bash scripts/save.sh "Today's outliers"
-      - name: Phone notification (free ntfy app; add the secret NTFY_TOPIC to switch it on)
-        if: success()
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: |
-          if [ -n "$NTFY_TOPIC" ]; then
-            OWNER="${GITHUB_REPOSITORY%%/*}"; REPO="${GITHUB_REPOSITORY#*/}"
-            curl -s -H "Title: Today's outliers are ready" -H "Tags: movie_camera" \
-                 -H "Click: https://${OWNER}.github.io/${REPO}/#outliers" \
-                 -d "$(python -m autopilot outliers --summary)" "https://ntfy.sh/${NTFY_TOPIC}" > /dev/null && echo "notification sent"
-          else
-            echo "no NTFY_TOPIC secret: no phone notification"
-          fi

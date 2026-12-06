@@ -1,0 +1,34 @@
+name: Reel style
+# Run this after you put up to 5 Reels you love in the Drive folder "References" (or YouTube links in content/reel_references.txt).
+# Gemini watches them and writes the house style (fonts, captions, pacing, transitions). It shows on the review page under
+# "Reel style": approve it there and every new Reel follows it.
+on:
+  workflow_dispatch: {}
+concurrency:
+  group: reel-style
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  style:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install tools
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y ffmpeg
+          pip install pyyaml requests pillow google-api-python-client google-auth
+      - name: Gemini studies the Reels you love
+        timeout-minutes: 15
+        env:
+          GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_API_KE || secrets.GOOGLE_API_KEY }}
+        run: python -m autopilot reel-style
+      - name: Save to repository
+        if: always()
+        run: bash scripts/save.sh "Proposed Reel style"
