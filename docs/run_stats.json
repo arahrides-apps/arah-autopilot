@@ -1,112 +1,105 @@
 {
- "elapsed_min": 43.1,
+ "elapsed_min": 34.0,
  "times": {
   "post deal": {
-   "count": 5,
-   "secs": 807
-  },
-  "post place": {
-   "count": 3,
-   "secs": 777
+   "count": 8,
+   "secs": 1247
   },
   "gemini web search": {
-   "count": 9,
-   "secs": 726
-  },
-  "reels": {
-   "count": 1,
-   "secs": 574
+   "count": 5,
+   "secs": 461
   },
   "post trend": {
    "count": 1,
-   "secs": 347
+   "secs": 326
   },
   "download pixabay": {
-   "count": 1081,
-   "secs": 246
+   "count": 1391,
+   "secs": 317
   },
-  "search openverse": {
-   "count": 272,
-   "secs": 81
+  "post place": {
+   "count": 1,
+   "secs": 217
+  },
+  "reels": {
+   "count": 1,
+   "secs": 189
   },
   "search wikimedia": {
-   "count": 129,
-   "secs": 69
-  },
-  "post deposits": {
-   "count": 1,
-   "secs": 67
-  },
-  "download wikimedia": {
-   "count": 218,
-   "secs": 65
+   "count": 203,
+   "secs": 87
   },
   "search pixabay": {
-   "count": 272,
-   "secs": 52
+   "count": 388,
+   "secs": 75
   },
-  "download drive": {
-   "count": 28,
-   "secs": 21
+  "download wikimedia": {
+   "count": 338,
+   "secs": 69
   },
-  "download openverse": {
-   "count": 64,
-   "secs": 20
-  },
-  "render pictures": {
-   "count": 56,
-   "secs": 12
-  },
-  "search unsplash": {
-   "count": 30,
-   "secs": 8
-  },
-  "download local": {
-   "count": 25,
-   "secs": 0
-  },
-  "download unsplash": {
-   "count": 3,
-   "secs": 0
+  "search openverse": {
+   "count": 388,
+   "secs": 66
   },
   "art director checks": {
    "count": 1,
-   "secs": 0
+   "secs": 49
+  },
+  "download openverse": {
+   "count": 83,
+   "secs": 24
+  },
+  "download drive": {
+   "count": 29,
+   "secs": 21
+  },
+  "render pictures": {
+   "count": 53,
+   "secs": 12
+  },
+  "search unsplash": {
+   "count": 34,
+   "secs": 9
+  },
+  "download unsplash": {
+   "count": 3,
+   "secs": 1
+  },
+  "download local": {
+   "count": 34,
+   "secs": 1
   }
  },
  "ai": {
-  "ok": 138,
+  "ok": 116,
   "fail": 0,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
-  "last_error": "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "last_error": "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
   "errors": [
    "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
-   "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+   "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
+   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)"
   ],
   "model": "gemini-3.8-flash",
   "streak": 0,
-  "secs": 543,
-  "read": 88
+  "secs": 528,
+  "read": 83
  },
  "clip": {
-  "checked": 336,
-  "refused": 14,
+  "checked": 77,
+  "refused": 7,
   "why": {
-   "showroom": 2,
-   "animal close-up": 1,
-   "smoking": 3,
-   "snow": 6,
-   "text": 2
+   "showroom": 6,
+   "products": 1
   }
  },
  "plates": {
-  "photos": 64,
-  "plates": 14
+  "photos": 70,
+  "plates": 9
  },
  "run": "draft",
  "days_done": [
-  "2026-12-08"
+  "2026-12-09"
  ]
 }
