@@ -297,7 +297,7 @@ def _search_web(prompt, max_tokens, key, requests):
         if m in _GDEAD:
             continue
         try:
-            r = requests.post(f"{_GAPI}/models/{m}:generateContent", timeout=90,
+            r = requests.post(f"{_GAPI}/models/{m}:generateContent", timeout=35,
                               headers={"x-goog-api-key": key, "content-type": "application/json"},
                               json={"contents": [{"role": "user", "parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
                                     "generationConfig": {"maxOutputTokens": max(max_tokens, 2048)}})

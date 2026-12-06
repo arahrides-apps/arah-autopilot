@@ -18,10 +18,18 @@ EMOJI = {"review": "⭐", "trip": "🗺️", "experience": "✨", "car_hero": "�
 TYPE_TAG = {"experience": "#VisitJamaica", "car_hero": "#RoadTrip", "place": "#VisitJamaica", "qa": "#QandA", "tip": "#TravelTips", "brand": "#Jamaica", "engage": "#JamaicaVibes",
             "list": "#TravelJamaica", "chat": "#Winston", "carousel": "#VisitJamaica", "moment": "#Jamaica", "offer": "#Jamaica", "trust": "#Jamaica", "versus": "#Jamaica", "journey": "#JamaicaTravel", "spotlight": "#VisitJamaica", "deal": "#JamaicaCarRental", "deposits": "#JamaicaCarRental"}
 SWAPS = [0]           # planned posts that became another type this run (shown once, in the Run check line)
-FALLBACK = {"trend": "journey", "guide": "spotlight", "deal": "car_hero", "deposits": "carousel", "journey": "place", "spotlight": "place", "review": "trust", "car_hero": "brand", "place": "tip", "experience": "tip", "trip": "carousel"}
+FALLBACK = {"footage": "journey", "trend": "journey", "guide": "spotlight", "deal": "car_hero", "deposits": "carousel", "journey": "place", "spotlight": "place", "review": "trust", "car_hero": "brand", "place": "tip", "experience": "tip", "trip": "carousel"}
 BGS = ["green", "dark", "gold", "cream"]
 
 TREND_USED = set()                                    # outlier ideas already turned into a post in this run
+FOOTAGE_USED = set()                                  # your edited Drive clips already put in a post this run
+
+def _footage_waiting():
+    try:
+        from . import footage as FT
+        return any(e["id"] not in FOOTAGE_USED for e in FT.ready())
+    except Exception:
+        return False
 
 def _trend_waiting():
     try:
@@ -614,6 +622,27 @@ class DayBuilder:
         post["flags"].append(f"Made from today's outliers: {idea.get('title', '')[:80]} ({idea.get('url', '')})")
         return [(T.big(j["k"], j["h"], "Swipe for the story.", "green"), 1350)]
 
+    def footage(self, post):
+        """Your own clip from the Drive folder "Raw Footage", already edited (pauses cut, captions, music, end card): it goes out
+        as the Reel. The slides (a frame from your clip, the price, how to book) are the carousel version."""
+        from . import footage as FT
+        q = [e for e in FT.ready() if e["id"] not in FOOTAGE_USED]
+        if not q:
+            return None
+        e = q[0]; FOOTAGE_USED.add(e["id"])
+        post["footage"] = e["id"]; post["footage_video"] = e["video"]; post["hook_line"] = e["hook"]
+        post["copy_text"] = f"{e['hook']}\n\n{e.get('caption', '')}"
+        post["alt"] = f"Reel: {e.get('topic') or e['hook']}"
+        post["caption"] = self.cap(post, "journey", e.get("caption") or e["hook"])
+        post["flags"].append(f"Your footage: {e.get('name', '')} from Drive 'Raw Footage', edited: "
+                             + (f"{e.get('cut_seconds', 0)}s of pauses cut, word-by-word captions" if e.get("captions") else "scenery clip, no talking")
+                             + f", {e.get('seconds', 0)}s long")
+        if e.get("music_credit") and e["music_credit"] not in post["caption"]:
+            post["caption"] = (post["caption"].rstrip() + "\n\n" + e["music_credit"])[:2200]
+        ph, pb = story.price_slide(self)
+        cl = self.rng.choice(story.CLOSE_GENERAL)
+        return [(T.posterfull(Q.DOCS / e["cover"]), 1350), (T.slide(2, 3, ph, pb, alt=True), 1350), (T.slide(3, 3, cl[0], cl[1], alt=False, cta=True), 1350)]
+
     def journey(self, post):
         """A short human story (fly down, book a car, visit grandma...) told as a swipeable post with a real Jamaica photo on every slide."""
         js = load_yaml("journeys.yaml")["journeys"]
@@ -876,6 +905,8 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             typ = "deal"; deal_k = camp["deal_slots"].index(idx)
         elif camp and idx == camp.get("deposit_slot") and date.toordinal() % 2 == 0:
             typ = "deposits"
+        elif idx in cfg.get("footage", {}).get("slots", []) and _footage_waiting():
+            typ = "footage"                                # your own clip from Drive "Raw Footage", already edited
         elif idx in cfg.get("outliers", {}).get("slots", []) and _trend_waiting():
             typ = "trend"                                  # an outlier idea you picked on the review page
         elif promo and idx in pslots:
@@ -893,7 +924,7 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
         if typ == "deal": post["_deal_k"] = deal_k
         b.pk.picked = []
         pages = None; t = typ; _p0 = _tm.time()
-        config.start_post(cfg["photos"].get("max_seconds_per_post", 150))   # one post may not eat the whole run
+        config.start_post(cfg["photos"].get("max_seconds_per_post", 200))   # one post may not eat the whole run
         while pages is None:
             if t == "car_hero": pages = b.car_hero(post)
             elif t == "place": pages = b.place(post)
@@ -904,6 +935,7 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             elif t == "moment": pages = b.moment(post, *cur)
             elif t == "journey": pages = b.journey(post)
             elif t == "trend": pages = b.trend(post)
+            elif t == "footage": pages = b.footage(post)
             elif t == "spotlight": pages = b.spotlight(post)
             elif t == "guide": pages = b.guide(post)
             elif t == "deal": pages = b.deal(post, post.get("_deal_k", 0))
@@ -964,6 +996,15 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
         post.pop("story_done", None)
         post["status"] = "pending"
         posts.append(post)
+        if post.get("outlier") and post["type"] != "trend":       # the idea could not be built here: free it for the next slot
+            TREND_USED.discard(post["outlier"])
+            for k in ("outlier", "trial", "hook_line"):
+                post.pop(k, None)
+            post["flags"] = [f for f in post.get("flags", []) if not f.startswith("Made from today's outliers")]
+        if post.get("footage") and post["type"] != "footage":     # your clip could not be used here: keep it for the next slot
+            FOOTAGE_USED.discard(post["footage"])
+            for k in ("footage", "footage_video", "event_reel_src", "hook_line"):
+                post.pop(k, None)
         config.tick("post " + post["type"], _tm.time() - _p0)
         config.start_post(None)
     if render and jobs:

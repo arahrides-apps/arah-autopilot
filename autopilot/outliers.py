@@ -1,4 +1,4 @@
-"""Today's outliers: every morning, the short videos in our niche (Jamaica travel, road trips, car rental) that are doing far
+"""Today's outliers: every evening at 6 pm (ready for the nightly review), the short videos in our niche (Jamaica travel, road trips, car rental) that are doing far
 better than their channel normally does, each one watched by Gemini and rewritten as an Arah Rides Reel.
 
 How it works (free, no paid tools):

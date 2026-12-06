@@ -1004,7 +1004,7 @@ class Picker:
         k = place.lower().strip()
         from . import config as _C
         self.__dict__.setdefault("_hints_asked", 0)
-        if k in self._hint_db or not _V.ai_on() or _C.out_of_time(margin=300) or _C.post_over() or self._hints_asked >= self.cfg["photos"].get("gemini_place_lookups_per_run", 25):
+        if k in self._hint_db or not _V.ai_on() or _C.out_of_time(margin=300) or _C.post_over() or self._hints_asked >= self.cfg["photos"].get("gemini_place_lookups_per_run", 5):
             return self._hint_db.get(k) or {}
         self._hints_asked += 1
         h = {"aliases": [], "queries": [], "files": []}

@@ -39,21 +39,39 @@ CAP_TOP_HOOK, CAP_TOP = 600, 1010          # inside Instagram's safe area (its o
 CAP_H = 560                                 # height of the animated caption band
 STEP, POP = 0.07, 0.26                      # a new word every 0.07 s; each word takes 0.26 s to land
 
+def _st():
+    from . import reelstyle
+    return reelstyle.load()
+
+def _fonts():
+    f = _st()["fonts"]
+    return (f"'{f['main']}','Poppins','Inter','Arial Black',sans-serif", f"'{f['accent']}','Playfair Display','DejaVu Serif',Georgia,serif")
+
 def _words_html(text, hook):
+    """The house style (content/reel_style.yaml): gold_word = the one word that carries the line in gold italic serif;
+    box = the last two words in a gold box."""
+    st = _st()["caption"]
     words = H.escape(text).split(" ")
-    cut = max(1, len(words) - 2)            # the last two words are the punchline: yellow box, like the bold caption templates on Reels
-    spans = [f"<span class=w>{w}</span>" for w in words[:cut]]
-    if len(words) > 1:
-        spans.append("<span class='w hl'>" + " ".join(words[cut:]) + "</span>")
-    size = 104 if hook else 84
+    if st["look"] == "gold_word" and len(words) > 1:
+        from .reelstyle import key_word
+        k = key_word(H.unescape(text).split(" "))
+        spans = [f"<span class='w acc'>{w}</span>" if i == k else f"<span class=w>{w}</span>" for i, w in enumerate(words)]
+    else:
+        cut = max(1, len(words) - 2)            # the last two words are the punchline: yellow box, like the bold caption templates on Reels
+        spans = [f"<span class=w>{w}</span>" for w in words[:cut]]
+        if len(words) > 1:
+            spans.append("<span class='w hl'>" + " ".join(words[cut:]) + "</span>")
+    size = st["size_hook"] if hook else st["size"]
     if len(text) > 34: size = int(size * 0.86)
     return " ".join(spans), size
 
 def _caption_html(text, hook, idx, total):
     """Animated caption band (transparent): words rise into place one after another. window.setT(t) poses it at time t."""
     body, size = _words_html(text, hook)
+    cs = _st()["caption"]; C, Y, K = cs["color"], cs["accent"], cs["dark"]; STEP = cs["word_step"]; fm, fa = _fonts()
     return f"""<!doctype html><html><head><meta charset=utf-8><style>*{{margin:0;box-sizing:border-box}}
-body{{width:{W}px;height:{CAP_H}px;background:transparent;font-family:'Poppins','Inter','Arial Black',sans-serif;position:relative;overflow:hidden}}
+body{{width:{W}px;height:{CAP_H}px;background:transparent;font-family:{fm};position:relative;overflow:hidden}}
+.acc{{color:{Y};font-family:{fa};font-style:italic;font-weight:700;letter-spacing:0}}
 .cap{{position:absolute;left:90px;right:90px;top:50%;transform:translateY(-50%);text-align:center;color:{C};font-weight:800;font-size:{size}px;line-height:1.12;letter-spacing:-1px;
  text-shadow:0 3px 0 rgba(0,0,0,.55),0 0 2px rgba(0,0,0,.6),0 0 24px rgba(0,0,0,.65),0 0 60px rgba(0,0,0,.35)}}
 .w{{display:inline-block;opacity:0;will-change:transform}}
@@ -91,7 +109,7 @@ def render_captions(lines, outdir):
             pg.screenshot(path=str(f), omit_background=True)
             pc.set_content(_caption_html(t, hook, i - 1, len(lines) - 1)); pc.wait_for_timeout(80)
             n_words = len(t.split())
-            anim = min(1.1, (n_words - 1) * STEP + POP)               # every word has landed by then
+            anim = min(1.1, (n_words - 1) * _st()["caption"]["word_step"] + POP)               # every word has landed by then
             frames = max(2, int(anim * FPS) + 2)
             for k in range(frames):
                 pc.evaluate(f"window.setT({k / FPS:.4f})")
@@ -175,10 +193,13 @@ def pick_music(seed):
 BPM = 120                     # cuts land on a 120 BPM beat grid (0.5 s): most trending Reel sounds sit at 100-130 BPM, so they line up when you add one in the app
 BEAT = 60 / BPM
 
-def make_hook_reel(photos, lines, end_img, out, seed=0, hook_s=3 * BEAT, beat_s=2 * BEAT, end_s=4 * BEAT, T=0.2, max_shots=5):
+def make_hook_reel(photos, lines, end_img, out, seed=0, hook_s=None, beat_s=None, end_s=None, T=0.2, max_shots=5):
     """7-10 second Reel that loops: hook (1.5 s) + up to 4 fast shots (1 s each, video clips 2 s) + end card (2 s) whose background
     is the opening shot, so when Instagram replays it the loop is seamless and people watch twice.
     photos: real photo files or video clips. lines: [hook, caption 1, caption 2, ...] (one per shot). end_img: the branded end card."""
+    pc = _st()["pacing"]; beat = 60 / pc["bpm"]                    # pacing from the house style (content/reel_style.yaml)
+    hook_s = hook_s or pc["hook_beats"] * beat; beat_s = beat_s or pc["shot_beats"] * beat; end_s = end_s or pc["end_beats"] * beat
+    TRANS = _st()["transitions"]
     n = min(len(photos), len(lines), max_shots)
     photos, lines = [Path(p) for p in photos[:n]], [_clean(l) for l in lines[:n]]
     out = Path(out); out.parent.mkdir(parents=True, exist_ok=True)
@@ -188,7 +209,7 @@ def make_hook_reel(photos, lines, end_img, out, seed=0, hook_s=3 * BEAT, beat_s=
     isvid = [p.suffix.lower() in (".mp4", ".mov", ".webm") for p in photos]
     for i in range(n):
         if isvid[i]:
-            durs[i] = max(durs[i], 4 * BEAT + T)                   # a real clip gets 2 s (4 beats)
+            durs[i] = max(durs[i], pc["clip_beats"] * beat + T)    # a real clip gets 2 s (4 beats)
     moves = KB[1:]; rng.shuffle(moves); moves = [KB[0]] + moves      # the hook always pushes in
     shots = {}
     from concurrent.futures import ThreadPoolExecutor

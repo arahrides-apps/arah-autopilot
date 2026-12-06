@@ -126,10 +126,15 @@ def _hook(p, out, end_img, date):
         lines.append(CTA_LINES[i % len(CTA_LINES)]); i += 1
     shots = raw[:target]
     nclips = 0
-    if cfg_web_video():
+    import time as _t
+    t0 = _t.time()
+    from . import config as _C
+    if cfg_web_video() and not (len(shots) >= 3 and _C.out_of_time(margin=600)):     # time is short: a photo Reel now beats no Reel
         from . import webvideo as WV, story as S, themes as TH
         used = set()
         for k in range(target):
+            if _t.time() - t0 > 70 and len(shots) >= 3:                 # 70 s of clip hunting per Reel at most: the photos carry the rest
+                break
             if carpost and k == 0:
                 continue                                             # a car post always opens on our own car photo
             have_photo = k < len(shots)
@@ -158,6 +163,9 @@ def _hook(p, out, end_img, date):
     except Exception as e:
         log.warning("branded end card failed, using the last slide: %s", e) if "log" in globals() else None
     _o, music = reel2.make_hook_reel(shots, lines[:len(shots)], end_img, out, seed=seed)
+    vid = lambda x: Path(x).suffix.lower() in (".mp4", ".mov", ".webm")
+    p.setdefault("flags", []).append("Storyboard: " + " → ".join(f"{k + 1}. “{reel2._clean(l, 40)}” ({'video clip' if vid(x) else 'photo'})"
+                                                                  for k, (x, l) in enumerate(zip(shots, lines))) + " → end card (book at arahrides.com)")
     p["reel_kind"] = (f"{p.get('reel_format', 'hook')} Reel, about {len(shots) + 1}s-{len(shots) + 3}s, loops: {len(shots) - nclips} photos + {nclips} video clips, cuts on a 120 BPM beat"
                       + (", instrumental music" if music else ", add a trending sound in the Instagram app"))
     try:                                                         # credit CC BY video clips (Wikimedia) in the caption
@@ -198,10 +206,10 @@ def add_reels(cfg, posts, date):
     if not n or not _have_ffmpeg():
         return ["Reels skipped: ffmpeg not found"] if n else []
     notes = []; lib = sorted(f for d in ("content/reels", "reels") for f in (Q.ROOT / d).glob("*_9x16.mp4")) if rc.get("library", True) else []
-    cand = [p for p in posts if len(p.get("images", [])) >= 4 and p["type"] in REEL_TYPES and not p.get("single") and not any("Illustration" in f for f in p.get("flags", []))]
+    cand = [p for p in posts if p.get("footage_video") or len(p.get("images", [])) >= 4 and p["type"] in REEL_TYPES and not p.get("single") and not any("Illustration" in f for f in p.get("flags", []))]
     keep = int(rc.get("carousels_per_day", 2))
     prom = [p for p in posts if p.get("promo") and len(p.get("images", [])) >= 2]       # the sale: every promo post is a Reel
-    first = prom + [p for p in cand if p.get("outlier") and p not in prom] + [p for p in cand if p.get("event_reel_src") and p not in prom] + [p for p in cand if p.get("event_reel_flag") and not p.get("event_reel_src") and p not in prom]
+    first = prom + [p for p in cand if p.get("footage_video") and p not in prom] + [p for p in cand if p.get("outlier") and p not in prom] + [p for p in cand if p.get("event_reel_src") and p not in prom] + [p for p in cand if p.get("event_reel_flag") and not p.get("event_reel_src") and p not in prom]
     keepers = [p for p in cand if p["type"] in KEEP_CAROUSEL and p not in first][:keep]
     rest = [p for p in cand if p not in first and p not in keepers]
     keepers += rest[:max(0, keep - len(keepers))]                                  # not enough carousel-type posts: keep a few others as carousels
@@ -211,8 +219,10 @@ def add_reels(cfg, posts, date):
     from . import reel2
     reel2.DEFER = []                                   # hook Reels are encoded together at the end, several at once
     from . import config as _C
+    tally = {"made": 0, "thin": 0, "late": 0}
     for p in pick:
         if _C.out_of_time(margin=150):                  # little time left: the rest stay carousels (still fine to approve)
+            tally["late"] = len(pick) - pick.index(p)
             break
         rel = p["images"][0].rsplit("_", 1)[0] + ".mp4"
         try:
@@ -227,6 +237,8 @@ def add_reels(cfg, posts, date):
                     if not _hook(p, Q.DOCS / rel, endcard, date):
                         make_reel([Q.DOCS / i for i in p["images"]] + [endcard], Q.DOCS / rel, per_slide=2.0, style=("dynamic", "punchy")[(date.toordinal() + k) % 2])
                         p["reel_kind"] = "sale slideshow (photos + code card)"
+            elif p.get("footage_video") and (Q.DOCS / p["footage_video"]).exists():
+                rel = p["footage_video"]; p["reel_kind"] = "your own footage, edited"       # already cut, captioned and scored by the footage editor
             elif p.get("event_reel_src"):
                 shutil.copy(p["event_reel_src"], Q.DOCS / rel); p["reel_kind"] = "event video"
             elif clips and _fresh_file(clips, date, peek=True) and p["type"] in ("tip", "chat", "qa", "brand", "engage", "trust") and int(hashlib.md5((p["id"]).encode()).hexdigest()[:4], 16) % 2 == 0:
@@ -237,8 +249,9 @@ def add_reels(cfg, posts, date):
             elif _hook(p, Q.DOCS / rel, Q.DOCS / p["images"][-1], date):
                 pass
             else:
+                tally["thin"] += 1
                 continue                                 # not enough real photos or clips for a good Reel: it stays a carousel (no slideshow of text slides)
-            p["reel"] = rel
+            p["reel"] = rel; tally["made"] += 1
             p.setdefault("flags", []).append("Goes out as a Reel (%s)." % p["reel_kind"])
         except Exception as e:
             notes.append("Reel for %s failed, stays a carousel: %s" % (p["id"], str(e)[:120]))
@@ -249,6 +262,9 @@ def add_reels(cfg, posts, date):
             if p.get("reel") and str(Q.DOCS / p["reel"]) in bad:
                 p.pop("reel", None); p["flags"] = [f for f in p.get("flags", []) if not f.startswith("Goes out as a Reel")]
                 notes.append("Reel for %s failed, stays a carousel" % p["id"])
+    made = sum(1 for p in pick if p.get("reel"))
+    notes.append(f"Run check · Reels for {date}: {made} made" + (f" · {tally['thin']} stayed carousels (fewer than 3 real photos)" if tally["thin"] else "")
+                 + (f" · {tally['late']} not made (run out of time)" if tally["late"] else ""))
     tc = cfg.get("trial_reels", {})
     for p in posts:                                   # shown on the review page: this Reel goes out as a trial reel
         if p.get("reel"):

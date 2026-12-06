@@ -107,6 +107,7 @@ def _wikimedia(q, n=30):
     return out
 
 _OWN = None
+RAW, REFS = [], []          # Drive "Raw Footage" (your clips to edit into Reels) and "References" (Reels you love: the style to copy)
 def _own_list():
     """Every video file under the Drive folder(s), with its file name and folder names as its words."""
     global _OWN
@@ -136,6 +137,10 @@ def _own_list():
                 for f in r.get("files", []):
                     if f["mimeType"] == "application/vnd.google-apps.folder":
                         stack.append((f["id"], path + " " + f["name"]))
+                    elif f["name"].lower().endswith(VID_EXT) and re.search(r"\b(raw footage|references?)\b", path.lower()):
+                        rec = {"drive": f["id"], "name": f["name"], "size": int(f.get("size", 0)), "folder": path.strip(),
+                               "duration": int((f.get("videoMediaMetadata") or {}).get("durationMillis", 0)) / 1000 or 0}
+                        (RAW if "raw footage" in path.lower() else REFS).append(rec)     # your footage to edit / Reels you love: never used as B-roll
                     elif f["name"].lower().endswith(VID_EXT) and int(f.get("size", 0)) <= (300 << 20):
                         dur = int((f.get("videoMediaMetadata") or {}).get("durationMillis", 0)) / 1000 or 10
                         words = re.sub(r"[_\-.]", " ", path + " " + os.path.splitext(f["name"])[0]).lower()
@@ -145,7 +150,9 @@ def _own_list():
                 if not tok:
                     break
         log.info("Drive: %d video clips found", len(_OWN))
-        _label_new(creds)
+        from . import config as _C
+        if not _C.out_of_time(margin=1200):             # labelling the Drive clips is done a few at a time, never at the cost of the Reels
+            _label_new(creds, most=8)
     except Exception as e:
         log.warning("Drive clip listing failed: %s", e)
     return _OWN
@@ -175,8 +182,10 @@ def _label_new(creds, most=25):
         creds.refresh(Request())
     except Exception as e:
         log.warning("clip labels: could not get a Drive token: %s", e); return
-    n = 0
+    n = 0; import time as _t; t0 = _t.time()
     for h in todo:
+        if _t.time() - t0 > 90:                          # at most 1.5 minutes a run; the rest are labelled next run
+            break
         try:
             r = requests.get(h["thumb"].replace("=s220", "=s800"), headers={"Authorization": "Bearer " + creds.token}, timeout=30)
             r.raise_for_status()
@@ -253,11 +262,14 @@ def _frame(path, out, at=1.5):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(at), "-i", str(path), "-frames:v", "1", str(out)], timeout=60)
     return out if Path(out).exists() else None
 
-def find(queries, text, date, want=2, used=(), strict=False):
+def find(queries, text, date, want=2, used=(), strict=False, seconds=45, tries=4):
     """-> list of local mp4 paths (at most `want`) that fit `text`, never used before. Your own Drive clips are tried first.
-    strict=True (the words name a place): a web clip must be confirmed as Jamaica."""
-    from . import promo as P, vision as V
+    strict=True (the words name a place): a web clip must be confirmed as Jamaica.
+    At most `tries` clips are downloaded and checked, within `seconds`: one Reel shot may not eat the run (the shot keeps its photo)."""
+    from . import promo as P, vision as V, config as _C
     from .themes import JUNK, NOT_JAMAICA
+    import time as _t
+    t0 = _t.time(); tried = 0
     CACHE.mkdir(parents=True, exist_ok=True)
     out = []; seen = set(); ai = V.ai_on()
     variants = []
@@ -269,7 +281,7 @@ def find(queries, text, date, want=2, used=(), strict=False):
         hits += [(qq, h) for h in _search(qq)]
     hits.sort(key=lambda x: not x[1]["own"])                  # your own clips first, whatever query found them
     for qq, h in hits:
-        if len(out) >= want:
+        if len(out) >= want or tried >= tries or _t.time() - t0 > seconds or _C.out_of_time(margin=240):
             break
         key = h["key"]
         if key in seen or key in used:
@@ -287,6 +299,7 @@ def find(queries, text, date, want=2, used=(), strict=False):
             if (not h["own"] and "jamaica" not in tags) or (words and not any(w[:5] in tags for w in words)):
                 continue
         dest = CACHE / (hashlib.md5(key.encode()).hexdigest()[:16] + ".mp4")
+        tried += 1
         if not _download(h, dest):
             continue
         fr = _frame(dest, CACHE / (dest.stem + ".jpg"))
