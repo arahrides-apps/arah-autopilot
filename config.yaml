@@ -148,6 +148,10 @@ footage:
   broll_seconds: 14                # scenery clips (nobody talking) are cut to their best 14 seconds
   max_mb: 400                      # biggest clip it will download
   whisper_model: small             # Whisper size for the captions: base (faster) or small (better with Jamaican accents)
+  keep_ready: 4                    # until new Raw Footage arrives: keep this many Reels waiting, made as montages from the videos already in Drive
+  montages_per_run: 2              # montage Reels made per evening at most
+  montage_min_shots: 4             # a montage needs at least 4 fresh clips (never a clip used before)
+  montage_web: true                # fill missing shots with free Pixabay clips tagged Jamaica (each confirmed as Jamaica by Gemini)
 
 # Trial reels: shown to people who do not follow us first (Instagram API, since Dec 2025). SS_PERFORMANCE = Instagram
 # shares a trial reel with our followers by itself when it does well; MANUAL = you decide in the Instagram app.
