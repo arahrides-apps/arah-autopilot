@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-07T03:55:17.177302-05:00",
+ "generated": "2026-12-07T07:06:20.145360-05:00",
  "notes": [
-  "Run check · Reels for 2026-12-10: 2 made · 5 stayed carousels (fewer than 3 real photos)",
-  "Run check · photos used 62 · openverse 343 searches / 1553 results, pixabay 343 searches / 16806 results, unsplash 45 searches / 74 results, wikimedia 170 searches / 2255 results · Gemini checks answered 113 · open-source photo checks (CLIP): 120 photos looked at, 24 left out (drawing 7, text 7, animal close-up 4, showroom 3, plant close-up 2, products 1) · 10 number plates removed from web photos · web photos left out: 91× photographer whose photos were twice wrong for Jamaica, 29× taken in another country (foreign streets, plates, weather), 8× its description mentions something we never show (smoking, drugs ...), 7× the photo check says: drawing · 9 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia"
+  "Run check · Reels for 2026-12-10: 0 made",
+  "Run check · photos used 13 · openverse 54 searches / 113 results, pixabay 54 searches / 2700 results, unsplash 45 searches / 70 results, wikimedia 42 searches / 300 results · Gemini checks answered 30 · open-source photo checks (CLIP): 21 photos looked at, 0 left out · 7 number plates removed from web photos · 2 planned posts became another type (no fitting photo)",
+  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia"
  ],
  "posts": [
   {
@@ -8716,6 +8716,67 @@
    ],
    "status": "pending",
    "reel_format": "price story"
+  },
+  {
+   "id": "2026-12-10_1600_place",
+   "date": "2026-12-10",
+   "slot": "2026-12-10T16:00:00-05:00",
+   "type": "place",
+   "flags": [
+    "Left out a photo that did not show Middle Quarters",
+    "Left out a photo that did not show Treasure Beach",
+    "Left out a photo that did not show Lovers' Leap",
+    "Left out a photo that did not show Mandeville",
+    "Left out a photo that did not show Charles Town Maroon community",
+    "Photo of Port Maria heritage buildings found online (wikimedia)",
+    "Place named in the photo's own title or article",
+    "1 of 6 slides have photos",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2026-12-10/2026-12-10_1600_place_1.jpg",
+    "media/2026-12-10/2026-12-10_1600_place_2.jpg",
+    "media/2026-12-10/2026-12-10_1600_place_3.jpg",
+    "media/2026-12-10/2026-12-10_1600_place_4.jpg",
+    "media/2026-12-10/2026-12-10_1600_place_5.jpg",
+    "media/2026-12-10/2026-12-10_1600_place_6.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia-file:File:St. Mary Parish Church 20231007 120527.jpg",
+    "name": "wikimedia-e0c5c4f939c3",
+    "source": "wikimedia",
+    "credit": "Photo by CaptJayRuffins, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "copy_text": "Port Maria heritage buildings Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nPort Maria heritage buildings. Step back in time. 🌴\n\nA St. Mary heritage stop. Drive in, take the tour, drive on to lunch.\n\nHills, villages and views you cannot see from a resort. Your own car means your own timetable.\n\nGetting there: Pick up at Kingston, Norman Manley, Montego Bay offices, MBJ or OCJ and choose a road.\n\nLeave room for roadside stops. Waterfalls, beaches, jerk and coffee are all a drive away.",
+   "alt": "Scenery in Port Maria heritage buildings, Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Kingston, Jamaica",
+    "id": "109489972411518"
+   },
+   "caption": "Port Maria heritage buildings Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nPort Maria heritage buildings. Step back in time. 🌴\n\nA St. Mary heritage stop. Drive in, take the tour, drive on to lunch.\n\nHills, villages and views you cannot see from a resort. Your own car means your own timetable.\n\nGetting there: Pick up at Kingston, Norman Manley, Montego Bay offices, MBJ or OCJ and choose a road.\n\nLeave room for roadside stops. Waterfalls, beaches, jerk and coffee are all a drive away.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental for Port Maria heritage buildings, Jamaica\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by pismay, Wikimedia Commons (CC BY-SA 3.0); kurmanstaff (CC BY, via Openverse); Photo by Alexas_Fotos on Pixabay; Photo by halfpintohoney on Pixabay; Photo by AntanO, Wikimedia Commons (CC BY-SA 4.0); Photo by Nigel20, Wikimedia Commons (CC BY-SA 3.0); Photo by Maroon Master, Wikimedia Commons (CC BY-SA 4.0); Photo by CaptJayRuffins, Wikimedia Commons (CC BY-SA 4.0)\n\n#PortMariaheritagebuildings #JamaicaRentalCar #ArahRides #ExploreJamaica #JamaicaTravel",
+   "subject_place": "Port Maria heritage buildings",
+   "beat_lines": [
+    "What you will love.",
+    "Getting there.",
+    "Make a day of it.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/5bc837f685c2f892.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/8c6fe60ed4ecb591.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/openverse/9b5def3378af3514.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/232ec8a63d726c29.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/288338e086a69656.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/6057b383bdf99e5f_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/03acc8d43af555b8.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/9ee083bb9e8dbadc_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/23303e36a437932f_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/71a853db044f22ce.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/6973387d7f615845.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/ce316fb43e21a93b.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/890935ddfb96a8bb.jpg"
+   ],
+   "status": "pending"
   },
   {
    "id": "2026-12-10_1800_deal",
