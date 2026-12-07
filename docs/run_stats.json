@@ -1,77 +1,77 @@
 {
- "elapsed_min": 34.0,
+ "elapsed_min": 32.1,
  "times": {
   "post deal": {
-   "count": 8,
-   "secs": 1247
+   "count": 7,
+   "secs": 1283
   },
   "gemini web search": {
    "count": 5,
-   "secs": 461
-  },
-  "post trend": {
-   "count": 1,
-   "secs": 326
-  },
-  "download pixabay": {
-   "count": 1391,
-   "secs": 317
+   "secs": 370
   },
   "post place": {
    "count": 1,
-   "secs": 217
+   "secs": 306
+  },
+  "download pixabay": {
+   "count": 1322,
+   "secs": 298
   },
   "reels": {
    "count": 1,
-   "secs": 189
-  },
-  "search wikimedia": {
-   "count": 203,
-   "secs": 87
-  },
-  "search pixabay": {
-   "count": 388,
-   "secs": 75
-  },
-  "download wikimedia": {
-   "count": 338,
-   "secs": 69
+   "secs": 185
   },
   "search openverse": {
-   "count": 388,
-   "secs": 66
+   "count": 343,
+   "secs": 141
+  },
+  "post spotlight": {
+   "count": 1,
+   "secs": 103
+  },
+  "search wikimedia": {
+   "count": 170,
+   "secs": 89
+  },
+  "search pixabay": {
+   "count": 343,
+   "secs": 65
+  },
+  "download wikimedia": {
+   "count": 250,
+   "secs": 45
   },
   "art director checks": {
    "count": 1,
-   "secs": 49
-  },
-  "download openverse": {
-   "count": 83,
-   "secs": 24
+   "secs": 38
   },
   "download drive": {
-   "count": 29,
-   "secs": 21
-  },
-  "render pictures": {
-   "count": 53,
-   "secs": 12
+   "count": 49,
+   "secs": 27
   },
   "search unsplash": {
-   "count": 34,
+   "count": 45,
+   "secs": 12
+  },
+  "render pictures": {
+   "count": 47,
+   "secs": 10
+  },
+  "download openverse": {
+   "count": 76,
    "secs": 9
   },
-  "download unsplash": {
-   "count": 3,
+  "download local": {
+   "count": 33,
    "secs": 1
   },
-  "download local": {
-   "count": 34,
-   "secs": 1
+  "download unsplash": {
+   "count": 1,
+   "secs": 0
   }
  },
  "ai": {
-  "ok": 116,
+  "ok": 113,
   "fail": 0,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
@@ -83,23 +83,27 @@
   ],
   "model": "gemini-3.8-flash",
   "streak": 0,
-  "secs": 528,
+  "secs": 525,
   "read": 83
  },
  "clip": {
-  "checked": 77,
-  "refused": 7,
+  "checked": 120,
+  "refused": 24,
   "why": {
-   "showroom": 6,
-   "products": 1
+   "showroom": 3,
+   "products": 1,
+   "plant close-up": 2,
+   "drawing": 7,
+   "text": 7,
+   "animal close-up": 4
   }
  },
  "plates": {
-  "photos": 70,
-  "plates": 9
+  "photos": 76,
+  "plates": 10
  },
  "run": "draft",
  "days_done": [
-  "2026-12-09"
+  "2026-12-10"
  ]
 }
