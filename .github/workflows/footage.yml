@@ -1,5 +1,6 @@
 name: Edit my footage
 # Every evening at 5 pm Jamaica time (before the 6 pm draft): new phone clips in the Drive folder "Raw Footage" are edited into Reels.
+# Until new clips arrive, it makes montage Reels from the videos already in Drive plus free web clips tagged Jamaica.
 # Pauses cut, word-by-word captions in the house style (Whisper, free), music under your voice, the Arah end card.
 # The next draft puts each edit in a prime slot (20:00, then 11:00) as a Reel for you to approve on the review page.
 on:
@@ -36,6 +37,7 @@ jobs:
         timeout-minutes: 38
         env:
           GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_API_KE || secrets.GOOGLE_API_KEY }}
         run: python -m autopilot footage
       - name: Save to repository
