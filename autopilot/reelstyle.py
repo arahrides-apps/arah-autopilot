@@ -103,9 +103,11 @@ def _check(st):
     m = st.get("music") or {}
     st["music"] = {"under_voice": max(0.02, min(0.4, float(m.get("under_voice", 0.1)))), "alone": max(0.2, min(1.0, float(m.get("alone", 0.9))))}
 
-STOP = set("a an the and or but to of in on at for with from by is are was be it its this that you your we our us my me i so do does not no".split())
+STOP = set(("a an the and or but to of in on at for with from by is are was be it its this that you your we our us my me i so do does not no "
+             "right there here every just really very then back when what where will can get got all one out up down over off into "
+             "they them their have has had would could should about more most some any each other than too also only even").split())
 PRIORITY = re.compile(r"^(\d[\d,.$%]*|free|never|no|nobody|every|secret|best|worst|cheap|cheapest|airport|deposit|winston|jamaica|negril|kingston|"
-                      r"montego|ocho|portland|mandeville|beach|falls|waterfall|island|drive|car|cars|today|now|why|how|stop|before)$", re.I)
+                      r"montego|ocho|portland|mandeville|beach|falls|waterfall|island|drive|car|cars|today|now|why|how|stop|before|coconut|coast|crew|road|vendors?)$", re.I)
 
 def key_word(words):
     """The one word that carries the line (shown in gold italic): a number, a place, a strong word, else the longest word."""
@@ -114,7 +116,7 @@ def key_word(words):
         bare = re.sub(r"[^\w$%]", "", w)
         if not bare or bare.lower() in STOP:
             continue
-        s = len(bare) + (12 if PRIORITY.match(bare) else 0) + (3 if i >= len(words) // 2 else 0)
+        s = len(bare) + (12 if PRIORITY.match(bare) else 0) + (1 if i >= len(words) // 2 else 0)
         if s > score:
             best, score = i, s
     return best if best is not None else len(words) - 1

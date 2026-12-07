@@ -340,7 +340,8 @@ def ready():
 
 
 def run(cfg):
-    """Edits every new clip in the Drive folder "Raw Footage". -> summary line."""
+    """Edits every new clip in the Drive folder "Raw Footage", then (when fewer than keep_ready Reels wait for a slot) makes montage
+    Reels from the videos already in Drive plus free web clips tagged Jamaica. -> summary line."""
     from . import webvideo as WV, config as C
     fcfg = cfg.get("footage") or {}
     if not fcfg.get("enabled", True):
@@ -348,10 +349,24 @@ def run(cfg):
     WV._own_list()
     done = _load(); seen = {e["id"] for e in done}
     todo = [h for h in WV.RAW if h["drive"] not in seen and h.get("size", 0) <= fcfg.get("max_mb", 400) << 20][:fcfg.get("per_run", 4)]
-    if not WV.RAW:
-        return "No clips in the Drive folder 'Raw Footage' yet."
-    if not todo:
-        return f"Raw Footage: all {len(WV.RAW)} clip(s) already edited."
+    msg = [edit_raw(cfg, fcfg, todo, done) if todo else
+           ("No clips in the Drive folder 'Raw Footage' yet." if not WV.RAW else f"Raw Footage: all {len(WV.RAW)} clip(s) already edited.")]
+    room = max(0, fcfg.get("keep_ready", 4) - len(ready()))      # keep a few Reels waiting for the prime slots
+    room = min(room, fcfg.get("montages_per_run", 2))
+    if room:
+        import datetime as dt
+        from .config import tz
+        m = montages(cfg, dt.datetime.now(tz(cfg)).date(), room)
+        msg.append(f"Made {len(m)} montage Reel(s) from your Drive videos and free Jamaica clips: "
+                   + "; ".join(f"{e['topic']} ({e['own_clips']} Drive + {e['web_clips']} web clips, {e['seconds']}s)" for e in m) if m
+                   else "No montage this time (not enough fresh clips that match).")
+    else:
+        msg.append(f"{len(ready())} edited Reels already waiting for a slot: no montage needed.")
+    return " · ".join(msg)
+
+
+def edit_raw(cfg, fcfg, todo, done):
+    from . import config as C
     made = []
     DIR.mkdir(parents=True, exist_ok=True)
     tmp = Path(tempfile.mkdtemp(prefix="raw_"))
@@ -376,3 +391,147 @@ def run(cfg):
     if not made:
         return "Raw Footage: no clip could be edited this time."
     return f"Edited {len(made)} clip(s) from Raw Footage: " + "; ".join(f"{m['name']} ({m['seconds']}s, {'captions' if m['captions'] else 'no captions'})" for m in made)
+
+
+# ---- Montage Reels from the videos already in Drive (+ free web clips tagged Jamaica), while there is no new Raw Footage
+# Each montage tells one small story (arrive -> drive -> stop -> coast -> book). Every shot is matched to a clip by its Drive label
+# (content/clip_labels.json, written by Gemini from the clip itself). Missing shots are filled with free Pixabay clips tagged
+# "jamaica" and confirmed as Jamaica. A clip is never used twice (same no-repeat record as every other Reel).
+
+MONTAGES = [
+    {"key": "coconut-stop", "topic": "the roadside coconut stop", "hook": "The stop every road trip needs",
+     "shots": [("bamboo road cars parked dirt", "Bamboo-lined back roads"),
+               ("coconut chopping machete stall man", "Fresh coconut, cut right there"),
+               ("mother toddler boy drinking coconut water", "Cold coconut water for the kids"),
+               ("vendor coconuts roadside selling", "Support the roadside vendors"),
+               ("woman car trunk bamboo", "Then back on the road")]},
+    {"key": "coast-drive", "topic": "a drive along the coast", "hook": "Jamaica's coast is better by car",
+     "shots": [("aerial coastal town ocean", "Turquoise water the whole way"),
+               ("car driving coastal road sea seawall", "Windows down on the coast road"),
+               ("seawall sidewalk ocean turquoise", "Pull over whenever you want"),
+               ("ocean seawall airplane flying horizon", "Watch the planes come in"),
+               ("ocean sea turquoise coast clouds", "No tour bus timetable")]},
+    {"key": "land-and-drive", "topic": "landing and hitting the road", "hook": "Land. Grab your car. Go.",
+     "shots": [("airplane landing airport", "Touch down in Jamaica"),
+               ("steering wheel dashboard toyota interior", "Your car is ready"),
+               ("highway overpass bridge driving", "Skip the taxi line"),
+               ("highway hills driving cloudy", "Take the scenic way"),
+               ("dirt road palm trees driving countryside", "Go where the tour bus can't")]},
+    {"key": "with-the-crew", "topic": "a trip with friends", "hook": "Bring the crew. We'll bring the car.",
+     "shots": [("friends walking holding hands backpacks", "The whole crew is here"),
+               ("passengers selfie friends road trip", "Road trip mode on"),
+               ("women posing car palm trees", "Stop for the photos"),
+               ("woman waving blue car", "Wave the city goodbye"),
+               ("photographer woman blue car photoshoot", "Every stop is a photo")]},
+    {"key": "country-roads", "topic": "Jamaica's country roads", "hook": "Go where the tour bus can't",
+     "shots": [("rural road palm trees village houses", "Country roads, real Jamaica"),
+               ("dirt road coconut plantation palm", "Through the coconut groves"),
+               ("car parked grass sunny palm", "Park up anywhere"),
+               ("car driving road rural trees", "Your pace, your stops"),
+               ("road bamboo trees countryside", "Back roads only locals know")]},
+]
+
+USED_FILE = DIR / "montage_clips.json"
+
+def _clip_cut(h, dest, length=5.0):
+    """A 5 s piece from the middle of a Drive clip (the first seconds of phone clips are often shaky), no sound, H.264."""
+    from . import webvideo as WV
+    src = dest.with_suffix(".src")
+    if not drive_download(h["drive"], src):
+        return False
+    try:
+        dur, _ = probe(src)
+        start = max(0.5, min(dur * 0.3, dur - length - 0.5)) if dur > length + 1 else 0
+        _run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-i", str(src), "-t", f"{length:.2f}",
+              "-vf", "scale='if(gt(iw,ih),-2,1080)':'if(gt(iw,ih),1080,-2)'", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(dest)], timeout=600)
+        return dest.exists()
+    except Exception as e:
+        log.warning("clip cut failed for %s: %s", h.get("name"), e)
+        return False
+    finally:
+        src.unlink(missing_ok=True)
+
+def _score(spec, tags):
+    words = spec.split()
+    return sum(1 for w in words if re.search(r"\b" + re.escape(w[:6]), tags))
+
+def make_montage(theme, date, cfg, seed=0, work=None):
+    """-> ready.json entry for a montage Reel, or None when there are not enough fresh clips for it."""
+    from . import webvideo as WV, promo as P, reel2
+    fcfg = cfg.get("footage") or {}
+    WV._own_list()
+    lab = WV._labels()
+    pool = [h for h in (WV._OWN or []) if h.get("drive") and lab.get(h["drive"]) and P._pick([h["key"]], date) is not None]
+    work = Path(work or tempfile.mkdtemp(prefix="mont_"))
+    shots, lines, keys, own_n, web_n = [], [], [], 0, 0
+    taken = set()
+    for i, (spec, line) in enumerate(theme["shots"]):
+        best = max(((h, _score(spec, lab[h["drive"]].lower())) for h in pool if h["key"] not in taken), key=lambda x: x[1], default=(None, 0))
+        dest = work / f"shot{i}.mp4"
+        if best[0] is not None and best[1] >= 2 and _clip_cut(best[0], dest):
+            shots.append(dest); lines.append(line); keys.append(best[0]["key"]); taken.add(best[0]["key"]); own_n += 1
+            continue
+        if fcfg.get("montage_web", True):                    # a free web clip tagged Jamaica, confirmed as Jamaica, matching the line
+            got = WV.find([spec], line, date, want=1, used=taken, strict=True, seconds=75, tries=4, tagged=True, web_only=True)
+            if got:
+                shots.append(Path(got[0])); lines.append(line); keys.append(WV.KEYS.get(str(got[0]), str(got[0]))); taken.add(keys[-1]); web_n += 1
+    if len(shots) < fcfg.get("montage_min_shots", 4):
+        shutil.rmtree(work, ignore_errors=True)
+        return None
+    lines[0] = theme["hook"]                                  # the first shot carries the hook
+    for k in keys:
+        if k.startswith("drive-video:"):
+            P.note_use(k, date)                               # web clips were noted by find()
+    out = DIR / f"montage-{theme['key']}-{date}.mp4"
+    from . import promo_art as A
+    end = A.render_reel_end(theme["hook"], "Choose the car you want to drive.", work / "end.png")
+    _o, music = reel2.make_hook_reel(shots, lines, end, out, seed=seed)
+    from .reel import clean_work_files
+    clean_work_files(DIR)                                     # caption frames and camera-move shots are not kept
+    cover = out.with_suffix(".jpg")
+    _run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.8", "-i", str(out), "-frames:v", "1", "-q:v", "2", str(cover)])
+    caption = _montage_caption(theme, lines)
+    shutil.rmtree(work, ignore_errors=True)
+    return {"id": f"montage-{theme['key']}-{date}", "kind": "montage", "theme": theme["key"], "name": f"{theme['topic']} (montage)",
+            "video": str(out.relative_to(DOCS)), "cover": str(cover.relative_to(DOCS)), "hook": theme["hook"], "caption": caption,
+            "topic": theme["topic"], "talking": False, "captions": True, "cut_seconds": 0, "seconds": round(probe(out)[0], 1),
+            "clips": keys, "own_clips": own_n, "web_clips": web_n, "music": bool(music), "whisper": None, "transcript": ""}
+
+def _montage_caption(theme, lines):
+    from . import vision as V
+    try:
+        if V.ai_on():
+            txt = V.ask([f"""Write an Instagram caption for an Arah Rides Reel (car rental marketplace in Jamaica) about {theme['topic']}.
+The Reel shows, in order: {'; '.join(lines)}. 2 to 4 short lines, warm local voice, no hashtags, no prices, never 'exact car'.
+Reply with the caption only."""], 300) or ""
+            txt = txt.strip().strip('"')
+            if 20 < len(txt) < 700:
+                return txt
+    except Exception as e:
+        log.warning("montage caption: %s", e)
+    return f"{theme['hook']}. " + " · ".join(lines[1:4]) + "."
+
+def montages(cfg, date, room):
+    """Makes up to `room` montage Reels, themes used least recently first."""
+    done = _load()
+    last = {}
+    for e in done:
+        if e.get("theme"):
+            last[e["theme"]] = e.get("made", "")
+    order = sorted(MONTAGES, key=lambda t: last.get(t["key"], ""))
+    made = []
+    from . import config as C
+    for i, t in enumerate(order):
+        if len(made) >= room or C.out_of_time(margin=420):
+            break
+        try:
+            e = make_montage(t, date, cfg, seed=len(done) + i)
+        except Exception as ex:
+            log.warning("montage %s failed: %s", t["key"], ex); e = None
+        if e:
+            import datetime as dt
+            e["made"] = dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M")
+            done.append(e); made.append(e)
+            DIR.mkdir(parents=True, exist_ok=True)
+            READY.write_text(json.dumps(done, indent=1))
+    return made

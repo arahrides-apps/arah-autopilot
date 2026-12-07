@@ -634,9 +634,13 @@ class DayBuilder:
         post["copy_text"] = f"{e['hook']}\n\n{e.get('caption', '')}"
         post["alt"] = f"Reel: {e.get('topic') or e['hook']}"
         post["caption"] = self.cap(post, "journey", e.get("caption") or e["hook"])
-        post["flags"].append(f"Your footage: {e.get('name', '')} from Drive 'Raw Footage', edited: "
-                             + (f"{e.get('cut_seconds', 0)}s of pauses cut, word-by-word captions" if e.get("captions") else "scenery clip, no talking")
-                             + f", {e.get('seconds', 0)}s long")
+        if e.get("kind") == "montage":
+            post["flags"].append(f"Your footage: montage Reel about {e.get('topic', '')}: {e.get('own_clips', 0)} of your Drive videos"
+                                 + (f" + {e['web_clips']} free clips tagged Jamaica" if e.get("web_clips") else "") + f", {e.get('seconds', 0)}s long")
+        else:
+            post["flags"].append(f"Your footage: {e.get('name', '')} from Drive 'Raw Footage', edited: "
+                                 + (f"{e.get('cut_seconds', 0)}s of pauses cut, word-by-word captions" if e.get("captions") else "scenery clip, no talking")
+                                 + f", {e.get('seconds', 0)}s long")
         if e.get("music_credit") and e["music_credit"] not in post["caption"]:
             post["caption"] = (post["caption"].rstrip() + "\n\n" + e["music_credit"])[:2200]
         ph, pb = story.price_slide(self)

@@ -262,7 +262,7 @@ def _frame(path, out, at=1.5):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(at), "-i", str(path), "-frames:v", "1", str(out)], timeout=60)
     return out if Path(out).exists() else None
 
-def find(queries, text, date, want=2, used=(), strict=False, seconds=45, tries=4):
+def find(queries, text, date, want=2, used=(), strict=False, seconds=45, tries=4, tagged=False, web_only=False):
     """-> list of local mp4 paths (at most `want`) that fit `text`, never used before. Your own Drive clips are tried first.
     strict=True (the words name a place): a web clip must be confirmed as Jamaica.
     At most `tries` clips are downloaded and checked, within `seconds`: one Reel shot may not eat the run (the shot keeps its photo)."""
@@ -293,6 +293,8 @@ def find(queries, text, date, want=2, used=(), strict=False, seconds=45, tries=4
         if JUNK.search(tags) or h.get("duration", 0) < 3:
             continue
         if not h["own"] and NOT_JAMAICA.search(tags) and "jamaica" not in tags:
+            continue
+        if (web_only and h["own"]) or (tagged and not h["own"] and "jamaica" not in tags):   # tagged: free web clips must be tagged Jamaica by the library
             continue
         if not ai:                                              # no AI to look at the clip: its own words must name the subject (and Jamaica, for web clips)
             words = [w for w in re.findall(r"[a-z]{4,}", qq.lower()) if w not in ("jamaica", "jamaican", "caribbean", "tropical", "aerial", "drone")]
