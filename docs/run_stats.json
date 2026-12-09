@@ -1,60 +1,68 @@
 {
- "elapsed_min": 32.3,
+ "elapsed_min": 14.6,
  "times": {
-  "post deal": {
+  "post place": {
+   "count": 2,
+   "secs": 513
+  },
+  "gemini web search": {
    "count": 4,
-   "secs": 1553
+   "secs": 308
+  },
+  "post deal": {
+   "count": 1,
+   "secs": 229
   },
   "download pixabay": {
-   "count": 94,
-   "secs": 464
-  },
-  "search pixabay": {
-   "count": 23,
-   "secs": 310
-  },
-  "post carousel": {
-   "count": 1,
-   "secs": 310
-  },
-  "download wikimedia": {
-   "count": 97,
-   "secs": 48
+   "count": 671,
+   "secs": 167
   },
   "reels": {
    "count": 1,
-   "secs": 44
+   "secs": 113
+  },
+  "search wikimedia": {
+   "count": 111,
+   "secs": 58
+  },
+  "search openverse": {
+   "count": 176,
+   "secs": 58
+  },
+  "search pixabay": {
+   "count": 178,
+   "secs": 38
+  },
+  "download wikimedia": {
+   "count": 153,
+   "secs": 25
   },
   "art director checks": {
    "count": 1,
-   "secs": 27
-  },
-  "download drive": {
-   "count": 29,
-   "secs": 26
-  },
-  "search wikimedia": {
-   "count": 28,
    "secs": 18
   },
-  "search openverse": {
-   "count": 31,
-   "secs": 15
-  },
-  "render pictures": {
-   "count": 29,
-   "secs": 6
+  "download drive": {
+   "count": 28,
+   "secs": 17
   },
   "search unsplash": {
-   "count": 12,
-   "secs": 4
+   "count": 45,
+   "secs": 10
   },
   "download openverse": {
-   "count": 5,
-   "secs": 2
+   "count": 33,
+   "secs": 6
+  },
+  "render pictures": {
+   "count": 20,
+   "secs": 4
   },
   "download local": {
-   "count": 31,
+   "count": 27,
+   "secs": 0
+  },
+  "download unsplash": {
+   "count": 1,
    "secs": 0
   },
   "post footage": {
@@ -63,31 +71,32 @@
   }
  },
  "ai": {
-  "ok": 27,
+  "ok": 23,
   "fail": 0,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
-  "last_error": "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
+  "last_error": "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
   "errors": [
-   "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level."
+   "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
+   "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
+   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)"
   ],
   "model": "gemini-3.8-flash",
   "streak": 0,
-  "secs": 130,
-  "read": 18
+  "secs": 76,
+  "read": 4
  },
  "clip": {
-  "checked": 64,
-  "refused": 13,
+  "checked": 66,
+  "refused": 2,
   "why": {
-   "showroom": 11,
-   "gift bow": 1,
-   "car show": 1
+   "showroom": 1,
+   "gift bow": 1
   }
  },
  "plates": {
-  "photos": 51,
-  "plates": 24
+  "photos": 36,
+  "plates": 3
  },
  "run": "draft",
  "days_done": [
