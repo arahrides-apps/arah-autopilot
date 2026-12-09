@@ -54,5 +54,61 @@
   "whisper": null,
   "transcript": "",
   "made": "2026-12-08 07:42"
+ },
+ {
+  "id": "montage-land-and-drive-2026-12-09",
+  "kind": "montage",
+  "theme": "land-and-drive",
+  "name": "landing and hitting the road (montage)",
+  "video": "footage/montage-land-and-drive-2026-12-09.mp4",
+  "cover": "footage/montage-land-and-drive-2026-12-09.jpg",
+  "hook": "Land. Grab your car. Go.",
+  "caption": "Touchdown to the open road in minutes, no taxi lines, no waiting. \n\nPick up your keys and take the scenic route home, where the big tour buses can\u2019t follow. \n\nJamaica is waiting, travel at your own pace.",
+  "topic": "landing and hitting the road",
+  "talking": false,
+  "captions": true,
+  "cut_seconds": 0,
+  "seconds": 12.2,
+  "clips": [
+   "drive-video:1VieZPC7qIIE4NW1-h9dqS1a8mWDdHGA2",
+   "drive-video:1XckaOEohm9kV0ahGqW7Zy2Rv7Lnh1i_D",
+   "drive-video:1NOKRgowxxUFxQCZt7aZRB6gBkM5oZ8PK",
+   "drive-video:1Nqlbqpc7uSS-cPXbWeMSSNcAO_qnA_b1",
+   "drive-video:1e6BuogkgrtsU3Co3VlPE5EQBpP1WV_FQ"
+  ],
+  "own_clips": 5,
+  "web_clips": 0,
+  "music": false,
+  "whisper": null,
+  "transcript": "",
+  "made": "2026-12-09 06:44"
+ },
+ {
+  "id": "montage-with-the-crew-2026-12-09",
+  "kind": "montage",
+  "theme": "with-the-crew",
+  "name": "a trip with friends (montage)",
+  "video": "footage/montage-with-the-crew-2026-12-09.mp4",
+  "cover": "footage/montage-with-the-crew-2026-12-09.jpg",
+  "hook": "Bring the crew. We'll bring the car.",
+  "caption": "Pack up the crew and leave town in the rearview. \nFrom the first turn to the final photo stop, Arah have the ride sorted. \nGood friends, full tank, pure vibes.",
+  "topic": "a trip with friends",
+  "talking": false,
+  "captions": true,
+  "cut_seconds": 0,
+  "seconds": 12.2,
+  "clips": [
+   "drive-video:1l7Ao-ya6RDNb0GvphGB1OZnKH-05Bi_x",
+   "drive-video:1nC-vFDfwMpL7wGD3VSTtIxXep8Wh3JI0",
+   "drive-video:1Bu6tRCv2xnnHHiUXKyyd480nN5l0lGew",
+   "drive-video:1lzRSP9jvRYvybF6-PKEmAJE-fplMsyDj",
+   "drive-video:1wCjaQJ18LSNn218Z6A__2JHStW3j10k2"
+  ],
+  "own_clips": 5,
+  "web_clips": 0,
+  "music": false,
+  "whisper": null,
+  "transcript": "",
+  "made": "2026-12-09 06:45"
  }
 ]
