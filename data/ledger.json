@@ -23,6 +23,7 @@
   "carousel:5": "2026-11-21",
   "carousel:6": "2026-12-10",
   "carousel:8": "2026-11-22",
+  "carousel:9": "2026-12-12",
   "chat:0": "2026-11-25",
   "chat:1": "2026-11-25",
   "chat:10": "2026-11-25",
@@ -6486,6 +6487,76 @@
    "date": "2026-12-11",
    "h": "febce7792cec73ce",
    "id": "local:arah_listing_181_2_2023-bmw-3-series"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "931023e0ccec72c1",
+   "id": "local:arah_b5_15_haval-black"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "931023e0ccec72c1",
+   "id": "local:arah_b5_15_haval-black"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "7e57b6723ed674dc",
+   "id": "wikimedia:127661250"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "7e57b6723ed674dc",
+   "id": "wikimedia:127661250"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "797c6261e8c02339",
+   "id": "local:arah_listing_158_2_2025-gwm-haval-h6"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "797c6261e8c02339",
+   "id": "local:arah_listing_158_2_2025-gwm-haval-h6"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "66991eccc0639cc1",
+   "id": "drive:1qrtQgP13AO05CEhGX2hW6MDiF2Bc145u"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "10002c681e1ab8b5",
+   "id": "wikimedia:18609446"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "10002c681e1ab8b5",
+   "id": "wikimedia:18609446"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "6616445e7b666663",
+   "id": "wikimedia:167190540"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "393dccd8d1613333",
+   "id": "wikimedia-file:File:Annie Palmer - Tomb at Rose Hall.jpg"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "242606473333fc78",
+   "id": "wikimedia:134167065"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "242606473333fc78",
+   "id": "wikimedia:134167065"
+  },
+  {
+   "date": "2026-12-12",
+   "h": "aa7c9d98133680c3",
+   "id": "wikimedia:134167066"
   }
  ],
  "lounge_design": "pass",
@@ -7515,6 +7586,11 @@
    "last_used": "2026-11-17",
    "source": "drive"
   },
+  "drive:1qrtQgP13AO05CEhGX2hW6MDiF2Bc145u": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
+   "source": "drive"
+  },
   "drive:1qsQgjpTtgIxnCH-KM6uBHZo7LGkHgAP0": {
    "first_used": "2026-11-30",
    "last_used": "2026-11-30",
@@ -7865,6 +7941,11 @@
    "last_used": "2026-12-02",
    "source": "local"
   },
+  "local:arah_b5_15_haval-black": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
+   "source": "local"
+  },
   "local:arah_b5_1_haval-black": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
@@ -8083,6 +8164,11 @@
   "local:arah_listing_158_1_2025-gwm-haval-h6": {
    "first_used": "2026-11-30",
    "last_used": "2026-11-30",
+   "source": "local"
+  },
+  "local:arah_listing_158_2_2025-gwm-haval-h6": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
    "source": "local"
   },
   "local:arah_listing_160_1_2016-honda-vezel-hrv": {
@@ -9780,6 +9866,11 @@
    "last_used": "2026-12-02",
    "source": "local"
   },
+  "name:arah_b5_15_haval-black": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
+   "source": "local"
+  },
   "name:arah_b5_1_haval-black": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
@@ -9888,6 +9979,11 @@
   "name:arah_listing_156_2_2022-bmw-2-series": {
    "first_used": "2026-12-05",
    "last_used": "2026-12-05",
+   "source": "local"
+  },
+  "name:arah_listing_158_2_2025-gwm-haval-h6": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
    "source": "local"
   },
   "name:arah_listing_160_1_2016-honda-vezel-hrv": {
@@ -10840,6 +10936,11 @@
    "last_used": "2026-11-29",
    "source": "wikimedia"
   },
+  "name:wikimedia-127661250": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
+   "source": "wikimedia"
+  },
   "name:wikimedia-128746860": {
    "first_used": "2026-11-27",
    "last_used": "2026-11-27",
@@ -10853,6 +10954,11 @@
   "name:wikimedia-13262588": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-134167065": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
    "source": "wikimedia"
   },
   "name:wikimedia-134325663": {
@@ -11063,6 +11169,11 @@
   "name:wikimedia-176185531": {
    "first_used": "2026-12-05",
    "last_used": "2026-12-05",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-18609446": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
    "source": "wikimedia"
   },
   "name:wikimedia-190446670": {
@@ -11670,6 +11781,11 @@
    "last_used": "2026-12-02",
    "source": "wikimedia"
   },
+  "wikimedia-file:File:Annie Palmer - Tomb at Rose Hall.jpg": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
+   "source": "wikimedia"
+  },
   "wikimedia-file:File:BK Blue MBJ.jpg": {
    "first_used": "2026-12-08",
    "last_used": "2026-12-08",
@@ -11970,6 +12086,11 @@
    "last_used": "2026-12-02",
    "source": "wikimedia"
   },
+  "wikimedia:127661250": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
+   "source": "wikimedia"
+  },
   "wikimedia:128746860": {
    "first_used": "2026-11-27",
    "last_used": "2026-11-27",
@@ -12018,6 +12139,16 @@
   "wikimedia:132782752": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
+   "source": "wikimedia"
+  },
+  "wikimedia:134167065": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
+   "source": "wikimedia"
+  },
+  "wikimedia:134167066": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
    "source": "wikimedia"
   },
   "wikimedia:134325663": {
@@ -12355,6 +12486,11 @@
    "last_used": "2026-12-03",
    "source": "wikimedia"
   },
+  "wikimedia:167190540": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
+   "source": "wikimedia"
+  },
   "wikimedia:167190541": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
@@ -12413,6 +12549,11 @@
   "wikimedia:182616286": {
    "first_used": "2026-12-11",
    "last_used": "2026-12-11",
+   "source": "wikimedia"
+  },
+  "wikimedia:18609446": {
+   "first_used": "2026-12-12",
+   "last_used": "2026-12-12",
    "source": "wikimedia"
   },
   "wikimedia:188989408": {
@@ -16121,6 +16262,31 @@
    "date": "2026-12-11",
    "id": "local:arah_listing_181_2_2023-bmw-3-series",
    "s": "listing-181"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "local:arah_b5_15_haval-black",
+   "s": "haval-black"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "local:arah_b5_15_haval-black",
+   "s": "haval-black"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "local:arah_listing_158_2_2025-gwm-haval-h6",
+   "s": "listing-158"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "local:arah_listing_158_2_2025-gwm-haval-h6",
+   "s": "listing-158"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "drive:1qrtQgP13AO05CEhGX2hW6MDiF2Bc145u",
+   "s": "black-haval"
   }
  ]
 }
