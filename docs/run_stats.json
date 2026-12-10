@@ -1,77 +1,73 @@
 {
- "elapsed_min": 14.6,
+ "elapsed_min": 36.2,
  "times": {
-  "post place": {
-   "count": 2,
-   "secs": 513
+  "post deal": {
+   "count": 7,
+   "secs": 1734
+  },
+  "search openverse": {
+   "count": 320,
+   "secs": 442
+  },
+  "download pixabay": {
+   "count": 1195,
+   "secs": 439
   },
   "gemini web search": {
    "count": 4,
-   "secs": 308
+   "secs": 277
   },
-  "post deal": {
+  "post trend": {
    "count": 1,
-   "secs": 229
+   "secs": 247
   },
-  "download pixabay": {
-   "count": 671,
-   "secs": 167
+  "download wikimedia": {
+   "count": 269,
+   "secs": 139
   },
   "reels": {
    "count": 1,
-   "secs": 113
+   "secs": 133
   },
   "search wikimedia": {
-   "count": 111,
-   "secs": 58
-  },
-  "search openverse": {
-   "count": 176,
-   "secs": 58
+   "count": 158,
+   "secs": 100
   },
   "search pixabay": {
-   "count": 178,
-   "secs": 38
-  },
-  "download wikimedia": {
-   "count": 153,
-   "secs": 25
+   "count": 320,
+   "secs": 99
   },
   "art director checks": {
    "count": 1,
-   "secs": 18
-  },
-  "download drive": {
-   "count": 28,
-   "secs": 17
-  },
-  "search unsplash": {
-   "count": 45,
-   "secs": 10
+   "secs": 47
   },
   "download openverse": {
-   "count": 33,
-   "secs": 6
+   "count": 68,
+   "secs": 30
+  },
+  "download drive": {
+   "count": 34,
+   "secs": 27
   },
   "render pictures": {
+   "count": 48,
+   "secs": 10
+  },
+  "search unsplash": {
    "count": 20,
-   "secs": 4
+   "secs": 6
   },
   "download local": {
-   "count": 27,
-   "secs": 0
-  },
-  "download unsplash": {
-   "count": 1,
+   "count": 43,
    "secs": 0
   },
   "post footage": {
-   "count": 1,
+   "count": 2,
    "secs": 0
   }
  },
  "ai": {
-  "ok": 23,
+  "ok": 68,
   "fail": 0,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
@@ -83,23 +79,28 @@
   ],
   "model": "gemini-3.8-flash",
   "streak": 0,
-  "secs": 76,
-  "read": 4
+  "secs": 282,
+  "read": 45
  },
  "clip": {
-  "checked": 66,
-  "refused": 2,
+  "checked": 107,
+  "refused": 34,
   "why": {
-   "showroom": 1,
-   "gift bow": 1
+   "showroom": 7,
+   "gift bow": 1,
+   "car show": 1,
+   "smoking": 1,
+   "drawing": 17,
+   "text": 6,
+   "products": 1
   }
  },
  "plates": {
-  "photos": 36,
-  "plates": 3
+  "photos": 73,
+  "plates": 21
  },
  "run": "draft",
  "days_done": [
-  "2026-12-12"
+  "2026-12-13"
  ]
 }
