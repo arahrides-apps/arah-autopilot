@@ -110,5 +110,61 @@
   "whisper": null,
   "transcript": "",
   "made": "2026-12-09 06:45"
+ },
+ {
+  "id": "montage-country-roads-2026-12-10",
+  "kind": "montage",
+  "theme": "country-roads",
+  "name": "Jamaica's country roads (montage)",
+  "video": "footage/montage-country-roads-2026-12-10.mp4",
+  "cover": "footage/montage-country-roads-2026-12-10.jpg",
+  "hook": "Go where the tour bus can't",
+  "caption": "Some of the sweetest spots in Jamaica don\u2019t have a bus stop. \n\nTake the back roads, wind through the groves, and pull up wherever the breeze feels right. \n\nBook the ride that fits your vibe and move pon your own time.",
+  "topic": "Jamaica's country roads",
+  "talking": false,
+  "captions": true,
+  "cut_seconds": 0,
+  "seconds": 12.2,
+  "clips": [
+   "drive-video:1Bu6tRCv2xnnHHiUXKyyd480nN5l0lGew",
+   "drive-video:1e6BuogkgrtsU3Co3VlPE5EQBpP1WV_FQ",
+   "drive-video:1UM20iQZrTJ5e_dUUdda5kVN1qdn5cKGY",
+   "drive-video:1nC-vFDfwMpL7wGD3VSTtIxXep8Wh3JI0",
+   "drive-video:15_kbdcYPr2v3BBb2za0qcs0Yx__sei1t"
+  ],
+  "own_clips": 5,
+  "web_clips": 0,
+  "music": false,
+  "whisper": null,
+  "transcript": "",
+  "made": "2026-12-10 10:24"
+ },
+ {
+  "id": "montage-coconut-stop-2026-12-10",
+  "kind": "montage",
+  "theme": "coconut-stop",
+  "name": "the roadside coconut stop (montage)",
+  "video": "footage/montage-coconut-stop-2026-12-10.mp4",
+  "cover": "footage/montage-coconut-stop-2026-12-10.jpg",
+  "hook": "The stop every road trip needs",
+  "caption": "You can't pass a roadside coconut man and not pull over. Cold jelly water for the road, chopped fresh right in front of you. \n\nSupport the local vendors, stretch your legs, and keep the journey going with Arah Rides.",
+  "topic": "the roadside coconut stop",
+  "talking": false,
+  "captions": true,
+  "cut_seconds": 0,
+  "seconds": 12.2,
+  "clips": [
+   "drive-video:1JndI_6ZU8ezW5XBvxcO3wKdFrC3-oVfC",
+   "drive-video:1kKZHh78OIcKMMKIeYuziRWKCAVunr_Rc",
+   "drive-video:1tc8OBlEEJk9BgA02FsYFqAEUf3NN6DSy",
+   "drive-video:1fmr_lFQ3qFINe6CiBdYt_lUxjx35LTC9",
+   "drive-video:1lzRSP9jvRYvybF6-PKEmAJE-fplMsyDj"
+  ],
+  "own_clips": 5,
+  "web_clips": 0,
+  "music": false,
+  "whisper": null,
+  "transcript": "",
+  "made": "2026-12-10 10:25"
  }
 ]
