@@ -13,6 +13,7 @@
   "carousel:19": "2026-11-22",
   "carousel:2": "2026-11-16",
   "carousel:20": "2026-11-22",
+  "carousel:21": "2026-12-14",
   "carousel:23": "2026-11-21",
   "carousel:25": "2026-11-24",
   "carousel:26": "2026-11-22",
@@ -135,15 +136,15 @@
   "guide:11": "2026-12-13",
   "guide:12": "2026-12-11",
   "guide:13": "2026-12-11",
-  "guide:14": "2026-12-10",
+  "guide:14": "2026-12-14",
   "guide:15": "2026-12-13",
   "guide:16": "2026-12-11",
-  "guide:17": "2026-12-11",
+  "guide:17": "2026-12-14",
   "guide:18": "2026-12-13",
   "guide:19": "2026-12-11",
   "guide:2": "2026-12-12",
   "guide:20": "2026-12-12",
-  "guide:21": "2026-12-11",
+  "guide:21": "2026-12-14",
   "guide:22": "2026-12-13",
   "guide:23": "2026-12-11",
   "guide:24": "2026-12-12",
@@ -152,7 +153,7 @@
   "guide:5": "2026-12-12",
   "guide:6": "2026-12-12",
   "guide:7": "2026-12-13",
-  "guide:8": "2026-12-11",
+  "guide:8": "2026-12-14",
   "guide:9": "2026-12-13",
   "hero:1": "2026-11-16",
   "hero:13": "2026-11-22",
@@ -461,7 +462,7 @@
   "place:277": "2026-12-08",
   "place:28": "2026-11-28",
   "place:29": "2026-11-28",
-  "place:3": "2026-11-28",
+  "place:3": "2026-12-14",
   "place:30": "2026-11-28",
   "place:31": "2026-11-29",
   "place:32": "2026-11-28",
@@ -508,7 +509,7 @@
   "place:7": "2026-11-28",
   "place:70": "2026-11-28",
   "place:71": "2026-11-28",
-  "place:72": "2026-11-28",
+  "place:72": "2026-12-14",
   "place:73": "2026-11-28",
   "place:74": "2026-11-28",
   "place:75": "2026-11-28",
@@ -569,7 +570,7 @@
   "poi:123": "2026-12-03",
   "poi:124": "2026-11-29",
   "poi:125": "2026-12-08",
-  "poi:126": "2026-11-28",
+  "poi:126": "2026-12-14",
   "poi:127": "2026-12-02",
   "poi:128": "2026-12-06",
   "poi:129": "2026-12-02",
@@ -589,7 +590,7 @@
   "poi:141": "2026-12-07",
   "poi:142": "2026-12-07",
   "poi:143": "2026-12-05",
-  "poi:144": "2026-11-28",
+  "poi:144": "2026-12-14",
   "poi:145": "2026-12-12",
   "poi:146": "2026-12-01",
   "poi:147": "2026-12-02",
@@ -706,7 +707,7 @@
   "poi:32": "2026-12-05",
   "poi:33": "2026-12-05",
   "poi:34": "2026-12-04",
-  "poi:35": "2026-11-28",
+  "poi:35": "2026-12-14",
   "poi:36": "2026-12-01",
   "poi:37": "2026-12-09",
   "poi:38": "2026-12-01",
@@ -762,7 +763,7 @@
   "poi:83": "2026-12-04",
   "poi:84": "2026-11-30",
   "poi:85": "2026-12-03",
-  "poi:86": "2026-11-28",
+  "poi:86": "2026-12-14",
   "poi:87": "2026-12-11",
   "poi:88": "2026-12-06",
   "poi:89": "2026-12-07",
@@ -6737,6 +6738,101 @@
    "date": "2026-12-13",
    "h": "049ccfe470b1a054",
    "id": "local:arah_listing_168_1_2017-honda-fit"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "ec94d666a5d8c1c4",
+   "id": "local:arah_listing_178_2_2018-honda-grace"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "ec94d666a5d8c1c4",
+   "id": "local:arah_listing_178_2_2018-honda-grace"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "b14da7997886e4e3",
+   "id": "local:arah_listing_173_1_2011-toyota-axio"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "b14da7997886e4e3",
+   "id": "local:arah_listing_173_1_2011-toyota-axio"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "5602b1995cb19adc",
+   "id": "local:arah_b6_6_toyota-corolla-silver"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "2b58cc4dc00c2df4",
+   "id": "wikimedia:146729861"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "2b58cc4dc00c2df4",
+   "id": "wikimedia:146729861"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "013fd4953e9ed0e1",
+   "id": "wikimedia:61490818"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "013fd4953e9ed0e1",
+   "id": "wikimedia:61490818"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "cd4f96968e49a1cc",
+   "id": "local:arah_b3_9_toyota-corolla-cross-grey"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "d492eaccb2b2ce8c",
+   "id": "wikimedia:131971792"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "d492eaccb2b2ce8c",
+   "id": "wikimedia:131971792"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "f8c2ccc53ad86166",
+   "id": "wikimedia:127661249"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "f8c2ccc53ad86166",
+   "id": "wikimedia:127661249"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "6b739e89f0f5b7c7",
+   "id": "local:arah_b5_2_kia-seltos-red"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "095f64d4d4cc7021",
+   "id": "wikimedia:151931491"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "095f64d4d4cc7021",
+   "id": "wikimedia:151931491"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "058a2e4fdf12262c",
+   "id": "wikimedia:53785632"
+  },
+  {
+   "date": "2026-12-14",
+   "h": "058a2e4fdf12262c",
+   "id": "wikimedia:53785632"
   }
  ],
  "lounge_design": "pass",
@@ -8101,6 +8197,11 @@
    "last_used": "2026-11-28",
    "source": "local"
   },
+  "local:arah_b3_9_toyota-corolla-cross-grey": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
+   "source": "local"
+  },
   "local:arah_b4_10_toyota-hiace-white": {
    "first_used": "2026-12-13",
    "last_used": "2026-12-13",
@@ -8156,6 +8257,11 @@
    "last_used": "2026-12-01",
    "source": "local"
   },
+  "local:arah_b5_2_kia-seltos-red": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
+   "source": "local"
+  },
   "local:arah_b5_5_honda-hrv-white": {
    "first_used": "2026-11-25",
    "last_used": "2026-11-25",
@@ -8184,6 +8290,11 @@
   "local:arah_b6_3_mg-red": {
    "first_used": "2026-11-27",
    "last_used": "2026-11-27",
+   "source": "local"
+  },
+  "local:arah_b6_6_toyota-corolla-silver": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
    "source": "local"
   },
   "local:arah_b6_7_toyota-corolla-lightblue": {
@@ -8461,6 +8572,11 @@
    "last_used": "2026-11-25",
    "source": "local"
   },
+  "local:arah_listing_173_1_2011-toyota-axio": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
+   "source": "local"
+  },
   "local:arah_listing_173_2_2011-toyota-axio": {
    "first_used": "2026-12-06",
    "last_used": "2026-12-06",
@@ -8499,6 +8615,11 @@
   "local:arah_listing_178_1_2018-honda-grace": {
    "first_used": "2026-12-07",
    "last_used": "2026-12-07",
+   "source": "local"
+  },
+  "local:arah_listing_178_2_2018-honda-grace": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
    "source": "local"
   },
   "local:arah_listing_179_1_2015-suzuki-swift": {
@@ -10266,6 +10387,11 @@
    "last_used": "2026-11-25",
    "source": "local"
   },
+  "name:arah_listing_173_1_2011-toyota-axio": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
+   "source": "local"
+  },
   "name:arah_listing_174_2_2020-subaru-impreza": {
    "first_used": "2026-11-26",
    "last_used": "2026-11-26",
@@ -10284,6 +10410,11 @@
   "name:arah_listing_177_2_2018-honda-grace": {
    "first_used": "2026-12-05",
    "last_used": "2026-12-05",
+   "source": "local"
+  },
+  "name:arah_listing_178_2_2018-honda-grace": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
    "source": "local"
   },
   "name:arah_listing_179_1_2015-suzuki-swift": {
@@ -11186,6 +11317,11 @@
    "last_used": "2026-11-29",
    "source": "wikimedia"
   },
+  "name:wikimedia-127661249": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
+   "source": "wikimedia"
+  },
   "name:wikimedia-127661250": {
    "first_used": "2026-12-12",
    "last_used": "2026-12-12",
@@ -11354,6 +11490,11 @@
   "name:wikimedia-151931490": {
    "first_used": "2026-12-13",
    "last_used": "2026-12-13",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-151931491": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
    "source": "wikimedia"
   },
   "name:wikimedia-155227562": {
@@ -11556,6 +11697,11 @@
    "last_used": "2026-12-02",
    "source": "wikimedia"
   },
+  "name:wikimedia-53785632": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
+   "source": "wikimedia"
+  },
   "name:wikimedia-54277445": {
    "first_used": "2026-12-10",
    "last_used": "2026-12-10",
@@ -11594,6 +11740,11 @@
   "name:wikimedia-59695664": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-61490818": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
    "source": "wikimedia"
   },
   "name:wikimedia-66101141": {
@@ -12366,6 +12517,11 @@
    "last_used": "2026-12-02",
    "source": "wikimedia"
   },
+  "wikimedia:127661249": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
+   "source": "wikimedia"
+  },
   "wikimedia:127661250": {
    "first_used": "2026-12-12",
    "last_used": "2026-12-12",
@@ -12399,6 +12555,11 @@
   "wikimedia:131971791": {
    "first_used": "2026-12-09",
    "last_used": "2026-12-09",
+   "source": "wikimedia"
+  },
+  "wikimedia:131971792": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
    "source": "wikimedia"
   },
   "wikimedia:13262588": {
@@ -12616,6 +12777,11 @@
    "last_used": "2026-12-06",
    "source": "wikimedia"
   },
+  "wikimedia:146729861": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
+   "source": "wikimedia"
+  },
   "wikimedia:146730761": {
    "first_used": "2026-11-25",
    "last_used": "2026-11-25",
@@ -12739,6 +12905,11 @@
   "wikimedia:151931490": {
    "first_used": "2026-12-13",
    "last_used": "2026-12-13",
+   "source": "wikimedia"
+  },
+  "wikimedia:151931491": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
    "source": "wikimedia"
   },
   "wikimedia:155227562": {
@@ -13071,6 +13242,11 @@
    "last_used": "2026-12-04",
    "source": "wikimedia"
   },
+  "wikimedia:53785632": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
+   "source": "wikimedia"
+  },
   "wikimedia:54277445": {
    "first_used": "2026-12-10",
    "last_used": "2026-12-10",
@@ -13149,6 +13325,11 @@
   "wikimedia:59695664": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
+   "source": "wikimedia"
+  },
+  "wikimedia:61490818": {
+   "first_used": "2026-12-14",
+   "last_used": "2026-12-14",
    "source": "wikimedia"
   },
   "wikimedia:65834937": {
@@ -16677,6 +16858,41 @@
    "date": "2026-12-13",
    "id": "local:arah_listing_168_1_2017-honda-fit",
    "s": "listing-168"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "local:arah_listing_178_2_2018-honda-grace",
+   "s": "listing-178"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "local:arah_listing_178_2_2018-honda-grace",
+   "s": "listing-178"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "local:arah_listing_173_1_2011-toyota-axio",
+   "s": "listing-173"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "local:arah_listing_173_1_2011-toyota-axio",
+   "s": "listing-173"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "local:arah_b6_6_toyota-corolla-silver",
+   "s": "toyota-corolla-silver"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "local:arah_b3_9_toyota-corolla-cross-grey",
+   "s": "toyota-corolla-cross-grey"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "local:arah_b5_2_kia-seltos-red",
+   "s": "kia-seltos-red"
   }
  ]
 }
