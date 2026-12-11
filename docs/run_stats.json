@@ -1,73 +1,65 @@
 {
- "elapsed_min": 37.9,
+ "elapsed_min": 10.3,
  "times": {
-  "post deal": {
-   "count": 5,
-   "secs": 1166
-  },
-  "search openverse": {
-   "count": 164,
-   "secs": 612
-  },
   "post place": {
    "count": 1,
-   "secs": 417
-  },
-  "download pixabay": {
-   "count": 807,
-   "secs": 275
-  },
-  "reels": {
-   "count": 1,
-   "secs": 163
-  },
-  "download wikimedia": {
-   "count": 173,
-   "secs": 106
+   "secs": 288
   },
   "gemini web search": {
-   "count": 1,
-   "secs": 87
+   "count": 2,
+   "secs": 183
+  },
+  "download pixabay": {
+   "count": 288,
+   "secs": 101
+  },
+  "search openverse": {
+   "count": 108,
+   "secs": 53
+  },
+  "download wikimedia": {
+   "count": 102,
+   "secs": 52
+  },
+  "search wikimedia": {
+   "count": 74,
+   "secs": 39
   },
   "search pixabay": {
-   "count": 172,
-   "secs": 61
+   "count": 109,
+   "secs": 34
+  },
+  "download drive": {
+   "count": 32,
+   "secs": 24
+  },
+  "download openverse": {
+   "count": 24,
+   "secs": 12
+  },
+  "search unsplash": {
+   "count": 40,
+   "secs": 11
   },
   "art director checks": {
    "count": 1,
-   "secs": 55
-  },
-  "search wikimedia": {
-   "count": 71,
-   "secs": 52
-  },
-  "download drive": {
-   "count": 33,
-   "secs": 29
-  },
-  "download openverse": {
-   "count": 44,
-   "secs": 11
+   "secs": 3
   },
   "render pictures": {
-   "count": 37,
-   "secs": 8
-  },
-  "search unsplash": {
-   "count": 18,
-   "secs": 6
+   "count": 6,
+   "secs": 2
   },
   "download local": {
-   "count": 48,
+   "count": 42,
    "secs": 1
   },
-  "post footage": {
-   "count": 2,
+  "reels": {
+   "count": 1,
    "secs": 0
   }
  },
  "ai": {
-  "ok": 68,
+  "ok": 8,
   "fail": 0,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
@@ -79,21 +71,20 @@
   ],
   "model": "gemini-3.8-flash",
   "streak": 0,
-  "secs": 387,
-  "read": 53
+  "secs": 27,
+  "read": 3
  },
  "clip": {
-  "checked": 71,
-  "refused": 11,
+  "checked": 43,
+  "refused": 9,
   "why": {
-   "gift bow": 1,
-   "showroom": 9,
-   "car show": 1
+   "showroom": 8,
+   "race": 1
   }
  },
  "plates": {
-  "photos": 60,
-  "plates": 26
+  "photos": 34,
+  "plates": 12
  },
  "run": "draft",
  "days_done": [

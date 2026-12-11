@@ -262,6 +262,55 @@
    "trial_reel": false
   },
   {
+   "id": "2026-12-14_1600_place",
+   "date": "2026-12-14",
+   "slot": "2026-12-14T16:00:00-05:00",
+   "type": "place",
+   "flags": [
+    "⚠ Art director check: photo prominently features severe potholes and flooded road; unappealing view for promoting a driving route. Look closely before approving.",
+    "Photo of Middle Quarters found online (wikimedia)",
+    "Place named in the photo's own title or article",
+    "1 of 6 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-14/2026-12-14_1600_place_1.jpg",
+    "media/2026-12-14/2026-12-14_1600_place_2.jpg",
+    "media/2026-12-14/2026-12-14_1600_place_3.jpg",
+    "media/2026-12-14/2026-12-14_1600_place_4.jpg",
+    "media/2026-12-14/2026-12-14_1600_place_5.jpg",
+    "media/2026-12-14/2026-12-14_1600_place_6.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia-file:File:Middle Quarters Junction - panoramio.jpg",
+    "name": "wikimedia-48402557d9b9",
+    "source": "wikimedia",
+    "credit": "Photo by pismay, Wikimedia Commons (CC BY-SA 3.0)"
+   },
+   "copy_text": "Middle Quarters Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nMiddle Quarters. Pepper shrimp stop. 🌴\n\nThe roadside pepper shrimp village in St Elizabeth, on the way to YS Falls.\n\nHills, villages and views you cannot see from a resort. Your own car means your own timetable.\n\nGetting there: Pick up at Kingston, Norman Manley, Montego Bay offices, MBJ or OCJ and choose a road.\n\nLeave room for roadside stops. Waterfalls, beaches, jerk and coffee are all a drive away.",
+   "alt": "Scenery in Middle Quarters, Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Middle Quarters Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nMiddle Quarters. Pepper shrimp stop. 🌴\n\nThe roadside pepper shrimp village in St Elizabeth, on the way to YS Falls.\n\nHills, villages and views you cannot see from a resort. Your own car means your own timetable.\n\nGetting there: Pick up at Kingston, Norman Manley, Montego Bay offices, MBJ or OCJ and choose a road.\n\nLeave room for roadside stops. Waterfalls, beaches, jerk and coffee are all a drive away.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental for Middle Quarters, Jamaica\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Alfred Moya, Wikimedia Commons (CC BY 3.0); Photo by wardyboy400, Wikimedia Commons (CC BY 2.0); Photo by Morten Idriss Nygaar…, Wikimedia Commons (CC BY-SA 3.0); Photo by pismay, Wikimedia Commons (CC BY-SA 3.0)\n\n#MiddleQuarters #AirportPickupJamaica #DiscoverTheRealJamaica #VisitJamaica #TravelJamaica",
+   "subject_place": "Middle Quarters",
+   "beat_lines": [
+    "What you will love.",
+    "Getting there.",
+    "Make a day of it.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/4621e8669bf8db76.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/a718869c3ca6696d.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/7c94d8a19e486645.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/3f87967e39ca76ba.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/5bc837f685c2f892.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/8c6fe60ed4ecb591.jpg"
+   ],
+   "status": "pending"
+  },
+  {
    "id": "2026-12-14_1800_deal",
    "date": "2026-12-14",
    "slot": "2026-12-14T18:00:00-05:00",

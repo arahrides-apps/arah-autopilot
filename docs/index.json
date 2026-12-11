@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-11T10:46:39.551433-05:00",
+ "generated": "2026-12-11T13:41:34.945216-05:00",
  "notes": [
-  "Run check · Dec 11 10:46: nothing new to draft, every slot is already filled",
-  "Run check · Reels for 2026-12-14: 6 made · 1 stayed carousels (fewer than 3 real photos)",
-  "Run check · photos used 52 · openverse 164 searches / 648 results, pixabay 172 searches / 8504 results, unsplash 18 searches / 22 results, wikimedia 71 searches / 920 results · stopped early (limit or error): unsplash · Gemini checks answered 68 · open-source photo checks (CLIP): 71 photos looked at, 11 left out (showroom 9, gift bow 1, car show 1) · 26 number plates removed from web photos · web photos left out: 167× taken in another country (foreign streets, plates, weather), 23× its description mentions something we never show (smoking, drugs ...), 21× photographer whose photos were twice wrong for Jamaica, 9× the photo check says: showroom · 5 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia"
+  "Run check · Reels for 2026-12-14: 0 made",
+  "Run check · photos used 19 · openverse 108 searches / 386 results, pixabay 109 searches / 5319 results, unsplash 40 searches / 42 results, wikimedia 74 searches / 911 results · stopped early (limit or error): unsplash · Gemini checks answered 8 · open-source photo checks (CLIP): 43 photos looked at, 9 left out (showroom 8, race 1) · 12 number plates removed from web photos · web photos left out: 86× taken in another country (foreign streets, plates, weather), 10× its description mentions something we never show (smoking, drugs ...), 8× the photo check says: showroom, 6× photographer whose photos were twice wrong for Jamaica · 2 planned posts became another type (no fitting photo)",
+  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia",
+  "Skipped the 07:00 post on 2026-12-14: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
  ],
  "posts": [
   {
@@ -9000,6 +9000,55 @@
    "reel_kind": "price story Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
    "reel": "media/2026-12-14/2026-12-14_1400_deal.mp4",
    "trial_reel": false
+  },
+  {
+   "id": "2026-12-14_1600_place",
+   "date": "2026-12-14",
+   "slot": "2026-12-14T16:00:00-05:00",
+   "type": "place",
+   "flags": [
+    "⚠ Art director check: photo prominently features severe potholes and flooded road; unappealing view for promoting a driving route. Look closely before approving.",
+    "Photo of Middle Quarters found online (wikimedia)",
+    "Place named in the photo's own title or article",
+    "1 of 6 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-14/2026-12-14_1600_place_1.jpg",
+    "media/2026-12-14/2026-12-14_1600_place_2.jpg",
+    "media/2026-12-14/2026-12-14_1600_place_3.jpg",
+    "media/2026-12-14/2026-12-14_1600_place_4.jpg",
+    "media/2026-12-14/2026-12-14_1600_place_5.jpg",
+    "media/2026-12-14/2026-12-14_1600_place_6.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia-file:File:Middle Quarters Junction - panoramio.jpg",
+    "name": "wikimedia-48402557d9b9",
+    "source": "wikimedia",
+    "credit": "Photo by pismay, Wikimedia Commons (CC BY-SA 3.0)"
+   },
+   "copy_text": "Middle Quarters Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nMiddle Quarters. Pepper shrimp stop. 🌴\n\nThe roadside pepper shrimp village in St Elizabeth, on the way to YS Falls.\n\nHills, villages and views you cannot see from a resort. Your own car means your own timetable.\n\nGetting there: Pick up at Kingston, Norman Manley, Montego Bay offices, MBJ or OCJ and choose a road.\n\nLeave room for roadside stops. Waterfalls, beaches, jerk and coffee are all a drive away.",
+   "alt": "Scenery in Middle Quarters, Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Middle Quarters Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nMiddle Quarters. Pepper shrimp stop. 🌴\n\nThe roadside pepper shrimp village in St Elizabeth, on the way to YS Falls.\n\nHills, villages and views you cannot see from a resort. Your own car means your own timetable.\n\nGetting there: Pick up at Kingston, Norman Manley, Montego Bay offices, MBJ or OCJ and choose a road.\n\nLeave room for roadside stops. Waterfalls, beaches, jerk and coffee are all a drive away.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental for Middle Quarters, Jamaica\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Alfred Moya, Wikimedia Commons (CC BY 3.0); Photo by wardyboy400, Wikimedia Commons (CC BY 2.0); Photo by Morten Idriss Nygaar…, Wikimedia Commons (CC BY-SA 3.0); Photo by pismay, Wikimedia Commons (CC BY-SA 3.0)\n\n#MiddleQuarters #AirportPickupJamaica #DiscoverTheRealJamaica #VisitJamaica #TravelJamaica",
+   "subject_place": "Middle Quarters",
+   "beat_lines": [
+    "What you will love.",
+    "Getting there.",
+    "Make a day of it.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/4621e8669bf8db76.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/a718869c3ca6696d.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/7c94d8a19e486645.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/3f87967e39ca76ba.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/5bc837f685c2f892.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/8c6fe60ed4ecb591.jpg"
+   ],
+   "status": "pending"
   },
   {
    "id": "2026-12-14_1800_deal",
