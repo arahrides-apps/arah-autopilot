@@ -166,5 +166,61 @@
   "whisper": null,
   "transcript": "",
   "made": "2026-12-10 10:25"
+ },
+ {
+  "id": "montage-coast-drive-2026-12-11",
+  "kind": "montage",
+  "theme": "coast-drive",
+  "name": "a drive along the coast (montage)",
+  "video": "footage/montage-coast-drive-2026-12-11.mp4",
+  "cover": "footage/montage-coast-drive-2026-12-11.jpg",
+  "hook": "Jamaica's coast is better by car",
+  "caption": "Windows down, sea breeze inna your face, and not a soul rushing you. \nPull over fi watch the planes, soak in the view, and move pon your own time. \nRent your wheels on Arah Rides and take the coast road your way.",
+  "topic": "a drive along the coast",
+  "talking": false,
+  "captions": true,
+  "cut_seconds": 0,
+  "seconds": 12.2,
+  "clips": [
+   "drive-video:1JPRBZvpKRsepQ6f8oRGRBRnwMlfCz1xj",
+   "drive-video:1dEcU98zL24-yanaiSylu0ilnBv1USBly",
+   "drive-video:1Q2bafhNIAghGjs5we7TYwtJaB49j5GC1",
+   "drive-video:10oktjzOmeZzyFLRmuGcBgowxshxi4mNO",
+   "drive-video:1y_e1ra5_6JABonML8wlZcCd7vccC-3xS"
+  ],
+  "own_clips": 5,
+  "web_clips": 0,
+  "music": false,
+  "whisper": null,
+  "transcript": "",
+  "made": "2026-12-11 11:34"
+ },
+ {
+  "id": "montage-land-and-drive-2026-12-11",
+  "kind": "montage",
+  "theme": "land-and-drive",
+  "name": "landing and hitting the road (montage)",
+  "video": "footage/montage-land-and-drive-2026-12-11.mp4",
+  "cover": "footage/montage-land-and-drive-2026-12-11.jpg",
+  "hook": "Land. Grab your car. Go.",
+  "caption": "Touchdown in Jamaica and bypass the airport fuss completely. \nGrab your ride, take the coast road, and discover the sweet spots only locals know. \nReal island freedom starts the second you land.",
+  "topic": "landing and hitting the road",
+  "talking": false,
+  "captions": true,
+  "cut_seconds": 0,
+  "seconds": 12.2,
+  "clips": [
+   "drive-video:1VieZPC7qIIE4NW1-h9dqS1a8mWDdHGA2",
+   "drive-video:1XckaOEohm9kV0ahGqW7Zy2Rv7Lnh1i_D",
+   "drive-video:1NOKRgowxxUFxQCZt7aZRB6gBkM5oZ8PK",
+   "drive-video:1Nqlbqpc7uSS-cPXbWeMSSNcAO_qnA_b1",
+   "drive-video:1e6BuogkgrtsU3Co3VlPE5EQBpP1WV_FQ"
+  ],
+  "own_clips": 5,
+  "web_clips": 0,
+  "music": false,
+  "whisper": null,
+  "transcript": "",
+  "made": "2026-12-11 11:35"
  }
 ]
