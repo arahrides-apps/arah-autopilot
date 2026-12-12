@@ -1,65 +1,73 @@
 {
- "elapsed_min": 10.3,
+ "elapsed_min": 31.8,
  "times": {
-  "post place": {
-   "count": 1,
-   "secs": 288
-  },
   "gemini web search": {
+   "count": 5,
+   "secs": 384
+  },
+  "post place": {
    "count": 2,
-   "secs": 183
+   "secs": 376
   },
   "download pixabay": {
-   "count": 288,
-   "secs": 101
+   "count": 1461,
+   "secs": 371
   },
-  "search openverse": {
-   "count": 108,
-   "secs": 53
-  },
-  "download wikimedia": {
-   "count": 102,
-   "secs": 52
-  },
-  "search wikimedia": {
-   "count": 74,
-   "secs": 39
-  },
-  "search pixabay": {
-   "count": 109,
-   "secs": 34
-  },
-  "download drive": {
-   "count": 32,
-   "secs": 24
-  },
-  "download openverse": {
-   "count": 24,
-   "secs": 12
-  },
-  "search unsplash": {
-   "count": 40,
-   "secs": 11
-  },
-  "art director checks": {
-   "count": 1,
-   "secs": 3
-  },
-  "render pictures": {
-   "count": 6,
-   "secs": 2
-  },
-  "download local": {
-   "count": 42,
-   "secs": 1
+  "post deal": {
+   "count": 3,
+   "secs": 296
   },
   "reels": {
    "count": 1,
+   "secs": 267
+  },
+  "search wikimedia": {
+   "count": 255,
+   "secs": 155
+  },
+  "search openverse": {
+   "count": 445,
+   "secs": 93
+  },
+  "search pixabay": {
+   "count": 445,
+   "secs": 90
+  },
+  "download wikimedia": {
+   "count": 303,
+   "secs": 64
+  },
+  "art director checks": {
+   "count": 1,
+   "secs": 27
+  },
+  "download openverse": {
+   "count": 91,
+   "secs": 22
+  },
+  "download drive": {
+   "count": 32,
+   "secs": 21
+  },
+  "search unsplash": {
+   "count": 30,
+   "secs": 8
+  },
+  "render pictures": {
+   "count": 33,
+   "secs": 7
+  },
+  "download local": {
+   "count": 46,
+   "secs": 1
+  },
+  "post footage": {
+   "count": 2,
    "secs": 0
   }
  },
  "ai": {
-  "ok": 8,
+  "ok": 45,
   "fail": 0,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
@@ -67,27 +75,31 @@
   "errors": [
    "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
    "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
-   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)"
+   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
+   "gemini-3.6-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)"
   ],
   "model": "gemini-3.8-flash",
   "streak": 0,
-  "secs": 27,
-  "read": 3
+  "secs": 161,
+  "read": 25
  },
  "clip": {
-  "checked": 43,
-  "refused": 9,
+  "checked": 110,
+  "refused": 18,
   "why": {
-   "showroom": 8,
-   "race": 1
+   "car show": 1,
+   "showroom": 14,
+   "gift bow": 1,
+   "race": 1,
+   "smoking": 1
   }
  },
  "plates": {
-  "photos": 34,
-  "plates": 12
+  "photos": 88,
+  "plates": 36
  },
  "run": "draft",
  "days_done": [
-  "2026-12-14"
+  "2026-12-15"
  ]
 }
