@@ -28,7 +28,7 @@
   "carousel:9": "2026-12-12",
   "chat:0": "2026-11-25",
   "chat:1": "2026-11-25",
-  "chat:10": "2026-11-25",
+  "chat:10": "2026-12-15",
   "chat:11": "2026-12-15",
   "chat:12": "2026-11-25",
   "chat:13": "2026-11-27",
@@ -134,7 +134,7 @@
   "experience:9": "2026-11-18",
   "guide:0": "2026-12-15",
   "guide:1": "2026-12-14",
-  "guide:10": "2026-12-14",
+  "guide:10": "2026-12-16",
   "guide:11": "2026-12-15",
   "guide:12": "2026-12-14",
   "guide:13": "2026-12-14",
@@ -150,12 +150,12 @@
   "guide:22": "2026-12-16",
   "guide:23": "2026-12-14",
   "guide:24": "2026-12-15",
-  "guide:3": "2026-12-14",
+  "guide:3": "2026-12-16",
   "guide:4": "2026-12-16",
   "guide:5": "2026-12-15",
   "guide:6": "2026-12-15",
-  "guide:7": "2026-12-13",
-  "guide:8": "2026-12-14",
+  "guide:7": "2026-12-16",
+  "guide:8": "2026-12-16",
   "guide:9": "2026-12-15",
   "hero:1": "2026-11-16",
   "hero:13": "2026-11-22",
@@ -689,14 +689,14 @@
   "poi:227": "2026-12-12",
   "poi:228": "2026-12-07",
   "poi:229": "2026-12-04",
-  "poi:23": "2026-11-30",
+  "poi:23": "2026-12-16",
   "poi:230": "2026-12-04",
   "poi:231": "2026-12-05",
   "poi:232": "2026-12-03",
   "poi:233": "2026-12-06",
   "poi:234": "2026-12-06",
   "poi:235": "2026-12-06",
-  "poi:236": "2026-11-30",
+  "poi:236": "2026-12-16",
   "poi:237": "2026-11-30",
   "poi:238": "2026-11-30",
   "poi:24": "2026-12-07",
@@ -739,7 +739,7 @@
   "poi:58": "2026-12-04",
   "poi:59": "2026-12-08",
   "poi:6": "2026-12-02",
-  "poi:60": "2026-11-30",
+  "poi:60": "2026-12-16",
   "poi:61": "2026-12-08",
   "poi:62": "2026-12-14",
   "poi:63": "2026-12-05",
@@ -7013,6 +7013,21 @@
    "date": "2026-12-16",
    "h": "c0a4c6de8e77015b",
    "id": "wikimedia:21660703"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "7f9d1c14ad29238f",
+   "id": "wikimedia-file:File:Appleton Estate Jamaica November 2012.jpg"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "b191c195d3d3c2d2",
+   "id": "wikimedia-file:File:Escoveitch fish Jamaica.jpg"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "b191c195d3d3c2d2",
+   "id": "wikimedia-file:File:Escoveitch fish Jamaica.jpg"
   }
  ],
  "lounge_design": "pass",
@@ -11957,6 +11972,11 @@
    "last_used": "2026-12-02",
    "source": "wikimedia"
   },
+  "name:wikimedia-531a241b91ed": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
+   "source": "wikimedia"
+  },
   "name:wikimedia-53785632": {
    "first_used": "2026-12-14",
    "last_used": "2026-12-14",
@@ -12482,6 +12502,11 @@
    "last_used": "2026-12-12",
    "source": "wikimedia"
   },
+  "wikimedia-file:File:Appleton Estate Jamaica November 2012.jpg": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
+   "source": "wikimedia"
+  },
   "wikimedia-file:File:BK Blue MBJ.jpg": {
    "first_used": "2026-12-08",
    "last_used": "2026-12-08",
@@ -12535,6 +12560,11 @@
   "wikimedia-file:File:Enchanted gardens pool.jpg": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
+   "source": "wikimedia"
+  },
+  "wikimedia-file:File:Escoveitch fish Jamaica.jpg": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
    "source": "wikimedia"
   },
   "wikimedia-file:File:Falmouth, Jamaica I.jpg": {

@@ -281,6 +281,74 @@
    "status": "pending"
   },
   {
+   "id": "2026-12-16_1600_spotlight",
+   "date": "2026-12-16",
+   "slot": "2026-12-16T16:00:00-05:00",
+   "type": "spotlight",
+   "flags": [
+    "Left out a photo that did not show Appleton Estate",
+    "Left out a photo that did not show Middle Quarters",
+    "Left out a photo that did not show Treasure Beach",
+    "Left out a photo that did not show Negril jerk and seafood",
+    "Left out a photo that did not show Negril jerk and seafood",
+    "Photo of Negril jerk and seafood found online (wikimedia)",
+    "Place named in the photo's own title or article",
+    "1 of 7 slides have photos",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2026-12-16/2026-12-16_1600_spotlight_1.jpg",
+    "media/2026-12-16/2026-12-16_1600_spotlight_2.jpg",
+    "media/2026-12-16/2026-12-16_1600_spotlight_3.jpg",
+    "media/2026-12-16/2026-12-16_1600_spotlight_4.jpg",
+    "media/2026-12-16/2026-12-16_1600_spotlight_5.jpg",
+    "media/2026-12-16/2026-12-16_1600_spotlight_6.jpg",
+    "media/2026-12-16/2026-12-16_1600_spotlight_7.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia-file:File:Escoveitch fish Jamaica.jpg",
+    "name": "wikimedia-531a241b91ed",
+    "source": "wikimedia",
+    "credit": "Photo by Xaymacan, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "copy_text": "Negril jerk and seafood. Come hungry. 📍\n\nNegril jerk and seafood, Westmoreland. Drum-pan and cliffside jerk stops, seafood grills and local bakeries.\nWhat to order: Roadside jerk chicken, grilled seafood, and a patty in coco bread.\nPick up your car at Montego Bay and drive there on your own time.",
+   "alt": "Negril jerk and seafood, Westmoreland, Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Negril, Jamaica",
+    "id": "110074689016001"
+   },
+   "caption": "Negril jerk and seafood. Come hungry. 📍\n\nNegril jerk and seafood, Westmoreland. Drum-pan and cliffside jerk stops, seafood grills and local bakeries.\nWhat to order: Roadside jerk chicken, grilled seafood, and a patty in coco bread.\nPick up your car at Montego Bay and drive there on your own time.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental for Negril, Jamaica | Pickup at MBJ\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Indrajit Das, Wikimedia Commons (CC BY-SA 4.0); Photo by Raimond Spekking, Wikimedia Commons (CC BY-SA 4.0); Photo by Raychristofer, Wikimedia Commons (CC BY-SA 4.0); Photo by Acampbell3000, Wikimedia Commons (CC BY 3.0); Photo by Gogerr, Wikimedia Commons (CC BY-SA 4.0); Photo by pismay, Wikimedia Commons (CC BY-SA 3.0); kurmanstaff (CC BY, via Openverse); Photo by Alexas_Fotos on Pixabay; Photo by halfpintohoney on Pixabay; Photo by Xaymacan, Wikimedia Commons (CC BY-SA 4.0)\n\n#NegrilJamaica #BluefieldsBeach #JamaicaRentalCar #DiscoverTheRealJamaica #JamaicaRoadTrip",
+   "subject_place": "Negril jerk and seafood, Westmoreland",
+   "beat_lines": [
+    "📍 Negril jerk and seafood, Westmoreland",
+    "Order: Roadside jerk chicken",
+    "Pick up your car at Montego Bay.",
+    "Book in minutes at arahrides.com"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b60ebb0b3da1b498.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/cd07734423d3be90.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b03a563f6bf4731b.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/bd4717e99c7b020b.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/69afc67b7e97483a.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/8c6fe60ed4ecb591.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/openverse/9b5def3378af3514.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/232ec8a63d726c29.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/288338e086a69656.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/6057b383bdf99e5f_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/5ce0cbb179e24648.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/694acdec4847bdd4.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/aef25e341e0c23ed.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/25a5a8afffc60a8d.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/91f1da2825b9cf6f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/eb1f1affb9c83ca0.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/96089e0e4260aaac.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/2b7f2efade93d5fc.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/9b871f5f8f79873a.jpg"
+   ],
+   "status": "pending"
+  },
+  {
    "id": "2026-12-16_2000_footage",
    "date": "2026-12-16",
    "slot": "2026-12-16T20:00:00-05:00",

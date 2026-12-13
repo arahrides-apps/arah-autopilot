@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-13T05:00:02.482231-05:00",
+ "generated": "2026-12-13T08:51:43.156547-05:00",
  "notes": [
-  "Run check · Reels for 2026-12-16: 6 made · 1 stayed carousels (fewer than 3 real photos)",
-  "Run check · photos used 73 · openverse 439 searches / 2063 results, pixabay 439 searches / 21681 results, unsplash 24 searches / 27 results, wikimedia 225 searches / 2936 results · stopped early (limit or error): unsplash · Gemini checks answered 47 · open-source photo checks (CLIP): 115 photos looked at, 25 left out (showroom 19, race 2, products 2, gift bow 1, car show 1) · 40 number plates removed from web photos · web photos left out: 341× taken in another country (foreign streets, plates, weather), 47× its description mentions something we never show (smoking, drugs ...), 19× the photo check says: showroom, 5× photographer whose photos were twice wrong for Jamaica · 6 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia",
+  "Run check · Reels for 2026-12-16: 0 made",
+  "Run check · photos used 66 · openverse 366 searches / 1701 results, pixabay 366 searches / 18073 results, unsplash 30 searches / 64 results, wikimedia 172 searches / 2088 results · stopped early (limit or error): unsplash · Gemini checks answered 33 · open-source photo checks (CLIP): 116 photos looked at, 26 left out (showroom 18, products 4, race 1, gift bow 1, car show 1, animal close-up 1) · 30 number plates removed from web photos · web photos left out: 238× taken in another country (foreign streets, plates, weather), 28× its description mentions something we never show (smoking, drugs ...), 22× photographer whose photos were twice wrong for Jamaica, 18× the photo check says: showroom · 1 planned posts became another type (no fitting photo)",
+  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia",
   "Skipped the 07:00 post on 2026-12-14: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 07:00 post on 2026-12-15: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 14:00 post on 2026-12-15: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
@@ -8733,6 +8733,74 @@
    "caption": "Blue Mountains morning. 👉\n\nSwipe for the plan.\n\n• Start early: Leave Kingston before sunrise.\n• Coffee: Taste Blue Mountain coffee where it grows.\n• Hike: Blue Mountain Peak is 2,256 m.\n• Book your car: arahrides.com or WhatsApp Winston: wa.me/12013713152\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental in Kingston, Jamaica | Pickup at Norman Manley Airport\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Dario DeCasseres, Wikimedia Commons (CC BY-SA 4.0)\n\n#KingstonJamaica #RentACarJamaica #DiscoverTheRealJamaica #TravelJamaica #JamaicaVacation",
    "raw": [
     "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/eabb12f5d6cf5c6c.jpg"
+   ],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-16_1600_spotlight",
+   "date": "2026-12-16",
+   "slot": "2026-12-16T16:00:00-05:00",
+   "type": "spotlight",
+   "flags": [
+    "Left out a photo that did not show Appleton Estate",
+    "Left out a photo that did not show Middle Quarters",
+    "Left out a photo that did not show Treasure Beach",
+    "Left out a photo that did not show Negril jerk and seafood",
+    "Left out a photo that did not show Negril jerk and seafood",
+    "Photo of Negril jerk and seafood found online (wikimedia)",
+    "Place named in the photo's own title or article",
+    "1 of 7 slides have photos",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2026-12-16/2026-12-16_1600_spotlight_1.jpg",
+    "media/2026-12-16/2026-12-16_1600_spotlight_2.jpg",
+    "media/2026-12-16/2026-12-16_1600_spotlight_3.jpg",
+    "media/2026-12-16/2026-12-16_1600_spotlight_4.jpg",
+    "media/2026-12-16/2026-12-16_1600_spotlight_5.jpg",
+    "media/2026-12-16/2026-12-16_1600_spotlight_6.jpg",
+    "media/2026-12-16/2026-12-16_1600_spotlight_7.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia-file:File:Escoveitch fish Jamaica.jpg",
+    "name": "wikimedia-531a241b91ed",
+    "source": "wikimedia",
+    "credit": "Photo by Xaymacan, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "copy_text": "Negril jerk and seafood. Come hungry. 📍\n\nNegril jerk and seafood, Westmoreland. Drum-pan and cliffside jerk stops, seafood grills and local bakeries.\nWhat to order: Roadside jerk chicken, grilled seafood, and a patty in coco bread.\nPick up your car at Montego Bay and drive there on your own time.",
+   "alt": "Negril jerk and seafood, Westmoreland, Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Negril, Jamaica",
+    "id": "110074689016001"
+   },
+   "caption": "Negril jerk and seafood. Come hungry. 📍\n\nNegril jerk and seafood, Westmoreland. Drum-pan and cliffside jerk stops, seafood grills and local bakeries.\nWhat to order: Roadside jerk chicken, grilled seafood, and a patty in coco bread.\nPick up your car at Montego Bay and drive there on your own time.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental for Negril, Jamaica | Pickup at MBJ\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Indrajit Das, Wikimedia Commons (CC BY-SA 4.0); Photo by Raimond Spekking, Wikimedia Commons (CC BY-SA 4.0); Photo by Raychristofer, Wikimedia Commons (CC BY-SA 4.0); Photo by Acampbell3000, Wikimedia Commons (CC BY 3.0); Photo by Gogerr, Wikimedia Commons (CC BY-SA 4.0); Photo by pismay, Wikimedia Commons (CC BY-SA 3.0); kurmanstaff (CC BY, via Openverse); Photo by Alexas_Fotos on Pixabay; Photo by halfpintohoney on Pixabay; Photo by Xaymacan, Wikimedia Commons (CC BY-SA 4.0)\n\n#NegrilJamaica #BluefieldsBeach #JamaicaRentalCar #DiscoverTheRealJamaica #JamaicaRoadTrip",
+   "subject_place": "Negril jerk and seafood, Westmoreland",
+   "beat_lines": [
+    "📍 Negril jerk and seafood, Westmoreland",
+    "Order: Roadside jerk chicken",
+    "Pick up your car at Montego Bay.",
+    "Book in minutes at arahrides.com"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b60ebb0b3da1b498.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/cd07734423d3be90.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b03a563f6bf4731b.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/bd4717e99c7b020b.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/69afc67b7e97483a.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/8c6fe60ed4ecb591.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/openverse/9b5def3378af3514.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/232ec8a63d726c29.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/288338e086a69656.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/6057b383bdf99e5f_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/5ce0cbb179e24648.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/694acdec4847bdd4.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/aef25e341e0c23ed.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/25a5a8afffc60a8d.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/91f1da2825b9cf6f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/eb1f1affb9c83ca0.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/96089e0e4260aaac.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/2b7f2efade93d5fc.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/9b871f5f8f79873a.jpg"
    ],
    "status": "pending"
   },
