@@ -278,5 +278,61 @@
   "whisper": null,
   "transcript": "",
   "made": "2026-12-12 11:52"
+ },
+ {
+  "id": "montage-coconut-stop-2026-12-13",
+  "kind": "montage",
+  "theme": "coconut-stop",
+  "name": "the roadside coconut stop (montage)",
+  "video": "footage/montage-coconut-stop-2026-12-13.mp4",
+  "cover": "footage/montage-coconut-stop-2026-12-13.jpg",
+  "hook": "The stop every road trip needs",
+  "caption": "No proper Jamaica road trip complete without a coconut stop. \nIce-cold jelly water, big smiles, and supporting the roadside vendors along the way. \nPure vibes before you hit the road again.",
+  "topic": "the roadside coconut stop",
+  "talking": false,
+  "captions": true,
+  "cut_seconds": 0,
+  "seconds": 12.2,
+  "clips": [
+   "drive-video:1UM20iQZrTJ5e_dUUdda5kVN1qdn5cKGY",
+   "drive-video:1kKZHh78OIcKMMKIeYuziRWKCAVunr_Rc",
+   "drive-video:15_kbdcYPr2v3BBb2za0qcs0Yx__sei1t",
+   "drive-video:1fmr_lFQ3qFINe6CiBdYt_lUxjx35LTC9",
+   "drive-video:1JndI_6ZU8ezW5XBvxcO3wKdFrC3-oVfC"
+  ],
+  "own_clips": 5,
+  "web_clips": 0,
+  "music": false,
+  "whisper": null,
+  "transcript": "",
+  "made": "2026-12-13 09:40"
+ },
+ {
+  "id": "montage-coast-drive-2026-12-13",
+  "kind": "montage",
+  "theme": "coast-drive",
+  "name": "a drive along the coast (montage)",
+  "video": "footage/montage-coast-drive-2026-12-13.mp4",
+  "cover": "footage/montage-coast-drive-2026-12-13.jpg",
+  "hook": "Jamaica's coast is better by car",
+  "caption": "Coast road hits different when you set di pace.\nWindows down, sea breeze inna yuh face, and no tour guide fi rush you.\nBook the ride, find a spot by the water, and just tek time.",
+  "topic": "a drive along the coast",
+  "talking": false,
+  "captions": true,
+  "cut_seconds": 0,
+  "seconds": 12.2,
+  "clips": [
+   "drive-video:1JPRBZvpKRsepQ6f8oRGRBRnwMlfCz1xj",
+   "drive-video:1dEcU98zL24-yanaiSylu0ilnBv1USBly",
+   "drive-video:1Q2bafhNIAghGjs5we7TYwtJaB49j5GC1",
+   "drive-video:10oktjzOmeZzyFLRmuGcBgowxshxi4mNO",
+   "drive-video:1y_e1ra5_6JABonML8wlZcCd7vccC-3xS"
+  ],
+  "own_clips": 5,
+  "web_clips": 0,
+  "music": false,
+  "whisper": null,
+  "transcript": "",
+  "made": "2026-12-13 09:41"
  }
 ]
