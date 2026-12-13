@@ -23,12 +23,13 @@
   "carousel:4": "2026-11-21",
   "carousel:5": "2026-11-21",
   "carousel:6": "2026-12-10",
+  "carousel:7": "2026-12-16",
   "carousel:8": "2026-11-22",
   "carousel:9": "2026-12-12",
   "chat:0": "2026-11-25",
   "chat:1": "2026-11-25",
   "chat:10": "2026-11-25",
-  "chat:11": "2026-11-25",
+  "chat:11": "2026-12-15",
   "chat:12": "2026-11-25",
   "chat:13": "2026-11-27",
   "chat:14": "2026-11-25",
@@ -138,19 +139,19 @@
   "guide:12": "2026-12-14",
   "guide:13": "2026-12-14",
   "guide:14": "2026-12-14",
-  "guide:15": "2026-12-13",
+  "guide:15": "2026-12-16",
   "guide:16": "2026-12-14",
   "guide:17": "2026-12-14",
-  "guide:18": "2026-12-13",
+  "guide:18": "2026-12-16",
   "guide:19": "2026-12-14",
   "guide:2": "2026-12-15",
   "guide:20": "2026-12-15",
   "guide:21": "2026-12-14",
-  "guide:22": "2026-12-13",
+  "guide:22": "2026-12-16",
   "guide:23": "2026-12-14",
   "guide:24": "2026-12-15",
   "guide:3": "2026-12-14",
-  "guide:4": "2026-12-13",
+  "guide:4": "2026-12-16",
   "guide:5": "2026-12-15",
   "guide:6": "2026-12-15",
   "guide:7": "2026-12-13",
@@ -167,6 +168,7 @@
   "hero:21": "2026-11-22",
   "hero:22": "2026-11-16",
   "hero:23": "2026-11-17",
+  "hero:24": "2026-12-16",
   "hero:27": "2026-11-16",
   "hero:28": "2026-11-16",
   "hero:3": "2026-11-19",
@@ -174,6 +176,7 @@
   "hero:31": "2026-11-14",
   "hero:32": "2026-11-22",
   "hero:33": "2026-11-23",
+  "hero:34": "2026-12-16",
   "hero:35": "2026-11-20",
   "hero:36": "2026-11-16",
   "hero:37": "2026-11-17",
@@ -496,7 +499,7 @@
   "place:57": "2026-11-28",
   "place:58": "2026-12-14",
   "place:59": "2026-11-28",
-  "place:6": "2026-11-28",
+  "place:6": "2026-12-16",
   "place:60": "2026-12-13",
   "place:61": "2026-11-28",
   "place:62": "2026-11-28",
@@ -596,13 +599,13 @@
   "poi:146": "2026-12-01",
   "poi:147": "2026-12-02",
   "poi:148": "2026-12-12",
-  "poi:149": "2026-11-29",
+  "poi:149": "2026-12-16",
   "poi:15": "2026-12-13",
   "poi:150": "2026-12-14",
   "poi:151": "2026-12-09",
   "poi:152": "2026-12-12",
   "poi:153": "2026-12-01",
-  "poi:154": "2026-11-30",
+  "poi:154": "2026-12-16",
   "poi:155": "2026-12-06",
   "poi:156": "2026-12-07",
   "poi:157": "2026-12-02",
@@ -622,7 +625,7 @@
   "poi:17": "2026-12-01",
   "poi:170": "2026-12-15",
   "poi:171": "2026-12-06",
-  "poi:172": "2026-11-30",
+  "poi:172": "2026-12-16",
   "poi:173": "2026-12-05",
   "poi:174": "2026-12-06",
   "poi:175": "2026-12-12",
@@ -657,7 +660,7 @@
   "poi:200": "2026-12-10",
   "poi:201": "2026-12-12",
   "poi:202": "2026-12-03",
-  "poi:203": "2026-11-30",
+  "poi:203": "2026-12-16",
   "poi:204": "2026-12-14",
   "poi:205": "2026-12-13",
   "poi:206": "2026-12-09",
@@ -6945,6 +6948,71 @@
    "date": "2026-12-15",
    "h": "cedad6cc0cec6d3c",
    "id": "wikimedia:20033619"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "219982e4781841c9",
+   "id": "drive:13iyse6RyMxKPmU51l6wdwAJWTH9zjbu0"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "219982e4781841c9",
+   "id": "drive:13iyse6RyMxKPmU51l6wdwAJWTH9zjbu0"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "411f66f6f8189a1c",
+   "id": "drive:17Tm4L-s52Nbw5TmDvacgwmXh_8IhAbqg"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "411f66f6f8189a1c",
+   "id": "drive:17Tm4L-s52Nbw5TmDvacgwmXh_8IhAbqg"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "9acfc7657b32ace0",
+   "id": "wikimedia:161081806"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "9acfc7657b32ace0",
+   "id": "wikimedia:161081806"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "3b39333739d4564a",
+   "id": "drive:1XbCMhsD4fBu3D1CgOT-VvJqbOhu0I1sP"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "0468080038136664",
+   "id": "wikimedia:125820874"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "0468080038136664",
+   "id": "wikimedia:125820874"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "0b85959c665ecfcb",
+   "id": "drive:1sE7yp9n8YFbJOKtnYBWEm6PTbdFMpdFy"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "0b85959c665ecfcb",
+   "id": "drive:1sE7yp9n8YFbJOKtnYBWEm6PTbdFMpdFy"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "c0a4c6de8e77015b",
+   "id": "wikimedia:21660703"
+  },
+  {
+   "date": "2026-12-16",
+   "h": "c0a4c6de8e77015b",
+   "id": "wikimedia:21660703"
   }
  ],
  "lounge_design": "pass",
@@ -7034,6 +7102,11 @@
    "last_used": "2026-11-14",
    "source": "drive"
   },
+  "drive:13iyse6RyMxKPmU51l6wdwAJWTH9zjbu0": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
+   "source": "drive"
+  },
   "drive:13tZIAXcok57KdmYZzLNKXo5UP_hXlpIB": {
    "first_used": "2026-11-24",
    "last_used": "2026-11-24",
@@ -7102,6 +7175,11 @@
   "drive:17PbmT1IZ0kVgKBTADlxkHlYnVE8o8dES": {
    "first_used": "2026-12-10",
    "last_used": "2026-12-10",
+   "source": "drive"
+  },
+  "drive:17Tm4L-s52Nbw5TmDvacgwmXh_8IhAbqg": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
    "source": "drive"
   },
   "drive:17mLmmMTbglDDeP-teBpNlBP_n97OCMjU": {
@@ -7629,6 +7707,11 @@
    "last_used": "2026-11-19",
    "source": "drive"
   },
+  "drive:1XbCMhsD4fBu3D1CgOT-VvJqbOhu0I1sP": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
+   "source": "drive"
+  },
   "drive:1Y1o7OLwLr4QFz3K_Hdid2a4LKhIndyEa": {
    "first_used": "2026-11-15",
    "last_used": "2026-11-15",
@@ -7997,6 +8080,11 @@
   "drive:1sDj4HGDJxQghuxB1yX394QoyU8wFT9sa": {
    "first_used": "2026-11-18",
    "last_used": "2026-11-18",
+   "source": "drive"
+  },
+  "drive:1sE7yp9n8YFbJOKtnYBWEm6PTbdFMpdFy": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
    "source": "drive"
   },
   "drive:1sEL3jt-SBB54TAER0D3C1Q3l7rQATurM": {
@@ -9799,6 +9887,11 @@
    "last_used": "2026-11-14",
    "source": "drive"
   },
+  "name:DSC_1457": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
+   "source": "drive"
+  },
   "name:DSC_1459": {
    "first_used": "2026-11-29",
    "last_used": "2026-11-29",
@@ -10944,6 +11037,11 @@
    "last_used": "2026-11-14",
    "source": "drive"
   },
+  "name:dark_yaris_cross_beach_portrait": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
+   "source": "drive"
+  },
   "name:dark_yaris_cross_beach_wide": {
    "first_used": "2026-11-28",
    "last_used": "2026-11-28",
@@ -11153,6 +11251,11 @@
    "first_used": "2026-10-07",
    "last_used": "2026-10-07",
    "source": "seed"
+  },
+  "name:red_mg_hs_front_right": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
+   "source": "drive"
   },
   "name:red_mg_studio_dealer": {
    "first_used": "2026-12-09",
@@ -11439,6 +11542,11 @@
    "last_used": "2026-11-27",
    "source": "wikimedia"
   },
+  "name:wikimedia-125820874": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
+   "source": "wikimedia"
+  },
   "name:wikimedia-126486858": {
    "first_used": "2026-11-29",
    "last_used": "2026-11-29",
@@ -11644,6 +11752,11 @@
    "last_used": "2026-12-09",
    "source": "wikimedia"
   },
+  "name:wikimedia-161081806": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
+   "source": "wikimedia"
+  },
   "name:wikimedia-162453632": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
@@ -11732,6 +11845,11 @@
   "name:wikimedia-202102119": {
    "first_used": "2026-11-15",
    "last_used": "2026-11-15",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-21660703": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
    "source": "wikimedia"
   },
   "name:wikimedia-2326e910b1c2": {
@@ -12664,6 +12782,11 @@
    "last_used": "2026-11-27",
    "source": "wikimedia"
   },
+  "wikimedia:125820874": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
+   "source": "wikimedia"
+  },
   "wikimedia:12628601": {
    "first_used": "2026-12-08",
    "last_used": "2026-12-08",
@@ -13109,6 +13232,11 @@
    "last_used": "2026-12-09",
    "source": "wikimedia"
   },
+  "wikimedia:161081806": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
+   "source": "wikimedia"
+  },
   "wikimedia:162453632": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
@@ -13252,6 +13380,11 @@
   "wikimedia:202102119": {
    "first_used": "2026-11-15",
    "last_used": "2026-11-15",
+   "source": "wikimedia"
+  },
+  "wikimedia:21660703": {
+   "first_used": "2026-12-16",
+   "last_used": "2026-12-16",
    "source": "wikimedia"
   },
   "wikimedia:25002107": {
@@ -17120,6 +17253,41 @@
    "date": "2026-12-15",
    "id": "local:arah_b7_12_toyota-corolla-touring-silver",
    "s": "toyota-corolla-touring-silver"
+  },
+  {
+   "date": "2026-12-16",
+   "id": "drive:13iyse6RyMxKPmU51l6wdwAJWTH9zjbu0",
+   "s": "red-mg"
+  },
+  {
+   "date": "2026-12-16",
+   "id": "drive:13iyse6RyMxKPmU51l6wdwAJWTH9zjbu0",
+   "s": "red-mg"
+  },
+  {
+   "date": "2026-12-16",
+   "id": "drive:17Tm4L-s52Nbw5TmDvacgwmXh_8IhAbqg",
+   "s": "yaris-cross-beach"
+  },
+  {
+   "date": "2026-12-16",
+   "id": "drive:17Tm4L-s52Nbw5TmDvacgwmXh_8IhAbqg",
+   "s": "yaris-cross-beach"
+  },
+  {
+   "date": "2026-12-16",
+   "id": "drive:1XbCMhsD4fBu3D1CgOT-VvJqbOhu0I1sP",
+   "s": "red-rav4-driveway"
+  },
+  {
+   "date": "2026-12-16",
+   "id": "drive:1sE7yp9n8YFbJOKtnYBWEm6PTbdFMpdFy",
+   "s": "DSC"
+  },
+  {
+   "date": "2026-12-16",
+   "id": "drive:1sE7yp9n8YFbJOKtnYBWEm6PTbdFMpdFy",
+   "s": "DSC"
   }
  ]
 }
