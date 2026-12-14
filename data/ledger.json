@@ -30,7 +30,7 @@
   "chat:1": "2026-11-25",
   "chat:10": "2026-12-15",
   "chat:11": "2026-12-15",
-  "chat:12": "2026-11-25",
+  "chat:12": "2026-12-17",
   "chat:13": "2026-11-27",
   "chat:14": "2026-11-25",
   "chat:15": "2026-11-27",
@@ -65,7 +65,7 @@
   "chat:41": "2026-11-29",
   "chat:42": "2026-12-09",
   "chat:43": "2026-12-07",
-  "chat:5": "2026-11-25",
+  "chat:5": "2026-12-15",
   "chat:6": "2026-11-25",
   "chat:7": "2026-11-25",
   "chat:8": "2026-12-15",
@@ -158,6 +158,7 @@
   "guide:8": "2026-12-16",
   "guide:9": "2026-12-15",
   "hero:1": "2026-11-16",
+  "hero:10": "2026-12-17",
   "hero:13": "2026-11-22",
   "hero:14": "2026-11-22",
   "hero:15": "2026-11-20",
@@ -7028,6 +7029,36 @@
    "date": "2026-12-16",
    "h": "b191c195d3d3c2d2",
    "id": "wikimedia-file:File:Escoveitch fish Jamaica.jpg"
+  },
+  {
+   "date": "2026-12-17",
+   "h": "006647c3e470582b",
+   "id": "local:arah_listing_166_1_2024-hyundai-tucson"
+  },
+  {
+   "date": "2026-12-17",
+   "h": "006647c3e470582b",
+   "id": "local:arah_listing_166_1_2024-hyundai-tucson"
+  },
+  {
+   "date": "2026-12-17",
+   "h": "1b03b517e0e88706",
+   "id": "drive:19UT0ywRKxKgBdcJlMMrBzeuebZsXwKwD"
+  },
+  {
+   "date": "2026-12-17",
+   "h": "1b03b517e0e88706",
+   "id": "drive:19UT0ywRKxKgBdcJlMMrBzeuebZsXwKwD"
+  },
+  {
+   "date": "2026-12-17",
+   "h": "0e07e264ec460e0e",
+   "id": "wikimedia:54096094"
+  },
+  {
+   "date": "2026-12-17",
+   "h": "0e07e264ec460e0e",
+   "id": "wikimedia:54096094"
   }
  ],
  "lounge_design": "pass",
@@ -7225,6 +7256,11 @@
   "drive:19UPkDtqJ2n2u5tKTBxh8Ng6nJs7-xRV9": {
    "first_used": "2026-11-16",
    "last_used": "2026-11-16",
+   "source": "drive"
+  },
+  "drive:19UT0ywRKxKgBdcJlMMrBzeuebZsXwKwD": {
+   "first_used": "2026-12-17",
+   "last_used": "2026-12-17",
    "source": "drive"
   },
   "drive:19Y0GlFi9SNUJZMe4lYKY7hz42PBOGDab": {
@@ -8757,6 +8793,11 @@
    "last_used": "2026-11-30",
    "source": "local"
   },
+  "local:arah_listing_166_1_2024-hyundai-tucson": {
+   "first_used": "2026-12-17",
+   "last_used": "2026-12-17",
+   "source": "local"
+  },
   "local:arah_listing_166_2_2024-hyundai-tucson": {
    "first_used": "2026-12-10",
    "last_used": "2026-12-10",
@@ -9677,6 +9718,11 @@
    "last_used": "2026-11-18",
    "source": "drive"
   },
+  "name:1e074787-9136-4a3a-a91a-ca005f097bb4": {
+   "first_used": "2026-12-17",
+   "last_used": "2026-12-17",
+   "source": "drive"
+  },
   "name:2": {
    "first_used": "2026-11-18",
    "last_used": "2026-11-18",
@@ -10595,6 +10641,11 @@
   "name:arah_listing_165_2_2018-subaru-xv": {
    "first_used": "2026-11-30",
    "last_used": "2026-11-30",
+   "source": "local"
+  },
+  "name:arah_listing_166_1_2024-hyundai-tucson": {
+   "first_used": "2026-12-17",
+   "last_used": "2026-12-17",
    "source": "local"
   },
   "name:arah_listing_166_2_2024-hyundai-tucson": {
@@ -13605,6 +13656,11 @@
   "wikimedia:53785632": {
    "first_used": "2026-12-14",
    "last_used": "2026-12-14",
+   "source": "wikimedia"
+  },
+  "wikimedia:54096094": {
+   "first_used": "2026-12-17",
+   "last_used": "2026-12-17",
    "source": "wikimedia"
   },
   "wikimedia:54277445": {
@@ -17318,6 +17374,26 @@
    "date": "2026-12-16",
    "id": "drive:1sE7yp9n8YFbJOKtnYBWEm6PTbdFMpdFy",
    "s": "DSC"
+  },
+  {
+   "date": "2026-12-17",
+   "id": "local:arah_listing_166_1_2024-hyundai-tucson",
+   "s": "listing-166"
+  },
+  {
+   "date": "2026-12-17",
+   "id": "local:arah_listing_166_1_2024-hyundai-tucson",
+   "s": "listing-166"
+  },
+  {
+   "date": "2026-12-17",
+   "id": "drive:19UT0ywRKxKgBdcJlMMrBzeuebZsXwKwD",
+   "s": "1e074787-9136-4a3a-a91a-ca005f097bb"
+  },
+  {
+   "date": "2026-12-17",
+   "id": "drive:19UT0ywRKxKgBdcJlMMrBzeuebZsXwKwD",
+   "s": "1e074787-9136-4a3a-a91a-ca005f097bb"
   }
  ]
 }
