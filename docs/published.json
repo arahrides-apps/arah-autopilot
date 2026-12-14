@@ -2740,5 +2740,20 @@
   "at": "2026-12-13T22:04:10.959181-05:00",
   "media_id": "webhook",
   "permalink": ""
+ },
+ "2026-12-13_1400_deal": {
+  "status": "skipped",
+  "at": "2026-12-14T00:04:24.091272-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-13_1800_deal": {
+  "status": "skipped",
+  "at": "2026-12-14T00:04:24.091272-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-13_2000_footage": {
+  "status": "skipped",
+  "at": "2026-12-14T00:04:24.091272-05:00",
+  "note": "not approved in time"
  }
 }
