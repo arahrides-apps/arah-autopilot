@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T05:42:22.776373-05:00",
+ "generated": "2026-12-14T09:53:31.231739-05:00",
  "notes": [
   "Run check · Reels for 2026-12-17: 2 made",
-  "Run check · photos used 53 · openverse 391 searches / 1930 results, pixabay 391 searches / 19247 results, unsplash 34 searches / 67 results, wikimedia 182 searches / 1668 results · stopped early (limit or error): unsplash · Gemini checks answered 16 · open-source photo checks (CLIP): 95 photos looked at, 26 left out (showroom 21, products 2, race 1, car show 1, gift bow 1) · 30 number plates removed from web photos · web photos left out: 334× taken in another country (foreign streets, plates, weather), 36× its description mentions something we never show (smoking, drugs ...), 21× the photo check says: showroom, 3× photographer whose photos were twice wrong for Jamaica · 1 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia",
+  "Run check · photos used 57 · openverse 522 searches / 2392 results, pixabay 522 searches / 25667 results, unsplash 30 searches / 50 results, wikimedia 288 searches / 1010 results · stopped early (limit or error): unsplash · Gemini checks answered 21 · open-source photo checks (CLIP): 90 photos looked at, 11 left out (showroom 8, car show 1, gift bow 1, race 1) · 29 number plates removed from web photos · web photos left out: 223× taken in another country (foreign streets, plates, weather), 29× its description mentions something we never show (smoking, drugs ...), 8× the photo check says: showroom, 3× photographer whose photos were twice wrong for Jamaica · 3 planned posts became another type (no fitting photo)",
+  "Run check · video clips added to Reels 1 (your Drive clips 1, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia",
   "Skipped the 07:00 post on 2026-12-14: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 07:00 post on 2026-12-15: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 07:00 post on 2026-12-17: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
@@ -8469,6 +8469,67 @@
    "trial_reel": false
   },
   {
+   "id": "2026-12-17_0900_place",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T09:00:00-05:00",
+   "type": "place",
+   "flags": [
+    "Left out a photo that did not show Strawberry Hill",
+    "Photo of Ocho Rios found online (wikimedia)",
+    "Place named in the photo's own title or article",
+    "1 of 6 slides have photos",
+    "Storyboard: 1. “POV: you rented a car and drove to Ocho…” (photo) → 2. “What you will love.” (photo) → 3. “Getting there.” (photo) → 4. “Make a day of it.” (video clip) → 5. “Know the price before you land.” (photo) → end card (book at arahrides.com)",
+    "Reel includes 1 real video clip(s) (your Drive / Pexels / Wikimedia / Pixabay, free licences), checked by the AI against the words",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (POV Reel, about 6s-8s, loops: 4 photos + 1 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app).",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2026-12-17/2026-12-17_0900_place_1.jpg",
+    "media/2026-12-17/2026-12-17_0900_place_2.jpg",
+    "media/2026-12-17/2026-12-17_0900_place_3.jpg",
+    "media/2026-12-17/2026-12-17_0900_place_4.jpg",
+    "media/2026-12-17/2026-12-17_0900_place_5.jpg",
+    "media/2026-12-17/2026-12-17_0900_place_6.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia:53785610",
+    "name": "wikimedia-53785610",
+    "source": "wikimedia",
+    "credit": "Photo by 巫迪文, Wikimedia Commons (CC BY 3.0)"
+   },
+   "copy_text": "Ocho Rios Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nOcho Rios. The north coast base. 🌴\n\nFalls, caves and beaches within an easy drive.\n\nWaterfalls, sea and lively streets on Jamaica's north coast.\n\nGetting there: Pick up at OCJ (Ian Fleming). Ocho Rios is a short drive away.\n\nAdd Dunn's River Falls and the Blue Hole for a full north coast day.",
+   "alt": "Scenery in Ocho Rios, Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Ocho Rios Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nOcho Rios. The north coast base. 🌴\n\nFalls, caves and beaches within an easy drive.\n\nWaterfalls, sea and lively streets on Jamaica's north coast.\n\nGetting there: Pick up at OCJ (Ian Fleming). Ocho Rios is a short drive away.\n\nAdd Dunn's River Falls and the Blue Hole for a full north coast day.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\n📷 Photo by 巫迪文, Wikimedia Commons (CC BY 3.0)\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Concord, Wikimedia Commons (CC BY-SA 4.0); Photo by Jacklee, Wikimedia Commons (CC BY-SA 4.0); Photo by Jacklee ., Wikimedia Commons (CC BY-SA 4.0); Photo by Shutterbug26 on Pixabay; Photo by Alexandria Courtney  acourtney, Wikimedia Commons (CC0)\n\n#OchoRios #OchoRiosJamaica #AirportPickupJamaica #DiscoverTheRealJamaica #VisitJamaica",
+   "subject_place": "Ocho Rios, north coast",
+   "beat_lines": [
+    "What you will love.",
+    "Getting there.",
+    "Make a day of it.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/aeef63f8a33a00ed.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/9538e9976879ee61.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/2fff988331ca7691.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/43c9633ff1f093c2.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/db880d4f39bd588f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/f7f836ff16f62756.jpg"
+   ],
+   "status": "pending",
+   "reel_format": "POV",
+   "clips": [
+    "drive-video:1JPRBZvpKRsepQ6f8oRGRBRnwMlfCz1xj"
+   ],
+   "reel_kind": "POV Reel, about 6s-8s, loops: 4 photos + 1 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-17/2026-12-17_0900_place.mp4",
+   "trial_reel": true
+  },
+  {
    "id": "2026-12-17_1100_footage",
    "date": "2026-12-17",
    "slot": "2026-12-17T11:00:00-05:00",
@@ -8499,6 +8560,84 @@
    "reel_kind": "your own footage, edited",
    "reel": "footage/montage-land-and-drive-2026-12-14.mp4",
    "trial_reel": true
+  },
+  {
+   "id": "2026-12-17_2000_footage",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T20:00:00-05:00",
+   "type": "footage",
+   "flags": [
+    "⚠ Art director check: Amateur snapshot aesthetic; Script font for 'crew' is hard to read; Only buses shown instead of rental cars. Look closely before approving.",
+    "Your footage: montage Reel about a trip with friends: 5 of your Drive videos, 12.2s long",
+    "1 of 3 slides have photos",
+    "Goes out as a Reel (your own footage, edited)."
+   ],
+   "images": [
+    "media/2026-12-17/2026-12-17_2000_footage_1.jpg",
+    "media/2026-12-17/2026-12-17_2000_footage_2.jpg",
+    "media/2026-12-17/2026-12-17_2000_footage_3.jpg"
+   ],
+   "footage": "montage-with-the-crew-2026-12-14",
+   "footage_video": "footage/montage-with-the-crew-2026-12-14.mp4",
+   "hook_line": "Bring the crew. We'll bring the car.",
+   "copy_text": "Bring the crew. We'll bring the car.\n\nRound up the crew and leave town behind. \nFrom the first turn to every photo stop along the way, we got the ride covered. \nTime to take on the open road.",
+   "alt": "Reel: a trip with friends",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "Round up the crew and leave town behind. \nFrom the first turn to every photo stop along the way, we got the ride covered. \nTime to take on the open road.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#SangsterAirport #SelfDriveJamaica #DiscoverTheRealJamaica #JamaicaRoadTrip #CarRentalJamaica",
+   "raw": [],
+   "status": "pending",
+   "reel_kind": "your own footage, edited",
+   "reel": "footage/montage-with-the-crew-2026-12-14.mp4",
+   "trial_reel": true
+  },
+  {
+   "id": "2026-12-17_2200_car_hero",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T22:00:00-05:00",
+   "type": "car_hero",
+   "flags": [
+    "⚠ Art director check: Cluttered and amateurish photo; Car trunk and stroller underexposed in heavy shadows. Look closely before approving.",
+    "1 of 6 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-17/2026-12-17_2200_car_hero_1.jpg",
+    "media/2026-12-17/2026-12-17_2200_car_hero_2.jpg",
+    "media/2026-12-17/2026-12-17_2200_car_hero_3.jpg",
+    "media/2026-12-17/2026-12-17_2200_car_hero_4.jpg",
+    "media/2026-12-17/2026-12-17_2200_car_hero_5.jpg",
+    "media/2026-12-17/2026-12-17_2200_car_hero_6.jpg"
+   ],
+   "_deal_k": 2,
+   "photo": {
+    "id": "drive:1_dz6wjdhFZsBlsZfL3A_mab06Uibknzd",
+    "name": "d01e2c19-4304-4ae2-b9fb-bf6230db2da2",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Land. Pick up. Go. 🚗\n\nPickup at MBJ, OCJ, Norman Manley and more.",
+   "alt": "A rental car in Jamaica. Land. Pick up. Go. (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Land. Pick up. Go. 🚗\n\nPickup at MBJ, OCJ, Norman Manley and more.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by David James, Wikimedia Commons (CC BY-SA 4.0); Photo by Calreyn88, Wikimedia Commons (CC BY-SA 4.0); Photo by Rutger van der Maar, Wikimedia Commons (CC BY 2.0); Photo by RegionVisitor90, Wikimedia Commons (CC BY 4.0)\n\n#OchoRios #JamaicaCarRental #DiscoverTheRealJamaica #SUVRentalJamaica #AirportPickupJamaica",
+   "beat_lines": [
+    "Choose your ride.",
+    "Pick your route.",
+    "Pick it up.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/7dc29abfd9cd1aaf.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/bb45025d1ecd3f6d_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/91bac11a1823cdb8_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/af2d5f9f0d050e89_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/b2e41723d6be36c7.jpg"
+   ],
+   "status": "pending"
   }
  ]
 }

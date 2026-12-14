@@ -95,6 +95,67 @@
    "trial_reel": false
   },
   {
+   "id": "2026-12-17_0900_place",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T09:00:00-05:00",
+   "type": "place",
+   "flags": [
+    "Left out a photo that did not show Strawberry Hill",
+    "Photo of Ocho Rios found online (wikimedia)",
+    "Place named in the photo's own title or article",
+    "1 of 6 slides have photos",
+    "Storyboard: 1. “POV: you rented a car and drove to Ocho…” (photo) → 2. “What you will love.” (photo) → 3. “Getting there.” (photo) → 4. “Make a day of it.” (video clip) → 5. “Know the price before you land.” (photo) → end card (book at arahrides.com)",
+    "Reel includes 1 real video clip(s) (your Drive / Pexels / Wikimedia / Pixabay, free licences), checked by the AI against the words",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (POV Reel, about 6s-8s, loops: 4 photos + 1 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app).",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2026-12-17/2026-12-17_0900_place_1.jpg",
+    "media/2026-12-17/2026-12-17_0900_place_2.jpg",
+    "media/2026-12-17/2026-12-17_0900_place_3.jpg",
+    "media/2026-12-17/2026-12-17_0900_place_4.jpg",
+    "media/2026-12-17/2026-12-17_0900_place_5.jpg",
+    "media/2026-12-17/2026-12-17_0900_place_6.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia:53785610",
+    "name": "wikimedia-53785610",
+    "source": "wikimedia",
+    "credit": "Photo by 巫迪文, Wikimedia Commons (CC BY 3.0)"
+   },
+   "copy_text": "Ocho Rios Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nOcho Rios. The north coast base. 🌴\n\nFalls, caves and beaches within an easy drive.\n\nWaterfalls, sea and lively streets on Jamaica's north coast.\n\nGetting there: Pick up at OCJ (Ian Fleming). Ocho Rios is a short drive away.\n\nAdd Dunn's River Falls and the Blue Hole for a full north coast day.",
+   "alt": "Scenery in Ocho Rios, Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Ocho Rios Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nOcho Rios. The north coast base. 🌴\n\nFalls, caves and beaches within an easy drive.\n\nWaterfalls, sea and lively streets on Jamaica's north coast.\n\nGetting there: Pick up at OCJ (Ian Fleming). Ocho Rios is a short drive away.\n\nAdd Dunn's River Falls and the Blue Hole for a full north coast day.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\n📷 Photo by 巫迪文, Wikimedia Commons (CC BY 3.0)\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Concord, Wikimedia Commons (CC BY-SA 4.0); Photo by Jacklee, Wikimedia Commons (CC BY-SA 4.0); Photo by Jacklee ., Wikimedia Commons (CC BY-SA 4.0); Photo by Shutterbug26 on Pixabay; Photo by Alexandria Courtney  acourtney, Wikimedia Commons (CC0)\n\n#OchoRios #OchoRiosJamaica #AirportPickupJamaica #DiscoverTheRealJamaica #VisitJamaica",
+   "subject_place": "Ocho Rios, north coast",
+   "beat_lines": [
+    "What you will love.",
+    "Getting there.",
+    "Make a day of it.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/aeef63f8a33a00ed.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/9538e9976879ee61.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/2fff988331ca7691.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/43c9633ff1f093c2.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/db880d4f39bd588f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/f7f836ff16f62756.jpg"
+   ],
+   "status": "pending",
+   "reel_format": "POV",
+   "clips": [
+    "drive-video:1JPRBZvpKRsepQ6f8oRGRBRnwMlfCz1xj"
+   ],
+   "reel_kind": "POV Reel, about 6s-8s, loops: 4 photos + 1 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-17/2026-12-17_0900_place.mp4",
+   "trial_reel": true
+  },
+  {
    "id": "2026-12-17_1100_footage",
    "date": "2026-12-17",
    "slot": "2026-12-17T11:00:00-05:00",
@@ -125,6 +186,84 @@
    "reel_kind": "your own footage, edited",
    "reel": "footage/montage-land-and-drive-2026-12-14.mp4",
    "trial_reel": true
+  },
+  {
+   "id": "2026-12-17_2000_footage",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T20:00:00-05:00",
+   "type": "footage",
+   "flags": [
+    "⚠ Art director check: Amateur snapshot aesthetic; Script font for 'crew' is hard to read; Only buses shown instead of rental cars. Look closely before approving.",
+    "Your footage: montage Reel about a trip with friends: 5 of your Drive videos, 12.2s long",
+    "1 of 3 slides have photos",
+    "Goes out as a Reel (your own footage, edited)."
+   ],
+   "images": [
+    "media/2026-12-17/2026-12-17_2000_footage_1.jpg",
+    "media/2026-12-17/2026-12-17_2000_footage_2.jpg",
+    "media/2026-12-17/2026-12-17_2000_footage_3.jpg"
+   ],
+   "footage": "montage-with-the-crew-2026-12-14",
+   "footage_video": "footage/montage-with-the-crew-2026-12-14.mp4",
+   "hook_line": "Bring the crew. We'll bring the car.",
+   "copy_text": "Bring the crew. We'll bring the car.\n\nRound up the crew and leave town behind. \nFrom the first turn to every photo stop along the way, we got the ride covered. \nTime to take on the open road.",
+   "alt": "Reel: a trip with friends",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "Round up the crew and leave town behind. \nFrom the first turn to every photo stop along the way, we got the ride covered. \nTime to take on the open road.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#SangsterAirport #SelfDriveJamaica #DiscoverTheRealJamaica #JamaicaRoadTrip #CarRentalJamaica",
+   "raw": [],
+   "status": "pending",
+   "reel_kind": "your own footage, edited",
+   "reel": "footage/montage-with-the-crew-2026-12-14.mp4",
+   "trial_reel": true
+  },
+  {
+   "id": "2026-12-17_2200_car_hero",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T22:00:00-05:00",
+   "type": "car_hero",
+   "flags": [
+    "⚠ Art director check: Cluttered and amateurish photo; Car trunk and stroller underexposed in heavy shadows. Look closely before approving.",
+    "1 of 6 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-17/2026-12-17_2200_car_hero_1.jpg",
+    "media/2026-12-17/2026-12-17_2200_car_hero_2.jpg",
+    "media/2026-12-17/2026-12-17_2200_car_hero_3.jpg",
+    "media/2026-12-17/2026-12-17_2200_car_hero_4.jpg",
+    "media/2026-12-17/2026-12-17_2200_car_hero_5.jpg",
+    "media/2026-12-17/2026-12-17_2200_car_hero_6.jpg"
+   ],
+   "_deal_k": 2,
+   "photo": {
+    "id": "drive:1_dz6wjdhFZsBlsZfL3A_mab06Uibknzd",
+    "name": "d01e2c19-4304-4ae2-b9fb-bf6230db2da2",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Land. Pick up. Go. 🚗\n\nPickup at MBJ, OCJ, Norman Manley and more.",
+   "alt": "A rental car in Jamaica. Land. Pick up. Go. (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Land. Pick up. Go. 🚗\n\nPickup at MBJ, OCJ, Norman Manley and more.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by David James, Wikimedia Commons (CC BY-SA 4.0); Photo by Calreyn88, Wikimedia Commons (CC BY-SA 4.0); Photo by Rutger van der Maar, Wikimedia Commons (CC BY 2.0); Photo by RegionVisitor90, Wikimedia Commons (CC BY 4.0)\n\n#OchoRios #JamaicaCarRental #DiscoverTheRealJamaica #SUVRentalJamaica #AirportPickupJamaica",
+   "beat_lines": [
+    "Choose your ride.",
+    "Pick your route.",
+    "Pick it up.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/7dc29abfd9cd1aaf.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/bb45025d1ecd3f6d_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/91bac11a1823cdb8_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/af2d5f9f0d050e89_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/b2e41723d6be36c7.jpg"
+   ],
+   "status": "pending"
   }
  ]
 }
