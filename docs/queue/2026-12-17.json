@@ -188,6 +188,82 @@
    "trial_reel": true
   },
   {
+   "id": "2026-12-17_1600_place",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T16:00:00-05:00",
+   "type": "place",
+   "flags": [
+    "⚠ Art director check: photo taken from a ship with railing visible; photo does not fit a road trip or car rental theme. Look closely before approving.",
+    "Left out a photo that did not show Bamboo Avenue",
+    "Left out a photo that did not show Bamboo Avenue",
+    "Left out a photo that did not show Bamboo Avenue",
+    "Left out a photo that did not show Bamboo Avenue",
+    "Left out a photo that did not show Bamboo Avenue",
+    "Left out a photo that did not show Black River",
+    "Left out a photo that did not show Bob Marley Museum",
+    "Photo of Montego Bay found online (wikimedia)",
+    "Place named in the photo's own title or article",
+    "Slide photo from wikimedia (licence-free): Photo by Blake Handley  from Victoria, Canada, Wikimedia Commons (CC BY 2.0)",
+    "Slide photo from wikimedia (licence-free): Photo by Don Ramey Logan, Wikimedia Commons (CC BY-SA 3.0)",
+    "Slide photo from wikimedia (licence-free): Photo by Don Ramey Logan, Wikimedia Commons (CC BY-SA 3.0)",
+    "Left out 1 slide(s) with no matching photo",
+    "4 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-17/2026-12-17_1600_place_1.jpg",
+    "media/2026-12-17/2026-12-17_1600_place_2.jpg",
+    "media/2026-12-17/2026-12-17_1600_place_3.jpg",
+    "media/2026-12-17/2026-12-17_1600_place_4.jpg",
+    "media/2026-12-17/2026-12-17_1600_place_5.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia:153794939",
+    "name": "wikimedia-153794939",
+    "source": "wikimedia",
+    "credit": "Photo by Blake Handley  from Victoria, Canada, Wikimedia Commons (CC BY 2.0)"
+   },
+   "copy_text": "Montego Bay Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nMontego Bay. Land at MBJ. 🌴\n\nPick up at the airport or our local offices.\n\nBeaches, history and music, all close to the airport.\n\nGetting there: Pick up at MBJ (Sangster) or our Montego Bay offices and you are moving in minutes.\n\nDoctor's Cave Beach, Rose Hall and Martha Brae are all within easy reach.",
+   "alt": "Scenery in Montego Bay, Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "Montego Bay Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nMontego Bay. Land at MBJ. 🌴\n\nPick up at the airport or our local offices.\n\nBeaches, history and music, all close to the airport.\n\nGetting there: Pick up at MBJ (Sangster) or our Montego Bay offices and you are moving in minutes.\n\nDoctor's Cave Beach, Rose Hall and Martha Brae are all within easy reach.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\n📷 Photo by Blake Handley  from Victoria, Canada, Wikimedia Commons (CC BY 2.0)\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Judgefloro, Wikimedia Commons (CC0); Photo by Carey C, Wikimedia Commons (CC BY-SA 3.0); Photo by The White House  from Washington, DC, Wikimedia Commons (Public domain); Photo by Goga504, Wikimedia Commons (CC BY-SA 4.0); Photo by Don Ramey Logan, Wikimedia Commons (CC BY-SA 3.0)\n\n#MBJAirport #HipStripMontegoBay #MontegoBayJamaica #JamaicaRentalCar #RentJamaican",
+   "subject_place": "Montego Bay, montego bay",
+   "beat_lines": [
+    "What you will love.",
+    "Getting there.",
+    "Make a day of it."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b894022ddd16acc0.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/6b3840d5bad42866.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/88ed6e290c36c8ec.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/510ffd69cccea86c.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/bbe952428db65239.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/8dda659db5d9e4fb.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/7768734387ac36fe.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/192c83352190d49d.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/65abcfd1e1446a99.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/5ad03ad9d1242cd6.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/ae1b8c973740165a.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/69ee75dd3d2a023f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/1991efd238150b4f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/99a7609adfc25724.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/1585c74b64d93de3.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/edf11a36060e7797.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/5e094b48d51e7361.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/f6aec74e68363dc0.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/d094cbcb78e7a346.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/cccd606065c438ee.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/88e98f5a242ae241.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/bb59bb12233c7336.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/8a037ab4a7ffc779.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/2ad2e243484b579a.jpg"
+   ],
+   "status": "pending"
+  },
+  {
    "id": "2026-12-17_2000_footage",
    "date": "2026-12-17",
    "slot": "2026-12-17T20:00:00-05:00",

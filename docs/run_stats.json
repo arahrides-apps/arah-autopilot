@@ -1,88 +1,118 @@
 {
- "elapsed_min": 19.1,
+ "elapsed_min": 28.3,
  "times": {
-  "search openverse": {
-   "count": 114,
-   "secs": 446
-  },
-  "post chat": {
-   "count": 1,
-   "secs": 218
-  },
-  "download pixabay": {
-   "count": 583,
-   "secs": 128
-  },
-  "download drive": {
-   "count": 32,
-   "secs": 30
-  },
-  "search pixabay": {
-   "count": 114,
-   "secs": 28
-  },
-  "download wikimedia": {
-   "count": 62,
-   "secs": 15
-  },
-  "search wikimedia": {
-   "count": 47,
-   "secs": 14
-  },
-  "download openverse": {
-   "count": 40,
-   "secs": 9
-  },
-  "art director checks": {
-   "count": 1,
-   "secs": 4
-  },
-  "render pictures": {
-   "count": 5,
-   "secs": 1
-  },
-  "download local": {
-   "count": 44,
-   "secs": 1
-  },
-  "search unsplash": {
-   "count": 1,
-   "secs": 0
+  "post place": {
+   "count": 2,
+   "secs": 427
   },
   "reels": {
+   "count": 2,
+   "secs": 266
+  },
+  "search openverse": {
+   "count": 617,
+   "secs": 198
+  },
+  "search wikimedia": {
+   "count": 387,
+   "secs": 148
+  },
+  "download pixabay": {
+   "count": 546,
+   "secs": 128
+  },
+  "search pixabay": {
+   "count": 617,
+   "secs": 127
+  },
+  "post car_hero": {
+   "count": 3,
+   "secs": 110
+  },
+  "gemini web search": {
+   "count": 2,
+   "secs": 92
+  },
+  "download wikimedia": {
+   "count": 303,
+   "secs": 83
+  },
+  "post spotlight": {
    "count": 1,
+   "secs": 48
+  },
+  "download drive": {
+   "count": 42,
+   "secs": 23
+  },
+  "post deal": {
+   "count": 1,
+   "secs": 19
+  },
+  "download openverse": {
+   "count": 114,
+   "secs": 12
+  },
+  "render pictures": {
+   "count": 46,
+   "secs": 9
+  },
+  "search unsplash": {
+   "count": 30,
+   "secs": 7
+  },
+  "art director checks": {
+   "count": 2,
+   "secs": 5
+  },
+  "download local": {
+   "count": 49,
+   "secs": 1
+  },
+  "post footage": {
+   "count": 2,
    "secs": 0
   }
  },
  "ai": {
-  "ok": 2,
-  "fail": 0,
+  "ok": 42,
+  "fail": 4,
   "limit": 0,
   "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
-  "last_error": "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
+  "last_error": "gemini-3.6-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https",
   "errors": [
-   "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level."
+   "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
+   "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
+   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
+   "gemini-3.8-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https",
+   "gemini-3.7-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https",
+   "gemini-3.6-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https"
   ],
   "model": "gemini-3.8-flash",
-  "streak": 0,
-  "secs": 9,
-  "read": 1
+  "streak": 1,
+  "secs": 201,
+  "read": 37
  },
  "clip": {
-  "checked": 42,
-  "refused": 10,
+  "checked": 157,
+  "refused": 20,
   "why": {
-   "showroom": 8,
+   "race": 1,
+   "showroom": 12,
    "gift bow": 1,
-   "car show": 1
+   "animal close-up": 1,
+   "car show": 1,
+   "snow": 2,
+   "drawing": 2
   }
  },
  "plates": {
-  "photos": 32,
-  "plates": 20
+  "photos": 135,
+  "plates": 34
  },
  "run": "draft",
  "days_done": [
-  "2026-12-15"
+  "2026-12-17",
+  "2026-12-18"
  ]
 }
