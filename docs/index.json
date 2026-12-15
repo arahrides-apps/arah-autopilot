@@ -1,11 +1,13 @@
 {
- "generated": "2026-12-15T12:01:22.273149-05:00",
+ "generated": "2026-12-15T12:37:33.516564-05:00",
  "notes": [
-  "Run check · Dec 14 12:59: nothing new to draft, every slot is already filled",
-  "Run check · Dec 15 12:01: nothing new to draft, every slot is already filled",
-  "Run check · Reels for 2026-12-17: 2 made",
-  "Run check · photos used 57 · openverse 522 searches / 2392 results, pixabay 522 searches / 25667 results, unsplash 30 searches / 50 results, wikimedia 288 searches / 1010 results · stopped early (limit or error): unsplash · Gemini checks answered 21 · open-source photo checks (CLIP): 90 photos looked at, 11 left out (showroom 8, car show 1, gift bow 1, race 1) · 29 number plates removed from web photos · web photos left out: 223× taken in another country (foreign streets, plates, weather), 29× its description mentions something we never show (smoking, drugs ...), 8× the photo check says: showroom, 3× photographer whose photos were twice wrong for Jamaica · 3 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 1 (your Drive clips 1, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia"
+  "Run check · Reels for 2026-12-15: 0 made",
+  "Run check · photos used 42 · openverse 203 searches / 857 results, pixabay 206 searches / 10300 results, unsplash 1 searches / 0 results, wikimedia 98 searches / 957 results · stopped early (limit or error): unsplash · Gemini checks answered 2 · open-source photo checks (CLIP): 68 photos looked at, 16 left out (showroom 14, gift bow 1, car show 1) · 27 number plates removed from web photos · web photos left out: 194× taken in another country (foreign streets, plates, weather), 30× its description mentions something we never show (smoking, drugs ...), 21× photographer whose photos were twice wrong for Jamaica, 14× the photo check says: showroom",
+  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia",
+  "Skipped the 07:00 post on 2026-12-15: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
+  "Skipped the 07:00 post on 2026-12-17: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
+  "Skipped the 18:00 post on 2026-12-15: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
+  "Skipped the 18:00 post on 2026-12-16: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
  ],
  "posts": [
   {
@@ -7238,6 +7240,46 @@
    "reel_kind": "your own footage, edited",
    "reel": "footage/montage-with-the-crew-2026-12-12.mp4",
    "trial_reel": true
+  },
+  {
+   "id": "2026-12-15_1400_chat",
+   "date": "2026-12-15",
+   "slot": "2026-12-15T14:00:00-05:00",
+   "type": "chat",
+   "flags": [
+    "Web photo (group): checked by AI",
+    "1 of 5 slides have photos",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2026-12-15/2026-12-15_1400_chat_1.jpg",
+    "media/2026-12-15/2026-12-15_1400_chat_2.jpg",
+    "media/2026-12-15/2026-12-15_1400_chat_3.jpg",
+    "media/2026-12-15/2026-12-15_1400_chat_4.jpg",
+    "media/2026-12-15/2026-12-15_1400_chat_5.jpg"
+   ],
+   "copy_text": "How long can I rent? 💬\n\nWinston is your 24/7 WhatsApp assistant. Quote, book and pay by Stripe. No app.",
+   "alt": "WhatsApp chat with Winston: What is the minimum rental? / 1 Day Rentals in Kingston and at Norman Manley. Other rentals are 3 days minimum. (carousel: swipe for more)",
+   "location": {
+    "name": "Kingston, Jamaica",
+    "id": "109489972411518"
+   },
+   "caption": "How long can I rent? 💬\n\nWinston is your 24/7 WhatsApp assistant. Quote, book and pay by Stripe. No app.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental in Kingston, Jamaica | Pickup at Norman Manley Airport\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Feygrace on Pixabay\n\n#KingstonJamaica #JamaicaCarRental #ArahRides #JamaicaTravelTips #JamaicaVacation",
+   "photo": {
+    "id": "pixabay:10608890",
+    "name": "pixabay-10608890",
+    "source": "pixabay",
+    "credit": "Photo by Feygrace on Pixabay"
+   },
+   "beat_lines": [
+    "Step 1: Say Hi.",
+    "Step 2: Get a quote.",
+    "Step 3: Book and pay."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/09e3ae0d0b7b231e.jpg"
+   ],
+   "status": "pending"
   },
   {
    "id": "2026-12-15_1600_place",
