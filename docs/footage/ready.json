@@ -446,5 +446,59 @@
   "whisper": null,
   "transcript": "",
   "made": "2026-12-15 16:04"
+ },
+ {
+  "id": "montage-coast-drive-2026-12-16",
+  "kind": "montage",
+  "theme": "coast-drive",
+  "name": "a drive along the coast (montage)",
+  "video": "footage/montage-coast-drive-2026-12-16.mp4",
+  "cover": "footage/montage-coast-drive-2026-12-16.jpg",
+  "hook": "Jamaica's coast is better by car",
+  "caption": "Jamaica's coast is better by car. Windows down on the coast road \u00b7 Pull over whenever you want \u00b7 Watch the planes come in.",
+  "topic": "a drive along the coast",
+  "talking": false,
+  "captions": true,
+  "cut_seconds": 0,
+  "seconds": 10.2,
+  "clips": [
+   "drive-video:1dEcU98zL24-yanaiSylu0ilnBv1USBly",
+   "drive-video:1RiJeuRF861_PabHLuOi-W6UKDCZj2Wee",
+   "drive-video:1y_e1ra5_6JABonML8wlZcCd7vccC-3xS",
+   "drive-video:1ks-QY6Ew05Zntjgb7FQ74a-OefdlbROa"
+  ],
+  "own_clips": 4,
+  "web_clips": 0,
+  "music": false,
+  "whisper": null,
+  "transcript": "",
+  "made": "2026-12-16 09:50"
+ },
+ {
+  "id": "montage-land-and-drive-2026-12-16",
+  "kind": "montage",
+  "theme": "land-and-drive",
+  "name": "landing and hitting the road (montage)",
+  "video": "footage/montage-land-and-drive-2026-12-16.mp4",
+  "cover": "footage/montage-land-and-drive-2026-12-16.jpg",
+  "hook": "Land. Grab your car. Go.",
+  "caption": "Land. Grab your car. Go.. Skip the taxi line \u00b7 Take the scenic way \u00b7 Go where the tour bus can't.",
+  "topic": "landing and hitting the road",
+  "talking": false,
+  "captions": true,
+  "cut_seconds": 0,
+  "seconds": 10.2,
+  "clips": [
+   "drive-video:1XckaOEohm9kV0ahGqW7Zy2Rv7Lnh1i_D",
+   "drive-video:1Nqlbqpc7uSS-cPXbWeMSSNcAO_qnA_b1",
+   "drive-video:1UM20iQZrTJ5e_dUUdda5kVN1qdn5cKGY",
+   "drive-video:1Bu6tRCv2xnnHHiUXKyyd480nN5l0lGew"
+  ],
+  "own_clips": 4,
+  "web_clips": 0,
+  "music": false,
+  "whisper": null,
+  "transcript": "",
+  "made": "2026-12-16 09:50"
  }
 ]
