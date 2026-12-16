@@ -16,6 +16,7 @@
   "carousel:20": "2026-11-22",
   "carousel:21": "2026-12-14",
   "carousel:23": "2026-11-21",
+  "carousel:24": "2026-12-18",
   "carousel:25": "2026-11-24",
   "carousel:26": "2026-11-22",
   "carousel:27": "2026-11-14",
@@ -40,7 +41,7 @@
   "chat:18": "2026-11-27",
   "chat:19": "2026-11-27",
   "chat:2": "2026-12-17",
-  "chat:20": "2026-11-25",
+  "chat:20": "2026-12-19",
   "chat:21": "2026-12-15",
   "chat:22": "2026-11-27",
   "chat:23": "2026-12-15",
@@ -70,7 +71,7 @@
   "chat:6": "2026-12-17",
   "chat:7": "2026-12-15",
   "chat:8": "2026-12-15",
-  "chat:9": "2026-11-25",
+  "chat:9": "2026-12-17",
   "experience:0": "2026-11-19",
   "experience:1": "2026-11-20",
   "experience:10": "2026-11-17",
@@ -133,9 +134,9 @@
   "experience:7": "2026-11-20",
   "experience:8": "2026-11-22",
   "experience:9": "2026-11-18",
-  "guide:0": "2026-12-17",
-  "guide:1": "2026-12-17",
-  "guide:10": "2026-12-16",
+  "guide:0": "2026-12-19",
+  "guide:1": "2026-12-19",
+  "guide:10": "2026-12-19",
   "guide:11": "2026-12-18",
   "guide:12": "2026-12-17",
   "guide:13": "2026-12-17",
@@ -143,20 +144,20 @@
   "guide:15": "2026-12-18",
   "guide:16": "2026-12-17",
   "guide:17": "2026-12-17",
-  "guide:18": "2026-12-16",
+  "guide:18": "2026-12-19",
   "guide:19": "2026-12-17",
   "guide:2": "2026-12-17",
   "guide:20": "2026-12-18",
-  "guide:21": "2026-12-17",
+  "guide:21": "2026-12-19",
   "guide:22": "2026-12-18",
   "guide:23": "2026-12-17",
   "guide:24": "2026-12-18",
-  "guide:3": "2026-12-16",
-  "guide:4": "2026-12-16",
+  "guide:3": "2026-12-19",
+  "guide:4": "2026-12-19",
   "guide:5": "2026-12-18",
   "guide:6": "2026-12-17",
   "guide:7": "2026-12-18",
-  "guide:8": "2026-12-16",
+  "guide:8": "2026-12-19",
   "guide:9": "2026-12-18",
   "hero:1": "2026-11-16",
   "hero:10": "2026-12-17",
@@ -193,6 +194,7 @@
   "hero:6": "2026-11-17",
   "hero:7": "2026-11-19",
   "hero:8": "2026-11-23",
+  "hero:9": "2026-12-19",
   "hero_big:0": "2026-11-21",
   "hero_big:1": "2026-11-24",
   "hero_big:2": "2026-11-21",
@@ -558,7 +560,7 @@
   "poi:102": "2026-12-02",
   "poi:103": "2026-12-04",
   "poi:104": "2026-12-05",
-  "poi:105": "2026-12-02",
+  "poi:105": "2026-12-19",
   "poi:106": "2026-12-04",
   "poi:107": "2026-12-08",
   "poi:108": "2026-12-07",
@@ -584,7 +586,7 @@
   "poi:126": "2026-12-14",
   "poi:127": "2026-12-02",
   "poi:128": "2026-12-06",
-  "poi:129": "2026-12-02",
+  "poi:129": "2026-12-19",
   "poi:13": "2026-12-07",
   "poi:130": "2026-12-09",
   "poi:131": "2026-12-07",
@@ -647,7 +649,7 @@
   "poi:183": "2026-12-11",
   "poi:184": "2026-12-05",
   "poi:185": "2026-12-08",
-  "poi:186": "2026-12-02",
+  "poi:186": "2026-12-19",
   "poi:187": "2026-12-03",
   "poi:188": "2026-12-07",
   "poi:189": "2026-12-03",
@@ -758,7 +760,7 @@
   "poi:69": "2026-12-05",
   "poi:7": "2026-12-07",
   "poi:70": "2026-12-05",
-  "poi:71": "2026-12-01",
+  "poi:71": "2026-12-19",
   "poi:72": "2026-12-04",
   "poi:73": "2026-12-10",
   "poi:74": "2026-12-05",
@@ -6889,11 +6891,6 @@
   },
   {
    "date": "2026-12-15",
-   "h": "cdcf4e5a1e90c067",
-   "id": "wikimedia:146915986"
-  },
-  {
-   "date": "2026-12-15",
    "h": "d3d1fcd6f737e0e4",
    "id": "wikimedia:113387264"
   },
@@ -7261,6 +7258,171 @@
    "date": "2026-12-18",
    "h": "4a1a999a1e1f191c",
    "id": "wikimedia:131971784"
+  },
+  {
+   "date": "2026-12-17",
+   "h": "db5b7f77bcb0814f",
+   "id": "wikimedia:37765286"
+  },
+  {
+   "date": "2026-12-17",
+   "h": "db5b7f77bcb0814f",
+   "id": "wikimedia:37765286"
+  },
+  {
+   "date": "2026-12-18",
+   "h": "0703490f0f4d1ca9",
+   "id": "wikimedia:104026098"
+  },
+  {
+   "date": "2026-12-18",
+   "h": "0703490f0f4d1ca9",
+   "id": "wikimedia:104026098"
+  },
+  {
+   "date": "2026-12-18",
+   "h": "77674356a692e0c6",
+   "id": "wikimedia:171236204"
+  },
+  {
+   "date": "2026-12-18",
+   "h": "77674356a692e0c6",
+   "id": "wikimedia:171236204"
+  },
+  {
+   "date": "2026-12-18",
+   "h": "1ff7d3139ef864e6",
+   "id": "local:arah_b5_16_mg-red"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "8da1901690c73f9f",
+   "id": "local:arah_b5_3_jetour-tan"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "8da1901690c73f9f",
+   "id": "local:arah_b5_3_jetour-tan"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "038bc063361b4921",
+   "id": "wikimedia:185725491"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "038bc063361b4921",
+   "id": "wikimedia:185725491"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "22e3819d0df9797b",
+   "id": "wikimedia:56835677"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "22e3819d0df9797b",
+   "id": "wikimedia:56835677"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "6f663e6c0cd8e2e3",
+   "id": "wikimedia:33305750"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "6f663e6c0cd8e2e3",
+   "id": "wikimedia:33305750"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "f4a1b1313680c33d",
+   "id": "local:arah_b7_8_gwm-tank-300-grey"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "f4a1b1313680c33d",
+   "id": "local:arah_b7_8_gwm-tank-300-grey"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "0e665b33232bfb7e",
+   "id": "wikimedia:8539907"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "3e594f6f2f8c9c9c",
+   "id": "wikimedia:43608581"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "3d3c8d080d5f5b5b",
+   "id": "wikimedia:14985711"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "cc8ead675bcf4f4b",
+   "id": "wikimedia:131971788"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "7ff3e1e3da9fd3bc",
+   "id": "wikimedia:50756729"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "32b2fbcb80616c4c",
+   "id": "wikimedia:75301585"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "9aa77d5d64651537",
+   "id": "wikimedia:7999014"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "7ff3e1e3da9fd3bc",
+   "id": "wikimedia:50756729"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "32b2fbcb80616c4c",
+   "id": "wikimedia:75301585"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "9aa77d5d64651537",
+   "id": "wikimedia:7999014"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "74674b7e5a120821",
+   "id": "drive:1lgi2WZGnKWo5zbAF-lK_j72FiDT7Nn82"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "74674b7e5a120821",
+   "id": "drive:1lgi2WZGnKWo5zbAF-lK_j72FiDT7Nn82"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "2d06032363414102",
+   "id": "wikimedia:25002449"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "1479362a3bbddf1f",
+   "id": "wikimedia:24956457"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "fcfef7f7f777fefd",
+   "id": "wikimedia-file:File:Jamaican Maroons in Nova Scotia plaque.jpg"
+  },
+  {
+   "date": "2026-12-19",
+   "h": "fcfef7f7f777fefd",
+   "id": "wikimedia-file:File:Jamaican Maroons in Nova Scotia plaque.jpg"
   }
  ],
  "lounge_design": "pass",
@@ -8220,6 +8382,11 @@
    "last_used": "2026-11-17",
    "source": "drive"
   },
+  "drive:1lgi2WZGnKWo5zbAF-lK_j72FiDT7Nn82": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
+   "source": "drive"
+  },
   "drive:1liKbfhIzDWARnaJTwU8ET95ZOZ5AQ2TE": {
    "first_used": "2026-11-24",
    "last_used": "2026-11-24",
@@ -8720,6 +8887,11 @@
    "last_used": "2026-12-12",
    "source": "local"
   },
+  "local:arah_b5_16_mg-red": {
+   "first_used": "2026-12-18",
+   "last_used": "2026-12-18",
+   "source": "local"
+  },
   "local:arah_b5_1_haval-black": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
@@ -8728,6 +8900,11 @@
   "local:arah_b5_2_kia-seltos-red": {
    "first_used": "2026-12-14",
    "last_used": "2026-12-14",
+   "source": "local"
+  },
+  "local:arah_b5_3_jetour-tan": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "local"
   },
   "local:arah_b5_5_honda-hrv-white": {
@@ -8798,6 +8975,11 @@
   "local:arah_b7_3_omoda-c5-white": {
    "first_used": "2026-12-18",
    "last_used": "2026-12-18",
+   "source": "local"
+  },
+  "local:arah_b7_8_gwm-tank-300-grey": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "local"
   },
   "local:arah_listing_102_1_2020-kia-cerato": {
@@ -10030,6 +10212,11 @@
    "last_used": "2026-10-08",
    "source": "Drive"
   },
+  "name:7811a4a2-67ef-44b6-b5f0-baa4bbb92bb0": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
+   "source": "drive"
+  },
   "name:803e561a-333e-4a09-ade6-d4a16a0c5a2f": {
    "first_used": "2026-11-17",
    "last_used": "2026-11-17",
@@ -10730,6 +10917,11 @@
    "last_used": "2026-12-01",
    "source": "local"
   },
+  "name:arah_b5_3_jetour-tan": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
+   "source": "local"
+  },
   "name:arah_b6_10_toyota-corolla-silver": {
    "first_used": "2026-11-23",
    "last_used": "2026-11-23",
@@ -10753,6 +10945,11 @@
   "name:arah_b7_3_omoda-c5-white": {
    "first_used": "2026-12-18",
    "last_used": "2026-12-18",
+   "source": "local"
+  },
+  "name:arah_b7_8_gwm-tank-300-grey": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "local"
   },
   "name:arah_listing_102_2_2020-kia-cerato": {
@@ -11800,6 +11997,11 @@
    "last_used": "2026-12-04",
    "source": "wikimedia"
   },
+  "name:wikimedia-104026098": {
+   "first_used": "2026-12-18",
+   "last_used": "2026-12-18",
+   "source": "wikimedia"
+  },
   "name:wikimedia-105821118": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
@@ -12130,6 +12332,11 @@
    "last_used": "2026-12-05",
    "source": "wikimedia"
   },
+  "name:wikimedia-171236204": {
+   "first_used": "2026-12-18",
+   "last_used": "2026-12-18",
+   "source": "wikimedia"
+  },
   "name:wikimedia-171907750": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
@@ -12148,6 +12355,11 @@
   "name:wikimedia-176185531": {
    "first_used": "2026-12-05",
    "last_used": "2026-12-05",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-185725491": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "wikimedia"
   },
   "name:wikimedia-18609446": {
@@ -12220,6 +12432,16 @@
    "last_used": "2026-12-02",
    "source": "wikimedia"
   },
+  "name:wikimedia-33305750": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-37765286": {
+   "first_used": "2026-12-17",
+   "last_used": "2026-12-17",
+   "source": "wikimedia"
+  },
   "name:wikimedia-38146517": {
    "first_used": "2026-12-05",
    "last_used": "2026-12-05",
@@ -12280,6 +12502,11 @@
    "last_used": "2026-12-03",
    "source": "wikimedia"
   },
+  "name:wikimedia-50756729": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
+   "source": "wikimedia"
+  },
   "name:wikimedia-50756733": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
@@ -12328,6 +12555,11 @@
   "name:wikimedia-56699313": {
    "first_used": "2026-11-17",
    "last_used": "2026-11-17",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-56835677": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "wikimedia"
   },
   "name:wikimedia-56966762": {
@@ -12410,6 +12642,11 @@
    "last_used": "2026-12-15",
    "source": "wikimedia"
   },
+  "name:wikimedia-75301585": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
+   "source": "wikimedia"
+  },
   "name:wikimedia-75775311": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
@@ -12418,6 +12655,11 @@
   "name:wikimedia-79173297": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-7999014": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "wikimedia"
   },
   "name:wikimedia-79c411cc1e0e": {
@@ -12498,6 +12740,11 @@
   "name:wikimedia-ae7d0f48fab6": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-c4c009824464": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "wikimedia"
   },
   "name:wikimedia-cdbdb48af2b0": {
@@ -12945,6 +13192,11 @@
    "last_used": "2026-12-01",
    "source": "wikimedia"
   },
+  "wikimedia-file:File:Jamaican Maroons in Nova Scotia plaque.jpg": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
+   "source": "wikimedia"
+  },
   "wikimedia-file:File:Jamaican curry goat & roti.jpg": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
@@ -13048,6 +13300,11 @@
   "wikimedia:100290626": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
+   "source": "wikimedia"
+  },
+  "wikimedia:104026098": {
+   "first_used": "2026-12-18",
+   "last_used": "2026-12-18",
    "source": "wikimedia"
   },
   "wikimedia:104209830": {
@@ -13223,6 +13480,11 @@
   "wikimedia:131971786": {
    "first_used": "2026-12-05",
    "last_used": "2026-12-05",
+   "source": "wikimedia"
+  },
+  "wikimedia:131971788": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "wikimedia"
   },
   "wikimedia:131971791": {
@@ -13480,11 +13742,6 @@
    "last_used": "2026-12-13",
    "source": "wikimedia"
   },
-  "wikimedia:146915986": {
-   "first_used": "2026-12-15",
-   "last_used": "2026-12-15",
-   "source": "wikimedia"
-  },
   "wikimedia:148665998": {
    "first_used": "2026-11-30",
    "last_used": "2026-11-30",
@@ -13543,6 +13800,11 @@
   "wikimedia:149626230": {
    "first_used": "2026-12-05",
    "last_used": "2026-12-05",
+   "source": "wikimedia"
+  },
+  "wikimedia:14985711": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "wikimedia"
   },
   "wikimedia:149892344": {
@@ -13700,6 +13962,11 @@
    "last_used": "2026-12-03",
    "source": "wikimedia"
   },
+  "wikimedia:171236204": {
+   "first_used": "2026-12-18",
+   "last_used": "2026-12-18",
+   "source": "wikimedia"
+  },
   "wikimedia:171907750": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
@@ -13738,6 +14005,11 @@
   "wikimedia:182616953": {
    "first_used": "2026-12-17",
    "last_used": "2026-12-17",
+   "source": "wikimedia"
+  },
+  "wikimedia:185725491": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "wikimedia"
   },
   "wikimedia:18609446": {
@@ -13800,6 +14072,11 @@
    "last_used": "2026-12-16",
    "source": "wikimedia"
   },
+  "wikimedia:24956457": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
+   "source": "wikimedia"
+  },
   "wikimedia:24956612": {
    "first_used": "2026-12-17",
    "last_used": "2026-12-17",
@@ -13813,6 +14090,11 @@
   "wikimedia:25002448": {
    "first_used": "2026-12-12",
    "last_used": "2026-12-12",
+   "source": "wikimedia"
+  },
+  "wikimedia:25002449": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "wikimedia"
   },
   "wikimedia:25002450": {
@@ -13848,6 +14130,16 @@
   "wikimedia:32739623": {
    "first_used": "2026-11-29",
    "last_used": "2026-11-29",
+   "source": "wikimedia"
+  },
+  "wikimedia:33305750": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
+   "source": "wikimedia"
+  },
+  "wikimedia:37765286": {
+   "first_used": "2026-12-17",
+   "last_used": "2026-12-17",
    "source": "wikimedia"
   },
   "wikimedia:38146517": {
@@ -13903,6 +14195,11 @@
   "wikimedia:43608573": {
    "first_used": "2026-12-09",
    "last_used": "2026-12-09",
+   "source": "wikimedia"
+  },
+  "wikimedia:43608581": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "wikimedia"
   },
   "wikimedia:43608694": {
@@ -13985,6 +14282,11 @@
    "last_used": "2026-12-08",
    "source": "wikimedia"
   },
+  "wikimedia:50756729": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
+   "source": "wikimedia"
+  },
   "wikimedia:50756733": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
@@ -14053,6 +14355,11 @@
   "wikimedia:56699313": {
    "first_used": "2026-11-17",
    "last_used": "2026-11-17",
+   "source": "wikimedia"
+  },
+  "wikimedia:56835677": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "wikimedia"
   },
   "wikimedia:56966762": {
@@ -14160,6 +14467,11 @@
    "last_used": "2026-12-15",
    "source": "wikimedia"
   },
+  "wikimedia:75301585": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
+   "source": "wikimedia"
+  },
   "wikimedia:75775311": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
@@ -14183,6 +14495,16 @@
   "wikimedia:79405731": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
+   "source": "wikimedia"
+  },
+  "wikimedia:7999014": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
+   "source": "wikimedia"
+  },
+  "wikimedia:8539907": {
+   "first_used": "2026-12-19",
+   "last_used": "2026-12-19",
    "source": "wikimedia"
   },
   "wikimedia:89166156": {
@@ -17801,6 +18123,41 @@
    "date": "2026-12-18",
    "id": "drive:1TzyoCvptPy_7zl6paEfvsPr6cnAZXfI0",
    "s": "white-corolla-cross"
+  },
+  {
+   "date": "2026-12-18",
+   "id": "local:arah_b5_16_mg-red",
+   "s": "mg-red"
+  },
+  {
+   "date": "2026-12-19",
+   "id": "local:arah_b5_3_jetour-tan",
+   "s": "jetour-tan"
+  },
+  {
+   "date": "2026-12-19",
+   "id": "local:arah_b5_3_jetour-tan",
+   "s": "jetour-tan"
+  },
+  {
+   "date": "2026-12-19",
+   "id": "local:arah_b7_8_gwm-tank-300-grey",
+   "s": "gwm-tank-300-grey"
+  },
+  {
+   "date": "2026-12-19",
+   "id": "local:arah_b7_8_gwm-tank-300-grey",
+   "s": "gwm-tank-300-grey"
+  },
+  {
+   "date": "2026-12-19",
+   "id": "drive:1lgi2WZGnKWo5zbAF-lK_j72FiDT7Nn82",
+   "s": "7811a4a2-67ef-44b6-b5f0-baa4bbb92bb"
+  },
+  {
+   "date": "2026-12-19",
+   "id": "drive:1lgi2WZGnKWo5zbAF-lK_j72FiDT7Nn82",
+   "s": "7811a4a2-67ef-44b6-b5f0-baa4bbb92bb"
   }
  ]
 }

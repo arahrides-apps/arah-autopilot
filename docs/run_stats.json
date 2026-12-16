@@ -1,118 +1,116 @@
 {
- "elapsed_min": 28.3,
+ "elapsed_min": 22.7,
  "times": {
-  "post place": {
-   "count": 2,
-   "secs": 427
-  },
-  "reels": {
-   "count": 2,
-   "secs": 266
-  },
   "search openverse": {
-   "count": 617,
-   "secs": 198
-  },
-  "search wikimedia": {
-   "count": 387,
-   "secs": 148
+   "count": 450,
+   "secs": 369
   },
   "download pixabay": {
-   "count": 546,
-   "secs": 128
+   "count": 1016,
+   "secs": 275
+  },
+  "reels": {
+   "count": 3,
+   "secs": 156
+  },
+  "post deal": {
+   "count": 7,
+   "secs": 135
+  },
+  "post guide": {
+   "count": 1,
+   "secs": 119
   },
   "search pixabay": {
-   "count": 617,
-   "secs": 127
-  },
-  "post car_hero": {
-   "count": 3,
-   "secs": 110
-  },
-  "gemini web search": {
-   "count": 2,
-   "secs": 92
-  },
-  "download wikimedia": {
-   "count": 303,
-   "secs": 83
+   "count": 450,
+   "secs": 106
   },
   "post spotlight": {
    "count": 1,
-   "secs": 48
+   "secs": 96
+  },
+  "search wikimedia": {
+   "count": 303,
+   "secs": 91
+  },
+  "download wikimedia": {
+   "count": 210,
+   "secs": 60
+  },
+  "post car_hero": {
+   "count": 1,
+   "secs": 44
   },
   "download drive": {
-   "count": 42,
-   "secs": 23
-  },
-  "post deal": {
-   "count": 1,
-   "secs": 19
+   "count": 36,
+   "secs": 26
   },
   "download openverse": {
-   "count": 114,
-   "secs": 12
+   "count": 65,
+   "secs": 15
   },
   "render pictures": {
-   "count": 46,
-   "secs": 9
+   "count": 59,
+   "secs": 13
   },
   "search unsplash": {
    "count": 30,
-   "secs": 7
-  },
-  "art director checks": {
-   "count": 2,
-   "secs": 5
+   "secs": 8
   },
   "download local": {
-   "count": 49,
+   "count": 51,
    "secs": 1
+  },
+  "gemini web search": {
+   "count": 1,
+   "secs": 0
   },
   "post footage": {
    "count": 2,
    "secs": 0
+  },
+  "art director checks": {
+   "count": 3,
+   "secs": 0
   }
  },
  "ai": {
-  "ok": 42,
+  "ok": 0,
   "fail": 4,
   "limit": 0,
-  "models": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
-  "last_error": "gemini-3.6-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https",
+  "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-flash-lite-latest, gemini-3.8-flash",
+  "last_error": "gemini-3.6-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can al",
   "errors": [
-   "gemini-3.8-flash \u2192 400 INVALID_ARGUMENT: Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.",
-   "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
-   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
-   "gemini-3.8-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https",
-   "gemini-3.7-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https",
-   "gemini-3.6-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https"
+   "gemini-3.5-flash-lite \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can al",
+   "gemini-3.8-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can al",
+   "gemini-3.7-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can al",
+   "gemini-3.6-flash \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can al"
   ],
-  "model": "gemini-3.8-flash",
   "streak": 1,
-  "secs": 201,
-  "read": 37
+  "secs": 0
  },
  "clip": {
-  "checked": 157,
-  "refused": 20,
+  "checked": 116,
+  "refused": 31,
   "why": {
-   "race": 1,
-   "showroom": 12,
+   "showroom": 18,
    "gift bow": 1,
+   "race": 2,
+   "products": 1,
+   "drawing": 5,
+   "text": 1,
    "animal close-up": 1,
-   "car show": 1,
-   "snow": 2,
-   "drawing": 2
+   "snow": 2
   }
  },
  "plates": {
-  "photos": 135,
-  "plates": 34
+  "photos": 83,
+  "plates": 28
  },
  "run": "draft",
  "days_done": [
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ]
 }
