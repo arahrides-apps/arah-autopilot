@@ -180,7 +180,105 @@ def ai_name():
     return {"gemini": "Gemini", "anthropic": "Claude"}.get(ai_provider()[0], "AI")
 
 _GMODEL = []
+
+# ---- cost control (added Dec 2026: the Gemini bill was too high) -------------------------------------------------------
+# 1. A photo check is remembered (data/ai_cache.json): a retry or a second run never pays twice for the same photo and question.
+# 2. A daily limit on paid calls (data/ai_usage.json, env AI_DAILY_CAP, default 150). After it, the AI is off for the run and
+#    the free open-source photo check and the stricter no-AI rules take over, as they do when the credits run out.
+# 3. The cheaper "lite" Gemini models answer first (env AI_PREFER_CHEAP=0 turns this off).
+_CACHE = {}
+_USAGE = {}
+_CACHE_MAX = 6000
+
+def _data_file(name):
+    import os
+    from . import config as _CF
+    return _CF.ROOT / "data" / name
+
+def _load_json(name, default):
+    import json
+    try:
+        return json.load(open(_data_file(name)))
+    except Exception:
+        return default
+
+def _save_json(name, obj):
+    import json
+    try:
+        f = _data_file(name); f.parent.mkdir(parents=True, exist_ok=True)
+        json.dump(obj, open(f, "w"), separators=(",", ":"))
+    except Exception as e:
+        log.warning("could not save %s: %s", name, e)
+
+def _cache_key(parts, max_tokens):
+    import hashlib, json
+    h = hashlib.sha1(str(max_tokens).encode())
+    for x in parts:
+        h.update(x if isinstance(x, bytes) else json.dumps(x, sort_keys=True, default=str).encode() if isinstance(x, dict) else str(x).encode())
+        h.update(b"|")
+    return h.hexdigest()[:24]
+
+def _today():
+    import datetime as _d
+    return _d.datetime.utcnow().strftime("%Y-%m-%d")
+
+def _daily_cap():
+    import os
+    try:
+        return int(os.environ.get("AI_DAILY_CAP") or 150)
+    except ValueError:
+        return 150
+
+def _count_call():
+    """One paid call made. Returns the number of calls made today."""
+    global _USAGE
+    if not _USAGE:
+        _USAGE = _load_json("ai_usage.json", {})
+    if _USAGE.get("date") != _today():
+        _USAGE.clear(); _USAGE.update({"date": _today(), "calls": 0})
+    _USAGE["calls"] = _USAGE.get("calls", 0) + 1
+    _save_json("ai_usage.json", _USAGE)
+    return _USAGE["calls"]
+
+def _calls_today():
+    global _USAGE
+    if not _USAGE:
+        _USAGE = _load_json("ai_usage.json", {})
+    return _USAGE.get("calls", 0) if _USAGE.get("date") == _today() else 0
+
+def _check_cap():
+    if _calls_today() >= _daily_cap():
+        msg = f"daily AI limit reached ({_daily_cap()} paid checks today; change AI_DAILY_CAP to allow more)"
+        if msg not in _BROKEN:
+            _BROKEN.append(msg); log.warning(msg)
+        raise RuntimeError("AI switched off for this run: " + msg)
+
 def ask(parts, max_tokens=600):
+    """Cached (photo checks only) and capped wrapper around the real call, see ask_paid."""
+    global _CACHE
+    if _BROKEN:
+        raise RuntimeError("AI switched off for this run: " + _BROKEN[0])
+    cacheable = any(isinstance(x, bytes) for x in parts)          # photo checks repeat on every retry; creative text must not be cached
+    key = None
+    if cacheable:
+        if not _CACHE:
+            _CACHE = _load_json("ai_cache.json", {})
+        key = _cache_key(parts, max_tokens)
+        if key in _CACHE:
+            STATS["cached"] = STATS.get("cached", 0) + 1
+            return _CACHE[key]
+    _check_cap()
+    out = ask_paid(parts, max_tokens)
+    _count_call()
+    if cacheable and out:
+        _CACHE[key] = out
+        if len(_CACHE) > _CACHE_MAX:                              # keep the file small: drop the oldest quarter
+            for k in list(_CACHE)[: _CACHE_MAX // 4]:
+                _CACHE.pop(k, None)
+        _save_json("ai_cache.json", _CACHE)
+    return out
+
+def ask_paid(parts, max_tokens=600):
     """parts: list of str (text) or bytes (a JPEG). -> the model's reply text. Raises on error; returns None when no key.
     After 15 failures in a row with no answer at all (wrong key, no access), the AI is switched off for the rest of the run,
     so a bad key can never make a run crawl into its time limit again; the run then uses the stricter no-AI photo rules."""
@@ -287,7 +385,10 @@ def search_web(prompt, max_tokens=1500):
         return None
     import time as _t; _t0 = _t.time()
     try:
-        return _search_web(prompt, max_tokens, key, requests)
+        _check_cap()
+        _out = _search_web(prompt, max_tokens, key, requests)
+        _count_call()
+        return _out
     finally:
         from . import config as _CF; _CF.tick("gemini web search", _t.time() - _t0)
 
@@ -385,7 +486,11 @@ def gemini_models(key):
         v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
         return (-(float(v.group(1)) if v else 0.0), bool(re.search(r"preview|exp|-\d{2,}", n)), "lite" in n, n)
     found = sorted(set(found), key=rank)[:6]
-    _GLIST.extend(found + [m for m in GEMINI_MODELS if m not in found][: (3 if found else 9)])
+    _all = found + [m for m in GEMINI_MODELS if m not in found][: (3 if found else 9)]
+    import os as _os
+    if _os.environ.get("AI_PREFER_CHEAP", "1") != "0":             # the cheaper lite models answer first; the bigger ones only when lite is busy or used up
+        _all = sorted(_all, key=lambda n: "lite" not in n)
+    _GLIST.extend(_all)
     STATS["models"] = ", ".join(_GLIST[:4])
     return _GLIST
 
@@ -393,7 +498,7 @@ def status():
     """One line for the review page: which AI ran, how many checks it answered, and why it stopped if it did."""
     if ai_provider()[0] is None:
         return "AI photo checks OFF: add GEMINI_API_KEY in GitHub Settings → Secrets → Actions"
-    s = f"{ai_name()} checks answered {STATS['ok']}"
+    s = f"{ai_name()} checks answered {STATS['ok']} (from memory {STATS.get('cached', 0)}, paid calls today {_calls_today()} of {_daily_cap()})"
     if _BROKEN:
         return s + f" · AI off this run ({_BROKEN[0][:150]}); the open-source checks and the stricter photo rules were used"
     if STATS["fail"] or STATS["limit"]:

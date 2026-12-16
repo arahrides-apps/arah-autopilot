@@ -93,7 +93,7 @@ def youtube_outliers(cfg, seen):
         out.append({"id": v["id"], "url": f"https://www.youtube.com/watch?v={v['id']}", "title": sn.get("title", ""),
                     "channel": sn.get("channelTitle", ""), "views": views, "subs": subs, "ratio": round(ratio, 1),
                     "likes": int(st.get("likeCount", 0) or 0), "comments": int(st.get("commentCount", 0) or 0), "seconds": secs,
-                    "published": sn.get("publishedAt", "")[:10], "query": ids[v["id"]],
+                    "published": sn.get("publishedAt", "")[:10], "query": ids[v["id"]], "description": sn.get("description", "")[:600],
                     "thumb": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg"})
     # a mix: the strongest outliers, but never more than 2 from one channel
     out.sort(key=lambda x: (-x["ratio"], -x["views"]))
@@ -159,7 +159,16 @@ def study(cfg, item):
     if not V.ai_on():
         return None
     try:
-        txt = V.ask([{"file_data": {"file_uri": item["url"]}}, PROMPT.format(brief=_brief(cfg))], max_tokens=3000)
+        import os
+        if os.environ.get("OUTLIERS_WATCH_VIDEO") == "1":      # watching a video costs about 20x more than reading its title and text
+            parts = [{"file_data": {"file_uri": item["url"]}}, PROMPT.format(brief=_brief(cfg))]
+        else:
+            facts = (f"Title: {item.get('title','')}\nChannel: {item.get('channel','')}\nViews: {item.get('views','')} "
+                     f"(channel subscribers {item.get('subs','')}), likes {item.get('likes','')}, comments {item.get('comments','')}, "
+                     f"{item.get('seconds','')} seconds long\nDescription: {item.get('description','')}\n")
+            parts = [facts + PROMPT.replace("Watch this short video.", "Read these details of a short video (you cannot see it; judge from the title, numbers and text).")
+                     .format(brief=_brief(cfg))]
+        txt = V.ask(parts, max_tokens=3000)
         m = re.search(r"\{.*\}", txt or "", re.S)
         d = json.loads(m.group(0)) if m else None
     except Exception as e:
