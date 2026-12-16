@@ -2800,5 +2800,11 @@
   "status": "skipped",
   "at": "2026-12-15T02:01:05.854794-05:00",
   "note": "not approved in time"
+ },
+ "2026-12-15_0000_deal": {
+  "status": "published",
+  "at": "2026-12-15T19:10:46.184068-05:00",
+  "media_id": "webhook",
+  "permalink": ""
  }
 }
