@@ -86,6 +86,49 @@
    "reel_format": "POV"
   },
   {
+   "id": "2026-12-19_0700_deal",
+   "date": "2026-12-19",
+   "slot": "2026-12-19T07:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "Slide photo from wikimedia (licence-free): Photo by Balou46, Wikimedia Commons (CC BY-SA 4.0)",
+    "Left out a photo that could not be checked: Land and collect right away Airport handoff waiting right ou",
+    "Stock photo of the BMW 3 Series (same make and model as on the site)",
+    "1 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-19/2026-12-19_0700_deal_1.jpg",
+    "media/2026-12-19/2026-12-19_0700_deal_2.jpg",
+    "media/2026-12-19/2026-12-19_0700_deal_3.jpg",
+    "media/2026-12-19/2026-12-19_0700_deal_4.jpg",
+    "media/2026-12-19/2026-12-19_0700_deal_5.jpg"
+   ],
+   "copy_text": "BMW 3 Series from US$250 a day 🚗\n\nSecurity deposit: US$1000.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "BMW 3 Series rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "BMW 3 Series from US$250 a day 🚗\n\nSecurity deposit: US$1000.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Galpeterr, Wikimedia Commons (CC BY-SA 4.0)\n\n#OchoRios #AirportPickupJamaica #RentJamaican #JamaicaVacation #JamaicaCarRental",
+   "beat_lines": [
+    "From US$250 a day",
+    "Deposit US$1000",
+    "Arrive in style.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/d9a87605ed346a51_noplate.jpg"
+   ],
+   "_deal_k": 11,
+   "photo": {
+    "id": "wikimedia:81318217",
+    "name": "wikimedia-81318217",
+    "source": "wikimedia",
+    "credit": "Photo by Galpeterr, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "status": "pending"
+  },
+  {
    "id": "2026-12-19_0900_guide",
    "date": "2026-12-19",
    "slot": "2026-12-19T09:00:00-05:00",

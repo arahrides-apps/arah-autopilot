@@ -1,13 +1,10 @@
 {
- "generated": "2026-12-16T05:13:03.754248-05:00",
+ "generated": "2026-12-16T06:57:49.641660-05:00",
  "notes": [
-  "Run check · Reels for 2026-12-17: 0 made",
-  "Run check · Reels for 2026-12-18: 1 made",
-  "Run check · Reels for 2026-12-19: 3 made · 4 stayed carousels (fewer than 3 real photos)",
-  "Run check · photos used 62 · openverse 450 searches / 1793 results, pixabay 450 searches / 22225 results, unsplash 30 searches / 54 results, wikimedia 303 searches / 1493 results · stopped early (limit or error): unsplash · Gemini checks answered 0 (from memory 0, paid calls today 1 of 150) · AI off this run (Google AI Studio says the prepaid credits for this Gemini key are used up (top up at ai.studio/projects)); the open-source checks and the stricter photo rules were used · open-source photo checks (CLIP): 116 photos looked at, 31 left out (showroom 18, drawing 5, race 2, snow 2, gift bow 1, products 1, text 1, animal close-up 1) · 28 number plates removed from web photos · web photos left out: 282× taken in another country (foreign streets, plates, weather), 51× without the AI check, its own title or description must name a place in Jamaica, 30× its description names another country, 23× its description mentions something we never show (smoking, drugs ...) · 8 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 3 (your Drive clips 3, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia",
+  "Run check · Reels for 2026-12-19: 0 made",
+  "Run check · photos used 13 · openverse 189 searches / 622 results, pixabay 191 searches / 9456 results, unsplash 20 searches / 18 results, wikimedia 94 searches / 486 results · stopped early (limit or error): unsplash · Gemini checks answered 0 (from memory 0, paid calls today 1 of 150) · AI off this run (Google AI Studio says the prepaid credits for this Gemini key are used up (top up at ai.studio/projects)); the open-source checks and the stricter photo rules were used · open-source photo checks (CLIP): 25 photos looked at, 5 left out (showroom 4, products 1) · 7 number plates removed from web photos · web photos left out: 105× taken in another country (foreign streets, plates, weather), 31× without the AI check, its own title or description must name a place in Jamaica, 7× its description mentions something we never show (smoking, drugs ...), 4× the photo check says: showroom · 1 planned posts became another type (no fitting photo)",
+  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia",
   "Skipped the 07:00 post on 2026-12-17: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
-  "Skipped the 07:00 post on 2026-12-19: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 14:00 post on 2026-12-17: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 18:00 post on 2026-12-16: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
  ],
@@ -8259,6 +8256,49 @@
    ],
    "status": "pending",
    "reel_format": "POV"
+  },
+  {
+   "id": "2026-12-19_0700_deal",
+   "date": "2026-12-19",
+   "slot": "2026-12-19T07:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "Slide photo from wikimedia (licence-free): Photo by Balou46, Wikimedia Commons (CC BY-SA 4.0)",
+    "Left out a photo that could not be checked: Land and collect right away Airport handoff waiting right ou",
+    "Stock photo of the BMW 3 Series (same make and model as on the site)",
+    "1 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-19/2026-12-19_0700_deal_1.jpg",
+    "media/2026-12-19/2026-12-19_0700_deal_2.jpg",
+    "media/2026-12-19/2026-12-19_0700_deal_3.jpg",
+    "media/2026-12-19/2026-12-19_0700_deal_4.jpg",
+    "media/2026-12-19/2026-12-19_0700_deal_5.jpg"
+   ],
+   "copy_text": "BMW 3 Series from US$250 a day 🚗\n\nSecurity deposit: US$1000.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "BMW 3 Series rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "BMW 3 Series from US$250 a day 🚗\n\nSecurity deposit: US$1000.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Galpeterr, Wikimedia Commons (CC BY-SA 4.0)\n\n#OchoRios #AirportPickupJamaica #RentJamaican #JamaicaVacation #JamaicaCarRental",
+   "beat_lines": [
+    "From US$250 a day",
+    "Deposit US$1000",
+    "Arrive in style.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/d9a87605ed346a51_noplate.jpg"
+   ],
+   "_deal_k": 11,
+   "photo": {
+    "id": "wikimedia:81318217",
+    "name": "wikimedia-81318217",
+    "source": "wikimedia",
+    "credit": "Photo by Galpeterr, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "status": "pending"
   },
   {
    "id": "2026-12-19_0900_guide",
