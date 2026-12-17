@@ -1,76 +1,60 @@
 {
- "elapsed_min": 27.3,
+ "elapsed_min": 7.6,
  "times": {
+  "download pixabay": {
+   "count": 530,
+   "secs": 148
+  },
   "post deal": {
-   "count": 14,
-   "secs": 360
+   "count": 4,
+   "secs": 116
   },
   "reels": {
-   "count": 4,
-   "secs": 349
-  },
-  "search openverse": {
-   "count": 532,
-   "secs": 288
-  },
-  "post place": {
-   "count": 5,
-   "secs": 205
-  },
-  "search wikimedia": {
-   "count": 488,
-   "secs": 173
+   "count": 3,
+   "secs": 62
   },
   "search pixabay": {
-   "count": 533,
-   "secs": 154
+   "count": 195,
+   "secs": 41
   },
-  "post car_hero": {
-   "count": 3,
-   "secs": 141
-  },
-  "download pixabay": {
-   "count": 293,
-   "secs": 105
-  },
-  "download wikimedia": {
-   "count": 310,
-   "secs": 80
-  },
-  "post spotlight": {
-   "count": 2,
-   "secs": 56
-  },
-  "download drive": {
-   "count": 40,
+  "search openverse": {
+   "count": 195,
    "secs": 36
   },
-  "render pictures": {
-   "count": 142,
-   "secs": 30
+  "search wikimedia": {
+   "count": 119,
+   "secs": 31
   },
-  "post guide": {
-   "count": 1,
-   "secs": 28
+  "download drive": {
+   "count": 33,
+   "secs": 24
+  },
+  "download wikimedia": {
+   "count": 44,
+   "secs": 10
+  },
+  "download openverse": {
+   "count": 31,
+   "secs": 5
+  },
+  "render pictures": {
+   "count": 23,
+   "secs": 5
   },
   "search unsplash": {
    "count": 30,
-   "secs": 9
-  },
-  "download openverse": {
-   "count": 24,
-   "secs": 8
-  },
-  "post deposits": {
-   "count": 1,
-   "secs": 5
+   "secs": 4
   },
   "download local": {
-   "count": 49,
+   "count": 50,
    "secs": 1
   },
+  "post footage": {
+   "count": 1,
+   "secs": 0
+  },
   "art director checks": {
-   "count": 4,
+   "count": 3,
    "secs": 0
   }
  },
@@ -87,27 +71,19 @@
   "secs": 0
  },
  "clip": {
-  "checked": 165,
-  "refused": 33,
+  "checked": 25,
+  "refused": 7,
   "why": {
-   "showroom": 21,
-   "race": 2,
-   "gift bow": 1,
-   "car show": 1,
-   "snow": 1,
-   "drawing": 1,
-   "insect": 1,
-   "products": 3,
-   "animal close-up": 2
+   "showroom": 6,
+   "race": 1
   }
  },
  "plates": {
-  "photos": 131,
-  "plates": 31
+  "photos": 18,
+  "plates": 7
  },
- "run": "redo",
+ "run": "draft",
  "days_done": [
-  "2026-12-16",
   "2026-12-17",
   "2026-12-18",
   "2026-12-19"

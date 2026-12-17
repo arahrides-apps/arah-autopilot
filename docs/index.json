@@ -1,18 +1,12 @@
 {
- "generated": "2026-12-16T21:09:47.037912-05:00",
+ "generated": "2026-12-16T22:14:43.620038-05:00",
  "notes": [
-  "Run check · Reels for 2026-12-16: 0 made",
-  "Run check · Reels for 2026-12-17: 3 made · 4 stayed carousels (fewer than 3 real photos)",
-  "Run check · Reels for 2026-12-18: 2 made · 5 stayed carousels (fewer than 3 real photos)",
-  "Run check · Reels for 2026-12-19: 1 made · 4 stayed carousels (fewer than 3 real photos)",
-  "Run check · photos used 99 · openverse 532 searches / 1748 results, pixabay 533 searches / 26140 results, unsplash 30 searches / 51 results, wikimedia 488 searches / 3129 results · stopped early (limit or error): unsplash · Gemini checks answered 0 (from memory 0, paid calls today 0 of 150) · AI off this run (Google AI Studio says the prepaid credits for this Gemini key are used up (top up at ai.studio/projects)); the open-source checks and the stricter photo rules were used · open-source photo checks (CLIP): 165 photos looked at, 33 left out (showroom 21, products 3, race 2, animal close-up 2, gift bow 1, car show 1, snow 1, drawing 1, insect 1) · 31 number plates removed from web photos · web photos left out: 355× taken in another country (foreign streets, plates, weather), 77× its description names another country, 49× without the AI check, its own title or description must name a place in Jamaica, 40× its description mentions something we never show (smoking, drugs ...) · 22 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 4 (your Drive clips 4, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia",
-  "Skipped the 07:00 post on 2026-12-19: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
-  "Skipped the 14:00 post on 2026-12-17: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
-  "Skipped the 14:00 post on 2026-12-19: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
-  "Skipped the 18:00 post on 2026-12-16: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
-  "Skipped the 18:00 post on 2026-12-18: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
-  "Skipped the 20:00 post on 2026-12-19: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
+  "Run check · Reels for 2026-12-17: 0 made",
+  "Run check · Reels for 2026-12-18: 0 made",
+  "Run check · Reels for 2026-12-19: 2 made",
+  "Run check · photos used 15 · openverse 195 searches / 638 results, pixabay 195 searches / 9572 results, unsplash 30 searches / 63 results, wikimedia 119 searches / 765 results · stopped early (limit or error): unsplash · Gemini checks answered 0 (from memory 0, paid calls today 0 of 150) · AI off this run (Google AI Studio says the prepaid credits for this Gemini key are used up (top up at ai.studio/projects)); the open-source checks and the stricter photo rules were used · open-source photo checks (CLIP): 25 photos looked at, 7 left out (showroom 6, race 1) · 7 number plates removed from web photos · web photos left out: 106× taken in another country (foreign streets, plates, weather), 11× its description mentions something we never show (smoking, drugs ...), 6× the photo check says: showroom, 5× without the AI check, its own title or description must name a place in Jamaica · 4 planned posts became another type (no fitting photo)",
+  "Run check · video clips added to Reels 2 (your Drive clips 2, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia",
+  "Skipped the 18:00 post on 2026-12-16: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
  ],
  "posts": [
   {
@@ -7549,6 +7543,49 @@
    "trial_reel": true
   },
   {
+   "id": "2026-12-17_1400_deal",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T14:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "NO COVER PHOTO FOUND: add photos to the library, this cover is text only",
+    "Stock photo of the MG ZS (same make and model as on the site)",
+    "2 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-17/2026-12-17_1400_deal_1.jpg",
+    "media/2026-12-17/2026-12-17_1400_deal_2.jpg",
+    "media/2026-12-17/2026-12-17_1400_deal_3.jpg",
+    "media/2026-12-17/2026-12-17_1400_deal_4.jpg",
+    "media/2026-12-17/2026-12-17_1400_deal_5.jpg"
+   ],
+   "copy_text": "MG ZS from US$77 a day 🚗\n\nSecurity deposit: US$1000. Some units have a deposit of just US$300.\nSUV. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "MG ZS rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "MG ZS from US$77 a day 🚗\n\nSecurity deposit: US$1000. Some units have a deposit of just US$300.\nSUV. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by RegionVisitor90, Wikimedia Commons (CC BY 4.0)\n\n#SangsterAirport #JamaicaRentalCar #DiscoverTheRealJamaica #JamaicaVacation #AirportPickupJamaica",
+   "beat_lines": [
+    "From US$77 a day",
+    "Deposit just US$300",
+    "A higher seat and more room for the family and the bags.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/af2d5f9f0d050e89_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/9e3614ddc1a77658.jpg"
+   ],
+   "_deal_k": 11,
+   "photo": {
+    "id": "wikimedia:201054520",
+    "name": "wikimedia-201054520",
+    "source": "wikimedia",
+    "credit": "Photo by RegionVisitor90, Wikimedia Commons (CC BY 4.0)"
+   },
+   "status": "pending"
+  },
+  {
    "id": "2026-12-17_1600_spotlight",
    "date": "2026-12-17",
    "slot": "2026-12-17T16:00:00-05:00",
@@ -8061,6 +8098,48 @@
    "trial_reel": true
   },
   {
+   "id": "2026-12-18_1800_deal",
+   "date": "2026-12-18",
+   "slot": "2026-12-18T18:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "Slide photo from wikimedia (licence-free): Photo by Malik Clarke, Wikimedia Commons (CC BY 3.0)",
+    "Stock photo of the BMW 3 Series (same make and model as on the site)",
+    "1 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-18/2026-12-18_1800_deal_1.jpg",
+    "media/2026-12-18/2026-12-18_1800_deal_2.jpg",
+    "media/2026-12-18/2026-12-18_1800_deal_3.jpg",
+    "media/2026-12-18/2026-12-18_1800_deal_4.jpg",
+    "media/2026-12-18/2026-12-18_1800_deal_5.jpg"
+   ],
+   "copy_text": "BMW 3 Series from US$250 a day 🚗\n\nSecurity deposit: US$1000.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "BMW 3 Series rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "BMW 3 Series from US$250 a day 🚗\n\nSecurity deposit: US$1000.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Alistair Fernandez, Wikimedia Commons (CC BY-SA 3.0)\n\n#SangsterAirport #RentACarJamaica #RentJamaican #VisitJamaica #JamaicaVacation",
+   "beat_lines": [
+    "From US$250 a day",
+    "Deposit US$1000",
+    "Arrive in style.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/ff0bffe0228442e7.jpg"
+   ],
+   "_deal_k": 11,
+   "photo": {
+    "id": "wikimedia:56835677",
+    "name": "wikimedia-56835677",
+    "source": "wikimedia",
+    "credit": "Photo by Alistair Fernandez, Wikimedia Commons (CC BY-SA 3.0)"
+   },
+   "status": "pending"
+  },
+  {
    "id": "2026-12-18_2000_spotlight",
    "date": "2026-12-18",
    "slot": "2026-12-18T20:00:00-05:00",
@@ -8231,6 +8310,48 @@
    "reel_format": "POV"
   },
   {
+   "id": "2026-12-19_0700_deal",
+   "date": "2026-12-19",
+   "slot": "2026-12-19T07:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "Slide photo from wikimedia (licence-free): Photo by The White House  from Washington, DC, Wikimedia Commons (Public domain)",
+    "Number plate visible (kept sharp on purpose)",
+    "1 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-19/2026-12-19_0700_deal_1.jpg",
+    "media/2026-12-19/2026-12-19_0700_deal_2.jpg",
+    "media/2026-12-19/2026-12-19_0700_deal_3.jpg",
+    "media/2026-12-19/2026-12-19_0700_deal_4.jpg",
+    "media/2026-12-19/2026-12-19_0700_deal_5.jpg"
+   ],
+   "copy_text": "Jetour T2 from US$190 a day 🚗\n\nSecurity deposit: US$750.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "Jetour T2 rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Jetour T2 from US$190 a day 🚗\n\nSecurity deposit: US$750.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #AirportPickupJamaica #DiscoverTheRealJamaica #JamaicaTravel #RentACarJamaica",
+   "beat_lines": [
+    "From US$190 a day",
+    "Deposit US$750",
+    "Arrive in style.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/1d328b8ee6ee9841.jpg"
+   ],
+   "_deal_k": 11,
+   "photo": {
+    "id": "local:arah_b5_3_jetour-tan",
+    "name": "arah_b5_3_jetour-tan",
+    "source": "local",
+    "credit": "Arah Rides"
+   },
+   "status": "pending"
+  },
+  {
    "id": "2026-12-19_0900_guide",
    "date": "2026-12-19",
    "slot": "2026-12-19T09:00:00-05:00",
@@ -8334,6 +8455,60 @@
    "reel_format": "numbered list"
   },
   {
+   "id": "2026-12-19_1400_deal",
+   "date": "2026-12-19",
+   "slot": "2026-12-19T14:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "NO COVER PHOTO FOUND: add photos to the library, this cover is text only",
+    "Stock photo of the Honda Fit (same make and model as on the site)",
+    "1 of 5 slides have photos",
+    "Storyboard: 1. “What US$50 a day gets you in Jamaica” (photo) → 2. “From US$50 a day” (video clip) → 3. “Deposit just US$250” (video clip) → end card (book at arahrides.com)",
+    "Reel includes 2 real video clip(s) (your Drive / Pexels / Wikimedia / Pixabay, free licences), checked by the AI against the words",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (price story Reel, about 4s-6s, loops: 1 photos + 2 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app)."
+   ],
+   "images": [
+    "media/2026-12-19/2026-12-19_1400_deal_1.jpg",
+    "media/2026-12-19/2026-12-19_1400_deal_2.jpg",
+    "media/2026-12-19/2026-12-19_1400_deal_3.jpg",
+    "media/2026-12-19/2026-12-19_1400_deal_4.jpg",
+    "media/2026-12-19/2026-12-19_1400_deal_5.jpg"
+   ],
+   "copy_text": "Honda Fit from US$50 a day 🚗\n\nSecurity deposit: US$250.\nHatchback. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "Honda Fit rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "Honda Fit from US$50 a day 🚗\n\nSecurity deposit: US$250.\nHatchback. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by PH Car Spotter, Wikimedia Commons (CC BY-SA 4.0)\n\n#MontegoBayJamaica #AirportPickupJamaica #DiscoverTheRealJamaica #TravelJamaica #CarRentalJamaica",
+   "beat_lines": [
+    "From US$50 a day",
+    "Deposit just US$250",
+    "Easy to park and easy on gas.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/97c24e92d0a460b1_noplate.jpg"
+   ],
+   "_deal_k": 12,
+   "photo": {
+    "id": "wikimedia:128973704",
+    "name": "wikimedia-128973704",
+    "source": "wikimedia",
+    "credit": "Photo by PH Car Spotter, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "status": "pending",
+   "reel_format": "price story",
+   "clips": [
+    "drive-video:1fmr_lFQ3qFINe6CiBdYt_lUxjx35LTC9",
+    "drive-video:1Q2bafhNIAghGjs5we7TYwtJaB49j5GC1"
+   ],
+   "reel_kind": "price story Reel, about 4s-6s, loops: 1 photos + 2 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-19/2026-12-19_1400_deal.mp4",
+   "trial_reel": false
+  },
+  {
    "id": "2026-12-19_1600_place",
    "date": "2026-12-19",
    "slot": "2026-12-19T16:00:00-05:00",
@@ -8427,6 +8602,37 @@
    },
    "status": "pending",
    "reel_format": "price story"
+  },
+  {
+   "id": "2026-12-19_2000_footage",
+   "date": "2026-12-19",
+   "slot": "2026-12-19T20:00:00-05:00",
+   "type": "footage",
+   "flags": [
+    "Your footage: montage Reel about a trip with friends: 5 of your Drive videos, 12.2s long",
+    "1 of 3 slides have photos",
+    "Goes out as a Reel (your own footage, edited)."
+   ],
+   "images": [
+    "media/2026-12-19/2026-12-19_2000_footage_1.jpg",
+    "media/2026-12-19/2026-12-19_2000_footage_2.jpg",
+    "media/2026-12-19/2026-12-19_2000_footage_3.jpg"
+   ],
+   "footage": "montage-with-the-crew-2026-12-16",
+   "footage_video": "footage/montage-with-the-crew-2026-12-16.mp4",
+   "hook_line": "Bring the crew. We'll bring the car.",
+   "copy_text": "Bring the crew. We'll bring the car.\n\nBring the crew. We'll bring the car.. Road trip mode on · Stop for the photos · Wave the city goodbye.",
+   "alt": "Reel: a trip with friends",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "caption": "Bring the crew. We'll bring the car.. Road trip mode on · Stop for the photos · Wave the city goodbye.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#NormanManleyAirport #RentACarJamaica #DiscoverTheRealJamaica #TravelJamaica #JamaicaCarRental",
+   "raw": [],
+   "status": "pending",
+   "reel_kind": "your own footage, edited",
+   "reel": "footage/montage-with-the-crew-2026-12-16.mp4",
+   "trial_reel": true
   },
   {
    "id": "2026-12-19_2200_car_hero",

@@ -337,6 +337,48 @@
    "trial_reel": true
   },
   {
+   "id": "2026-12-18_1800_deal",
+   "date": "2026-12-18",
+   "slot": "2026-12-18T18:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "Slide photo from wikimedia (licence-free): Photo by Malik Clarke, Wikimedia Commons (CC BY 3.0)",
+    "Stock photo of the BMW 3 Series (same make and model as on the site)",
+    "1 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-18/2026-12-18_1800_deal_1.jpg",
+    "media/2026-12-18/2026-12-18_1800_deal_2.jpg",
+    "media/2026-12-18/2026-12-18_1800_deal_3.jpg",
+    "media/2026-12-18/2026-12-18_1800_deal_4.jpg",
+    "media/2026-12-18/2026-12-18_1800_deal_5.jpg"
+   ],
+   "copy_text": "BMW 3 Series from US$250 a day 🚗\n\nSecurity deposit: US$1000.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "BMW 3 Series rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "BMW 3 Series from US$250 a day 🚗\n\nSecurity deposit: US$1000.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Alistair Fernandez, Wikimedia Commons (CC BY-SA 3.0)\n\n#SangsterAirport #RentACarJamaica #RentJamaican #VisitJamaica #JamaicaVacation",
+   "beat_lines": [
+    "From US$250 a day",
+    "Deposit US$1000",
+    "Arrive in style.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/ff0bffe0228442e7.jpg"
+   ],
+   "_deal_k": 11,
+   "photo": {
+    "id": "wikimedia:56835677",
+    "name": "wikimedia-56835677",
+    "source": "wikimedia",
+    "credit": "Photo by Alistair Fernandez, Wikimedia Commons (CC BY-SA 3.0)"
+   },
+   "status": "pending"
+  },
+  {
    "id": "2026-12-18_2000_spotlight",
    "date": "2026-12-18",
    "slot": "2026-12-18T20:00:00-05:00",
