@@ -386,11 +386,7 @@
    "slot": "2026-12-16T22:00:00-05:00",
    "type": "car_hero",
    "flags": [
-    "⚠ Art director check: Photo does not fit headline; Bland car interior looks amateur; Dark interior photo. Look closely before approving.",
-    "1 of 6 slides have photos",
-    "Storyboard: 1. “Go past the resort wall.” (photo) → 2. “Choose your ride.” (photo) → 3. “Pick your route.” (photo) → 4. “Pick it up.” (photo) → end card (book at arahrides.com)",
-    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
-    "Goes out as a Reel (hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app)."
+    "1 of 6 slides have photos"
    ],
    "images": [
     "media/2026-12-16/2026-12-16_2200_car_hero_1.jpg",
@@ -402,18 +398,18 @@
    ],
    "_deal_k": 2,
    "photo": {
-    "id": "drive:1sE7yp9n8YFbJOKtnYBWEm6PTbdFMpdFy",
-    "name": "DSC_1457",
+    "id": "drive:1SE8LK9ntj43Q8JOKrjwJNHfp-fWR8aqG",
+    "name": "1f37a48e-12c1-46c5-9a8c-8e4a6724c6d8",
     "source": "drive",
     "credit": "Arah Rides"
    },
-   "copy_text": "Go past the resort wall. 🚗\n\nRent a car and go find the real thing. Book at arahrides.com.",
-   "alt": "A rental car in Jamaica. Go past the resort wall. (carousel: swipe for more)",
+   "copy_text": "Follow the smoke. Find the jerk. 🚗\n\nGreat food is a road trip away.",
+   "alt": "A rental car in Jamaica. Follow the smoke. Find the jerk. (carousel: swipe for more)",
    "location": {
-    "name": "Norman Manley International Airport",
-    "id": "583154638527853"
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
    },
-   "caption": "Go past the resort wall. 🚗\n\nRent a car and go find the real thing. Book at arahrides.com.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by nakhon100, Wikimedia Commons (CC BY 2.0); Photo by Galpeterr, Wikimedia Commons (CC BY-SA 4.0); Photo by PH Car Spotter, Wikimedia Commons (CC BY-SA 4.0)\n\n#NormanManleyAirport #RentACarJamaica #ArahRides #SUVRentalJamaica #JamaicaCarRental",
+   "caption": "Follow the smoke. Find the jerk. 🚗\n\nGreat food is a road trip away.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Rutger van der Maar, Wikimedia Commons (CC BY 2.0); Photo by MikaPr65, Wikimedia Commons (CC BY-SA 4.0); Photo by More Cars, Wikimedia Commons (CC BY 2.0); Photo by Hullian111, Wikimedia Commons (CC BY-SA 4.0)\n\n#MontegoBayJamaica #JamaicaRentalCar #ArahRides #SUVRentalJamaica #JamaicaRoadTrip",
    "beat_lines": [
     "Choose your ride.",
     "Pick your route.",
@@ -421,15 +417,13 @@
     "Know the price before you land."
    ],
    "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/dc72c6d5d210ae9a.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/d9a87605ed346a51_noplate.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/97c24e92d0a460b1_noplate.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/a493a9fe5f03f264.jpg"
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/f5cd56fae515ad52_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/bd570a92f7d7c0d3_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/5c1ce49e1f208800_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/30c1680ecf44faec_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/96ea8abb9fa3cd53.jpg"
    ],
-   "status": "pending",
-   "reel_kind": "hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
-   "reel": "media/2026-12-16/2026-12-16_2200_car_hero.mp4",
-   "trial_reel": false
+   "status": "pending"
   }
  ]
 }

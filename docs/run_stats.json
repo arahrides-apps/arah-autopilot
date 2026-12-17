@@ -1,56 +1,76 @@
 {
- "elapsed_min": 17.6,
+ "elapsed_min": 27.3,
  "times": {
-  "search openverse": {
-   "count": 189,
-   "secs": 317
-  },
-  "download pixabay": {
-   "count": 835,
-   "secs": 279
-  },
   "post deal": {
-   "count": 1,
-   "secs": 63
-  },
-  "search pixabay": {
-   "count": 191,
-   "secs": 57
-  },
-  "search wikimedia": {
-   "count": 94,
-   "secs": 28
-  },
-  "download drive": {
-   "count": 33,
-   "secs": 25
-  },
-  "download wikimedia": {
-   "count": 56,
-   "secs": 19
-  },
-  "download openverse": {
-   "count": 39,
-   "secs": 7
-  },
-  "search unsplash": {
-   "count": 20,
-   "secs": 6
-  },
-  "render pictures": {
-   "count": 5,
-   "secs": 1
-  },
-  "download local": {
-   "count": 46,
-   "secs": 1
+   "count": 14,
+   "secs": 360
   },
   "reels": {
+   "count": 4,
+   "secs": 349
+  },
+  "search openverse": {
+   "count": 532,
+   "secs": 288
+  },
+  "post place": {
+   "count": 5,
+   "secs": 205
+  },
+  "search wikimedia": {
+   "count": 488,
+   "secs": 173
+  },
+  "search pixabay": {
+   "count": 533,
+   "secs": 154
+  },
+  "post car_hero": {
+   "count": 3,
+   "secs": 141
+  },
+  "download pixabay": {
+   "count": 293,
+   "secs": 105
+  },
+  "download wikimedia": {
+   "count": 310,
+   "secs": 80
+  },
+  "post spotlight": {
+   "count": 2,
+   "secs": 56
+  },
+  "download drive": {
+   "count": 40,
+   "secs": 36
+  },
+  "render pictures": {
+   "count": 142,
+   "secs": 30
+  },
+  "post guide": {
    "count": 1,
-   "secs": 0
+   "secs": 28
+  },
+  "search unsplash": {
+   "count": 30,
+   "secs": 9
+  },
+  "download openverse": {
+   "count": 24,
+   "secs": 8
+  },
+  "post deposits": {
+   "count": 1,
+   "secs": 5
+  },
+  "download local": {
+   "count": 49,
+   "secs": 1
   },
   "art director checks": {
-   "count": 1,
+   "count": 4,
    "secs": 0
   }
  },
@@ -67,19 +87,29 @@
   "secs": 0
  },
  "clip": {
-  "checked": 25,
-  "refused": 5,
+  "checked": 165,
+  "refused": 33,
   "why": {
-   "showroom": 4,
-   "products": 1
+   "showroom": 21,
+   "race": 2,
+   "gift bow": 1,
+   "car show": 1,
+   "snow": 1,
+   "drawing": 1,
+   "insect": 1,
+   "products": 3,
+   "animal close-up": 2
   }
  },
  "plates": {
-  "photos": 20,
-  "plates": 7
+  "photos": 131,
+  "plates": 31
  },
- "run": "draft",
+ "run": "redo",
  "days_done": [
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
   "2026-12-19"
  ]
 }
