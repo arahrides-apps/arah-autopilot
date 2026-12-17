@@ -1,52 +1,68 @@
 {
- "elapsed_min": 7.6,
+ "elapsed_min": 10.7,
  "times": {
-  "download pixabay": {
-   "count": 530,
-   "secs": 148
+  "reels": {
+   "count": 1,
+   "secs": 321
   },
   "post deal": {
    "count": 4,
-   "secs": 116
+   "secs": 148
   },
-  "reels": {
+  "post spotlight": {
    "count": 3,
-   "secs": 62
-  },
-  "search pixabay": {
-   "count": 195,
-   "secs": 41
-  },
-  "search openverse": {
-   "count": 195,
-   "secs": 36
+   "secs": 113
   },
   "search wikimedia": {
-   "count": 119,
-   "secs": 31
+   "count": 285,
+   "secs": 92
   },
-  "download drive": {
-   "count": 33,
-   "secs": 24
+  "search pixabay": {
+   "count": 298,
+   "secs": 54
+  },
+  "search openverse": {
+   "count": 298,
+   "secs": 45
+  },
+  "post trend": {
+   "count": 1,
+   "secs": 27
   },
   "download wikimedia": {
-   "count": 44,
-   "secs": 10
+   "count": 119,
+   "secs": 25
   },
-  "download openverse": {
-   "count": 31,
-   "secs": 5
+  "post car_hero": {
+   "count": 1,
+   "secs": 24
+  },
+  "download drive": {
+   "count": 37,
+   "secs": 21
   },
   "render pictures": {
-   "count": 23,
-   "secs": 5
+   "count": 52,
+   "secs": 11
+  },
+  "download pixabay": {
+   "count": 34,
+   "secs": 8
   },
   "search unsplash": {
-   "count": 30,
-   "secs": 4
+   "count": 22,
+   "secs": 6
   },
   "download local": {
-   "count": 50,
+   "count": 47,
+   "secs": 1
+  },
+  "download unsplash": {
+   "count": 1,
+   "secs": 1
+  },
+  "download openverse": {
+   "count": 8,
    "secs": 1
   },
   "post footage": {
@@ -54,7 +70,7 @@
    "secs": 0
   },
   "art director checks": {
-   "count": 3,
+   "count": 1,
    "secs": 0
   }
  },
@@ -71,21 +87,22 @@
   "secs": 0
  },
  "clip": {
-  "checked": 25,
-  "refused": 7,
+  "checked": 63,
+  "refused": 16,
   "why": {
-   "showroom": 6,
-   "race": 1
+   "showroom": 9,
+   "drawing": 2,
+   "snow": 2,
+   "smoking": 1,
+   "animal close-up": 2
   }
  },
  "plates": {
-  "photos": 18,
-  "plates": 7
+  "photos": 45,
+  "plates": 8
  },
  "run": "draft",
  "days_done": [
-  "2026-12-17",
-  "2026-12-18",
-  "2026-12-19"
+  "2026-12-20"
  ]
 }
