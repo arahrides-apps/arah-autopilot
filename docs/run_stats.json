@@ -1,72 +1,64 @@
 {
- "elapsed_min": 10.7,
+ "elapsed_min": 6.7,
  "times": {
-  "reels": {
-   "count": 1,
-   "secs": 321
-  },
   "post deal": {
-   "count": 4,
-   "secs": 148
-  },
-  "post spotlight": {
-   "count": 3,
-   "secs": 113
+   "count": 6,
+   "secs": 225
   },
   "search wikimedia": {
-   "count": 285,
-   "secs": 92
+   "count": 236,
+   "secs": 104
   },
   "search pixabay": {
-   "count": 298,
-   "secs": 54
+   "count": 254,
+   "secs": 69
   },
-  "search openverse": {
-   "count": 298,
-   "secs": 45
-  },
-  "post trend": {
+  "post spotlight": {
    "count": 1,
-   "secs": 27
+   "secs": 63
+  },
+  "post place": {
+   "count": 1,
+   "secs": 62
+  },
+  "reels": {
+   "count": 1,
+   "secs": 44
   },
   "download wikimedia": {
-   "count": 119,
-   "secs": 25
-  },
-  "post car_hero": {
-   "count": 1,
-   "secs": 24
+   "count": 86,
+   "secs": 29
   },
   "download drive": {
-   "count": 37,
-   "secs": 21
-  },
-  "render pictures": {
-   "count": 52,
-   "secs": 11
-  },
-  "download pixabay": {
    "count": 34,
-   "secs": 8
+   "secs": 26
   },
   "search unsplash": {
-   "count": 22,
-   "secs": 6
+   "count": 33,
+   "secs": 11
+  },
+  "render pictures": {
+   "count": 48,
+   "secs": 10
+  },
+  "download pixabay": {
+   "count": 27,
+   "secs": 9
   },
   "download local": {
-   "count": 47,
-   "secs": 1
-  },
-  "download unsplash": {
-   "count": 1,
+   "count": 48,
    "secs": 1
   },
   "download openverse": {
-   "count": 8,
-   "secs": 1
+   "count": 4,
+   "secs": 0
   },
   "post footage": {
-   "count": 1,
+   "count": 2,
+   "secs": 0
+  },
+  "search openverse": {
+   "count": 254,
    "secs": 0
   },
   "art director checks": {
@@ -87,14 +79,14 @@
   "secs": 0
  },
  "clip": {
-  "checked": 63,
-  "refused": 16,
+  "checked": 52,
+  "refused": 6,
   "why": {
-   "showroom": 9,
-   "drawing": 2,
-   "snow": 2,
-   "smoking": 1,
-   "animal close-up": 2
+   "race": 1,
+   "car show": 1,
+   "snow": 1,
+   "showroom": 2,
+   "animal close-up": 1
   }
  },
  "plates": {
@@ -103,6 +95,6 @@
  },
  "run": "draft",
  "days_done": [
-  "2026-12-20"
+  "2026-12-21"
  ]
 }

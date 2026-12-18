@@ -44,7 +44,7 @@
   "chat:2": "2026-12-17",
   "chat:20": "2026-12-19",
   "chat:21": "2026-12-15",
-  "chat:22": "2026-11-27",
+  "chat:22": "2026-12-21",
   "chat:23": "2026-12-15",
   "chat:24": "2026-12-17",
   "chat:25": "2026-12-17",
@@ -135,14 +135,14 @@
   "experience:7": "2026-11-20",
   "experience:8": "2026-11-22",
   "experience:9": "2026-11-18",
-  "guide:0": "2026-12-19",
-  "guide:1": "2026-12-19",
+  "guide:0": "2026-12-21",
+  "guide:1": "2026-12-21",
   "guide:10": "2026-12-19",
   "guide:11": "2026-12-20",
   "guide:12": "2026-12-20",
-  "guide:13": "2026-12-18",
+  "guide:13": "2026-12-21",
   "guide:14": "2026-12-20",
-  "guide:15": "2026-12-19",
+  "guide:15": "2026-12-21",
   "guide:16": "2026-12-20",
   "guide:17": "2026-12-20",
   "guide:18": "2026-12-19",
@@ -151,14 +151,14 @@
   "guide:20": "2026-12-19",
   "guide:21": "2026-12-19",
   "guide:22": "2026-12-20",
-  "guide:23": "2026-12-18",
-  "guide:24": "2026-12-18",
+  "guide:23": "2026-12-21",
+  "guide:24": "2026-12-21",
   "guide:3": "2026-12-19",
   "guide:4": "2026-12-19",
   "guide:5": "2026-12-19",
   "guide:6": "2026-12-20",
-  "guide:7": "2026-12-19",
-  "guide:8": "2026-12-19",
+  "guide:7": "2026-12-21",
+  "guide:8": "2026-12-21",
   "guide:9": "2026-12-20",
   "hero:0": "2026-12-19",
   "hero:1": "2026-11-16",
@@ -467,7 +467,7 @@
   "place:265": "2026-11-29",
   "place:266": "2026-12-13",
   "place:267": "2026-12-05",
-  "place:268": "2026-11-29",
+  "place:268": "2026-12-21",
   "place:269": "2026-12-06",
   "place:27": "2026-12-17",
   "place:270": "2026-12-06",
@@ -482,7 +482,7 @@
   "place:29": "2026-12-18",
   "place:3": "2026-12-14",
   "place:30": "2026-12-15",
-  "place:31": "2026-11-29",
+  "place:31": "2026-12-21",
   "place:32": "2026-12-18",
   "place:33": "2026-12-17",
   "place:34": "2026-12-14",
@@ -566,7 +566,7 @@
   "poi:103": "2026-12-04",
   "poi:104": "2026-12-05",
   "poi:105": "2026-12-19",
-  "poi:106": "2026-12-04",
+  "poi:106": "2026-12-21",
   "poi:107": "2026-12-08",
   "poi:108": "2026-12-07",
   "poi:109": "2026-12-05",
@@ -661,7 +661,7 @@
   "poi:19": "2026-12-09",
   "poi:190": "2026-12-05",
   "poi:191": "2026-12-06",
-  "poi:192": "2026-12-03",
+  "poi:192": "2026-12-21",
   "poi:193": "2026-12-05",
   "poi:194": "2026-12-05",
   "poi:195": "2026-12-09",
@@ -695,7 +695,7 @@
   "poi:22": "2026-12-06",
   "poi:220": "2026-12-10",
   "poi:221": "2026-12-07",
-  "poi:222": "2026-12-03",
+  "poi:222": "2026-12-21",
   "poi:223": "2026-12-08",
   "poi:224": "2026-12-19",
   "poi:225": "2026-12-14",
@@ -704,7 +704,7 @@
   "poi:228": "2026-12-07",
   "poi:229": "2026-12-04",
   "poi:23": "2026-12-16",
-  "poi:230": "2026-12-04",
+  "poi:230": "2026-12-21",
   "poi:231": "2026-12-05",
   "poi:232": "2026-12-20",
   "poi:233": "2026-12-06",
@@ -734,7 +734,7 @@
   "poi:40": "2026-12-13",
   "poi:41": "2026-12-07",
   "poi:42": "2026-12-05",
-  "poi:43": "2026-12-03",
+  "poi:43": "2026-12-21",
   "poi:44": "2026-12-17",
   "poi:45": "2026-12-09",
   "poi:46": "2026-12-11",
@@ -743,7 +743,7 @@
   "poi:49": "2026-12-14",
   "poi:5": "2026-12-06",
   "poi:50": "2026-12-17",
-  "poi:51": "2026-12-04",
+  "poi:51": "2026-12-21",
   "poi:52": "2026-12-05",
   "poi:53": "2026-12-04",
   "poi:54": "2026-12-06",
@@ -790,10 +790,10 @@
   "poi:91": "2026-12-05",
   "poi:92": "2026-12-07",
   "poi:93": "2026-12-05",
-  "poi:94": "2026-12-04",
+  "poi:94": "2026-12-21",
   "poi:95": "2026-12-13",
   "poi:96": "2026-12-10",
-  "poi:97": "2026-12-03",
+  "poi:97": "2026-12-21",
   "poi:98": "2026-12-18",
   "poi:99": "2026-12-06",
   "qa:0": "2026-11-24",
@@ -7689,6 +7689,136 @@
    "date": "2026-12-20",
    "h": "72f1cac6a6ecced6",
    "id": "wikimedia-file:File:Jamaican scotch bonnet peppers.jpg"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "4a125656266667c7",
+   "id": "wikimedia:82019146"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "4a125656266667c7",
+   "id": "wikimedia:82019146"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "9d8fc6c383e2e8f8",
+   "id": "wikimedia:2819571"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "9d8fc6c383e2e8f8",
+   "id": "wikimedia:2819571"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "39f10bc96464c48c",
+   "id": "wikimedia:163750496"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "39f10bc96464c48c",
+   "id": "wikimedia:163750496"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "80906ce282c48081",
+   "id": "wikimedia:57031575"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "de7bb31e3ef6b270",
+   "id": "wikimedia:115525607"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "de7bb31e3ef6b270",
+   "id": "wikimedia:115525607"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "debcf870cccc69e3",
+   "id": "wikimedia:186040244"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "debcf870cccc69e3",
+   "id": "wikimedia:186040244"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "4c745b4f06da5927",
+   "id": "wikimedia:168191895"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "4c745b4f06da5927",
+   "id": "wikimedia:168191895"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "189874bcb439b9bb",
+   "id": "wikimedia:47489244"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "1dffdf3f77f77379",
+   "id": "wikimedia-file:File:Discovery Bay Jamaica.JPG"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "1dffdf3f77f77379",
+   "id": "wikimedia-file:File:Discovery Bay Jamaica.JPG"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "000737104327fd9b",
+   "id": "wikimedia:132782410"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "a3b2923309494dcc",
+   "id": "wikimedia:139044253"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "a61a58d8dc181bcc",
+   "id": "wikimedia:132769405"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "cc8ead675bcf4f4b",
+   "id": "wikimedia:131971788"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "e2a4349932323223",
+   "id": "wikimedia:119033842"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "60030b0e074b6882",
+   "id": "wikimedia:57782629"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "4c3ef97977e3612d",
+   "id": "wikimedia:43608580"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "1f9fc9c2940d6fc7",
+   "id": "wikimedia:41346377"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "b3b373e3e9e8ccc8",
+   "id": "wikimedia-file:File:Khadija Shaw.jpg"
+  },
+  {
+   "date": "2026-12-21",
+   "h": "b3b373e3e9e8ccc8",
+   "id": "wikimedia-file:File:Khadija Shaw.jpg"
   }
  ],
  "lounge_design": "pass",
@@ -12283,6 +12413,11 @@
    "last_used": "2026-12-01",
    "source": "wikimedia"
   },
+  "name:wikimedia-115525607": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
+   "source": "wikimedia"
+  },
   "name:wikimedia-116438204": {
    "first_used": "2026-11-30",
    "last_used": "2026-11-30",
@@ -12608,6 +12743,11 @@
    "last_used": "2026-12-01",
    "source": "wikimedia"
   },
+  "name:wikimedia-163750496": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
+   "source": "wikimedia"
+  },
   "name:wikimedia-1658027354f8": {
    "first_used": "2026-12-03",
    "last_used": "2026-12-03",
@@ -12631,6 +12771,11 @@
   "name:wikimedia-167578112": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-168191895": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "name:wikimedia-171178077": {
@@ -12661,6 +12806,11 @@
   "name:wikimedia-176185531": {
    "first_used": "2026-12-05",
    "last_used": "2026-12-05",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-186040244": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "name:wikimedia-18609446": {
@@ -12731,6 +12881,11 @@
   "name:wikimedia-28186468": {
    "first_used": "2026-12-07",
    "last_used": "2026-12-07",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-2819571": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "name:wikimedia-28f7c43be719": {
@@ -12973,6 +13128,11 @@
    "last_used": "2026-12-04",
    "source": "wikimedia"
   },
+  "name:wikimedia-75d128bee30f": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
+   "source": "wikimedia"
+  },
   "name:wikimedia-79173297": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
@@ -12996,6 +13156,11 @@
   "name:wikimedia-81b0547026f4": {
    "first_used": "2026-11-29",
    "last_used": "2026-11-29",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-82019146": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "name:wikimedia-8214b326349b": {
@@ -13106,6 +13271,11 @@
   "name:wikimedia-ebfa9ebede7f": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
+   "source": "wikimedia"
+  },
+  "name:wikimedia-ecadc9179099": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "name:woman_red_boat_jamaican_flag": {
@@ -13483,6 +13653,11 @@
    "last_used": "2026-12-01",
    "source": "wikimedia"
   },
+  "wikimedia-file:File:Discovery Bay Jamaica.JPG": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
+   "source": "wikimedia"
+  },
   "wikimedia-file:File:Dunns River Falls climb.JPG": {
    "first_used": "2026-11-29",
    "last_used": "2026-11-29",
@@ -13576,6 +13751,11 @@
   "wikimedia-file:File:Katinka Zuchowicz Photography Jamaica White River Ocho Rios St. Anns Bay bridge river boat boatride fishermen village fishermen landscape ocean beach water Jamajka Rzeka Biala rasta DSC 2190-1.JPG": {
    "first_used": "2026-12-07",
    "last_used": "2026-12-07",
+   "source": "wikimedia"
+  },
+  "wikimedia-file:File:Khadija Shaw.jpg": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "wikimedia-file:File:MarcusGarvey20230605 101229.jpg": {
@@ -13748,6 +13928,11 @@
    "last_used": "2026-12-01",
    "source": "wikimedia"
   },
+  "wikimedia:115525607": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
+   "source": "wikimedia"
+  },
   "wikimedia:116438204": {
    "first_used": "2026-11-30",
    "last_used": "2026-11-30",
@@ -13771,6 +13956,11 @@
   "wikimedia:118168479": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
+   "source": "wikimedia"
+  },
+  "wikimedia:119033842": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "wikimedia:119041872": {
@@ -13918,6 +14108,11 @@
    "last_used": "2026-12-05",
    "source": "wikimedia"
   },
+  "wikimedia:131971788": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
+   "source": "wikimedia"
+  },
   "wikimedia:131971791": {
    "first_used": "2026-12-09",
    "last_used": "2026-12-09",
@@ -13933,6 +14128,11 @@
    "last_used": "2026-12-02",
    "source": "wikimedia"
   },
+  "wikimedia:132769405": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
+   "source": "wikimedia"
+  },
   "wikimedia:132782405": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
@@ -13941,6 +14141,11 @@
   "wikimedia:132782406": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
+   "source": "wikimedia"
+  },
+  "wikimedia:132782410": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "wikimedia:132782752": {
@@ -14066,6 +14271,11 @@
   "wikimedia:138842004": {
    "first_used": "2026-12-17",
    "last_used": "2026-12-17",
+   "source": "wikimedia"
+  },
+  "wikimedia:139044253": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "wikimedia:139044254": {
@@ -14408,6 +14618,11 @@
    "last_used": "2026-12-01",
    "source": "wikimedia"
   },
+  "wikimedia:163750496": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
+   "source": "wikimedia"
+  },
   "wikimedia:164045538": {
    "first_used": "2026-12-03",
    "last_used": "2026-12-03",
@@ -14446,6 +14661,11 @@
   "wikimedia:167578112": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
+   "source": "wikimedia"
+  },
+  "wikimedia:168191895": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "wikimedia:171178077": {
@@ -14501,6 +14721,11 @@
   "wikimedia:182616286": {
    "first_used": "2026-12-11",
    "last_used": "2026-12-11",
+   "source": "wikimedia"
+  },
+  "wikimedia:186040244": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "wikimedia:18609446": {
@@ -14608,6 +14833,11 @@
    "last_used": "2026-12-07",
    "source": "wikimedia"
   },
+  "wikimedia:2819571": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
+   "source": "wikimedia"
+  },
   "wikimedia:29436875": {
    "first_used": "2026-12-15",
    "last_used": "2026-12-15",
@@ -14673,6 +14903,11 @@
    "last_used": "2026-12-04",
    "source": "wikimedia"
   },
+  "wikimedia:41346377": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
+   "source": "wikimedia"
+  },
   "wikimedia:42026307": {
    "first_used": "2026-11-30",
    "last_used": "2026-11-30",
@@ -14686,6 +14921,11 @@
   "wikimedia:43608573": {
    "first_used": "2026-12-09",
    "last_used": "2026-12-09",
+   "source": "wikimedia"
+  },
+  "wikimedia:43608580": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "wikimedia:43608581": {
@@ -14766,6 +15006,11 @@
   "wikimedia:45930929": {
    "first_used": "2026-11-29",
    "last_used": "2026-11-29",
+   "source": "wikimedia"
+  },
+  "wikimedia:47489244": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "wikimedia:49307182": {
@@ -14868,6 +15113,11 @@
    "last_used": "2026-12-14",
    "source": "wikimedia"
   },
+  "wikimedia:57031575": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
+   "source": "wikimedia"
+  },
   "wikimedia:57179992": {
    "first_used": "2026-12-17",
    "last_used": "2026-12-17",
@@ -14876,6 +15126,11 @@
   "wikimedia:57505033": {
    "first_used": "2026-12-09",
    "last_used": "2026-12-09",
+   "source": "wikimedia"
+  },
+  "wikimedia:57782629": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "wikimedia:58833046": {
@@ -14996,6 +15251,11 @@
   "wikimedia:79405731": {
    "first_used": "2026-12-04",
    "last_used": "2026-12-04",
+   "source": "wikimedia"
+  },
+  "wikimedia:82019146": {
+   "first_used": "2026-12-21",
+   "last_used": "2026-12-21",
    "source": "wikimedia"
   },
   "wikimedia:85520311": {
