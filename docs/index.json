@@ -1,10 +1,9 @@
 {
- "generated": "2026-12-19T00:43:37.648339-05:00",
+ "generated": "2026-12-19T03:34:48.940734-05:00",
  "notes": [
-  "Run check · Reels for 2026-12-22: 3 made · 4 stayed carousels (fewer than 3 real photos)",
-  "Run check · photos used 24 · openverse 267 searches / 0 results, pixabay 267 searches / 13303 results, unsplash 32 searches / 28 results, wikimedia 252 searches / 1125 results · stopped early (limit or error): unsplash · Gemini checks answered 0 (from memory 0, paid calls today 0 of 150) · AI off this run (Google AI Studio says the prepaid credits for this Gemini key are used up (top up at ai.studio/projects)); the open-source checks and the stricter photo rules were used · open-source photo checks (CLIP): 61 photos looked at, 18 left out (showroom 7, drawing 5, snow 3, gift bow 2, text 1) · 7 number plates removed from web photos · web photos left out: 73× taken in another country (foreign streets, plates, weather), 35× photographer whose photos were twice wrong for Jamaica, 27× without the AI check, its own title or description must name a place in Jamaica, 15× its description names another country · 5 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia",
-  "Skipped the 18:00 post on 2026-12-22: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
+  "Run check · Reels for 2026-12-22: 0 made",
+  "Run check · photos used 6 · openverse 100 searches / 84 results, pixabay 100 searches / 5000 results, unsplash 35 searches / 56 results, wikimedia 79 searches / 535 results · Gemini checks answered 0 (from memory 0, paid calls today 0 of 150) · AI off this run (Google AI Studio says the prepaid credits for this Gemini key are used up (top up at ai.studio/projects)); the open-source checks and the stricter photo rules were used · open-source photo checks (CLIP): 13 photos looked at, 3 left out (showroom 3) · 2 number plates removed from web photos · web photos left out: 33× without the AI check, its own title or description must name a place in Jamaica, 11× taken in another country (foreign streets, plates, weather), 5× photographer whose photos were twice wrong for Jamaica, 4× its description names another country · 1 planned posts became another type (no fitting photo)",
+  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia"
  ],
  "posts": [
   {
@@ -8251,6 +8250,50 @@
     "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/e749dfbfaff5745c.jpg",
     "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/47e2326898b7f8b3.jpg"
    ],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-22_1800_deal",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T18:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "Left out a photo that could not be checked: Did you know you can road trip Jamaica easily? HIDDEN TRAVEL",
+    "Left out a photo that could not be checked: Did you know you can road trip Jamaica easily? HIDDEN TRAVEL",
+    "Slide photo from wikimedia (licence-free): Photo by Malik Clarke, Wikimedia Commons (CC BY 3.0)",
+    "Stock photo of the Honda City (same make and model as on the site)",
+    "1 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-22/2026-12-22_1800_deal_1.jpg",
+    "media/2026-12-22/2026-12-22_1800_deal_2.jpg",
+    "media/2026-12-22/2026-12-22_1800_deal_3.jpg",
+    "media/2026-12-22/2026-12-22_1800_deal_4.jpg",
+    "media/2026-12-22/2026-12-22_1800_deal_5.jpg"
+   ],
+   "copy_text": "Honda City from US$65 a day 🚗\n\nSecurity deposit: US$250.\nSedan. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "Honda City rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "caption": "Honda City from US$65 a day 🚗\n\nSecurity deposit: US$250.\nSedan. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Captainmorlypogi1959, Wikimedia Commons (CC BY-SA 4.0)\n\n#NormanManleyAirport #JamaicaCarRental #DiscoverTheRealJamaica #JamaicaRoadTrip #AirportPickupJamaica",
+   "beat_lines": [
+    "From US$65 a day",
+    "Deposit just US$250",
+    "Room for four and the luggage.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/e06bd49f5c1aed92_noplate.jpg"
+   ],
+   "_deal_k": 11,
+   "photo": {
+    "id": "wikimedia:181000582",
+    "name": "wikimedia-181000582",
+    "source": "wikimedia",
+    "credit": "Photo by Captainmorlypogi1959, Wikimedia Commons (CC BY-SA 4.0)"
+   },
    "status": "pending"
   },
   {

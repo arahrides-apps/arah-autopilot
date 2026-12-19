@@ -313,6 +313,50 @@
    "status": "pending"
   },
   {
+   "id": "2026-12-22_1800_deal",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T18:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "Left out a photo that could not be checked: Did you know you can road trip Jamaica easily? HIDDEN TRAVEL",
+    "Left out a photo that could not be checked: Did you know you can road trip Jamaica easily? HIDDEN TRAVEL",
+    "Slide photo from wikimedia (licence-free): Photo by Malik Clarke, Wikimedia Commons (CC BY 3.0)",
+    "Stock photo of the Honda City (same make and model as on the site)",
+    "1 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-22/2026-12-22_1800_deal_1.jpg",
+    "media/2026-12-22/2026-12-22_1800_deal_2.jpg",
+    "media/2026-12-22/2026-12-22_1800_deal_3.jpg",
+    "media/2026-12-22/2026-12-22_1800_deal_4.jpg",
+    "media/2026-12-22/2026-12-22_1800_deal_5.jpg"
+   ],
+   "copy_text": "Honda City from US$65 a day 🚗\n\nSecurity deposit: US$250.\nSedan. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "Honda City rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "caption": "Honda City from US$65 a day 🚗\n\nSecurity deposit: US$250.\nSedan. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Captainmorlypogi1959, Wikimedia Commons (CC BY-SA 4.0)\n\n#NormanManleyAirport #JamaicaCarRental #DiscoverTheRealJamaica #JamaicaRoadTrip #AirportPickupJamaica",
+   "beat_lines": [
+    "From US$65 a day",
+    "Deposit just US$250",
+    "Room for four and the luggage.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/e06bd49f5c1aed92_noplate.jpg"
+   ],
+   "_deal_k": 11,
+   "photo": {
+    "id": "wikimedia:181000582",
+    "name": "wikimedia-181000582",
+    "source": "wikimedia",
+    "credit": "Photo by Captainmorlypogi1959, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "status": "pending"
+  },
+  {
    "id": "2026-12-22_2000_footage",
    "date": "2026-12-22",
    "slot": "2026-12-22T20:00:00-05:00",

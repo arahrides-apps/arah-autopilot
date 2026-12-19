@@ -1,64 +1,52 @@
 {
- "elapsed_min": 6.8,
+ "elapsed_min": 2.7,
  "times": {
   "post deal": {
-   "count": 5,
-   "secs": 187
+   "count": 1,
+   "secs": 163
   },
   "search wikimedia": {
-   "count": 252,
-   "secs": 88
+   "count": 79,
+   "secs": 35
+  },
+  "search pixabay": {
+   "count": 100,
+   "secs": 29
+  },
+  "download drive": {
+   "count": 27,
+   "secs": 22
+  },
+  "search openverse": {
+   "count": 100,
+   "secs": 21
+  },
+  "download pixabay": {
+   "count": 31,
+   "secs": 13
+  },
+  "download wikimedia": {
+   "count": 24,
+   "secs": 12
+  },
+  "search unsplash": {
+   "count": 35,
+   "secs": 9
+  },
+  "download unsplash": {
+   "count": 8,
+   "secs": 6
+  },
+  "render pictures": {
+   "count": 5,
+   "secs": 1
+  },
+  "download local": {
+   "count": 27,
+   "secs": 0
   },
   "reels": {
    "count": 1,
-   "secs": 71
-  },
-  "post place": {
-   "count": 1,
-   "secs": 63
-  },
-  "post guide": {
-   "count": 1,
-   "secs": 48
-  },
-  "search pixabay": {
-   "count": 267,
-   "secs": 45
-  },
-  "download wikimedia": {
-   "count": 113,
-   "secs": 33
-  },
-  "download drive": {
-   "count": 38,
-   "secs": 21
-  },
-  "search openverse": {
-   "count": 267,
-   "secs": 15
-  },
-  "render pictures": {
-   "count": 43,
-   "secs": 9
-  },
-  "search unsplash": {
-   "count": 32,
-   "secs": 8
-  },
-  "download pixabay": {
-   "count": 29,
-   "secs": 6
-  },
-  "download openverse": {
-   "count": 2,
-   "secs": 2
-  },
-  "download local": {
-   "count": 48,
-   "secs": 1
-  },
-  "post footage": {
-   "count": 2,
    "secs": 0
   },
   "art director checks": {
@@ -79,19 +67,15 @@
   "secs": 0
  },
  "clip": {
-  "checked": 61,
-  "refused": 18,
+  "checked": 13,
+  "refused": 3,
   "why": {
-   "snow": 3,
-   "showroom": 7,
-   "gift bow": 2,
-   "drawing": 5,
-   "text": 1
+   "showroom": 3
   }
  },
  "plates": {
-  "photos": 40,
-  "plates": 7
+  "photos": 10,
+  "plates": 2
  },
  "run": "draft",
  "days_done": [
