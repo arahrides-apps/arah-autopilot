@@ -2978,5 +2978,30 @@
   "at": "2026-12-18T16:01:38.440405-05:00",
   "media_id": "webhook",
   "permalink": ""
+ },
+ "2026-12-18_0200_deal": {
+  "status": "skipped",
+  "at": "2026-12-19T00:04:27.291333-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-18_0900_place": {
+  "status": "skipped",
+  "at": "2026-12-19T00:04:27.291333-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-18_1100_deal": {
+  "status": "skipped",
+  "at": "2026-12-19T00:04:27.291333-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-18_1800_deal": {
+  "status": "skipped",
+  "at": "2026-12-19T00:04:27.291333-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-18_2000_spotlight": {
+  "status": "skipped",
+  "at": "2026-12-19T00:04:27.291333-05:00",
+  "note": "not approved in time"
  }
 }
