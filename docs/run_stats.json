@@ -1,64 +1,64 @@
 {
- "elapsed_min": 6.7,
+ "elapsed_min": 6.8,
  "times": {
   "post deal": {
-   "count": 6,
-   "secs": 225
+   "count": 5,
+   "secs": 187
   },
   "search wikimedia": {
-   "count": 236,
-   "secs": 104
-  },
-  "search pixabay": {
-   "count": 254,
-   "secs": 69
-  },
-  "post spotlight": {
-   "count": 1,
-   "secs": 63
-  },
-  "post place": {
-   "count": 1,
-   "secs": 62
+   "count": 252,
+   "secs": 88
   },
   "reels": {
    "count": 1,
-   "secs": 44
+   "secs": 71
+  },
+  "post place": {
+   "count": 1,
+   "secs": 63
+  },
+  "post guide": {
+   "count": 1,
+   "secs": 48
+  },
+  "search pixabay": {
+   "count": 267,
+   "secs": 45
   },
   "download wikimedia": {
-   "count": 86,
-   "secs": 29
+   "count": 113,
+   "secs": 33
   },
   "download drive": {
-   "count": 34,
-   "secs": 26
+   "count": 38,
+   "secs": 21
   },
-  "search unsplash": {
-   "count": 33,
-   "secs": 11
+  "search openverse": {
+   "count": 267,
+   "secs": 15
   },
   "render pictures": {
-   "count": 48,
-   "secs": 10
+   "count": 43,
+   "secs": 9
+  },
+  "search unsplash": {
+   "count": 32,
+   "secs": 8
   },
   "download pixabay": {
-   "count": 27,
-   "secs": 9
+   "count": 29,
+   "secs": 6
+  },
+  "download openverse": {
+   "count": 2,
+   "secs": 2
   },
   "download local": {
    "count": 48,
    "secs": 1
   },
-  "download openverse": {
-   "count": 4,
-   "secs": 0
-  },
   "post footage": {
    "count": 2,
-   "secs": 0
-  },
-  "search openverse": {
-   "count": 254,
    "secs": 0
   },
   "art director checks": {
@@ -79,22 +79,22 @@
   "secs": 0
  },
  "clip": {
-  "checked": 52,
-  "refused": 6,
+  "checked": 61,
+  "refused": 18,
   "why": {
-   "race": 1,
-   "car show": 1,
-   "snow": 1,
-   "showroom": 2,
-   "animal close-up": 1
+   "snow": 3,
+   "showroom": 7,
+   "gift bow": 2,
+   "drawing": 5,
+   "text": 1
   }
  },
  "plates": {
-  "photos": 45,
-  "plates": 8
+  "photos": 40,
+  "plates": 7
  },
  "run": "draft",
  "days_done": [
-  "2026-12-21"
+  "2026-12-22"
  ]
 }
