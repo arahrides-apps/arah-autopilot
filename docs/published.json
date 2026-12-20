@@ -3038,5 +3038,36 @@
   "at": "2026-12-19T22:11:07.272290-05:00",
   "media_id": "webhook",
   "permalink": ""
+ },
+ "2026-12-19_0900_guide": {
+  "status": "skipped",
+  "at": "2026-12-20T00:01:19.947661-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-19_1400_deal": {
+  "status": "skipped",
+  "at": "2026-12-20T00:01:19.947661-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-19_1600_place": {
+  "status": "skipped",
+  "at": "2026-12-20T00:01:19.947661-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-19_1800_deal": {
+  "status": "skipped",
+  "at": "2026-12-20T00:01:19.947661-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-19_2000_footage": {
+  "status": "skipped",
+  "at": "2026-12-20T00:01:19.947661-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-20_0000_deal": {
+  "status": "published",
+  "at": "2026-12-20T00:01:19.947661-05:00",
+  "media_id": "webhook",
+  "permalink": ""
  }
 }
