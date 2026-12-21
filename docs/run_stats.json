@@ -1,60 +1,60 @@
 {
- "elapsed_min": 6.1,
+ "elapsed_min": 8.2,
  "times": {
   "post deal": {
-   "count": 6,
-   "secs": 184
+   "count": 5,
+   "secs": 196
   },
-  "post spotlight": {
-   "count": 2,
-   "secs": 107
+  "post car_hero": {
+   "count": 1,
+   "secs": 158
   },
   "search wikimedia": {
-   "count": 254,
-   "secs": 73
+   "count": 288,
+   "secs": 133
+  },
+  "search pixabay": {
+   "count": 303,
+   "secs": 85
+  },
+  "post spotlight": {
+   "count": 1,
+   "secs": 52
   },
   "reels": {
    "count": 1,
-   "secs": 66
-  },
-  "search pixabay": {
-   "count": 272,
-   "secs": 45
+   "secs": 43
   },
   "download wikimedia": {
-   "count": 103,
-   "secs": 29
+   "count": 98,
+   "secs": 38
   },
   "download drive": {
-   "count": 35,
-   "secs": 21
+   "count": 44,
+   "secs": 32
   },
-  "search openverse": {
-   "count": 272,
-   "secs": 16
+  "post carousel": {
+   "count": 1,
+   "secs": 31
   },
   "render pictures": {
-   "count": 46,
+   "count": 49,
    "secs": 10
   },
-  "search unsplash": {
-   "count": 35,
-   "secs": 7
-  },
   "download pixabay": {
-   "count": 33,
-   "secs": 7
+   "count": 28,
+   "secs": 9
   },
   "download local": {
-   "count": 48,
+   "count": 51,
    "secs": 1
-  },
-  "download openverse": {
-   "count": 2,
-   "secs": 0
   },
   "post footage": {
    "count": 2,
+   "secs": 0
+  },
+  "search openverse": {
+   "count": 303,
    "secs": 0
   },
   "art director checks": {
@@ -75,23 +75,20 @@
   "secs": 0
  },
  "clip": {
-  "checked": 57,
-  "refused": 17,
+  "checked": 49,
+  "refused": 14,
   "why": {
-   "race": 1,
-   "showroom": 10,
-   "animal close-up": 2,
+   "showroom": 11,
    "snow": 2,
-   "smoking": 1,
-   "drawing": 1
+   "car show": 1
   }
  },
  "plates": {
-  "photos": 38,
-  "plates": 6
+  "photos": 33,
+  "plates": 12
  },
  "run": "draft",
  "days_done": [
-  "2026-12-23"
+  "2026-12-24"
  ]
 }
