@@ -1,52 +1,48 @@
 {
- "elapsed_min": 8.2,
+ "elapsed_min": 7.5,
  "times": {
-  "post deal": {
-   "count": 5,
-   "secs": 196
-  },
   "post car_hero": {
-   "count": 1,
-   "secs": 158
+   "count": 2,
+   "secs": 149
+  },
+  "post deal": {
+   "count": 4,
+   "secs": 146
   },
   "search wikimedia": {
-   "count": 288,
-   "secs": 133
-  },
-  "search pixabay": {
-   "count": 303,
-   "secs": 85
+   "count": 299,
+   "secs": 102
   },
   "post spotlight": {
    "count": 1,
-   "secs": 52
+   "secs": 66
   },
   "reels": {
    "count": 1,
-   "secs": 43
+   "secs": 56
+  },
+  "search pixabay": {
+   "count": 243,
+   "secs": 45
   },
   "download wikimedia": {
-   "count": 98,
-   "secs": 38
+   "count": 123,
+   "secs": 28
   },
   "download drive": {
-   "count": 44,
-   "secs": 32
-  },
-  "post carousel": {
-   "count": 1,
-   "secs": 31
+   "count": 37,
+   "secs": 22
   },
   "render pictures": {
-   "count": 49,
+   "count": 44,
    "secs": 10
   },
   "download pixabay": {
-   "count": 28,
-   "secs": 9
+   "count": 22,
+   "secs": 5
   },
   "download local": {
-   "count": 51,
+   "count": 48,
    "secs": 1
   },
   "post footage": {
@@ -54,7 +50,7 @@
    "secs": 0
   },
   "search openverse": {
-   "count": 303,
+   "count": 318,
    "secs": 0
   },
   "art director checks": {
@@ -75,20 +71,23 @@
   "secs": 0
  },
  "clip": {
-  "checked": 49,
-  "refused": 14,
+  "checked": 60,
+  "refused": 12,
   "why": {
-   "showroom": 11,
-   "snow": 2,
-   "car show": 1
+   "snow": 3,
+   "car show": 2,
+   "showroom": 3,
+   "gift bow": 1,
+   "animal close-up": 1,
+   "products": 2
   }
  },
  "plates": {
-  "photos": 33,
-  "plates": 12
+  "photos": 45,
+  "plates": 7
  },
  "run": "draft",
  "days_done": [
-  "2026-12-24"
+  "2026-12-25"
  ]
 }
