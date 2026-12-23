@@ -1,9 +1,8 @@
 {
- "generated": "2026-12-22T04:32:57.709742-05:00",
+ "generated": "2026-12-22T22:19:04.050280-05:00",
  "notes": [
-  "Run check · Dec 22 04:32: nothing new to draft, every slot is already filled",
-  "Run check · Reels for 2026-12-25: 2 made · 5 stayed carousels (fewer than 3 real photos)",
-  "Run check · photos used 21 · openverse 318 searches / 0 results, pixabay 243 searches / 12071 results, unsplash 0 searches / 0 results, wikimedia 299 searches / 829 results · stopped early (limit or error): pixabay, unsplash · Gemini checks answered 0 (from memory 0, paid calls today 0 of 150) · AI off this run (Google AI Studio says the prepaid credits for this Gemini key are used up (top up at ai.studio/projects)); the open-source checks and the stricter photo rules were used · open-source photo checks (CLIP): 60 photos looked at, 12 left out (snow 3, showroom 3, car show 2, products 2, gift bow 1, animal close-up 1) · 7 number plates removed from web photos · web photos left out: 147× taken in another country (foreign streets, plates, weather), 36× without the AI check, its own title or description must name a place in Jamaica, 18× its description mentions something we never show (smoking, drugs ...), 14× its description names another country · 9 planned posts became another type (no fitting photo)",
+  "Run check · Reels for 2026-12-25: 1 made",
+  "Run check · photos used 4 · openverse 73 searches / 95 results, pixabay 77 searches / 3850 results, unsplash 20 searches / 49 results, wikimedia 37 searches / 212 results · Gemini checks answered 9 (from memory 0, paid calls today 20 of 150) · open-source photo checks (CLIP): 25 photos looked at, 3 left out (animal close-up 2, snow 1) · web photos left out: 1× its description mentions something we never show (smoking, drugs ...)",
   "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia"
  ],
  "posts": [
@@ -8037,6 +8036,66 @@
     "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/a1c7a88bf12fa71a.jpg"
    ],
    "status": "pending"
+  },
+  {
+   "id": "2026-12-25_1800_trend",
+   "date": "2026-12-25",
+   "slot": "2026-12-25T18:00:00-05:00",
+   "type": "trend",
+   "flags": [
+    "⚠ Art director check: no car in photo; photo not from Jamaica. Look closely before approving.",
+    "Made from today's outliers: Catch a ferry from Fort Lauderdale to Bahamas for a day trip! (https://www.youtube.com/watch?v=KbuMV-BHtYw)",
+    "Slide photo matched to 'Jamaica Jamaica': Photo by Meg von Haartman on Unsplash",
+    "Left out a photo that did not match: Land and grab your keys Meet your local host right outside S",
+    "Slide photo from wikimedia (licence-free): Photo by Malik Clarke, Wikimedia Commons (CC BY 3.0)",
+    "Left out a photo that did not match: Authentic jerk on the sand Pull right up for lunch on the be",
+    "1 of 7 slides have photos",
+    "Storyboard: 1. “Did you know you can road trip Jamaica…” (photo) → 2. “Land and grab your keys” (photo) → 3. “Cruise the north coast highway” (photo) → 4. “Authentic jerk on the sand” (photo) → end card (book at arahrides.com)",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app)."
+   ],
+   "images": [
+    "media/2026-12-25/2026-12-25_1800_trend_1.jpg",
+    "media/2026-12-25/2026-12-25_1800_trend_2.jpg",
+    "media/2026-12-25/2026-12-25_1800_trend_3.jpg",
+    "media/2026-12-25/2026-12-25_1800_trend_4.jpg",
+    "media/2026-12-25/2026-12-25_1800_trend_5.jpg",
+    "media/2026-12-25/2026-12-25_1800_trend_6.jpg",
+    "media/2026-12-25/2026-12-25_1800_trend_7.jpg"
+   ],
+   "outlier": "KbuMV-BHtYw",
+   "trial": true,
+   "hook_line": "Did you know you can road trip Jamaica easily?",
+   "copy_text": "Did you know you can road trip Jamaica easily?\n\nLand and grab your keys Meet your local host right outside Sangster Airport in Montego Bay.\nCruise the north coast highway Stop for fresh coconuts along the coastal road to Ocho Rios.\nAuthentic jerk on the sand Pull right up for lunch on the beach at Boston Bay.\nYour island, your pace Cars from US$50 a day booked directly with local hosts.",
+   "alt": "Reel: Jamaica Road Trip Secret (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "Skip the crowded tour buses and experience the real island on your own schedule. Rent reliable cars directly from trusted local hosts across Jamaica with flexible payment options.\n\nReserve your ride in minutes at arahrides.com or message Winston on WhatsApp at +1 201-371-3152.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Meg von Haartman on Unsplash; Photo by Josiah Ferraro on Unsplash; Photo by U.S. Department of State, Wikimedia Commons (Public domain); Photo by Malik Clarke, Wikimedia Commons (CC BY 3.0)\n\n#MBJAirport #MontegoBay #MontegoBayJamaica #RentACarJamaica #DiscoverTheRealJamaica",
+   "photos_extra": [
+    {
+     "id": "unsplash:xLEsuJF29mo",
+     "name": "unsplash-xLEsuJF29mo"
+    }
+   ],
+   "beat_lines": [
+    "Land and grab your keys",
+    "Cruise the north coast highway",
+    "Authentic jerk on the sand",
+    "Your island, your pace",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/unsplash/305ded9ebb6587c4.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/unsplash/00938ed52c649f79.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/39abecda6cf7ca75.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/a7f85dae8cedf2e8.jpg"
+   ],
+   "status": "pending",
+   "reel_kind": "hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-25/2026-12-25_1800_trend.mp4",
+   "trial_reel": true
   },
   {
    "id": "2026-12-25_2000_footage",

@@ -8208,6 +8208,26 @@
    "date": "2026-12-25",
    "h": "983c688d0ac4cbd9",
    "id": "wikimedia:54277460"
+  },
+  {
+   "date": "2026-12-25",
+   "h": "675a4b83438b490c",
+   "id": "unsplash:xLEsuJF29mo"
+  },
+  {
+   "date": "2026-12-25",
+   "h": "00051b3bb5b7fb3c",
+   "id": "unsplash:XunWWU9NZiA"
+  },
+  {
+   "date": "2026-12-25",
+   "h": "01a34ee6f76dbe2c",
+   "id": "wikimedia:52041776"
+  },
+  {
+   "date": "2026-12-25",
+   "h": "01a34ee6f76dbe2c",
+   "id": "wikimedia:52041776"
   }
  ],
  "lounge_design": "pass",
@@ -12752,6 +12772,11 @@
    "last_used": "2026-11-14",
    "source": "unsplash"
   },
+  "name:unsplash-xLEsuJF29mo": {
+   "first_used": "2026-12-25",
+   "last_used": "2026-12-25",
+   "source": "unsplash"
+  },
   "name:unsplash-xoGK4R6bp4I": {
    "first_used": "2026-11-14",
    "last_used": "2026-11-14",
@@ -14062,6 +14087,11 @@
    "last_used": "2026-11-21",
    "source": "unsplash"
   },
+  "unsplash:XunWWU9NZiA": {
+   "first_used": "2026-12-25",
+   "last_used": "2026-12-25",
+   "source": "unsplash"
+  },
   "unsplash:Z1YbmTWkcYY": {
    "first_used": "2026-11-14",
    "last_used": "2026-11-14",
@@ -14145,6 +14175,11 @@
   "unsplash:vw8aILtd8XA": {
    "first_used": "2026-11-14",
    "last_used": "2026-11-14",
+   "source": "unsplash"
+  },
+  "unsplash:xLEsuJF29mo": {
+   "first_used": "2026-12-25",
+   "last_used": "2026-12-25",
    "source": "unsplash"
   },
   "unsplash:xoGK4R6bp4I": {
@@ -15740,6 +15775,11 @@
   "wikimedia:50756733": {
    "first_used": "2026-12-02",
    "last_used": "2026-12-02",
+   "source": "wikimedia"
+  },
+  "wikimedia:52041776": {
+   "first_used": "2026-12-25",
+   "last_used": "2026-12-25",
    "source": "wikimedia"
   },
   "wikimedia:52126077": {
