@@ -1,79 +1,105 @@
 {
- "elapsed_min": 4.7,
+ "elapsed_min": 21.6,
  "times": {
-  "post trend": {
-   "count": 1,
-   "secs": 232
+  "gemini web search": {
+   "count": 5,
+   "secs": 389
+  },
+  "post car_hero": {
+   "count": 3,
+   "secs": 330
   },
   "download pixabay": {
-   "count": 317,
-   "secs": 129
+   "count": 1014,
+   "secs": 217
   },
   "reels": {
    "count": 1,
-   "secs": 48
-  },
-  "search pixabay": {
-   "count": 77,
-   "secs": 23
-  },
-  "search openverse": {
-   "count": 73,
-   "secs": 21
-  },
-  "download drive": {
-   "count": 25,
-   "secs": 21
+   "secs": 106
   },
   "search wikimedia": {
-   "count": 37,
-   "secs": 11
+   "count": 307,
+   "secs": 104
   },
-  "search unsplash": {
-   "count": 20,
-   "secs": 7
+  "search pixabay": {
+   "count": 525,
+   "secs": 94
+  },
+  "post place": {
+   "count": 1,
+   "secs": 91
   },
   "download wikimedia": {
-   "count": 8,
-   "secs": 3
+   "count": 245,
+   "secs": 58
   },
-  "download unsplash": {
-   "count": 6,
-   "secs": 3
+  "download drive": {
+   "count": 38,
+   "secs": 23
   },
   "render pictures": {
-   "count": 7,
-   "secs": 2
+   "count": 30,
+   "secs": 7
   },
   "art director checks": {
    "count": 1,
-   "secs": 2
+   "secs": 7
+  },
+  "search unsplash": {
+   "count": 15,
+   "secs": 4
+  },
+  "download local": {
+   "count": 47,
+   "secs": 1
+  },
+  "download unsplash": {
+   "count": 1,
+   "secs": 0
+  },
+  "post footage": {
+   "count": 2,
+   "secs": 0
+  },
+  "search openverse": {
+   "count": 525,
+   "secs": 0
   }
  },
  "ai": {
-  "ok": 9,
+  "ok": 61,
   "fail": 0,
   "limit": 0,
   "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-flash-lite-latest, gemini-3.8-flash",
   "model": "gemini-3.5-flash-lite",
   "streak": 0,
-  "secs": 11,
-  "read": 5
+  "secs": 55,
+  "read": 37,
+  "last_error": "gemini-3.6-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
+  "errors": [
+   "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
+   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
+   "gemini-3.6-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)"
+  ]
  },
  "clip": {
-  "checked": 25,
-  "refused": 3,
+  "checked": 141,
+  "refused": 23,
   "why": {
-   "animal close-up": 2,
-   "snow": 1
+   "car show": 2,
+   "showroom": 16,
+   "race": 1,
+   "snow": 1,
+   "gift bow": 1,
+   "drawing": 2
   }
  },
  "plates": {
-  "photos": 6,
-  "plates": 0
+  "photos": 43,
+  "plates": 10
  },
  "run": "draft",
  "days_done": [
-  "2026-12-25"
+  "2026-12-26"
  ]
 }
