@@ -3181,5 +3181,40 @@
   "at": "2026-12-22T16:00:12.751210-05:00",
   "media_id": "webhook",
   "permalink": ""
+ },
+ "2026-12-22_0000_deal": {
+  "status": "skipped",
+  "at": "2026-12-23T00:02:13.089478-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-22_0200_deal": {
+  "status": "skipped",
+  "at": "2026-12-23T00:02:13.089478-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-22_0700_deal": {
+  "status": "skipped",
+  "at": "2026-12-23T00:02:13.089478-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-22_1100_footage": {
+  "status": "skipped",
+  "at": "2026-12-23T00:02:13.089478-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-22_1400_deal": {
+  "status": "skipped",
+  "at": "2026-12-23T00:02:13.089478-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-22_1800_deal": {
+  "status": "skipped",
+  "at": "2026-12-23T00:02:13.089478-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-22_2000_footage": {
+  "status": "skipped",
+  "at": "2026-12-23T00:02:13.089478-05:00",
+  "note": "not approved in time"
  }
 }
