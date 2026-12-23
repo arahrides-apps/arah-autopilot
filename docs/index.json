@@ -1,12 +1,11 @@
 {
- "generated": "2026-12-23T01:31:30.499439-05:00",
+ "generated": "2026-12-23T04:15:34.158244-05:00",
  "notes": [
-  "Run check · Reels for 2026-12-26: 2 made · 3 stayed carousels (fewer than 3 real photos)",
-  "Run check · photos used 20 · openverse 525 searches / 0 results, pixabay 525 searches / 25815 results, unsplash 15 searches / 28 results, wikimedia 307 searches / 881 results · stopped early (limit or error): unsplash · Gemini checks answered 61 (from memory 0, paid calls today 82 of 150) · open-source photo checks (CLIP): 141 photos looked at, 23 left out (showroom 16, car show 2, drawing 2, race 1, snow 1, gift bow 1) · 10 number plates removed from web photos · web photos left out: 178× taken in another country (foreign streets, plates, weather), 40× its description mentions something we never show (smoking, drugs ...), 16× the photo check says: showroom, 2× the photo check says: car show · 9 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia",
+  "Run check · Reels for 2026-12-26: 0 made",
+  "Run check · photos used 9 · openverse 352 searches / 83 results, pixabay 352 searches / 17387 results, unsplash 25 searches / 52 results, wikimedia 178 searches / 662 results · stopped early (limit or error): unsplash · Gemini checks answered 18 (from memory 0, paid calls today 101 of 150) · open-source photo checks (CLIP): 45 photos looked at, 14 left out (showroom 11, gift bow 1, smoking 1, car show 1) · 5 number plates removed from web photos · web photos left out: 113× taken in another country (foreign streets, plates, weather), 56× photographer whose photos were twice wrong for Jamaica, 17× its description mentions something we never show (smoking, drugs ...), 11× the photo check says: showroom · 5 planned posts became another type (no fitting photo)",
+  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia",
   "Skipped the 07:00 post on 2026-12-26: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 09:00 post on 2026-12-26: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
-  "Skipped the 14:00 post on 2026-12-26: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 18:00 post on 2026-12-26: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
  ],
  "posts": [
@@ -7817,6 +7816,49 @@
    "reel_kind": "your own footage, edited",
    "reel": "footage/montage-coast-drive-2026-12-22.mp4",
    "trial_reel": true
+  },
+  {
+   "id": "2026-12-26_1400_deal",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T14:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "⚠ Art director check: photo not from Jamaica; Apple Maps camera car shown instead of a rental. Look closely before approving.",
+    "NO COVER PHOTO FOUND: add photos to the library, this cover is text only",
+    "Stock photo of the Subaru Impreza (same make and model as on the site)",
+    "1 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-26/2026-12-26_1400_deal_1.jpg",
+    "media/2026-12-26/2026-12-26_1400_deal_2.jpg",
+    "media/2026-12-26/2026-12-26_1400_deal_3.jpg",
+    "media/2026-12-26/2026-12-26_1400_deal_4.jpg",
+    "media/2026-12-26/2026-12-26_1400_deal_5.jpg"
+   ],
+   "copy_text": "Subaru Impreza from US$65 a day 🚗\n\nSecurity deposit: US$250.\nSedan. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "Subaru Impreza rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "caption": "Subaru Impreza from US$65 a day 🚗\n\nSecurity deposit: US$250.\nSedan. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Jvillafruela, Wikimedia Commons (CC BY-SA 4.0)\n\n#NormanManleyAirport #JamaicaRentalCar #RentJamaican #JamaicaRoadTrip #CarRentalJamaica",
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/310e5a34ffecd7c9_noplate.jpg"
+   ],
+   "_deal_k": 12,
+   "photo": {
+    "id": "wikimedia:92490249",
+    "name": "wikimedia-92490249",
+    "source": "wikimedia",
+    "credit": "Photo by Jvillafruela, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "beat_lines": [
+    "From US$65 a day",
+    "Deposit just US$250",
+    "Room for four and the luggage.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "status": "pending"
   },
   {
    "id": "2026-12-26_1600_place",
