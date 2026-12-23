@@ -825,5 +825,59 @@
   "whisper": null,
   "transcript": "",
   "made": "2026-12-22 03:21"
+ },
+ {
+  "id": "montage-coast-drive-2026-12-22",
+  "kind": "montage",
+  "theme": "coast-drive",
+  "name": "a drive along the coast (montage)",
+  "video": "footage/montage-coast-drive-2026-12-22.mp4",
+  "cover": "footage/montage-coast-drive-2026-12-22.jpg",
+  "hook": "Jamaica's coast is better by car",
+  "caption": "Nothing beats the breeze on the north coast road with the windows all the way down. Pull over wherever the view hits right, grab a coconut, and watch the planes touch down. Jamaica is just better when you're behind the wheel.",
+  "topic": "a drive along the coast",
+  "talking": false,
+  "captions": true,
+  "cut_seconds": 0,
+  "seconds": 10.2,
+  "clips": [
+   "drive-video:1dEcU98zL24-yanaiSylu0ilnBv1USBly",
+   "drive-video:1nC-vFDfwMpL7wGD3VSTtIxXep8Wh3JI0",
+   "drive-video:1y_e1ra5_6JABonML8wlZcCd7vccC-3xS",
+   "drive-video:1ks-QY6Ew05Zntjgb7FQ74a-OefdlbROa"
+  ],
+  "own_clips": 4,
+  "web_clips": 0,
+  "music": false,
+  "whisper": null,
+  "transcript": "",
+  "made": "2026-12-23 02:16"
+ },
+ {
+  "id": "montage-with-the-crew-2026-12-22",
+  "kind": "montage",
+  "theme": "with-the-crew",
+  "name": "a trip with friends (montage)",
+  "video": "footage/montage-with-the-crew-2026-12-22.mp4",
+  "cover": "footage/montage-with-the-crew-2026-12-22.jpg",
+  "hook": "Bring the crew. We'll bring the car.",
+  "caption": "Gather the crew and let's hit the road.\nMake every scenic stop along the way.\nLeave Kingston in the rearview mirror and just vibe.",
+  "topic": "a trip with friends",
+  "talking": false,
+  "captions": true,
+  "cut_seconds": 0,
+  "seconds": 10.2,
+  "clips": [
+   "drive-video:1jOSN6VJHglHJ53jSA7o4Mz2SuFMLqnFQ",
+   "drive-video:1Bu6tRCv2xnnHHiUXKyyd480nN5l0lGew",
+   "drive-video:1lzRSP9jvRYvybF6-PKEmAJE-fplMsyDj",
+   "drive-video:1wCjaQJ18LSNn218Z6A__2JHStW3j10k2"
+  ],
+  "own_clips": 4,
+  "web_clips": 0,
+  "music": false,
+  "whisper": null,
+  "transcript": "",
+  "made": "2026-12-23 02:17"
  }
 ]
