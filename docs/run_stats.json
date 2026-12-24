@@ -1,60 +1,60 @@
 {
- "elapsed_min": 18.4,
+ "elapsed_min": 12.1,
  "times": {
-  "download pixabay": {
-   "count": 1166,
-   "secs": 501
-  },
-  "post deal": {
+  "post place": {
    "count": 1,
-   "secs": 233
+   "secs": 284
+  },
+  "download pixabay": {
+   "count": 1135,
+   "secs": 258
   },
   "gemini web search": {
    "count": 2,
-   "secs": 153
+   "secs": 180
   },
   "search pixabay": {
-   "count": 352,
-   "secs": 118
+   "count": 371,
+   "secs": 71
   },
   "search wikimedia": {
-   "count": 178,
-   "secs": 63
-  },
-  "download wikimedia": {
-   "count": 85,
-   "secs": 37
+   "count": 203,
+   "secs": 49
   },
   "download drive": {
    "count": 33,
-   "secs": 23
+   "secs": 21
   },
   "search openverse": {
-   "count": 352,
-   "secs": 20
+   "count": 371,
+   "secs": 18
+  },
+  "download wikimedia": {
+   "count": 88,
+   "secs": 14
   },
   "search unsplash": {
-   "count": 25,
-   "secs": 9
+   "count": 35,
+   "secs": 10
   },
   "download unsplash": {
-   "count": 7,
-   "secs": 3
+   "count": 6,
+   "secs": 2
+  },
+  "render pictures": {
+   "count": 6,
+   "secs": 2
   },
   "art director checks": {
    "count": 1,
    "secs": 1
   },
-  "render pictures": {
-   "count": 5,
+  "download local": {
+   "count": 47,
    "secs": 1
   },
   "download openverse": {
    "count": 3,
-   "secs": 1
-  },
-  "download local": {
-   "count": 47,
    "secs": 1
   },
   "reels": {
@@ -63,32 +63,31 @@
   }
  },
  "ai": {
-  "ok": 18,
+  "ok": 10,
   "fail": 0,
   "limit": 0,
   "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-flash-lite-latest, gemini-3.8-flash",
   "model": "gemini-3.5-flash-lite",
   "streak": 0,
-  "secs": 20,
-  "read": 14,
-  "last_error": "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
+  "secs": 9,
+  "read": 5,
+  "last_error": "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
   "errors": [
    "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
    "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)"
   ]
  },
  "clip": {
-  "checked": 45,
-  "refused": 14,
+  "checked": 48,
+  "refused": 13,
   "why": {
-   "showroom": 11,
-   "gift bow": 1,
-   "smoking": 1,
-   "car show": 1
+   "showroom": 10,
+   "gift bow": 2,
+   "products": 1
   }
  },
  "plates": {
-  "photos": 31,
+  "photos": 35,
   "plates": 5
  },
  "run": "draft",

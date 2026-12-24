@@ -92,6 +92,54 @@
    "status": "pending"
   },
   {
+   "id": "2026-12-26_0900_place",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T09:00:00-05:00",
+   "type": "place",
+   "flags": [
+    "⚠ Art director check: food that is not mentioned. Look closely before approving.",
+    "Left out a photo that did not show Strawberry Hill",
+    "Photo of Negril jerk and seafood found online (wikimedia)",
+    "Place named in the photo's own title or article",
+    "1 of 6 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-26/2026-12-26_0900_place_1.jpg",
+    "media/2026-12-26/2026-12-26_0900_place_2.jpg",
+    "media/2026-12-26/2026-12-26_0900_place_3.jpg",
+    "media/2026-12-26/2026-12-26_0900_place_4.jpg",
+    "media/2026-12-26/2026-12-26_0900_place_5.jpg",
+    "media/2026-12-26/2026-12-26_0900_place_6.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia-file:File:Jamaican Pepperpot.jpg",
+    "name": "wikimedia-99cd9dc1364f",
+    "source": "wikimedia",
+    "credit": "Photo by Xaymacan, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "copy_text": "Negril jerk and seafood Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nNegril jerk and seafood. Come hungry. 🌴\n\nNegril jerk and seafood in Westmoreland. The kind of food stop you plan the drive around.\n\nSeven miles of sand, calm water and some of the best sunsets on the island.\n\nGetting there: Pick up at MBJ or our Montego Bay offices. Allow about 1 to 1.5 hours going west.\n\nBeach in the afternoon, sunset after. Mayfield Falls is a short drive away.",
+   "alt": "Scenery in Negril jerk and seafood, Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Negril, Jamaica",
+    "id": "110074689016001"
+   },
+   "caption": "Negril jerk and seafood Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nNegril jerk and seafood. Come hungry. 🌴\n\nNegril jerk and seafood in Westmoreland. The kind of food stop you plan the drive around.\n\nSeven miles of sand, calm water and some of the best sunsets on the island.\n\nGetting there: Pick up at MBJ or our Montego Bay offices. Allow about 1 to 1.5 hours going west.\n\nBeach in the afternoon, sunset after. Mayfield Falls is a short drive away.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental for Negril, Jamaica | Pickup at MBJ\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Shutterbug26 on Pixabay; Photo by Xaymacan, Wikimedia Commons (CC BY-SA 4.0)\n\n#NegrilJamaica #NegrilSunset #JamaicaRentalCar #DiscoverTheRealJamaica #ExploreJamaica",
+   "subject_place": "Negril jerk and seafood, west",
+   "beat_lines": [
+    "What you will love.",
+    "Getting there.",
+    "Make a day of it.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/43c9633ff1f093c2.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/5ce0cbb179e24648.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/694acdec4847bdd4.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/aef25e341e0c23ed.jpg"
+   ],
+   "status": "pending"
+  },
+  {
    "id": "2026-12-26_1100_footage",
    "date": "2026-12-26",
    "slot": "2026-12-26T11:00:00-05:00",

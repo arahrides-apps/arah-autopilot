@@ -1,11 +1,10 @@
 {
- "generated": "2026-12-23T04:15:34.158244-05:00",
+ "generated": "2026-12-23T22:14:09.685088-05:00",
  "notes": [
   "Run check · Reels for 2026-12-26: 0 made",
-  "Run check · photos used 9 · openverse 352 searches / 83 results, pixabay 352 searches / 17387 results, unsplash 25 searches / 52 results, wikimedia 178 searches / 662 results · stopped early (limit or error): unsplash · Gemini checks answered 18 (from memory 0, paid calls today 101 of 150) · open-source photo checks (CLIP): 45 photos looked at, 14 left out (showroom 11, gift bow 1, smoking 1, car show 1) · 5 number plates removed from web photos · web photos left out: 113× taken in another country (foreign streets, plates, weather), 56× photographer whose photos were twice wrong for Jamaica, 17× its description mentions something we never show (smoking, drugs ...), 11× the photo check says: showroom · 5 planned posts became another type (no fitting photo)",
+  "Run check · photos used 12 · openverse 371 searches / 81 results, pixabay 371 searches / 18284 results, unsplash 35 searches / 46 results, wikimedia 203 searches / 541 results · stopped early (limit or error): unsplash · Gemini checks answered 10 (from memory 0, paid calls today 22 of 150) · open-source photo checks (CLIP): 48 photos looked at, 13 left out (showroom 10, gift bow 2, products 1) · 5 number plates removed from web photos · web photos left out: 45× taken in another country (foreign streets, plates, weather), 16× its description mentions something we never show (smoking, drugs ...), 10× the photo check says: showroom, 10× photographer whose photos were twice wrong for Jamaica · 2 planned posts became another type (no fitting photo)",
   "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia",
   "Skipped the 07:00 post on 2026-12-26: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
-  "Skipped the 09:00 post on 2026-12-26: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 18:00 post on 2026-12-26: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
  ],
  "posts": [
@@ -7782,6 +7781,54 @@
    ],
    "raw": [
     "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/62dfe0ab83546fc2.jpg"
+   ],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-26_0900_place",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T09:00:00-05:00",
+   "type": "place",
+   "flags": [
+    "⚠ Art director check: food that is not mentioned. Look closely before approving.",
+    "Left out a photo that did not show Strawberry Hill",
+    "Photo of Negril jerk and seafood found online (wikimedia)",
+    "Place named in the photo's own title or article",
+    "1 of 6 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-26/2026-12-26_0900_place_1.jpg",
+    "media/2026-12-26/2026-12-26_0900_place_2.jpg",
+    "media/2026-12-26/2026-12-26_0900_place_3.jpg",
+    "media/2026-12-26/2026-12-26_0900_place_4.jpg",
+    "media/2026-12-26/2026-12-26_0900_place_5.jpg",
+    "media/2026-12-26/2026-12-26_0900_place_6.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia-file:File:Jamaican Pepperpot.jpg",
+    "name": "wikimedia-99cd9dc1364f",
+    "source": "wikimedia",
+    "credit": "Photo by Xaymacan, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "copy_text": "Negril jerk and seafood Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nNegril jerk and seafood. Come hungry. 🌴\n\nNegril jerk and seafood in Westmoreland. The kind of food stop you plan the drive around.\n\nSeven miles of sand, calm water and some of the best sunsets on the island.\n\nGetting there: Pick up at MBJ or our Montego Bay offices. Allow about 1 to 1.5 hours going west.\n\nBeach in the afternoon, sunset after. Mayfield Falls is a short drive away.",
+   "alt": "Scenery in Negril jerk and seafood, Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Negril, Jamaica",
+    "id": "110074689016001"
+   },
+   "caption": "Negril jerk and seafood Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nNegril jerk and seafood. Come hungry. 🌴\n\nNegril jerk and seafood in Westmoreland. The kind of food stop you plan the drive around.\n\nSeven miles of sand, calm water and some of the best sunsets on the island.\n\nGetting there: Pick up at MBJ or our Montego Bay offices. Allow about 1 to 1.5 hours going west.\n\nBeach in the afternoon, sunset after. Mayfield Falls is a short drive away.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental for Negril, Jamaica | Pickup at MBJ\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Shutterbug26 on Pixabay; Photo by Xaymacan, Wikimedia Commons (CC BY-SA 4.0)\n\n#NegrilJamaica #NegrilSunset #JamaicaRentalCar #DiscoverTheRealJamaica #ExploreJamaica",
+   "subject_place": "Negril jerk and seafood, west",
+   "beat_lines": [
+    "What you will love.",
+    "Getting there.",
+    "Make a day of it.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/43c9633ff1f093c2.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/5ce0cbb179e24648.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/694acdec4847bdd4.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/aef25e341e0c23ed.jpg"
    ],
    "status": "pending"
   },
