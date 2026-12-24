@@ -1,11 +1,9 @@
 {
- "generated": "2026-12-23T22:14:09.685088-05:00",
+ "generated": "2026-12-23T22:42:50.704082-05:00",
  "notes": [
-  "Run check · Reels for 2026-12-26: 0 made",
-  "Run check · photos used 12 · openverse 371 searches / 81 results, pixabay 371 searches / 18284 results, unsplash 35 searches / 46 results, wikimedia 203 searches / 541 results · stopped early (limit or error): unsplash · Gemini checks answered 10 (from memory 0, paid calls today 22 of 150) · open-source photo checks (CLIP): 48 photos looked at, 13 left out (showroom 10, gift bow 2, products 1) · 5 number plates removed from web photos · web photos left out: 45× taken in another country (foreign streets, plates, weather), 16× its description mentions something we never show (smoking, drugs ...), 10× the photo check says: showroom, 10× photographer whose photos were twice wrong for Jamaica · 2 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia",
-  "Skipped the 07:00 post on 2026-12-26: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
-  "Skipped the 18:00 post on 2026-12-26: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
+  "Run check · Reels for 2026-12-26: 0 made · 1 stayed carousels (fewer than 3 real photos)",
+  "Run check · photos used 9 · openverse 231 searches / 118 results, pixabay 234 searches / 11615 results, unsplash 1 searches / 8 results, wikimedia 86 searches / 366 results · stopped early (limit or error): unsplash · Gemini checks answered 9 (from memory 0, paid calls today 31 of 150) · open-source photo checks (CLIP): 42 photos looked at, 10 left out (showroom 7, gift bow 1, car show 1, race 1) · 6 number plates removed from web photos · web photos left out: 30× taken in another country (foreign streets, plates, weather), 12× its description mentions something we never show (smoking, drugs ...), 7× the photo check says: showroom, 1× the photo check says: gift bow · 2 planned posts became another type (no fitting photo)",
+  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia"
  ],
  "posts": [
   {
@@ -7785,6 +7783,53 @@
    "status": "pending"
   },
   {
+   "id": "2026-12-26_0700_deal",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T07:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "⚠ Art director check: box covering number plate; text hard to read. Look closely before approving.",
+    "Left out a photo that did not match: 2. The South Coast Escape Smooth highway drive down to quiet",
+    "Slide photo from wikimedia (licence-free): Photo by CaptJayRuffins, Wikimedia Commons (CC BY-SA 4.0)",
+    "Left out a photo that did not match: 3. Blue Mountain Ridgeline Climb above the clouds straight t",
+    "Stock photo of the Suzuki Swift (same make and model as on the site)",
+    "1 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-26/2026-12-26_0700_deal_1.jpg",
+    "media/2026-12-26/2026-12-26_0700_deal_2.jpg",
+    "media/2026-12-26/2026-12-26_0700_deal_3.jpg",
+    "media/2026-12-26/2026-12-26_0700_deal_4.jpg",
+    "media/2026-12-26/2026-12-26_0700_deal_5.jpg"
+   ],
+   "copy_text": "Suzuki Swift from US$50 a day 🚗\n\nSecurity deposit: US$250.\nHatchback. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "Suzuki Swift rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "Suzuki Swift from US$50 a day 🚗\n\nSecurity deposit: US$250.\nHatchback. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by David James, Wikimedia Commons (CC BY-SA 4.0); Photo by Calreyn88, Wikimedia Commons (CC BY-SA 4.0); Photo by Tokumeigakarinoaoshima, Wikimedia Commons (CC BY-SA 4.0)\n\n#MontegoBayJamaica #CarRentalJamaica #RentJamaican #JamaicaItinerary #JamaicaTravel",
+   "beat_lines": [
+    "From US$50 a day",
+    "Deposit just US$250",
+    "Easy to park and easy on gas.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b8ef51f02cb021d1.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/73773a50508ade05_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/1bc166b7acf9ac5b_noplate.jpg"
+   ],
+   "_deal_k": 11,
+   "photo": {
+    "id": "wikimedia:163750317",
+    "name": "wikimedia-163750317",
+    "source": "wikimedia",
+    "credit": "Photo by Calreyn88, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "status": "pending"
+  },
+  {
    "id": "2026-12-26_0900_place",
    "date": "2026-12-26",
    "slot": "2026-12-26T09:00:00-05:00",
@@ -7952,6 +7997,57 @@
    ],
    "status": "pending",
    "reel_format": "save this"
+  },
+  {
+   "id": "2026-12-26_1800_deal",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T18:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "⚠ Art director check: photo not from Jamaica; text hard to read. Look closely before approving.",
+    "Stock photo of the Subaru Impreza (same make and model as on the site)",
+    "Slide photo (food): Photo by Beto_MdP on Pixabay",
+    "2 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-26/2026-12-26_1800_deal_1.jpg",
+    "media/2026-12-26/2026-12-26_1800_deal_2.jpg",
+    "media/2026-12-26/2026-12-26_1800_deal_3.jpg",
+    "media/2026-12-26/2026-12-26_1800_deal_4.jpg",
+    "media/2026-12-26/2026-12-26_1800_deal_5.jpg"
+   ],
+   "copy_text": "Subaru Impreza from US$65 a day 🚗\n\nSecurity deposit: US$250.\nSedan. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "alt": "Subaru Impreza rental car in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "caption": "Subaru Impreza from US$65 a day 🚗\n\nSecurity deposit: US$250.\nSedan. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Jvillafruela, Wikimedia Commons (CC BY-SA 4.0); Photo by Beto_MdP on Pixabay\n\n#NormanManleyAirport #AirportPickupJamaica #ArahRides #JamaicaItinerary #JamaicaVacation",
+   "beat_lines": [
+    "From US$65 a day",
+    "Deposit just US$250",
+    "Room for four and the luggage.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/281b9b16c6bdea5a_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/a3697f3ffb6f034a.jpg"
+   ],
+   "_deal_k": 12,
+   "photo": {
+    "id": "wikimedia:92490390",
+    "name": "wikimedia-92490390",
+    "source": "wikimedia",
+    "credit": "Photo by Jvillafruela, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "photos_extra": [
+    {
+     "id": "pixabay:7450909",
+     "name": "pixabay-7450909"
+    }
+   ],
+   "status": "pending",
+   "reel_format": "price story"
   },
   {
    "id": "2026-12-26_2000_footage",

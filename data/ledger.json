@@ -8312,6 +8312,41 @@
    "date": "2026-12-26",
    "h": "f637699af4f13387",
    "id": "wikimedia-file:File:Jamaican Pepperpot.jpg"
+  },
+  {
+   "date": "2026-12-26",
+   "h": "9b821b3ade84e003",
+   "id": "wikimedia:163750317"
+  },
+  {
+   "date": "2026-12-26",
+   "h": "9b821b3ade84e003",
+   "id": "wikimedia:163750317"
+  },
+  {
+   "date": "2026-12-26",
+   "h": "454d4c5420070f68",
+   "id": "wikimedia:92490390"
+  },
+  {
+   "date": "2026-12-26",
+   "h": "454d4c5420070f68",
+   "id": "wikimedia:92490390"
+  },
+  {
+   "date": "2026-12-26",
+   "h": "1735312935363634",
+   "id": "pixabay:7450909"
+  },
+  {
+   "date": "2026-12-26",
+   "h": "1735312935363634",
+   "id": "pixabay:7450909"
+  },
+  {
+   "date": "2026-12-26",
+   "h": "1735312935363634",
+   "id": "pixabay:7450909"
   }
  ],
  "lounge_design": "pass",
@@ -12686,6 +12721,11 @@
    "last_used": "2026-11-21",
    "source": "pixabay"
   },
+  "name:pixabay-7450909": {
+   "first_used": "2026-12-26",
+   "last_used": "2026-12-26",
+   "source": "pixabay"
+  },
   "name:pixabay-9243920": {
    "first_used": "2026-11-24",
    "last_used": "2026-11-24",
@@ -13351,6 +13391,11 @@
    "last_used": "2026-12-01",
    "source": "wikimedia"
   },
+  "name:wikimedia-163750317": {
+   "first_used": "2026-12-26",
+   "last_used": "2026-12-26",
+   "source": "wikimedia"
+  },
   "name:wikimedia-163750496": {
    "first_used": "2026-12-21",
    "last_used": "2026-12-21",
@@ -13916,6 +13961,11 @@
    "last_used": "2026-12-26",
    "source": "wikimedia"
   },
+  "name:wikimedia-92490390": {
+   "first_used": "2026-12-26",
+   "last_used": "2026-12-26",
+   "source": "wikimedia"
+  },
   "name:wikimedia-92490429": {
    "first_used": "2026-12-24",
    "last_used": "2026-12-24",
@@ -14119,6 +14169,11 @@
   "pixabay:6859273": {
    "first_used": "2026-11-25",
    "last_used": "2026-11-25",
+   "source": "pixabay"
+  },
+  "pixabay:7450909": {
+   "first_used": "2026-12-26",
+   "last_used": "2026-12-26",
    "source": "pixabay"
   },
   "pixabay:8263724": {
@@ -15456,6 +15511,11 @@
    "last_used": "2026-12-01",
    "source": "wikimedia"
   },
+  "wikimedia:163750317": {
+   "first_used": "2026-12-26",
+   "last_used": "2026-12-26",
+   "source": "wikimedia"
+  },
   "wikimedia:163750496": {
    "first_used": "2026-12-21",
    "last_used": "2026-12-21",
@@ -16272,6 +16332,11 @@
    "source": "wikimedia"
   },
   "wikimedia:92490249": {
+   "first_used": "2026-12-26",
+   "last_used": "2026-12-26",
+   "source": "wikimedia"
+  },
+  "wikimedia:92490390": {
    "first_used": "2026-12-26",
    "last_used": "2026-12-26",
    "source": "wikimedia"

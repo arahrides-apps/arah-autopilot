@@ -1,94 +1,82 @@
 {
- "elapsed_min": 12.1,
+ "elapsed_min": 7.8,
  "times": {
-  "post place": {
-   "count": 1,
-   "secs": 284
+  "post deal": {
+   "count": 2,
+   "secs": 446
   },
   "download pixabay": {
-   "count": 1135,
-   "secs": 258
-  },
-  "gemini web search": {
-   "count": 2,
-   "secs": 180
+   "count": 1070,
+   "secs": 253
   },
   "search pixabay": {
-   "count": 371,
-   "secs": 71
+   "count": 234,
+   "secs": 50
   },
   "search wikimedia": {
-   "count": 203,
-   "secs": 49
+   "count": 86,
+   "secs": 26
   },
   "download drive": {
    "count": 33,
    "secs": 21
   },
   "search openverse": {
-   "count": 371,
-   "secs": 18
+   "count": 231,
+   "secs": 19
+  },
+  "reels": {
+   "count": 1,
+   "secs": 16
   },
   "download wikimedia": {
-   "count": 88,
-   "secs": 14
-  },
-  "search unsplash": {
-   "count": 35,
-   "secs": 10
-  },
-  "download unsplash": {
-   "count": 6,
-   "secs": 2
+   "count": 40,
+   "secs": 12
   },
   "render pictures": {
-   "count": 6,
+   "count": 10,
    "secs": 2
   },
   "art director checks": {
    "count": 1,
+   "secs": 2
+  },
+  "download openverse": {
+   "count": 4,
    "secs": 1
   },
   "download local": {
-   "count": 47,
-   "secs": 1
+   "count": 45,
+   "secs": 0
   },
-  "download openverse": {
-   "count": 3,
-   "secs": 1
-  },
-  "reels": {
+  "search unsplash": {
    "count": 1,
    "secs": 0
   }
  },
  "ai": {
-  "ok": 10,
+  "ok": 9,
   "fail": 0,
   "limit": 0,
   "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-flash-lite-latest, gemini-3.8-flash",
   "model": "gemini-3.5-flash-lite",
   "streak": 0,
-  "secs": 9,
-  "read": 5,
-  "last_error": "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
-  "errors": [
-   "gemini-3.8-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)",
-   "gemini-3.7-flash \u2192 ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)"
-  ]
+  "secs": 10,
+  "read": 7
  },
  "clip": {
-  "checked": 48,
-  "refused": 13,
+  "checked": 42,
+  "refused": 10,
   "why": {
-   "showroom": 10,
-   "gift bow": 2,
-   "products": 1
+   "showroom": 7,
+   "gift bow": 1,
+   "car show": 1,
+   "race": 1
   }
  },
  "plates": {
-  "photos": 35,
-  "plates": 5
+  "photos": 14,
+  "plates": 6
  },
  "run": "draft",
  "days_done": [
