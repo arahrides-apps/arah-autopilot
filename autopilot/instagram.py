@@ -250,11 +250,6 @@ def publish_due(cfg, ig=None, dry_run=False, max_posts=None, spacing=True):
                     mid, link = ig.post_reel(base + p["reel"], cap_txt, meta=meta)
                 if trial:
                     _trial_log(now, add=True)
-                if p.get("outlier"):
-                    try:
-                        from . import outliers as _OL; _OL.mark_published(p["outlier"])
-                    except Exception:
-                        pass
             else:
                 mid, link = ig.post(urls, cap_txt, p.get("alt"), meta=p)
             pub[p["id"]] = {"status": "published", "at": now.isoformat(), "media_id": mid, "permalink": link}

@@ -18,23 +18,15 @@ EMOJI = {"review": "⭐", "trip": "🗺️", "experience": "✨", "car_hero": "�
 TYPE_TAG = {"experience": "#VisitJamaica", "car_hero": "#RoadTrip", "place": "#VisitJamaica", "qa": "#QandA", "tip": "#TravelTips", "brand": "#Jamaica", "engage": "#JamaicaVibes",
             "list": "#TravelJamaica", "chat": "#Winston", "carousel": "#VisitJamaica", "moment": "#Jamaica", "offer": "#Jamaica", "trust": "#Jamaica", "versus": "#Jamaica", "journey": "#JamaicaTravel", "spotlight": "#VisitJamaica", "deal": "#JamaicaCarRental", "deposits": "#JamaicaCarRental"}
 SWAPS = [0]           # planned posts that became another type this run (shown once, in the Run check line)
-FALLBACK = {"footage": "journey", "trend": "journey", "guide": "spotlight", "deal": "car_hero", "deposits": "carousel", "journey": "place", "spotlight": "place", "review": "trust", "car_hero": "brand", "place": "tip", "experience": "tip", "trip": "carousel"}
+FALLBACK = {"footage": "journey", "guide": "spotlight", "deal": "car_hero", "deposits": "carousel", "journey": "place", "spotlight": "place", "review": "trust", "car_hero": "brand", "place": "tip", "experience": "tip", "trip": "carousel"}
 BGS = ["green", "dark", "gold", "cream"]
 
-TREND_USED = set()                                    # outlier ideas already turned into a post in this run
 FOOTAGE_USED = set()                                  # your edited Drive clips already put in a post this run
 
 def _footage_waiting():
     try:
         from . import footage as FT
         return any(e["id"] not in FOOTAGE_USED for e in FT.ready())
-    except Exception:
-        return False
-
-def _trend_waiting():
-    try:
-        from . import outliers as OL
-        return any(x[0] not in TREND_USED for x in OL.picked())
     except Exception:
         return False
 
@@ -605,23 +597,6 @@ class DayBuilder:
             return pages
         return None
 
-    def trend(self, post):
-        """A Reel made from one of 'Today's outliers' you picked on the review page: the same format as a video that is
-        blowing up, in our own words, with real Jamaica photos and clips. Goes out as a trial reel."""
-        from . import outliers as OL
-        q = [x for x in OL.picked() if x[0] not in TREND_USED]
-        if not q:
-            return None
-        oid, idea = q[0]; TREND_USED.add(oid)
-        j = OL.journey_from(idea)
-        self.last = {"kind": "trend", "e": j}
-        post["outlier"] = oid; post["trial"] = True; post["hook_line"] = j["h"]
-        post["copy_text"] = f"{j['h']}\n\n" + "\n".join(f"{h} {t}" for h, t in j["beats"])
-        post["alt"] = f"Reel: {j.get('title') or j['h']}"
-        post["caption"] = self.cap(post, "journey", (j.get("caption") or post["copy_text"]), place=j.get("loc"))
-        post["flags"].append(f"Made from today's outliers: {idea.get('title', '')[:80]} ({idea.get('url', '')})")
-        return [(T.big(j["k"], j["h"], "Swipe for the story.", "green"), 1350)]
-
     def footage(self, post):
         """Your own clip from the Drive folder "Raw Footage", already edited (pauses cut, captions, music, end card): it goes out
         as the Reel. The slides (a frame from your clip, the price, how to book) are the carousel version."""
@@ -911,8 +886,6 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             typ = "deposits"
         elif idx in cfg.get("footage", {}).get("slots", []) and _footage_waiting():
             typ = "footage"                                # your own clip from Drive "Raw Footage", already edited
-        elif idx in cfg.get("outliers", {}).get("slots", []) and _trend_waiting():
-            typ = "trend"                                  # an outlier idea you picked on the review page
         elif promo and idx in pslots:
             cur = (promo_mod.moment(promo, pslots.index(idx), date), 0); typ = "moment"; is_promo = True
         elif events and idx in ev_slots and date.weekday() in cfg.get("event_days", range(7)) and (ev_slots.index(idx) == 0 or len(events) > 1):
@@ -938,7 +911,6 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             elif t == "review": pages = b.review(post)
             elif t == "moment": pages = b.moment(post, *cur)
             elif t == "journey": pages = b.journey(post)
-            elif t == "trend": pages = b.trend(post)
             elif t == "footage": pages = b.footage(post)
             elif t == "spotlight": pages = b.spotlight(post)
             elif t == "guide": pages = b.guide(post)
@@ -1000,11 +972,6 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
         post.pop("story_done", None)
         post["status"] = "pending"
         posts.append(post)
-        if post.get("outlier") and post["type"] != "trend":       # the idea could not be built here: free it for the next slot
-            TREND_USED.discard(post["outlier"])
-            for k in ("outlier", "trial", "hook_line"):
-                post.pop(k, None)
-            post["flags"] = [f for f in post.get("flags", []) if not f.startswith("Made from today's outliers")]
         if post.get("footage") and post["type"] != "footage":     # your clip could not be used here: keep it for the next slot
             FOOTAGE_USED.discard(post["footage"])
             for k in ("footage", "footage_video", "event_reel_src", "hook_line"):

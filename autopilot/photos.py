@@ -994,7 +994,7 @@ class Picker:
 
     def _hints(self, place, what=""):
         """Ask Gemini once per place (answers are kept in content/place_hints.json):
-        other names and spellings, the best search phrases, and (with Google Search) real Wikimedia Commons photo files of the place."""
+        other names and spellings, and the best search phrases. (The billed Google Search step was removed in Dec 2026; files found before are kept.)"""
         import json as _j
         from . import vision as _V
         f = ROOT / "content" / "place_hints.json"
@@ -1019,13 +1019,6 @@ class Picker:
                 h["queries"] = [str(q) for q in d.get("queries", []) if q][:4]
         except Exception as e:
             log.warning("place hints failed (%s): %s", place, e)
-        try:
-            t = _V.search_web(f"Search Wikimedia Commons for photographs of {place}, Jamaica{(' (' + what + ')') if what else ''}. "
-                              "Reply with ONLY the exact Commons file titles of real photos of this place (not maps, logos or drawings), "
-                              "up to 12, one per line, each starting with File:") or ""
-            h["files"] = list(dict.fromkeys(re.findall(r"File:[^\n|\]\[]+?\.(?:jpe?g|JPE?G|png|PNG)", t)))[:12]
-        except Exception as e:
-            log.warning("photo search by Gemini failed (%s): %s", place, e)
         self._hint_db[k] = h
         try:
             f.write_text(_j.dumps(self._hint_db, indent=1, ensure_ascii=False))

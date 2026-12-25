@@ -1,12 +1,9 @@
 """The house style every Reel follows (the "style sheet" from the video): fonts, caption look, colours, pacing, transitions.
 
 content/reel_style.yaml is the style in use. You can edit it by hand.
-Or let Gemini write it from Reels you love: put up to 5 of them in the Drive folder "References" (inside the Arah Drive folder the
-autopilot already reads) and/or paste YouTube links in content/reel_references.txt, then run the "Reel style" workflow.
-Gemini watches them and writes a proposed style to docs/style/proposed.yaml. It shows on the review page with an Approve button;
-from the next draft on, every Reel follows the approved style.
+A style proposed and approved earlier (docs/style/proposed.yaml) is still followed. The step where Gemini watched videos was removed in Dec 2026.
 """
-import base64, copy, json, logging, re, subprocess, tempfile
+import copy, json, logging, re
 from pathlib import Path
 
 from .config import ROOT
@@ -16,7 +13,6 @@ DOCS = ROOT / "docs"
 FILE = ROOT / "content" / "reel_style.yaml"
 PROPOSED = DOCS / "style" / "proposed.yaml"
 DECISION = DOCS / "decisions" / "reel-style.json"
-REF_LINKS = ROOT / "content" / "reel_references.txt"
 
 DEFAULT = {
     "fonts": {"main": "Poppins", "accent": "Playfair Display"},
@@ -120,80 +116,3 @@ def key_word(words):
         if s > score:
             best, score = i, s
     return best if best is not None else len(words) - 1
-
-
-# ---- Gemini watches the Reels you love and writes the style sheet
-
-PROMPT = """You are a senior short-form video editor. These are Reels the owner of Arah Rides (a car rental marketplace in Jamaica) loves.
-Break them down into ONE house style our Reels should follow. Look closely at: fonts (name the closest free Google Font), caption look
-(one key word highlighted in a second colour/italic font, or a box behind the last words), caption size, colours, how fast words appear,
-how long each shot lasts, the transitions between shots, and how loud the music sits under a voice.
-Reply with JSON only:
-{"summary": "<2 sentences in plain words: what makes these Reels work>",
- "fonts": {"main": "<Google Font>", "accent": "<Google Font for the highlighted word>"},
- "caption": {"look": "gold_word|box", "color": "#RRGGBB", "accent": "#RRGGBB", "size_hook": <70-130 px at 1080 wide>, "size": <60-110>,
-             "word_step": <seconds between words, 0.03-0.2>, "words_per_caption": <1-5>},
- "pacing": {"hook_beats": <2-6>, "shot_beats": <1-6>, "clip_beats": <2-8>, "end_beats": <2-8>, "bpm": <80-150>, "cut_pauses_over": <0.15-1.0 seconds>},
- "transitions": ["<ffmpeg xfade names: fade, fadeblack, slideleft, slideright, slideup, smoothleft, smoothup, zoomin, dissolve, hblur, wipeleft>"],
- "music": {"under_voice": <0.02-0.4>, "alone": <0.2-1.0>},
- "notes": ["<up to 5 short editing rules we should copy, e.g. 'first word on screen in the first 0.3 s'>"]}
-Our brand colours are gold #E8A93A, dark green #1A1F1C and white: keep them unless the Reels clearly use something better."""
-
-def _video_part(path, max_mb=18):
-    """A reference video as an inline part for Gemini (shrunk to 480p and at most 60 s so it fits)."""
-    path = Path(path)
-    small = path.with_name(path.stem + "_480.mp4")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-t", "60", "-vf", "scale=-2:480", "-r", "24",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "30", "-c:a", "aac", "-b:a", "64k", str(small)], timeout=300, check=True)
-    data = small.read_bytes()
-    if len(data) > max_mb << 20:
-        return None
-    return {"inline_data": {"mime_type": "video/mp4", "data": base64.b64encode(data).decode()}}
-
-def references():
-    """-> list of Gemini parts: the videos in the Drive "References" folder (at most 5) and YouTube links in content/reel_references.txt."""
-    parts, names = [], []
-    links = []
-    if REF_LINKS.exists():
-        links = [l.strip() for l in REF_LINKS.read_text().splitlines() if re.match(r"https?://(www\.)?(youtube\.com|youtu\.be)/", l.strip())]
-    for u in links[:5]:
-        parts.append({"file_data": {"file_uri": u}}); names.append(u)
-    try:
-        from . import webvideo as WV, footage as FT
-        WV._own_list()
-        tmp = Path(tempfile.mkdtemp(prefix="refs_"))
-        for h in WV.REFS[:max(0, 5 - len(parts))]:
-            dest = tmp / (h["drive"] + ".mp4")
-            if FT.drive_download(h["drive"], dest):
-                p = _video_part(dest)
-                if p:
-                    parts.append(p); names.append(h.get("name", h["drive"]))
-    except Exception as e:
-        log.warning("reference Reels from Drive skipped: %s", e)
-    return parts, names
-
-def propose(cfg):
-    """Gemini watches the reference Reels and writes docs/style/proposed.yaml (you approve it on the review page)."""
-    from . import vision as V
-    import datetime as dt, yaml
-    parts, names = references()
-    if not parts:
-        return "No reference Reels found: put up to 5 Reels you love in the Drive folder 'References', or YouTube links in content/reel_references.txt."
-    if not V.ai_on():
-        return "Gemini is off (no key), so the style could not be written."
-    txt = V.ask(parts + [PROMPT], 1500) or ""
-    m = re.search(r"\{.*\}", txt, re.S)
-    if not m:
-        return "Gemini did not return a style this time: run the workflow again."
-    st = json.loads(m.group(0))
-    clean = _merge(DEFAULT, {k: st.get(k) for k in DEFAULT})
-    _check(clean)
-    clean["summary"] = str(st.get("summary", ""))[:400]
-    clean["notes"] = [str(n)[:140] for n in (st.get("notes") or [])][:5]
-    clean["references"] = names
-    clean["version"] = dt.datetime.utcnow().strftime("%Y%m%d%H%M")
-    PROPOSED.parent.mkdir(parents=True, exist_ok=True)
-    PROPOSED.write_text("# Proposed Reel style, written by Gemini from your reference Reels. Approve it on the review page.\n"
-                        + yaml.safe_dump(clean, sort_keys=False, allow_unicode=True))
-    (DOCS / "style" / "proposed.json").write_text(json.dumps(clean, indent=1))
-    return f"Proposed a Reel style from {len(names)} reference Reel(s): {clean['summary']}"

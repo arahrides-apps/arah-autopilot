@@ -154,8 +154,9 @@ def web_match(img_emb, refs, min_sim=0.86):
 
 # ---------------------------------------------------------------- which AI looks at the pictures: Gemini (GEMINI_API_KEY) or Claude (ANTHROPIC_API_KEY)
 def ai_provider():
-    """('gemini', key) or ('anthropic', key) or (None, None). Gemini is used whenever a Gemini key exists (GEMINI_API_KEY, GOOGLE_API_KEY,
-    or a Gemini key saved under ANTHROPIC_API_KEY: they start with 'AIza')."""
+    """('anthropic', key) or ('gemini', key) or (None, None). Claude (Haiku, the cheapest) is used whenever a Claude key exists
+    (ANTHROPIC_API_KEY), else Gemini (GEMINI_API_KEY, GOOGLE_API_KEY, or a Gemini key saved under ANTHROPIC_API_KEY: they start with
+    'AIza'). AI_PROVIDER=gemini forces Gemini even when both keys are set."""
     import os
     def tidy(v):                       # a key pasted with quotes, "NAME=" in front, or a line break: keep only the key itself
         v = (v or "").strip().strip("'\"")
@@ -163,12 +164,12 @@ def ai_provider():
         return m.group(0) if m else re.sub(r"\s+", "", v.split("=", 1)[-1] if re.match(r"^[A-Z_]+=", v) else v)
     g = tidy(os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY"))
     a = tidy(os.environ.get("ANTHROPIC_API_KEY"))
+    if a.startswith("AIza"):
+        g = g or a; a = ""
+    if a and not (g and (os.environ.get("AI_PROVIDER") or "").lower() == "gemini"):
+        return "anthropic", a
     if g:
         return "gemini", g
-    if a.startswith("AIza"):
-        return "gemini", a
-    if a:
-        return "anthropic", a
     return None, None
 
 _BROKEN = []
@@ -185,7 +186,11 @@ _GMODEL = []
 # 1. A photo check is remembered (data/ai_cache.json): a retry or a second run never pays twice for the same photo and question.
 # 2. A daily limit on paid calls (data/ai_usage.json, env AI_DAILY_CAP, default 150). After it, the AI is off for the run and
 #    the free open-source photo check and the stricter no-AI rules take over, as they do when the credits run out.
-# 3. The cheaper "lite" Gemini models answer first (env AI_PREFER_CHEAP=0 turns this off).
+#    Every request sent counts, also the ones that fail or come back empty.
+# 3. Only cheap models are used: Claude Haiku, or Gemini "lite" models. The bigger Gemini Flash models are never used, not even as a
+#    fallback, unless env AI_ALLOW_BIG=1.
+# 4. No video is ever sent to the AI, and there are no Google searches through Gemini (each search is billed separately).
+# 5. data/ai_usage.json shows the tokens and the estimated cost of each of the last 31 days.
 _CACHE = {}
 _USAGE = {}
 _CACHE_MAX = 6000
@@ -235,10 +240,27 @@ def _count_call():
     if not _USAGE:
         _USAGE = _load_json("ai_usage.json", {})
     if _USAGE.get("date") != _today():
-        _USAGE.clear(); _USAGE.update({"date": _today(), "calls": 0})
+        old = {k: v for k, v in _USAGE.items() if k != "history"}
+        hist = ([old] if old.get("date") else []) + list(_USAGE.get("history") or [])
+        _USAGE.clear(); _USAGE.update({"date": _today(), "calls": 0, "tokens_in": 0, "tokens_out": 0, "est_usd": 0.0, "history": hist[:31]})
     _USAGE["calls"] = _USAGE.get("calls", 0) + 1
     _save_json("ai_usage.json", _USAGE)
     return _USAGE["calls"]
+
+# US$ per million tokens (in, out), checked Dec 25, 2026. Used only for the estimate in data/ai_usage.json.
+PRICES = [("claude-haiku-5-5", 0.10, 0.50), ("claude-sonnet", 2.0, 10.0), ("gemini-3.5-flash-lite", 0.30, 2.50),
+          ("gemini-3.1-flash-lite", 0.25, 1.50), ("gemini-2.5-flash-lite", 0.10, 0.40)]
+
+def _count_tokens(model, tin, tout):
+    """Adds one answer's tokens and estimated cost to today's totals. An unknown model is priced high, so the estimate is never too low."""
+    _calls_today()                                                # makes sure the file is loaded
+    if _USAGE.get("date") != _today():
+        return
+    pin, pout = next(((a, b) for n, a, b in PRICES if model.startswith(n)), (1.5, 7.5))
+    _USAGE["tokens_in"] = _USAGE.get("tokens_in", 0) + int(tin or 0)
+    _USAGE["tokens_out"] = _USAGE.get("tokens_out", 0) + int(tout or 0)
+    _USAGE["est_usd"] = round(_USAGE.get("est_usd", 0) + (int(tin or 0) * pin + int(tout or 0) * pout) / 1e6, 5)
+    _save_json("ai_usage.json", _USAGE)
 
 def _calls_today():
     global _USAGE
@@ -256,6 +278,8 @@ def _check_cap():
 def ask(parts, max_tokens=600):
     """Cached (photo checks only) and capped wrapper around the real call, see ask_paid."""
     global _CACHE
+    if any(isinstance(x, dict) for x in parts):
+        raise ValueError("only text and pictures may be sent to the AI (no video)")
     if _BROKEN:
         raise RuntimeError("AI switched off for this run: " + _BROKEN[0])
     cacheable = any(isinstance(x, bytes) for x in parts)          # photo checks repeat on every retry; creative text must not be cached
@@ -269,7 +293,6 @@ def ask(parts, max_tokens=600):
             return _CACHE[key]
     _check_cap()
     out = ask_paid(parts, max_tokens)
-    _count_call()
     if cacheable and out:
         _CACHE[key] = out
         if len(_CACHE) > _CACHE_MAX:                              # keep the file small: drop the oldest quarter
@@ -309,18 +332,24 @@ def _ask(parts, max_tokens=600):
     if prov == "anthropic":
         content = [{"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": base64.b64encode(x).decode()}} if isinstance(x, bytes)
                    else {"type": "text", "text": x} for x in parts]
+        model = os.environ.get("CLAUDE_MODEL") or "claude-haiku-5-5"
+        _count_call()
         r = requests.post("https://api.anthropic.com/v1/messages", timeout=120,
                           headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                          json={"model": os.environ.get("CLAUDE_MODEL") or "claude-sonnet-5-5", "max_tokens": max_tokens, "messages": [{"role": "user", "content": content}]})
+                          json={"model": model, "max_tokens": max(max_tokens, 2048), "output_config": {"effort": "low"}, "messages": [{"role": "user", "content": content}]})
         if r.status_code >= 400:
             STATS["fail"] += 1
-            raise RuntimeError(f"Claude key rejected ({r.status_code}): {r.text[:100]}")
-        STATS["ok"] += 1
-        return "".join(b.get("text", "") for b in r.json()["content"])
-    gparts = [x if isinstance(x, dict) else                                    # a ready part, e.g. {"file_data": {"file_uri": <YouTube link>}}
-              {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(x).decode()}} if isinstance(x, bytes) else {"text": str(x)} for x in parts]
+            why = f"Claude did not answer ({r.status_code}): {r.text[:160]}"
+            if r.status_code in (401, 403) or re.search(r"credit balance", r.text, re.I):   # wrong key or no credit: stop asking this run
+                _BROKEN.append(why)
+            raise RuntimeError(why)
+        j = r.json(); u = j.get("usage") or {}
+        _count_tokens(model, u.get("input_tokens"), u.get("output_tokens"))
+        STATS["ok"] += 1; STATS["model"] = model
+        return "".join(b.get("text", "") for b in j["content"])
+    gparts = [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(x).decode()}} if isinstance(x, bytes) else {"text": str(x)} for x in parts]
     # Every Gemini model has its own free-tier limit, so when one is used up (429) the next one answers.
-    models = [m for m in ([os.environ.get("GEMINI_MODEL")] + gemini_models(key)) if m and m not in _GDEAD]
+    models = [m for m in ([os.environ.get("GEMINI_MODEL")] + gemini_models(key)) if m and m not in _GDEAD and _cheap(m)]
     import time
     from . import config as _C
     for rnd in range(2):
@@ -331,6 +360,7 @@ def _ask(parts, max_tokens=600):
             if _REST.get(m, 0) > time.time():                             # this model said "too many this minute": let it rest
                 busy = True; continue
             for gen in _gen_configs(m, max_tokens):                        # fastest setting first; if the model refuses it, plain settings
+                _check_cap(); _count_call()                               # each request counts, so retries can never run past the daily limit
                 try:
                     r = requests.post(f"{_GAPI}/models/{m}:generateContent", timeout=45,
                                       headers={"x-goog-api-key": key, "content-type": "application/json"},
@@ -359,6 +389,8 @@ def _ask(parts, max_tokens=600):
                     if r.status_code in (400, 401) and re.search(r"API key not valid|API_KEY_INVALID|API keys are not supported|expired", r.text, re.I):
                         raise RuntimeError(f"Gemini key rejected ({r.status_code}): {_clean_err(r.text, key)}")
                     break
+                u = r.json().get("usageMetadata") or {}
+                _count_tokens(m, u.get("promptTokenCount"), (u.get("candidatesTokenCount") or 0) + (u.get("thoughtsTokenCount") or 0))
                 c = (r.json().get("candidates") or [{}])[0]
                 txt = "".join(x.get("text", "") for x in (c.get("content") or {}).get("parts", []) if not x.get("thought"))
                 if not txt.strip():
@@ -376,50 +408,11 @@ def _ask(parts, max_tokens=600):
     STATS["fail"] += 1
     raise RuntimeError("Gemini did not answer: " + (STATS.get("last_error") or "no model available"))
 
-def search_web(prompt, max_tokens=1500):
-    """Gemini with Google Search: used to FIND things online (e.g. the Wikimedia Commons photo files of a named place).
-    Gemini only; returns the text answer or None."""
-    import os, requests
-    prov, key = ai_provider()
-    if prov != "gemini":
-        return None
-    import time as _t; _t0 = _t.time()
-    try:
-        _check_cap()
-        _out = _search_web(prompt, max_tokens, key, requests)
-        _count_call()
-        return _out
-    finally:
-        from . import config as _CF; _CF.tick("gemini web search", _t.time() - _t0)
-
-
-def _search_web(prompt, max_tokens, key, requests):
-    for m in [x for x in gemini_models(key) if "lite" not in x][:3] or gemini_models(key)[:3]:
-        if m in _GDEAD:
-            continue
-        try:
-            r = requests.post(f"{_GAPI}/models/{m}:generateContent", timeout=35,
-                              headers={"x-goog-api-key": key, "content-type": "application/json"},
-                              json={"contents": [{"role": "user", "parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
-                                    "generationConfig": {"maxOutputTokens": max(max_tokens, 2048)}})
-        except Exception as e:
-            _gerr(m, f"{type(e).__name__}: {e}", key); continue
-        if r.status_code in (404, 403):
-            _gerr(m, f"{r.status_code} {r.text}", key); _GDEAD.add(m); continue
-        if r.status_code >= 400:
-            _gerr(m, f"{r.status_code} {r.text}", key); STATS["limit" if r.status_code == 429 else "fail"] += 1; continue
-        c = (r.json().get("candidates") or [{}])[0]
-        txt = "".join(x.get("text", "") for x in (c.get("content") or {}).get("parts", []) if not x.get("thought"))
-        if txt.strip():
-            STATS["ok"] += 1
-            return txt
-    return None
-
 _GAPI = "https://generativelanguage.googleapis.com/v1beta"
 # Known model names, newest first. Google renames models often (the 2.x models were shut down in 2026), so each run also asks
 # Google which models this key can use (gemini_models) and tries those first.
-GEMINI_MODELS = ["gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3-flash-preview",
-                 "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite"]
+GEMINI_MODELS = ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-2.5-flash-lite",
+                 "gemini-3.6-flash", "gemini-3.5-flash"]                    # the last two only with AI_ALLOW_BIG=1
 _GDEAD = set()
 _REST = {}
 _GLIST = []
@@ -448,6 +441,11 @@ def _gerr(model, text, key):
     if STATS["last_error"] not in errs and len(errs) < 8:
         errs.append(STATS["last_error"])
 
+def _cheap(model):
+    """Only the lite models, unless AI_ALLOW_BIG=1."""
+    import os
+    return "lite" in model or os.environ.get("AI_ALLOW_BIG") == "1"
+
 _BADCFG = set()
 
 def _gen_configs(model, max_tokens):
@@ -473,7 +471,7 @@ def gemini_models(key):
         if r.status_code == 200:
             for mm in r.json().get("models", []):
                 n = mm.get("name", "").split("/")[-1]
-                if "generateContent" not in (mm.get("supportedGenerationMethods") or []) or "flash" not in n or not n.startswith("gemini-"):
+                if "generateContent" not in (mm.get("supportedGenerationMethods") or []) or "flash" not in n or not n.startswith("gemini-") or not _cheap(n):
                     continue
                 if re.search(r"image|tts|audio|live|embed|robot|computer|native|thinking-exp|learnlm|banana|veo|imagen", n):
                     continue
@@ -486,10 +484,8 @@ def gemini_models(key):
         v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
         return (-(float(v.group(1)) if v else 0.0), bool(re.search(r"preview|exp|-\d{2,}", n)), "lite" in n, n)
     found = sorted(set(found), key=rank)[:6]
-    _all = found + [m for m in GEMINI_MODELS if m not in found][: (3 if found else 9)]
-    import os as _os
-    if _os.environ.get("AI_PREFER_CHEAP", "1") != "0":             # the cheaper lite models answer first; the bigger ones only when lite is busy or used up
-        _all = sorted(_all, key=lambda n: "lite" not in n)
+    _all = found + [m for m in GEMINI_MODELS if m not in found and _cheap(m)]
+    _all = sorted(_all, key=lambda n: "lite" not in n)             # lite always answers first
     _GLIST.extend(_all)
     STATS["models"] = ", ".join(_GLIST[:4])
     return _GLIST
@@ -497,7 +493,7 @@ def gemini_models(key):
 def status():
     """One line for the review page: which AI ran, how many checks it answered, and why it stopped if it did."""
     if ai_provider()[0] is None:
-        return "AI photo checks OFF: add GEMINI_API_KEY in GitHub Settings → Secrets → Actions"
+        return "AI photo checks OFF: add ANTHROPIC_API_KEY (cheapest) or GEMINI_API_KEY in GitHub Settings → Secrets → Actions"
     s = f"{ai_name()} checks answered {STATS['ok']} (from memory {STATS.get('cached', 0)}, paid calls today {_calls_today()} of {_daily_cap()})"
     if _BROKEN:
         return s + f" · AI off this run ({_BROKEN[0][:150]}); the open-source checks and the stricter photo rules were used"

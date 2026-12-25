@@ -3,8 +3,8 @@ from . import config, queue as Q
 
 def _save_after(cmd):
     """Save this run's drafts right away with the clash-proof save (scripts/save.sh), so a slow run never loses its work to a clash."""
-    if os.environ.get("GITHUB_ACTIONS") == "true" and os.path.exists("scripts/save.sh") and cmd in ("generate", "regenerate", "recaption", "outliers"):
-        msg = {"generate": "Draft posts for review", "regenerate": "Redo posts that were not approved", "recaption": "Update captions", "outliers": "Today's outliers"}[cmd]
+    if os.environ.get("GITHUB_ACTIONS") == "true" and os.path.exists("scripts/save.sh") and cmd in ("generate", "regenerate", "recaption"):
+        msg = {"generate": "Draft posts for review", "regenerate": "Redo posts that were not approved", "recaption": "Update captions"}[cmd]
         os.system(f'bash scripts/save.sh "{msg}"')
 
 def main(argv=None):
@@ -15,8 +15,6 @@ def main(argv=None):
     p = sub.add_parser("publish"); p.add_argument("--dry-run", action="store_true"); p.add_argument("--catch-up", action="store_true", help="post every approved due post now, ignoring the 20-minute spacing")
     sub.add_parser("recaption"); rs = sub.add_parser("resend"); rs.add_argument("--since", required=True, help="e.g. 2026-11-01T08:00 (Jamaica time)"); sub.add_parser("refresh-token"); sub.add_parser("prune"); sub.add_parser("index-photos"); sub.add_parser("status"); tw = sub.add_parser("test-webhook"); tw.add_argument("--reel", action="store_true", help="send a sample reel (media_type REELS + video_url) so Make learns those fields")
     sub.add_parser("footage", help="edit new clips from the Drive folder 'Raw Footage' into Reels (pauses cut, captions, music, end card)")
-    sub.add_parser("reel-style", help="Gemini watches the Reels you love (Drive 'References' / content/reel_references.txt) and proposes the house style")
-    ol = sub.add_parser("outliers", help="find and study today's outliers (short videos blowing up in our niche)"); ol.add_argument("--summary", action="store_true", help="print the one-line notification text")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     cfg = config.load()
@@ -101,19 +99,10 @@ def main(argv=None):
         except Exception:
             keep_notes = []
         Q.write_index(keep_notes, now.isoformat()); print("pruned", n, "old days")
-    elif a.cmd == "outliers":
-        from . import outliers as OL
-        if a.summary:
-            print(OL.summary()); return 0
-        n, src = OL.run(cfg)
-        print(f"outliers: {n} studied (source: {src})"); [print("note:", x) for x in OL.NOTES]
     elif a.cmd == "footage":
         from . import footage as FT, config as _C
         _C.start_clock(cfg)
         print(FT.run(cfg))
-    elif a.cmd == "reel-style":
-        from . import reelstyle as RS
-        print(RS.propose(cfg))
     elif a.cmd == "status":
         pub = Q.published(); posts = Q.all_posts(); dec = Q.decisions()
         for p in posts:
