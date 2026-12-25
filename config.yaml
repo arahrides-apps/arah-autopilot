@@ -122,24 +122,9 @@ reels:
   video_reuse_days: 365            # a video clip or animated ad is never used again within a year
   publish_as_reel: true            # true = post the video as a Reel (Make has the Reel route). false = post the carousels instead
 
-# "Today's outliers" (every evening at 6 pm, ready for the nightly review): short videos in our niche getting far more views than their channel has
-# subscribers. Gemini watches each one and writes our own version; tap "Make this Reel" on the review page to have it built.
-outliers:
-  key_env: YOUTUBE_API_KEY         # free YouTube Data API v3 key (Google Cloud). Without it, a Gemini web search finds them (no view counts)
-  queries: ["Jamaica travel tips", "things to do in Jamaica", "Jamaica vlog", "Jamaica road trip", "Negril Jamaica", "Montego Bay Jamaica",
-            "Ocho Rios Jamaica", "Kingston Jamaica", "Port Antonio Jamaica", "Jamaican food", "driving in Jamaica", "renting a car in Jamaica",
-            "car rental tips", "Caribbean travel"]
-  days: 21                         # only videos from the last 3 weeks
-  min_views: 20000
-  min_ratio: 3                     # views at least 3x the channel's subscribers
-  max_seconds: 120                 # Reel-length videos only
-  per_day: 8                       # ideas studied each morning
-  slots: [5, 2]                    # posts that become your picked ideas: 18:00 first, then 07:00 (index in 'slots' above)
-  max_minutes: 20
-
 # Your own footage: phone clips you put in the Drive folder "Raw Footage" (inside the Arah Drive folder) are edited into Reels every
-# evening at 5 pm Jamaica time: pauses cut, word-by-word captions (Whisper), music, end card. Reels you love go in the folder "References":
-# the "Reel style" workflow has Gemini turn them into the house style (content/reel_style.yaml), which you approve on the review page.
+# evening at 5 pm Jamaica time: pauses cut, word-by-word captions (Whisper), music, end card.
+# The house style is content/reel_style.yaml (edit it by hand).
 footage:
   enabled: true
   slots: [6, 3]                    # posts that become your edited clips: 20:00 first, then 11:00 (index in 'slots' above)
