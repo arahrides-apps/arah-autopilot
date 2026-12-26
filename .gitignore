@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .env
 service_account.json
+content/launch.yaml
+content/launch/
