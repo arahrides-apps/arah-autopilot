@@ -150,18 +150,16 @@ trial_reels:
   max_30_days: 230                 # Instagram allows 240 trial reels in 30 days
   direct_api: true                 # with an Instagram token (IG_USER_ID + IG_ACCESS_TOKEN secrets) trial reels go straight through the API
 
-# Every approved post also goes in the Instagram Story right after it is posted (the Reel, or a tall picture of the cover).
-stories:
-  enabled: true                    # needs a working Instagram token (secrets IG_USER_ID and IG_ACCESS_TOKEN)
-  via_make: false                  # true = send Stories to Make instead; only after the scenario has a STORIES route
-  per_day: 10
-  max_age_hours: 3
-
-# TikTok, X and the Facebook Page get each approved post right after Instagram, through Buffer (secret BUFFER_API_KEY).
+# TikTok, X and the Instagram Story get each approved post right after it is posted, through Buffer (secret BUFFER_API_KEY).
+# Posts and Reels themselves keep going out through Make. The Story shows the Reel, or a tall picture of the cover.
 social:
-  enabled: true                   # true = also post on TikTok, X and the Facebook Page (needs the secret BUFFER_API_KEY)
-  channels: [facebook, tiktok, twitter]   # twitter = X. The free Buffer plan allows 3 channels
+  enabled: true                    # does nothing until the secret BUFFER_API_KEY is saved
+  channels: [instagram, tiktok, twitter]  # instagram = Stories only. twitter = X. The free Buffer plan allows 3 channels
   max_age_hours: 3                 # older posts are not shared
+
+# Other way to post Stories: straight through the Instagram API (secrets IG_USER_ID and IG_ACCESS_TOKEN). Keep it off while Buffer does it.
+stories:
+  enabled: false
 
 photos:
   retired: [jamaica_cup, tennis]            # never use photos whose file name contains these (the Jamaica Cup tennis is over; remove the line to bring them back next year)
