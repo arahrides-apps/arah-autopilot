@@ -238,8 +238,7 @@ def make_hook_reel(photos, lines, end_img, out, seed=0, hook_s=None, beat_s=None
         bg = end_img
     cmd += ["-loop", "1", "-t", f"{durs[-1]:.2f}", "-framerate", str(FPS), "-i", str(bg)]
     try:
-        from . import music as M
-        music, credit = M.pick(seed)
+        music, credit = None, None                          # the track is laid under the finished Reel afterwards (music.add_missing)
     except Exception:
         music, credit = pick_music(seed), None
     if music:

@@ -14,6 +14,7 @@ def main(argv=None):
     r = sub.add_parser("regenerate"); r.add_argument("--from", dest="start"); r.add_argument("--no-render", action="store_true"); r.add_argument("--wipe", action="store_true", help="throw away every post not yet published, approved ones too, and start fresh")
     p = sub.add_parser("publish"); p.add_argument("--dry-run", action="store_true"); p.add_argument("--catch-up", action="store_true", help="post every approved due post now, ignoring the 20-minute spacing")
     sub.add_parser("recaption"); rs = sub.add_parser("resend"); rs.add_argument("--since", required=True, help="e.g. 2026-11-01T08:00 (Jamaica time)"); sub.add_parser("refresh-token"); sub.add_parser("prune"); sub.add_parser("index-photos"); sub.add_parser("status"); tw = sub.add_parser("test-webhook"); tw.add_argument("--reel", action="store_true", help="send a sample reel (media_type REELS + video_url) so Make learns those fields")
+    sub.add_parser("music", help="put an instrumental track under every Reel still to go out that has no sound")
     sub.add_parser("footage", help="edit new clips from the Drive folder 'Raw Footage' into Reels (pauses cut, captions, music, end card)")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
@@ -21,13 +22,24 @@ def main(argv=None):
     in_actions = os.environ.get("GITHUB_ACTIONS") == "true" and os.path.exists("scripts/save.sh")
     if in_actions and a.cmd in ("generate", "regenerate"):
         os.system("git pull --ff-only -q || true")             # start from the newest version, even on a re-run of an old job
+    def _sound():
+        """Never stops a run: a Reel without music can still go out."""
+        try:
+            from . import music as _M
+            return _M.add_missing(config.now(cfg))
+        except Exception as e:
+            return [f"Music step skipped: {type(e).__name__}: {e}"]
+    if a.cmd == "music":
+        print("\n".join(_sound())); return 0
     if a.cmd == "generate":
         from .generate import run
         made, notes = run(cfg, render=not a.no_render, days=a.days)
+        notes = list(notes) + ([] if a.no_render else _sound())
         print("generated:", made or "nothing new"); [print("note:", n) for n in notes]
     elif a.cmd == "regenerate":
         from .regen import run as regen
         made, kept, dropped, notes = regen(cfg, a.start, render=not a.no_render, wipe=a.wipe)
+        notes = list(notes) + ([] if a.no_render else _sound())
         from . import regen as _R
         if _R.CONTINUE[0] and not a.wipe:                  # out of time: tell the workflow where the follow-up run starts
             open(os.environ.get("RUNNER_TEMP", "/tmp") + "/arah_continue_from", "w").write(_R.CONTINUE[0])
