@@ -261,69 +261,6 @@
    "reel_format": "price story"
   },
   {
-   "id": "2026-12-27_1900_launch",
-   "date": "2026-12-27",
-   "slot": "2026-12-27T19:00:00-05:00",
-   "type": "launch",
-   "flags": [
-    "⚠ Art director check: no car visible; photo not from Jamaica. Look closely before approving.",
-    "Left out a photo that did not match: The South Coast. YS Falls, Black River and Treasure Beach.",
-    "2 of 6 slides have photos",
-    "Storyboard: 1. “Where will you drive first in 2027?” (photo) → 2. “Portland.” (photo) → 3. “Negril.” (photo) → 4. “The Blue Mountains.” (photo) → 5. “The South Coast.” (photo) → end card (book at arahrides.com)",
-    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
-    "Goes out as a Reel (hook Reel, about 6s-8s, loops: 5 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app)."
-   ],
-   "images": [
-    "media/2026-12-27/2026-12-27_1900_launch_1.jpg",
-    "media/2026-12-27/2026-12-27_1900_launch_2.jpg",
-    "media/2026-12-27/2026-12-27_1900_launch_3.jpg",
-    "media/2026-12-27/2026-12-27_1900_launch_4.jpg",
-    "media/2026-12-27/2026-12-27_1900_launch_5.jpg",
-    "media/2026-12-27/2026-12-27_1900_launch_6.jpg"
-   ],
-   "photo": {
-    "id": "drive:15hBUr0IaWrDWxvsyQvbI24bCMIb5LgMk",
-    "name": "IMG_8966",
-    "source": "drive",
-    "credit": ""
-   },
-   "photos_extra": [
-    {
-     "id": "drive:167lRexMsFn7_2h_m8S25uWsX7jxVBRWf",
-     "name": "DJI_0864"
-    }
-   ],
-   "copy_text": "Where will you drive first in 2027? 🇯🇲\n\nPortland, Negril, the Blue Mountains or the South Coast? Tell us your first stop.",
-   "hook_line": "Where will you drive first in 2027?",
-   "beat_lines": [
-    "Portland.",
-    "Negril.",
-    "The Blue Mountains.",
-    "The South Coast."
-   ],
-   "alt": "Where will you drive first in 2027? Pick one. (carousel: swipe for more)",
-   "location": {
-    "name": "Norman Manley International Airport",
-    "id": "583154638527853"
-   },
-   "caption": "Where will you drive first in 2027? 🇯🇲\n\nPortland, Negril, the Blue Mountains or the South Coast? Tell us your first stop.\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by halfpintohoney on Pixabay\n\n#NormanManleyAirport #JamaicaRentalCar #DiscoverTheRealJamaica #JamaicaTravel #JamaicaRoadTrip",
-   "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/5a2ad254f6fcfdd8.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/8209cc892be591e5.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/ef952a7f78ce1c02.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/6057b383bdf99e5f_noplate.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/0b2c6b054f36c437.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/752c1eda8b7a4fa1.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/5a3483c8b747d31e.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/40013203822b60f9.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/bf3afd643cf51d0d.jpg"
-   ],
-   "status": "pending",
-   "reel_kind": "hook Reel, about 6s-8s, loops: 5 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
-   "reel": "media/2026-12-27/2026-12-27_1900_launch.mp4",
-   "trial_reel": false
-  },
-  {
    "id": "2026-12-27_2000_footage",
    "date": "2026-12-27",
    "slot": "2026-12-27T20:00:00-05:00",
