@@ -185,7 +185,7 @@ _GMODEL = []
 
 # ---- cost control (added Dec 2026: the Gemini bill was too high) -------------------------------------------------------
 # 1. A photo check is remembered (data/ai_cache.json): a retry or a second run never pays twice for the same photo and question.
-# 2. A daily limit on paid calls (data/ai_usage.json, env AI_DAILY_CAP, default 300). After it, the AI is off for the run and
+# 2. A daily limit on paid calls (data/ai_usage.json, env AI_DAILY_CAP, default 500). After it, the AI is off for the run and
 #    the free open-source photo check and the stricter no-AI rules take over, as they do when the credits run out.
 #    Every request sent counts, also the ones that fail or come back empty.
 # 3. Only cheap models are used: Claude Haiku, or Gemini "lite" models. The bigger Gemini Flash models are never used, not even as a
@@ -231,9 +231,9 @@ def _today():
 def _daily_cap():
     import os
     try:
-        return int(os.environ.get("AI_DAILY_CAP") or 300)
+        return int(os.environ.get("AI_DAILY_CAP") or 500)
     except ValueError:
-        return 300
+        return 500
 
 def _count_call():
     """One paid call made. Returns the number of calls made today."""

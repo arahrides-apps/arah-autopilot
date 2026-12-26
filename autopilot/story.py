@@ -216,7 +216,7 @@ def _slides(b, post, cover, items, closer, own_photos=None, typ=None):
                 if ph: own_photos[i] = ph
         for i, (h, body) in enumerate(items):                                  # still short of photos: our own unused ones (2 a post, so the library lasts)
             if len(own_photos) >= 2: break
-            if i not in own_photos and hasattr(b, "launch_photo"):
+            if i not in own_photos and hasattr(b, "launch_photo") and not h.startswith("Where it is") and find_place(f"{h} {body}")[0] in (None, "jamaica"):      # a named place never gets another place's photo
                 ph = b.launch_photo(post, f"{h} {body}")
                 if ph:
                     own_photos[i] = ph

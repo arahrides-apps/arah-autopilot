@@ -666,6 +666,10 @@ class DayBuilder:
                     continue
                 if m.get("auto") and float(m.get("confidence") or 0) < .8 and "placed by GPS" not in txt:
                     continue
+                if m.get("auto") and not V.ai_on() and ("placed by GPS" in txt or float(m.get("confidence") or 0) < .9):
+                    continue                                  # a GPS label says where, not what (it can be a plate of food): never without the AI's look
+                if not words and re.search(r"\b(food|drinks|patty|jerk chicken|fruit market|hotel pool)\b", txt, re.I):
+                    continue
                 if self.led.blocked(["name:" + it["name"], it["id"]], None, self.today, self.cfg):
                     continue
                 got.append((bool(m.get("auto")), not m.get("people"), -m["quality"], self.rng.random(), src, it, dict(m, _spot=spot)))
