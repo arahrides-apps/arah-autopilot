@@ -402,9 +402,7 @@
    "type": "journey",
    "flags": [
     "Built by hand from our own unused photos, each one checked",
-    "Storyboard: 1. “One day in Kingston.” (photo) → 2. “Pick up your car.” (photo) → 3. “Devon House.” (photo) → 4. “Dinner in Port Royal.” (photo) → end card (book at arahrides.com)",
-    "Goes out as a Reel (hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat).",
-    "Music: Dancehall Bounce (original instrumental, no licence or credit needed)"
+    "Goes out as a Reel (map route template, original music and sound effects)."
    ],
    "images": [
     "media/2026-12-26/2026-12-26_2000_journey_1.jpg",
@@ -429,7 +427,7 @@
     "id": "109489972411518"
    },
    "caption": "One day in Kingston. 🇯🇲\n\nHug your people at arrivals. Pick up the car. Walk Devon House and stay for the ice cream. Then drive out to Port Royal for dinner by the water.\n\nChoose the car you want to drive and make the day yours.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\n📷 Photos: Jamaica Tourist Board\n\nCar rental in Kingston, Jamaica | Pickup at Norman Manley Airport\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#KingstonJamaica #BlueMountainsJamaica #SelfDriveJamaica #ArahRides #JamaicaVacation",
-   "reel_kind": "hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat",
+   "reel_kind": "map route template, original music and sound effects",
    "reel": "media/2026-12-26/2026-12-26_2000_journey.mp4",
    "photo": {
     "id": "drive:1x9_MTs8p_5j3du5ER78viciZhMP6JIIA",
@@ -451,7 +449,9 @@
      "name": "052_JTB_Spring_2025_Kingston_GrandHotelExcelsiorPortRoyal_Dinner"
     }
    ],
-   "music": "dancehall_bounce"
+   "music": "dancehall_bounce",
+   "template": "map",
+   "trial_reel": false
   },
   {
    "id": "2026-12-26_2200_car_hero",

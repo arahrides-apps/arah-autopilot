@@ -60,7 +60,8 @@
    "type": "deal",
    "flags": [
     "Rebuilt by hand with our own fleet photos on every car slide",
-    "Number plate visible (kept sharp on purpose)"
+    "Number plate visible (kept sharp on purpose)",
+    "Goes out as a Reel (game mission template, original music and sound effects)."
    ],
    "images": [
     "media/2026-12-28/2026-12-28_0700_deal_1.jpg",
@@ -93,6 +94,10 @@
     {
      "id": "local:arah_b3_14_toyota-hiace-seats",
      "name": "arah_b3_14_toyota-hiace-seats"
+    },
+    {
+     "id": "drive:1J1rHn0uspJzXPliG3RQPHHdr3wZxAiAV",
+     "name": "hiace_white_rear_side"
     }
    ],
    "raw": [
@@ -108,7 +113,12 @@
     "credit": "Arah Rides"
    },
    "status": "pending",
-   "story": "media/2026-12-28/2026-12-28_0700_deal_story.jpg"
+   "story": "media/2026-12-28/2026-12-28_0700_deal_story.jpg",
+   "reel": "media/2026-12-28/2026-12-28_0700_deal.mp4",
+   "template": "game",
+   "music": "ska_road_trip",
+   "reel_kind": "game mission template, original music and sound effects",
+   "trial_reel": false
   },
   {
    "id": "2026-12-28_1400_deal",
@@ -117,7 +127,8 @@
    "type": "deal",
    "flags": [
     "Rebuilt by hand with our own fleet photos on every car slide",
-    "Number plate visible (kept sharp on purpose)"
+    "Number plate visible (kept sharp on purpose)",
+    "Goes out as a Reel (Winston chat template, original music and sound effects)."
    ],
    "images": [
     "media/2026-12-28/2026-12-28_1400_deal_1.jpg",
@@ -167,7 +178,12 @@
      "id": "local:arah_b3_10_toyota-rush-black",
      "name": "arah_b3_10_toyota-rush-black"
     }
-   ]
+   ],
+   "reel": "media/2026-12-28/2026-12-28_1400_deal.mp4",
+   "template": "chat",
+   "music": "harbour_chill",
+   "reel_kind": "Winston chat template, original music and sound effects",
+   "trial_reel": false
   },
   {
    "id": "2026-12-28_1900_launch",

@@ -178,9 +178,7 @@
    "type": "journey",
    "flags": [
     "Built by hand from our own unused photos, each one checked",
-    "Storyboard: 1. “A Sunday in Portland.” (photo) → 2. “Raft the Rio Grande.” (photo) → 3. “Take the slow road.” (photo) → end card (book at arahrides.com)",
-    "Goes out as a Reel (hook Reel, about 4s-6s, loops: 3 photos + 0 video clips, cuts on a 120 BPM beat).",
-    "Music: Reggae Sunshine (original instrumental, no licence or credit needed)"
+    "Goes out as a Reel (giant words template, original music and sound effects)."
    ],
    "images": [
     "media/2026-12-27/2026-12-27_1100_journey_1.jpg",
@@ -203,7 +201,7 @@
     "id": "110674215620951"
    },
    "caption": "A Sunday in Portland. 🌿\n\nStart at Frenchman's Cove, where the river meets the sea. Raft the Rio Grande after lunch. Then take the slow road back with the windows down.\n\nChoose the car you want to drive and go at your own pace.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\n📷 Photos: Jamaica Tourist Board\n\nCar rental for Port Antonio and Portland, Jamaica\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#PortAntonio #WinnifredBeach #SelfDriveJamaica #RentJamaican #VisitJamaica",
-   "reel_kind": "hook Reel, about 4s-6s, loops: 3 photos + 0 video clips, cuts on a 120 BPM beat",
+   "reel_kind": "giant words template, original music and sound effects",
    "reel": "media/2026-12-27/2026-12-27_1100_journey.mp4",
    "photo": {
     "id": "drive:1qo5LBEH9jC8e1tzGyLnMnRUpfdkoPn89",
@@ -221,7 +219,9 @@
      "name": "blue_corolla_coconut_palms"
     }
    ],
-   "music": "reggae_sunshine"
+   "music": "soca_sunrise",
+   "template": "words",
+   "trial_reel": false
   },
   {
    "id": "2026-12-27_1400_tip",
@@ -412,9 +412,7 @@
    "type": "journey",
    "flags": [
     "Built by hand from our own unused photos, each one checked",
-    "Storyboard: 1. “You, me and a full tank.” (photo) → 2. “Climb Dunn's River Falls.” (photo) → 3. “Find some shade.” (photo) → end card (book at arahrides.com)",
-    "Goes out as a Reel (hook Reel, about 4s-6s, loops: 3 photos + 0 video clips, cuts on a 120 BPM beat).",
-    "Music: Soca Sunrise (original instrumental, no licence or credit needed)"
+    "Goes out as a Reel (scrapbook template, original music and sound effects)."
    ],
    "images": [
     "media/2026-12-27/2026-12-27_2000_journey_1.jpg",
@@ -437,7 +435,7 @@
     "id": "111964835488149"
    },
    "caption": "You, me and a full tank. ❤️\n\nClimb Dunn's River Falls hand in hand. Find a shady spot for lunch. Take the long way back.\n\nChoose the car you want to drive and plan the day together.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\n📷 Photos: Jamaica Tourist Board\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #OchoRiosJamaica #AirportPickupJamaica #RentJamaican #JamaicaVacation",
-   "reel_kind": "hook Reel, about 4s-6s, loops: 3 photos + 0 video clips, cuts on a 120 BPM beat",
+   "reel_kind": "scrapbook template, original music and sound effects",
    "reel": "media/2026-12-27/2026-12-27_2000_journey.mp4",
    "photo": {
     "id": "drive:1fG-_wcAUhAmg12resIt4MthvgJ9Gef1Y",
@@ -455,7 +453,9 @@
      "name": "white_subaru_impreza_park"
     }
    ],
-   "music": "soca_sunrise"
+   "music": "reggae_sunshine",
+   "template": "scrap",
+   "trial_reel": false
   },
   {
    "id": "2026-12-27_2200_car_hero",
