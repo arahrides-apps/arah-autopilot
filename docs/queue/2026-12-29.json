@@ -2,6 +2,57 @@
  "date": "2026-12-29",
  "posts": [
   {
+   "id": "2026-12-29_0000_car_hero",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T00:00:00-05:00",
+   "type": "car_hero",
+   "flags": [
+    "⚠ Art director check: photo not from Jamaica; box or label covering a number plate. Look closely before approving.",
+    "Number plate visible (kept sharp on purpose)",
+    "Left out 3 slide(s) with no matching photo",
+    "2 of 3 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-29/2026-12-29_0000_car_hero_1.jpg",
+    "media/2026-12-29/2026-12-29_0000_car_hero_2.jpg",
+    "media/2026-12-29/2026-12-29_0000_car_hero_3.jpg"
+   ],
+   "_deal_k": 0,
+   "photo": {
+    "id": "local:arah_listing_263_2_cadillac-escalade",
+    "name": "arah_listing_263_2_cadillac-escalade",
+    "source": "local",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Coming home? Your car is ready. 🚗\n\nChoose your car before you land.",
+   "alt": "A rental car in Jamaica. Coming home? Your car is ready. (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Coming home? Your car is ready. 🚗\n\nChoose your car before you land.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Tokumeigakarinoaoshima, Wikimedia Commons (CC BY-SA 4.0); Photo by Captainmorlypogi1959, Wikimedia Commons (CC BY-SA 4.0); Photo by Dhaval Surana, Wikimedia Commons (CC BY 4.0); Photo by AIMHO'S REBELLION 8490s, Wikimedia Commons (CC BY-SA 4.0)\n\n#OchoRios #JamaicaCarRental #ArahRides #RoadTripJamaica #CarRentalJamaica",
+   "beat_lines": [
+    "Know the price before you land."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:1k9minrQvJ0n6cG20Hluxi0iSR2iB8D9P",
+     "name": "e3e37d37-6dd8-41f5-89a6-8a702fd1ef66"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/578474db8dfbabd1_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/58842420bf99e4bb_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/eee7c705869688d8.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/813376ddc0423085_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/f94bfdc1ba25883f_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/0ef9a05788703b59.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/c04ef39fb9b93d20.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2026-12-29/2026-12-29_0000_car_hero_story.jpg"
+  },
+  {
    "id": "2026-12-29_1900_launch",
    "date": "2026-12-29",
    "slot": "2026-12-29T19:00:00-05:00",

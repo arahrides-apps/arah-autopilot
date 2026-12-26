@@ -1,114 +1,92 @@
 {
- "elapsed_min": 13.1,
+ "elapsed_min": 16.0,
  "times": {
   "post deal": {
-   "count": 3,
-   "secs": 259
+   "count": 2,
+   "secs": 493
   },
   "download pixabay": {
-   "count": 1285,
-   "secs": 254
-  },
-  "post tip": {
-   "count": 1,
-   "secs": 217
-  },
-  "search pixabay": {
-   "count": 473,
-   "secs": 101
-  },
-  "search wikimedia": {
-   "count": 309,
-   "secs": 79
-  },
-  "download drive": {
-   "count": 117,
-   "secs": 68
-  },
-  "download wikimedia": {
-   "count": 185,
-   "secs": 65
-  },
-  "post place": {
-   "count": 1,
-   "secs": 61
-  },
-  "reels": {
-   "count": 3,
-   "secs": 43
+   "count": 1209,
+   "secs": 376
   },
   "post car_hero": {
    "count": 1,
-   "secs": 30
+   "secs": 115
   },
-  "post launch": {
-   "count": 1,
-   "secs": 26
+  "search pixabay": {
+   "count": 395,
+   "secs": 114
   },
-  "search openverse": {
-   "count": 471,
-   "secs": 20
+  "download wikimedia": {
+   "count": 173,
+   "secs": 85
+  },
+  "search wikimedia": {
+   "count": 222,
+   "secs": 73
+  },
+  "download drive": {
+   "count": 107,
+   "secs": 62
   },
   "post deposits": {
    "count": 1,
+   "secs": 19
+  },
+  "reels": {
+   "count": 2,
    "secs": 17
   },
+  "search openverse": {
+   "count": 394,
+   "secs": 16
+  },
   "search unsplash": {
-   "count": 34,
-   "secs": 11
+   "count": 45,
+   "secs": 14
   },
   "render pictures": {
-   "count": 38,
-   "secs": 8
+   "count": 19,
+   "secs": 4
   },
   "art director checks": {
-   "count": 3,
-   "secs": 5
+   "count": 2,
+   "secs": 3
   },
   "download local": {
    "count": 49,
    "secs": 1
-  },
-  "download unsplash": {
-   "count": 1,
-   "secs": 0
-  },
-  "download openverse": {
-   "count": 1,
-   "secs": 0
   }
  },
  "ai": {
-  "ok": 57,
+  "ok": 35,
   "fail": 1,
   "limit": 0,
   "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite",
   "model": "gemini-3.5-flash-lite",
   "streak": 0,
-  "secs": 59,
-  "read": 39,
-  "cached": 4
+  "secs": 41,
+  "read": 21,
+  "cached": 4,
+  "unread": 1
  },
  "clip": {
-  "checked": 49,
-  "refused": 8,
+  "checked": 73,
+  "refused": 19,
   "why": {
-   "insect": 1,
-   "animal close-up": 2,
-   "products": 1,
-   "race": 1,
-   "car show": 1,
-   "showroom": 1,
-   "gift bow": 1
+   "car show": 2,
+   "race": 2,
+   "snow": 1,
+   "gift bow": 2,
+   "showroom": 12
   }
  },
  "plates": {
-  "photos": 29,
-  "plates": 6
+  "photos": 35,
+  "plates": 13
  },
  "run": "draft",
  "days_done": [
-  "2026-12-27",
   "2026-12-28",
   "2026-12-29"
  ]
