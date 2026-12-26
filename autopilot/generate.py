@@ -683,7 +683,7 @@ class DayBuilder:
                 fits = f" of the kind of place or thing named here: '{words}'" if words else ""
                 if auto and V.ai_on() and V.shows(ph.path, f"a clear, good-looking recent travel photo from a tropical island such as Jamaica{fits}; not a screenshot, document, drawing, hotel bathroom, "
                                                            "blurry shot, smoking, a close portrait of a private person or a car with a readable number plate") is not True:
-                    self.led.data["photos"].pop(ph.id, None)
+                    for k_ in ph.keys(): self.led.data["photos"].pop(k_, None)
                     if ph.path in self.pk.picked: self.pk.picked.remove(ph.path)      # turned down: not in the Reel either
                     continue
                 post["_spots"].append(m["_spot"])

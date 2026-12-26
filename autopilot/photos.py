@@ -625,8 +625,28 @@ class Picker:
             return name.split(".")[0]          # JTB library photos are separate pictures, not one shoot: each is its own (never repeated, no 21-day group wait)
         return (m or {}).get("series") or re.sub(r"[_\-]?\d+(_\d+)?$", "", name.split(".")[0]) or name
 
+    SHOOT = re.compile(r"^(img|dsc|dji|dim|dscn|pxl)[_-]?(\d{4,5})(?!\d)", re.I)
+
+    def same_shoot(self, name, days=90, within=10):
+        """The name of a photo used in the last `days` days that was taken within a few frames of this one (IMG_9723 and IMG_9728):
+        nearly always the same people at the same spot, so it waits like a repeat."""
+        m = self.SHOOT.match(name or "")
+        if not m:
+            return None
+        for k, e in self.led.data["photos"].items():
+            u = self.SHOOT.match(k[5:]) if k.startswith("name:") else None
+            if u and u[1].lower() == m[1].lower() and k[5:] != name and abs(int(u[2]) - int(m[2])) <= within:
+                if (self.today - L._d(e["last_used"])).days < days:
+                    return k[5:]
+        return None
+
     def _load(self, src, item, kind, flags, extra=None):
         _m = self._meta(item.get("name", "")) or {}
+        if src.name in ("drive", "local") and kind != "car":
+            im_ = self._meta(item.get("name", ""), item) or {}
+            near = None if re.search(r"tourist board|jtb", str(im_.get("about", "")) + str(im_.get("credit", "")) + item.get("name", ""), re.I) else self.same_shoot(item.get("name", ""))
+            if near:
+                log.info("skip %s: same shoot as %s", item["id"], near); return None
         if NEVER_USE.search(" ".join([item.get("name", ""), item.get("text", ""), str(_m.get("about", "")), str(_m.get("series", ""))])):
             return None
         if src.name not in ("drive", "local"):
