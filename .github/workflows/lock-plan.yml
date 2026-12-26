@@ -1,0 +1,31 @@
+name: Lock the launch plan
+on:
+  workflow_dispatch: {}         # press "Run workflow" after changing the plan
+concurrency:
+  group: autopilot
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lock it and check that it opens again
+        env:
+          PLAN_PASSWORD: ${{ secrets.PLAN_PASSWORD }}
+        run: bash scripts/plan.sh lock
+      - name: Save to repository
+        run: bash scripts/save.sh "Lock the launch plan"
+      - name: Check the saved copy the way the drafting run opens it
+        env:
+          PLAN_PASSWORD: ${{ secrets.PLAN_PASSWORD }}
+        run: |
+          pip install -q pyyaml
+          git clone -q --depth 1 "https://github.com/${{ github.repository }}" "$RUNNER_TEMP/fresh"
+          cd "$RUNNER_TEMP/fresh"
+          if git ls-files | grep -E '^content/launch(\.yaml|/)'; then echo "a readable plan file is still there"; exit 1; fi
+          bash scripts/plan.sh unlock
+          python -c "import yaml; print(len(yaml.safe_load(open('content/launch.yaml'))['posts']), 'plan posts can be read')"
+          test -z "$(git status --porcelain)" && echo "opening it leaves nothing to save"
