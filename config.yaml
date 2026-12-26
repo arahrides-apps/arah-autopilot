@@ -19,6 +19,10 @@ slots: ["00:00", "07:00", "14:00", "19:00", "22:00"]
 # Order of post types inside one day (length = posts_per_day). 'a|b' alternates day by day. Own car photos are limited, so only 1 car post a day.
 launch_start: 2026-12-26           # the launch campaign (content/launch.yaml) runs December 26 to January 18
 pattern: ["car_hero", "journey|chat", "spotlight|guide", "launch", "car_hero"]
+# One-off posts on top of the usual schedule (date: {time: type}), made as Reels. Days that have passed are ignored.
+extra_slots:                       # these replace three video Reels that repeated an idea already shown
+  "2026-12-26": {"20:00": "journey"}
+  "2026-12-27": {"11:00": "spotlight", "20:00": "journey"}
 event_slots: [1]                    # the 07:00 post highlights an upcoming event (only on event_days)
 single_days_per_5: 0               # no single-picture posts: video reaches more people
 event_days: [1, 4]                 # events are highlighted only on Tuesday and Friday (2 event posts a week)
