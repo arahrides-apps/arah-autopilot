@@ -1,6 +1,7 @@
 # Arah Rides Instagram Autopilot - settings you may want to change.
 timezone: America/Jamaica          # UTC-5 all year, no daylight saving
-posts_per_day: 10                  # most bookings happen late at night, so 00:00, 02:00 and 22:00 always have a post
+posts_per_day: 5                   # 2 car posts (00:00, 22:00), 2 Jamaica posts (07:00, 14:00) and 1 launch campaign post (19:00)
+max_published_per_day: 10          # posts drafted under the older 10-a-day schedule can still go out
 days_ahead: 3                      # keep this many future days drafted for your review
 max_run_minutes: 40                # a run stops starting new work after this and saves; GitHub cancels jobs at 75 min, so nothing is lost
 publish_grace_hours: 4             # posts from earlier days that were never approved are skipped after this long
@@ -13,11 +14,12 @@ min_gap_minutes: 20               # posts approved late are spaced at least this
 max_posts_per_run: 1              # the publisher runs every 10 minutes
 
 # Times in Jamaica time. Must contain at least posts_per_day entries. (The 12-a-day schedule was 00:00 to 22:00 every 2 hours.)
-slots: ["00:00", "02:00", "07:00", "11:00", "14:00", "18:00", "20:00", "22:00", "09:00", "16:00"]   # the last two are the daily Drive Guides (added at the end so the other slot numbers stay the same)   # Jamaica time (US East Coast is the same hour in winter)
+slots: ["00:00", "07:00", "14:00", "19:00", "22:00"]
 
 # Order of post types inside one day (length = posts_per_day). 'a|b' alternates day by day. Own car photos are limited, so only 1 car post a day.
-pattern: ["car_hero", "journey|chat", "spotlight|journey", "spotlight", "chat", "spotlight", "spotlight|qa", "car_hero", "guide", "guide"]   # about 3 places-to-see posts a day (07:00, 11:00, 18:00, 20:00 rotate); fleet campaign: 00:00, 02:00 and 22:00 become car deals, 14:00 low-deposit cars on even days (Winston chat on odd days)
-event_slots: [3]                    # the 11:00 post highlights an upcoming event (only on event_days)
+launch_start: 2026-12-26           # the launch campaign (content/launch.yaml) runs December 26 to January 18
+pattern: ["car_hero", "journey|chat", "spotlight|guide", "launch", "car_hero"]
+event_slots: [1]                    # the 07:00 post highlights an upcoming event (only on event_days)
 single_days_per_5: 0               # no single-picture posts: video reaches more people
 event_days: [1, 4]                 # events are highlighted only on Tuesday and Friday (2 event posts a week)
 single_slots: [0]                   # the midnight car post
@@ -37,6 +39,7 @@ brand:
   handle: "@arahrides"
   site: arahrides.com
   whatsapp: "+1 201-371-3152"
+  phone: {number: "(855) 975-1497", from: 2027-01-01}     # Winston takes calls: added to every caption from this date
   wa_link: "wa.me/12013713152"        # opens a WhatsApp chat with Winston
   price_from: "holiday rates: cars from US$50 a day, SUVs from US$72 a day"   # from Winston's knowledge base; change it here when rates change, or make it "" to show no price
   tagline: "Rent Jamaican. Discover the Real Jamaica."
@@ -111,7 +114,7 @@ locations:
   treasure_beach: {name: "Treasure Beach, Jamaica",                  id: "109565452394927", tag: "#TreasureBeach",        kw: "Car rental for Treasure Beach and the south coast"}
 
 reels:
-  per_day: 7                      # Reels a day: 7 of 8 posts are video (Explore pushes Reels to people who do not follow us)
+  per_day: 4                      # Reels a day: up to 4 of 5 posts are video
   reserve_minutes: 12              # minutes kept free at the end of each run to build the day's Reels
   carousels_per_day: 1             # one swipeable post a day (the low-deposit list or a guide)
   clips: true                      # videos you drop in content/reels/ named clip_*.mp4 are used in Reels
@@ -127,7 +130,7 @@ reels:
 # The house style is content/reel_style.yaml (edit it by hand).
 footage:
   enabled: true
-  slots: [6, 3]                    # posts that become your edited clips: 20:00 first, then 11:00 (index in 'slots' above)
+  slots: [2]                       # the 14:00 post becomes your edited clip when one is waiting
   per_run: 4                       # clips edited per evening
   max_seconds: 90                  # longest finished Reel from a talking clip
   broll_seconds: 14                # scenery clips (nobody talking) are cut to their best 14 seconds
@@ -143,9 +146,15 @@ footage:
 trial_reels:
   enabled: true
   strategy: SS_PERFORMANCE
-  skip_types: [deal, deposits, car_hero]   # car offers go to followers as normal Reels
+  skip_types: [deal, deposits, car_hero, launch]   # car offers and launch news go to followers as normal Reels
   max_30_days: 230                 # Instagram allows 240 trial reels in 30 days
   direct_api: true                 # with an Instagram token (IG_USER_ID + IG_ACCESS_TOKEN secrets) trial reels go straight through the API
+
+# TikTok, X and the Facebook Page get each approved post right after Instagram, through Buffer (secret BUFFER_API_KEY).
+social:
+  enabled: false                   # true = also post on TikTok, X and the Facebook Page (needs the secret BUFFER_API_KEY)
+  channels: [facebook, tiktok, twitter]   # twitter = X. The free Buffer plan allows 3 channels
+  max_age_hours: 3                 # older posts are not shared
 
 photos:
   retired: [jamaica_cup, tennis]            # never use photos whose file name contains these (the Jamaica Cup tennis is over; remove the line to bring them back next year)
