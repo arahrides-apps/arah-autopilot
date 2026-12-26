@@ -635,17 +635,18 @@ class DayBuilder:
         return [(T.posterfull(Q.DOCS / e["cover"]), 1350), (T.slide(2, 3, ph, pb, alt=True), 1350), (T.slide(3, 3, cl[0], cl[1], alt=False, cta=True), 1350)]
 
     # launch posts: what a slide says -> which of our own unused photos may stand behind it (matched on the photo's name and label)
-    LAUNCH_PHOTOS = [(r"portland|boston bay|reach falls|frenchman", r"frenchmans?.?cove|reach.?falls|blue.?lagoon|rio.?grande|winifred|monkey.?island|port.?antonio"),
+    LAUNCH_PHOTOS = [(r"waterfall", r"falls|waterfall"), (r"\briver", r"rio.?grande|river|rafting"), (r"beach day|white sand", r"beach|lime.?cay|cove"), (r"the mountains|green hills", r"blue mountains|mountain|hills"),
+                     (r"portland|boston bay|reach falls|frenchman", r"frenchmans?.?cove|reach.?falls|blue.?lagoon|rio.?grande|winifred|monkey.?island|port.?antonio"),
                      (r"negril|west end", r"negril"), (r"blue mountain", r"blue mountains"), (r"south coast|ys falls|treasure", r"holland bamboo|ys.?falls|treasure|black river"),
-                     (r"bob|reggae|nine mile|playlist", r"bob marley"), (r"jerk", r"jerk chicken|chicken_on_grill"), (r"boat|water|sea\b", r"lime.?cay.*(boat|float|drone)|\bboat"),
+                     (r"bob|reggae|nine mile|playlist", r"bob marley"), (r"jerk", r"jerk chicken|chicken_on_grill"), (r"\bboat|on the water|by sea\b", r"lime.?cay.*(boat|float|drone)|\bboat"),
                      (r"airport|land|fly|flight|bags|pick up|pickup", r"airport"), (r"kingston", r"devon.?house|new kingston|kingston"), (r"montego|hotel", r"doctors.?cave|hip strip|resort"),
                      (r"family|grandma|together|people|group|friends|arahpro|driver|who is|your turn|welcome|local", r"dad|mom|friends|family|\bpeople\b|women"),
                      (r"road|drive|rush|leave early|plan|car\b|cars\b|choose", r"road|holland bamboo|blue mountains"), (r"sunrise|night|tonight|2:00|sleep|january 1|2027", r"sunset|sunrise|sun\b"),
-                     (r"waterfall", r"falls|waterfall"), (r"river", r"rio.?grande|river|rafting"), (r"mountain", r"mountain|hills"), (r"cool off|swim|beach|coast", r"beach|falls|river|cove|lagoon")]
+                     (r"mountain", r"mountain|hills"), (r"cool off|swim|beach|coast", r"beach|falls|river|cove|lagoon")]
     LAUNCH_NAMED = r"portland|boston bay|reach falls|frenchman|negril|blue mountain|south coast|ys falls|bob marley|nine mile|kingston|montego|ocho rios"
     LAUNCH_MOOD = r"lime.?cay|hammock|swing|spbridge|beach|cove|falls|lagoon|rio.?grande|sunset|road trip|open_road|friends|dad|mom"
 
-    def own_photo(self, post, rx, words):
+    def own_photo(self, post, rx, words, checks=5):
         """One of our own photos, not used before, whose name or label matches rx; the best quality and people first. Photos labelled by the computer are looked at by the AI first."""
         from . import vision as V
         import datetime as _d
@@ -668,12 +669,16 @@ class DayBuilder:
         got.sort(key=lambda g: g[:4])
         keep = self.pk.cfg; self.pk.cfg = dict(keep, photos=dict(keep["photos"], near_duplicate_distance=7))     # only a real look-alike is held back
         try:
-            for auto, _p, _q, _r, src, it, m in got[:12]:
+            asked = 0
+            for auto, _p, _q, _r, src, it, m in got[:80]:          # copies of photos already posted are passed over; at most `checks` go to the AI
+                if asked >= checks or config.out_of_time(): break
                 self.pk.tried.add(it["id"])
                 ph = self.pk._load(src, it, "scenery", [], {"credit": m.get("credit"), "text": m.get("about") or ""})
                 if not ph:
                     continue
-                if auto and V.ai_on() and V.shows(ph.path, f"a clear, good-looking recent travel photo of Jamaica that fits a slide saying '{words}'; not a screenshot, document, drawing, hotel bathroom, "
+                asked += bool(auto)
+                fits = f" of the kind of place or thing named here: '{words}'" if words else ""
+                if auto and V.ai_on() and V.shows(ph.path, f"a clear, good-looking recent travel photo from a tropical island such as Jamaica{fits}; not a screenshot, document, drawing, hotel bathroom, "
                                                            "blurry shot, smoking, a close portrait of a private person or a car with a readable number plate") is not True:
                     self.led.data["photos"].pop(ph.id, None)
                     if ph.path in self.pk.picked: self.pk.picked.remove(ph.path)      # turned down: not in the Reel either
@@ -686,11 +691,11 @@ class DayBuilder:
     def launch_photo(self, post, words, used=()):
         for w, rx in self.LAUNCH_PHOTOS:
             if re.search(w, words, re.I):
-                ph = self.own_photo(post, rx, words)
+                ph = self.own_photo(post, rx, words if re.search(r"beach|river|waterfall|mountain|jerk|boat|sunset|" + self.LAUNCH_NAMED, words, re.I) else "")
                 if ph: return ph
                 if re.search(self.LAUNCH_NAMED, words, re.I):   # it names a place we have no fresh photo of: never show somewhere else
                     return None
-        return self.own_photo(post, self.LAUNCH_MOOD, words)
+        return self.own_photo(post, self.LAUNCH_MOOD, "")
 
     def launch(self, post, e):
         """A launch campaign post (content/launch.yaml): a real photo cover, then short slides; a slide can show a screenshot in a phone."""
