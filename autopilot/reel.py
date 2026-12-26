@@ -206,10 +206,10 @@ def add_reels(cfg, posts, date):
     if not n or not _have_ffmpeg():
         return ["Reels skipped: ffmpeg not found"] if n else []
     notes = []; lib = sorted(f for d in ("content/reels", "reels") for f in (Q.ROOT / d).glob("*_9x16.mp4")) if rc.get("library", True) else []
-    cand = [p for p in posts if p.get("footage_video") or len(p.get("images", [])) >= 4 and p["type"] in REEL_TYPES and not p.get("single") and not p.get("shots") and not any("Illustration" in f for f in p.get("flags", []))]
+    cand = [p for p in posts if p.get("footage_video") or len(p.get("images", [])) >= 4 and p["type"] in REEL_TYPES and not p.get("single") and not any("Illustration" in f for f in p.get("flags", []))]
     keep = int(rc.get("carousels_per_day", 2))
     prom = [p for p in posts if p.get("promo") and len(p.get("images", [])) >= 2]       # the sale: every promo post is a Reel
-    first = prom + [p for p in cand if p.get("footage_video") and p not in prom] + [p for p in cand if p.get("event_reel_src") and p not in prom] + [p for p in cand if p.get("event_reel_flag") and not p.get("event_reel_src") and p not in prom]
+    first = prom + [p for p in cand if p["type"] == "launch"] + [p for p in cand if p.get("footage_video") and p not in prom] + [p for p in cand if p.get("event_reel_src") and p not in prom] + [p for p in cand if p.get("event_reel_flag") and not p.get("event_reel_src") and p not in prom]
     keepers = [p for p in cand if p["type"] in KEEP_CAROUSEL and p not in first][:keep]
     rest = [p for p in cand if p not in first and p not in keepers]
     keepers += rest[:max(0, keep - len(keepers))]                                  # not enough carousel-type posts: keep a few others as carousels
@@ -246,8 +246,11 @@ def add_reels(cfg, posts, date):
                 make_clip_reel(_c, Q.DOCS / p["images"][-1], Q.DOCS / rel); p["reel_kind"] = "video clip"
             elif lib and not used_lib and _fresh_file(lib, date, peek=True) and p["type"] in ("moment", "chat", "tip"):      # one animated ad per day replaces a plain slideshow
                 shutil.copy(_fresh_file(lib, date), Q.DOCS / rel); used_lib = True; p["reel_kind"] = "animated ad"
-            elif _hook(p, Q.DOCS / rel, Q.DOCS / p["images"][-1], date):
+            elif not p.get("shots") and _hook(p, Q.DOCS / rel, Q.DOCS / p["images"][-1], date):
                 pass
+            elif p["type"] == "launch":                  # its own slides (with the website screenshots) as a moving Reel
+                make_reel([Q.DOCS / i for i in [p.get("clean") or p["images"][0]] + p["images"][1:]], Q.DOCS / rel, per_slide=2.6, style="dynamic")
+                p["reel_kind"] = "launch slides in motion, add a trending sound in the Instagram app"
             else:
                 tally["thin"] += 1
                 continue                                 # not enough real photos or clips for a good Reel: it stays a carousel (no slideshow of text slides)

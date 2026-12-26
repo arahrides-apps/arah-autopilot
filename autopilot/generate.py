@@ -634,13 +634,70 @@ class DayBuilder:
         cl = self.rng.choice(story.CLOSE_GENERAL)
         return [(T.posterfull(Q.DOCS / e["cover"]), 1350), (T.slide(2, 3, ph, pb, alt=True), 1350), (T.slide(3, 3, cl[0], cl[1], alt=False, cta=True), 1350)]
 
+    # launch posts: what a slide says -> which of our own unused photos may stand behind it (matched on the photo's name and label)
+    LAUNCH_PHOTOS = [(r"portland|boston bay|reach falls|frenchman", r"frenchmans?.?cove|reach.?falls|blue.?lagoon|rio.?grande|winifred|monkey.?island|port.?antonio"),
+                     (r"negril|west end", r"negril"), (r"blue mountain", r"blue mountains"), (r"south coast|ys falls|treasure", r"holland bamboo|ys.?falls|treasure|black river"),
+                     (r"bob|reggae|nine mile|playlist", r"bob marley"), (r"jerk", r"jerk chicken|chicken_on_grill"), (r"boat|water|sea\b", r"lime.?cay.*(boat|float|drone)|\bboat"),
+                     (r"airport|land|fly|flight|bags|pick up|pickup", r"airport"), (r"kingston", r"devon.?house|new kingston|kingston"), (r"montego|hotel", r"doctors.?cave|hip strip|resort"),
+                     (r"family|grandma|together|people|group|friends|arahpro|driver|who is|your turn|welcome|local", r"dad|mom|friends|family|\bpeople\b|women"),
+                     (r"road|drive|rush|leave early|plan|car\b|cars\b|choose", r"road|holland bamboo|blue mountains"), (r"sunrise|night|tonight|2:00|sleep|january 1|2027", r"sunset|sunrise|sun\b"),
+                     (r"cool off|swim|beach|coast", r"beach|falls|river|cove|lagoon")]
+    LAUNCH_MOOD = r"lime.?cay|hammock|swing|spbridge|beach|cove|falls|lagoon|rio.?grande|sunset|road trip|open_road|friends|dad|mom"
+
+    def own_photo(self, post, rx, words):
+        """One of our own photos, not used before, whose name or label matches rx; the best quality and people first. Photos labelled by the computer are looked at by the AI first."""
+        from . import vision as V
+        import datetime as _d
+        got = []
+        for src in self.pk.pool:
+            try: items = src.list()
+            except Exception: continue
+            for it in items:
+                m = self.pk._meta(it["name"], it)
+                if not m or m.get("kind") != "scenery" or m.get("quality", 0) < 3 or it["id"] in self.pk.tried:
+                    continue
+                txt = re.sub(r" - Jamaica Tourist Board photo.*", "", m.get("about") or "") + " " + it["name"].replace("_", " ")
+                if not re.search(rx, txt + " " + it["name"], re.I) or re.search(r"selfie|behind-the-scenes|carnival|tennis|cup\b|shower|upside down|christmas|fashion|smok|horse|race", txt, re.I):
+                    continue
+                if m.get("auto") and float(m.get("confidence") or 0) < .8 and "placed by GPS" not in txt:
+                    continue
+                if self.led.blocked(["name:" + it["name"], it["id"]], None, self.today, self.cfg):
+                    continue
+                got.append((bool(m.get("auto")), not m.get("people"), -m["quality"], self.rng.random(), src, it, m))
+        got.sort(key=lambda g: g[:4])
+        keep = self.pk.cfg; self.pk.cfg = dict(keep, photos=dict(keep["photos"], near_duplicate_distance=7))     # only a real look-alike is held back
+        try:
+            for auto, _p, _q, _r, src, it, m in got[:12]:
+                self.pk.tried.add(it["id"])
+                ph = self.pk._load(src, it, "scenery", [], {"credit": m.get("credit"), "text": m.get("about") or ""})
+                if not ph:
+                    continue
+                if auto and V.ai_on() and V.shows(ph.path, f"a clear, good-looking recent travel photo of Jamaica that fits a slide saying '{words}'; not a screenshot, document, drawing, hotel bathroom, "
+                                                           "blurry shot, smoking, a close portrait of a private person or a car with a readable number plate") is not True:
+                    self.led.data["photos"].pop(ph.id, None); continue
+                return ph
+        finally:
+            self.pk.cfg = keep
+        return None
+
+    def launch_photo(self, post, words, used=()):
+        for w, rx in self.LAUNCH_PHOTOS:
+            if re.search(w, words, re.I):
+                ph = self.own_photo(post, rx, words)
+                if ph: return ph
+                if story.find_place(words)[0]:              # it names a place we have no fresh photo of: never show somewhere else
+                    return None
+        return self.own_photo(post, self.LAUNCH_MOOD, words)
+
     def launch(self, post, e):
         """A launch campaign post (content/launch.yaml): a real photo cover, then short slides; a slide can show a screenshot in a phone."""
         def note(ph):                                     # like every other slide photo: not used again for months
             self.led.record(ph.keys(), ph.hash, self.today, ph.source, ph.series)
             post.setdefault("photos_extra", []).append({"id": ph.id, "name": ph.name})
-        ph = None
-        for q in (e.get("photo") or e["h"], "Jamaica coastline", "Jamaica countryside road", "Jamaica beach"):
+        ph = self.launch_photo(post, e.get("photo") or e["h"])
+        if ph:
+            self.photo_flags(post, ph)
+        for q in () if ph else (e.get("photo") or e["h"], "Jamaica coastline", "Jamaica countryside road", "Jamaica beach"):
             ph = self.cover_photo(post, q, "road")
             if ph: break
         if not ph:
@@ -657,11 +714,16 @@ class DayBuilder:
                 post["shots"] = True; pages.append((T.shot(pic, i + 2, total, s[0], s[1]), 1350)); continue
             if pic:
                 post["flags"].append(f"Screenshot {s[2]} is missing: that slide has no screenshot")
-            x = story._matched(self, post, f"{s[0]} {s[1]}") or story._backdrop(self, post, f"{s[0]} {s[1]}", "journey")
+            t_ = f"{s[0]} {s[1]}"
+            x = self.vip_photo() if re.search(r"lounge|fast track|take a seat", t_, re.I) and "LOUNGE" in e["k"] else None
+            if not x:
+                x = self.launch_photo(post, t_)
+                if x: note(x)
+            x = x or story._matched(self, post, t_) or story._backdrop(self, post, t_, "journey")
             pages.append((T.photoslide(x.path, i + 2, total, s[0], s[1], cta=last) if x else T.slide(i + 2, total, s[0], s[1], alt=bool(i % 2), cta=last), 1350))
         post["copy_text"] = e["text"]; post["hook_line"] = e["h"]; post["beat_lines"] = [s[0] for s in slides]
         post["alt"] = f"{e['h']} {e['sub'].split(' Swipe')[0]}"
-        post["caption"] = self.cap(post, "launch", e["text"], credit=credit_for(ph))
+        post["caption"] = self.cap(post, "launch", e["text"], credit=credit_for(ph), place=story.find_place(e["h"])[0] and e["h"])
         if e.get("hold"):
             post["flags"].insert(0, "⚠ " + e["hold"])
         post["story_done"] = True
@@ -1010,6 +1072,8 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             rel = f"media/{date}/{post['id']}_{i + 1}.jpg"
             post["images"].append(rel)
             jobs.append((html_, h, Q.DOCS / rel))
+        post["clean"] = f"media/{date}/{post['id']}_clean.jpg"       # the cover without the SWIPE tag, for the Story and the slide Reel
+        jobs.append((re.sub(r"\s*Swipe →", "", re.sub(r'<div style="[^"]*">SWIPE →</div>', "", pages[0][0])), pages[0][1], Q.DOCS / post["clean"]))
         try:                                            # credit every credited photo in the post (inner slides too), as CC BY and the JTB ask
             cr = getattr(b.pk, "credits", {})
             creds = [c for c in dict.fromkeys(cr.get(x) for x in post.get("raw", []) + [str(x) for x in b.pk.picked]) if c]
@@ -1040,6 +1104,9 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
         _r0 = _tm.time(); render_all(jobs); config.tick("render pictures", _tm.time() - _r0, len(jobs))
         from . import reel
         _r0 = _tm.time(); rn = reel.add_reels(cfg, posts, date); config.tick("reels", _tm.time() - _r0)
+        from . import igstory; igstory.add_story_pictures(posts, Q.DOCS)
+        for p in posts:                                    # the plain cover was only needed for the Reel and the Story
+            if p.get("clean"): (Q.DOCS / p.pop("clean")).unlink(missing_ok=True)
         b.notes += rn
         _r0 = _tm.time()
         if cfg.get("art_director", True):            # Claude checks every finished cover like an agency art director; problems show on the review card

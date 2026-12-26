@@ -45,6 +45,12 @@ def main(argv=None):
                 out += _S.share_due(cfg, now_fn(cfg), Q.all_posts(), Q.decisions(), Q.published(), media_base(cfg), dry_run=a.dry_run)
             except Exception as e:
                 out.append(f"social: {type(e).__name__}: {e}")     # never stops Instagram posting
+            try:
+                from . import igstory as _T
+                from .instagram import media_base, now_fn
+                out += _T.story_due(cfg, now_fn(cfg), Q.all_posts(), Q.decisions(), Q.published(), media_base(cfg), dry_run=a.dry_run)
+            except Exception as e:
+                out.append(f"stories: {type(e).__name__}: {e}")
         print("\n".join(out) or "nothing due")
     elif a.cmd == "resend":
         since = dt.datetime.fromisoformat(a.since).replace(tzinfo=config.now(cfg).tzinfo)
