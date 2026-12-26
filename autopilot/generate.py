@@ -701,7 +701,18 @@ class DayBuilder:
     def car_shot(self, post, checks=5):
         """An own photo of a rental car whose model is not labelled, for slides that name no model. The AI looks at it first; photos of one shoot wait like repeats."""
         from . import vision as V
-        if not V.ai_on() or post.get("_car_shots", 0) >= 3:
+        if post.get("_car_shots", 0) >= 3:
+            return None
+        if post.get("_car_cat"):                              # a body-style post: first our labelled photos of that body style (outside, seats, boot), no web and no AI needed
+            cars = load_yaml("campaign_fleet.yaml")["cars"]
+            words = [w for c in cars if c["category"] == post["_car_cat"] for w in self._car_words(c["model"])]
+            others = [w for c in cars if c["category"] != post["_car_cat"] for w in self._car_words(c["model"])]
+            bad = [o for o in others if any(w in o for w in words)] + [x for c in cars if c["category"] == post["_car_cat"] for x in self.CAR_NOT.get(c["model"].lower(), [])]
+            ph = self.pk._own("car", None, None, about=words, about_not=bad or None)
+            if ph:
+                post["_car_shots"] = post.get("_car_shots", 0) + 1
+                return ph
+        if not V.ai_on():
             return None
         got = []
         for src in self.pk.pool:
@@ -1162,7 +1173,7 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             log.warning("photo credits not added: %s", e)
         if len(post["caption"]) > 2200 or post["caption"].count("#") > 5:
             raise ValueError("caption rules broken for " + post["id"])
-        post.pop("story_done", None); post.pop("_spots", None); post.pop("_car_shots", None); post.pop("_car_kind", None)
+        post.pop("story_done", None); post.pop("_spots", None); post.pop("_car_shots", None); post.pop("_car_kind", None); post.pop("_car_cat", None)
         post["status"] = "pending"
         posts.append(post)
         if post.get("footage") and post["type"] != "footage":     # your clip could not be used here: keep it for the next slot

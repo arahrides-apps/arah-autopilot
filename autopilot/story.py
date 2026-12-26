@@ -200,6 +200,11 @@ def _slides(b, post, cover, items, closer, own_photos=None, typ=None):
     own_photos = dict(own_photos or {})
     typ = typ or post.get("type")
     if b.cfg["photos"].get("themed_slides", True):              # a photo behind every slide, not just words; a text card only when no fresh photo exists
+        if post.get("_car_cat"):                                               # a post about a body style: our photos of such vehicles come before any scenery
+            for i in range(len(items)):
+                ph = b.car_shot(post) if i not in own_photos else None
+                if ph:
+                    own_photos[i] = ph; post.setdefault("photos_extra", []).append({"id": ph.id, "name": ph.name})
         free = [i for i, (h, _b) in enumerate(items) if i not in own_photos]
         for i in list(free):                                                   # first: a photo of what the slide actually talks about
             ph = _matched(b, post, " ".join(items[i]))
@@ -451,6 +456,7 @@ def deal_story(b, post, pages, e):
     """Car photo cover -> price -> deposit -> who it's for -> book. Inner slides use more photos of the same model when we have them."""
     post["_car_kind"] = {"SUV": "SUV or crossover", "Sedan": "sedan", "Hatchback": "hatchback", "7 Seater": "seven-seat minivan or three-row SUV", "Mini Bus": "minibus or passenger van",
                          "Luxury Vehicles": "luxury car"}.get(e["category"], e["category"]) if e.get("style") else e["model"]      # slides only show this kind of car
+    if e.get("style"): post["_car_cat"] = e["category"]
     if e.get("style"):                                  # body-style post: no slide puts a model name on a photo of another car
         items = [("The price.", f"{e['style']} from US${e['price']} a day: " + ", ".join(e["names"]) + " and more. Base rates; holiday dates can cost more."),
                  ("The deposit.", f"Deposits from US${min(e['low_deposit'], e['deposit_at_price'])} on some units, released after you return the car under the rental terms."),
