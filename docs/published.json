@@ -3339,5 +3339,35 @@
   "at": "2026-12-25T16:00:08.639814-05:00",
   "media_id": "webhook",
   "permalink": ""
+ },
+ "2026-12-25_0700_deal": {
+  "status": "rejected",
+  "at": "2026-12-26T00:03:13.483145-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-25_0900_deal": {
+  "status": "rejected",
+  "at": "2026-12-26T00:03:13.483145-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-25_1100_footage": {
+  "status": "skipped",
+  "at": "2026-12-26T00:03:13.483145-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-25_1400_deal": {
+  "status": "skipped",
+  "at": "2026-12-26T00:03:13.483145-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-25_1800_trend": {
+  "status": "rejected",
+  "at": "2026-12-26T00:03:13.483145-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-25_2000_footage": {
+  "status": "skipped",
+  "at": "2026-12-26T00:03:13.483145-05:00",
+  "note": "not approved in time"
  }
 }
