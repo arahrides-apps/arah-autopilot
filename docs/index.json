@@ -1,12 +1,13 @@
 {
- "generated": "2026-12-26T04:06:27.039024-05:00",
+ "generated": "2026-12-26T06:26:54.066563-05:00",
  "notes": [
-  "Run check · Reels for 2026-12-29: 2 made · 1 stayed carousels (fewer than 3 real photos)",
-  "Run check · photos used 37 · openverse 304 searches / 3 results, pixabay 304 searches / 14970 results, unsplash 32 searches / 38 results, wikimedia 110 searches / 195 results · stopped early (limit or error): unsplash · Gemini checks answered 28 (from memory 0, paid calls today 201 of 300), not answered 1 (busy 0x): photos it could not check were left out · open-source photo checks (CLIP): 47 photos looked at, 19 left out (showroom 15, animal close-up 2, car show 2) · 4 number plates removed from web photos · web photos left out: 112× taken in another country (foreign streets, plates, weather), 15× the photo check says: showroom, 12× its description mentions something we never show (smoking, drugs ...), 2× the photo check says: animal close-up · 2 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia",
+  "Run check · Reels for 2026-12-29: 1 made",
+  "Run check · photos used 52 · openverse 384 searches / 50 results, pixabay 384 searches / 19015 results, unsplash 30 searches / 50 results, wikimedia 213 searches / 750 results · stopped early (limit or error): unsplash · Gemini checks answered 44 (from memory 0, paid calls today 246 of 300), not answered 1 (busy 0x): photos it could not check were left out · open-source photo checks (CLIP): 66 photos looked at, 29 left out (showroom 21, gift bow 3, car show 2, plant close-up 1, race 1, snow 1) · 18 number plates removed from web photos · web photos left out: 247× taken in another country (foreign streets, plates, weather), 25× its description mentions something we never show (smoking, drugs ...), 21× the photo check says: showroom, 3× the photo check says: gift bow · 4 planned posts became another type (no fitting photo)",
+  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia",
   "Skipped the 07:00 post on 2026-12-27: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 07:00 post on 2026-12-28: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 07:00 post on 2026-12-29: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
+  "Skipped the 14:00 post on 2026-12-29: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 22:00 post on 2026-12-28: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
  ],
  "posts": [
@@ -7311,45 +7312,13 @@
    "story": "media/2026-12-29/2026-12-29_0000_car_hero_story.jpg"
   },
   {
-   "id": "2026-12-29_1400_footage",
-   "date": "2026-12-29",
-   "slot": "2026-12-29T14:00:00-05:00",
-   "type": "footage",
-   "flags": [
-    "⚠ Art director check: no car shown; photo not from Jamaica; blurry photo. Look closely before approving.",
-    "Your footage: montage Reel about the roadside coconut stop: 5 of your Drive videos, 12.2s long",
-    "1 of 3 slides have photos",
-    "Goes out as a Reel (your own footage, edited)."
-   ],
-   "images": [
-    "media/2026-12-29/2026-12-29_1400_footage_1.jpg",
-    "media/2026-12-29/2026-12-29_1400_footage_2.jpg",
-    "media/2026-12-29/2026-12-29_1400_footage_3.jpg"
-   ],
-   "footage": "montage-coconut-stop-2026-12-08",
-   "footage_video": "footage/montage-coconut-stop-2026-12-08.mp4",
-   "hook_line": "The stop every road trip needs",
-   "copy_text": "The stop every road trip needs\n\nNo Jamaican road trip complete without this stop. \nIce-cold jelly coconut, cut fresh right at the roadside. \nSupport the local vendors, cool down the family, and keep the journey rolling. \nWhere’s your favourite spot to pull over?",
-   "alt": "Reel: the roadside coconut stop",
-   "location": {
-    "name": "Montego Bay, Jamaica",
-    "id": "115773858436055"
-   },
-   "caption": "No Jamaican road trip complete without this stop. \nIce-cold jelly coconut, cut fresh right at the roadside. \nSupport the local vendors, cool down the family, and keep the journey rolling. \nWhere’s your favourite spot to pull over?\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#MontegoBayJamaica #CarRentalJamaica #ArahRides #TravelJamaica #RentACarJamaica",
-   "raw": [],
-   "status": "pending",
-   "reel_kind": "your own footage, edited",
-   "reel": "footage/montage-coconut-stop-2026-12-08.mp4",
-   "trial_reel": true
-  },
-  {
    "id": "2026-12-29_1900_launch",
    "date": "2026-12-29",
    "slot": "2026-12-29T19:00:00-05:00",
    "type": "launch",
    "flags": [
-    "⚠ Art director check: statue instead of a car; hat pasted on statue. Look closely before approving.",
-    "3 of 5 slides have photos",
+    "⚠ Art director check: No car visible in photo. Look closely before approving.",
+    "4 of 5 slides have photos",
     "Goes out as a Reel (launch slides in motion, add a trending sound in the Instagram app)."
    ],
    "images": [
@@ -7360,19 +7329,23 @@
     "media/2026-12-29/2026-12-29_1900_launch_5.jpg"
    ],
    "photo": {
-    "id": "drive:1U-2F2PbxnYNbVQO2VdVuKlvOOS9y9WMh",
-    "name": "IMG_9065",
+    "id": "drive:1U1WI8cxgZoWQUgB1YUbiwnCVRkHKkgRJ",
+    "name": "IMG_9133",
     "source": "drive",
     "credit": ""
    },
    "photos_extra": [
     {
-     "id": "drive:15w_fFExSHPiDQJi_oCZZLplCqoh1GU2R",
-     "name": "IMG_9060"
+     "id": "drive:1y22Uz1Sz7DNlqOv9UbX7Xc2TUHdyYdub",
+     "name": "DJI_0668"
     },
     {
-     "id": "drive:1N1ROdSPqN0a4S66WslL-KnbU3EAiPIXY",
-     "name": "IMG_9728"
+     "id": "drive:1qI0fotf2OktM8QUOxRo03UevWRmOkQ9E",
+     "name": "DSC_1514"
+    },
+    {
+     "id": "drive:1vLxptR2gPUKg6k4d2HH5xPNLAXl_tMk-",
+     "name": "IMG_9040"
     }
    ],
    "slide_reel": true,
@@ -7388,11 +7361,12 @@
     "name": "Ocho Rios, Jamaica",
     "id": "111964835488149"
    },
-   "caption": "Flying down this winter? Start with the car. ✈️🚗\n\nPick your dates, your pickup place and your first drive. Then book early, because winter cars go fast.\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #AirportPickupJamaica #ArahRides #JamaicaVacation #SelfDriveJamaica",
+   "caption": "Flying down this winter? Start with the car. ✈️🚗\n\nPick your dates, your pickup place and your first drive. Then book early, because winter cars go fast.\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #AirportPickupJamaica #RentJamaican #JamaicaTravel #VisitJamaica",
    "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/0da7d211f791151b.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/ff8ca62f1197ffd5.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/ef952a7f78ce1c02.jpg"
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/6e97920971fc1e17.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/37a984497a3b72da.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/eb0a5d0902b2be25.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/20dfcebddc7aa8a4.jpg"
    ],
    "status": "pending",
    "reel_kind": "launch slides in motion, add a trending sound in the Instagram app",
