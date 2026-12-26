@@ -190,6 +190,8 @@ def _themed(b, post, typ, n):
             out.append(ph)
     return out
 
+CAR_NAMES = re.compile(r"toyota|suzuki|honda|nissan|kia|hyundai|mazda|mitsubishi|subaru|\bmg\b|haval|gwm|jetour|foton|bmw|mercedes|audi|ford|chevrolet|suburban|\bbyd\b|volkswagen|isuzu|lexus|range rover|land rover|jeep", re.I)
+
 def _slides(b, post, cover, items, closer, own_photos=None, typ=None):
     """items: [(heading, body)] ; closer: (heading, body). Returns the finished pages, 5 slides at most 6."""
     total = len(items) + 2
@@ -214,6 +216,12 @@ def _slides(b, post, cover, items, closer, own_photos=None, typ=None):
             if i not in own_photos:
                 ph = _backdrop(b, post, f"{h} {body}", typ)
                 if ph: own_photos[i] = ph
+        if typ in ("road", "car_hero") and hasattr(b, "car_shot"):             # car posts: our own car photos behind slides that name no model and no place
+            for i, (h, body) in enumerate(items):
+                if i not in own_photos and not CAR_NAMES.search(f"{h} {body}") and find_place(f"{h} {body}")[0] in (None, "jamaica"):
+                    ph = b.car_shot(post)
+                    if not ph: break
+                    own_photos[i] = ph; post.setdefault("photos_extra", []).append({"id": ph.id, "name": ph.name})
         for i, (h, body) in enumerate(items):                                  # still short of photos: our own unused ones (2 a post, so the library lasts)
             if len(own_photos) >= 2: break
             if i not in own_photos and hasattr(b, "launch_photo") and not h.startswith("Where it is") and find_place(f"{h} {body}")[0] in (None, "jamaica"):      # a named place never gets another place's photo
@@ -226,7 +234,7 @@ def _slides(b, post, cover, items, closer, own_photos=None, typ=None):
         if closer_ph is not None:
             closer = tuple(closer) + (closer_ph,)
     keep = [i for i in range(len(items)) if i in own_photos]
-    if len(keep) >= 2 and len(keep) < len(items):    # slides with no matching photo are left out (never the wrong photo, never a bare text slide)
+    if keep and len(keep) < len(items):    # slides with no matching photo are left out (never the wrong photo, never a bare text slide)
         post.setdefault("flags", []).append(f"Left out {len(items) - len(keep)} slide(s) with no matching photo")
         items = [items[i] for i in keep]; own_photos = {n: own_photos[i] for n, i in enumerate(keep)}
         post["beat_lines"] = [h for h, _b in items]

@@ -405,15 +405,17 @@ class DayBuilder:
         day = (self.date - dt.date.fromisoformat(str(c0["start"]))).days
         n = len(c0.get("deal_slots", [0, 5])); start = (day * n + k) % len(cars)
         done = self.__dict__.setdefault("_deal_done", set())
+        cats = self.__dict__.setdefault("_deal_cats", set())
+        order_ = sorted((cars[(start + j) % len(cars)] for j in range(len(cars))), key=lambda c: c["category"] in cats)      # a second deal the same day shows another body style first
         for j in range(len(cars)):
-            e = cars[(start + j) % len(cars)]
+            e = order_[j]
             if e["model"] in done:
                 continue
             ph, stock = self.camp_car_photo(e["model"], e["category"])
             if not ph:
                 log.info(f"No fleet photo of a {e['model']} or another {e['category'].lower()} left for the {self.date} deal post: run 'Fetch fleet' or add car photos to Drive. Showed the next car instead.")
                 continue
-            done.add(e["model"]); self.photo_flags(post, ph)
+            done.add(e["model"]); cats.add(e["category"]); self.photo_flags(post, ph)
             pr = promo_mod.active(self.date)
             code = f" Code {pr['code']}: up to US${pr['amount']} off." if pr else ""
             tail = ("\n\nDecember dates are filling fast. Lock in your car now." +
@@ -684,7 +686,7 @@ class DayBuilder:
                 if not ph:
                     continue
                 asked += bool(auto)
-                fits = f" of the kind of place or thing named here: '{words}'" if words else " showing scenery, a street, a road or people outdoors, not a plate of food, a drink, a room or a close-up of an object"
+                fits = f" of the kind of place or thing named here: '{words}'" + ("" if re.search(r"jerk|food|\beat|patty|lunch", words, re.I) else "; not a plate of food, a drink or a close-up of an object") if words else " showing scenery, a street, a road or people outdoors, not a plate of food, a drink, a room or a close-up of an object"
                 if auto and V.ai_on() and V.shows(ph.path, f"a clear, good-looking recent travel photo from a tropical island such as Jamaica{fits}; not a screenshot, document, drawing, hotel bathroom, "
                                                            "blurry shot, smoking, a close portrait of a private person or a car with a readable number plate") is not True:
                     for k_ in ph.keys(): self.led.data["photos"].pop(k_, None)
@@ -694,6 +696,39 @@ class DayBuilder:
                 return ph
         finally:
             self.pk.cfg = keep
+        return None
+
+    def car_shot(self, post, checks=5):
+        """An own photo of a rental car whose model is not labelled, for slides that name no model. The AI looks at it first; photos of one shoot wait like repeats."""
+        from . import vision as V
+        if not V.ai_on() or post.get("_car_shots", 0) >= 3:
+            return None
+        got = []
+        for src in self.pk.pool:
+            try: items = src.list()
+            except Exception: continue
+            for it in items:
+                m = self.pk._meta(it["name"], it)
+                if not m or m.get("kind") != "car" or not m.get("auto") or m.get("quality", 0) < 3 or it["id"] in self.pk.tried or self.pk.same_shoot(it["name"]):
+                    continue
+                if any(r.lower() in it["name"].lower() for r in self.cfg["photos"].get("retired", [])) or self.led.blocked(["name:" + it["name"], it["id"]], None, self.today, self.cfg):
+                    continue
+                got.append((-m["quality"], self.rng.random(), src, it, m))
+        got.sort(key=lambda g: g[:2]); asked = 0
+        for _q, _r, src, it, m in got:
+            if asked >= checks or config.out_of_time(): break
+            if self.pk.same_shoot(it["name"]): continue
+            self.pk.tried.add(it["id"])
+            ph = self.pk._load(src, it, "car", [], {"text": m.get("about") or ""})
+            if not ph: continue
+            asked += 1
+            if V.shows(ph.path, "a modern, clean car, SUV or van (outside, or its cabin) as the clear main subject, sharp, well lit and the right way up; not a race, a tennis or fashion event, a showroom, a gift bow, "
+                                "an old, damaged or dirty car, smoking, a screenshot or a document") is not True:
+                for k_ in ph.keys(): self.led.data["photos"].pop(k_, None)
+                if ph.path in self.pk.picked: self.pk.picked.remove(ph.path)
+                continue
+            post["_car_shots"] = post.get("_car_shots", 0) + 1
+            return ph
         return None
 
     def launch_photo(self, post, words, used=()):
@@ -723,6 +758,7 @@ class DayBuilder:
             return None
         post["flags"] = [f for f in post["flags"] if not f.startswith("NO COVER PHOTO")]
         slides = [list(s) for s in e["slides"]]; total = len(slides) + 2
+        allow_drop = True; dropped = []; built = []
         used = [ph.path]; pages = [(T.ccover(ph.path, e["k"], e["h"], e["sub"]), 1350)]
         for i, s in enumerate(slides + [list(e["close"])]):
             last = i == len(slides); pic = ROOT / "content" / "launch" / s[2] if len(s) > 2 else None
@@ -736,8 +772,24 @@ class DayBuilder:
                 x = self.launch_photo(post, t_)
                 if x: note(x)
             x = x or story._matched(self, post, t_) or story._backdrop(self, post, t_, "journey")
+            if not x and re.search(r"\bcars?\b|drive|dates|book|price|deposit", t_, re.I) and not re.search(self.LAUNCH_NAMED, t_, re.I):
+                x = self.car_shot(post)
+                if x: note(x)
             if x: used.append(str(x.path))
-            pages.append((T.photoslide(x.path, i + 2, total, s[0], s[1], cta=last) if x else T.slide(i + 2, total, s[0], s[1], alt=bool(i % 2), cta=last), 1350))
+            elif not last and allow_drop and i not in dropped:
+                dropped.append(i)
+            built.append((len(pages), i, x, s, last)); pages.append(None)
+        if len(pages) - len(dropped) < 4: dropped = []             # a slide with no fitting photo is left out, as long as a real story remains
+        elif dropped: post["flags"].append(f"Left out {len(dropped)} slide(s) with no matching photo")
+        total -= len(dropped); n = 1; out = [pages[0]]; info = {at: (i, x, s, last) for at, i, x, s, last in built}
+        for at in range(1, len(pages)):
+            if at in info:
+                i, x, s, last = info[at]
+                if i in dropped: continue
+                n += 1; out.append((T.photoslide(x.path, n, total, s[0], s[1], cta=last) if x else T.slide(n, total, s[0], s[1], alt=bool(n % 2), cta=last), 1350))
+            else:
+                n += 1; s = slides[at - 1]; out.append((T.shot(ROOT / "content" / "launch" / s[2], n, total, s[0], s[1]), 1350))
+        pages = out; slides = [s for i, s in enumerate(slides) if i not in dropped]
         post["_raw"] = used; post["slide_reel"] = len(used) < total       # a slide without a photo: the Reel is made from the slides
         post["copy_text"] = e["text"]; post["hook_line"] = e["h"]; post["beat_lines"] = [s[0] for s in slides]
         post["alt"] = f"{e['h']} {e['sub'].split(' Swipe')[0]}"
@@ -1109,7 +1161,7 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             log.warning("photo credits not added: %s", e)
         if len(post["caption"]) > 2200 or post["caption"].count("#") > 5:
             raise ValueError("caption rules broken for " + post["id"])
-        post.pop("story_done", None); post.pop("_spots", None)
+        post.pop("story_done", None); post.pop("_spots", None); post.pop("_car_shots", None)
         post["status"] = "pending"
         posts.append(post)
         if post.get("footage") and post["type"] != "footage":     # your clip could not be used here: keep it for the next slot
