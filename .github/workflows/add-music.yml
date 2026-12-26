@@ -1,0 +1,26 @@
+name: Add music to Reels
+on:
+  workflow_dispatch: {}         # new Reels get music while they are drafted; press "Run workflow" after adding a Reel by hand
+concurrency:
+  group: autopilot-music
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  music:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install tools
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt
+      - name: Put a track under every Reel without sound
+        run: python -m autopilot music
+      - name: Save to repository
+        run: bash scripts/save.sh "Music added to Reels"
