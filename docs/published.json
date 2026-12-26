@@ -3369,5 +3369,16 @@
   "status": "skipped",
   "at": "2026-12-26T00:03:13.483145-05:00",
   "note": "not approved in time"
+ },
+ "2026-12-25_2200_deal": {
+  "status": "skipped",
+  "at": "2026-12-26T02:03:26.005393-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-26_0200_car_hero": {
+  "status": "published",
+  "at": "2026-12-26T02:03:26.005393-05:00",
+  "media_id": "webhook",
+  "permalink": ""
  }
 }
