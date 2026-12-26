@@ -197,6 +197,17 @@ def _fresh_file(files, date, peek=False):
     if k and not peek: _P.note_use(k, date)
     return Path(k) if k else None
 
+def _template(p, out):
+    """One of the animated templates (autopilot/reel3.py). A problem there never costs the post its Reel: the photo Reel is made instead."""
+    from . import config as _C
+    if not (_C.load().get("reels") or {}).get("templates", True) or _C.out_of_time(margin=200):
+        return False
+    try:
+        from . import reel3
+        return reel3.make(p, out)
+    except Exception as e:
+        log.warning("template Reel for %s failed, using the photo Reel: %s", p["id"], e); return False
+
 def add_reels(cfg, posts, date):
     """Marks some of the day's posts to go out as Reels. Returns notes. A reel replaces that slot's carousel on Instagram; the review page still shows the slides."""
     rc = cfg.get("reels") or {}
@@ -247,6 +258,8 @@ def add_reels(cfg, posts, date):
                 make_clip_reel(_c, Q.DOCS / p["images"][-1], Q.DOCS / rel); p["reel_kind"] = "video clip"
             elif lib and not used_lib and _fresh_file(lib, date, peek=True) and p["type"] in ("moment", "chat", "tip"):      # one animated ad per day replaces a plain slideshow
                 shutil.copy(_fresh_file(lib, date), Q.DOCS / rel); used_lib = True; p["reel_kind"] = "animated ad"
+            elif not p.get("shots") and _template(p, Q.DOCS / rel):
+                pass
             elif not p.get("shots") and not p.get("slide_reel") and _hook(p, Q.DOCS / rel, Q.DOCS / p["images"][-1], date):
                 pass
             elif p["type"] == "launch":                  # its own slides (with the website screenshots) as a moving Reel

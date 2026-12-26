@@ -13,6 +13,7 @@ def load_day(date):
     return json.load(open(f)) if f.exists() else None
 
 def save_day(date, posts):
+    for p in posts: p.pop("_scenes", None)
     f = day_file(date); f.parent.mkdir(parents=True, exist_ok=True)
     json.dump({"date": date, "posts": posts}, open(f, "w"), indent=1, ensure_ascii=False)
 

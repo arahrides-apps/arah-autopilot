@@ -43,15 +43,21 @@ def _probe(f):
     j = json.loads(r.stdout or "{}")
     return float((j.get("format") or {}).get("duration") or 0), any(x.get("codec_type") == "audio" for x in j.get("streams") or [])
 
-def lay(video, track, start=0.0):
-    """Puts the track under the video (soft start, fade at the end). The video itself is copied, not re-encoded."""
+def lay(video, track, start=0.0, sfx=()):
+    """Puts the track (and the template's sound effects: [[second, name, volume], ...]) under the video: soft start, fade at the end.
+    The video itself is copied, not re-encoded."""
     import subprocess
     video = Path(video); secs, _s = _probe(video); tmp = video.with_name(video.stem + "_music.mp4")
     if secs < 1:
         raise RuntimeError("the video cannot be read")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-stream_loop", "-1", "-ss", f"{start:.2f}", "-i", str(track), "-map", "0:v:0", "-map", "1:a:0",
-                    "-af", f"afade=t=in:d=0.08,afade=t=out:st={max(0, secs - 0.9):.2f}:d=0.9", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
-                    "-t", f"{secs:.2f}", "-movflags", "+faststart", str(tmp)], check=True, timeout=180)
+    fx = [(t, OWN / "sfx" / f"{k}.mp3", v) for t, k, v in sfx if (OWN / "sfx" / f"{k}.mp3").exists()]
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-stream_loop", "-1", "-ss", f"{start:.2f}", "-i", str(track)]
+    f = [f"[1:a]aresample=44100,volume={0.8 if fx else 1.0},atrim=0:{secs:.2f}[m]"]
+    for i, (t, p, v) in enumerate(fx):
+        cmd += ["-i", str(p)]; f.append(f"[{i + 2}:a]aresample=44100,aformat=channel_layouts=stereo,volume={v * 0.75:.2f},adelay={max(0, int(t * 1000))}:all=1[e{i}]")
+    f.append("[m]" + "".join(f"[e{i}]" for i in range(len(fx))) + f"amix=inputs={len(fx) + 1}:normalize=0:duration=first,alimiter=limit=0.9:level=disabled,afade=t=in:d=0.05,afade=t=out:st={max(0, secs - 0.9):.2f}:d=0.9[a]")
+    subprocess.run(cmd + ["-filter_complex", ";".join(f), "-map", "0:v:0", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", f"{secs:.2f}", "-movflags", "+faststart", str(tmp)],
+                   check=True, timeout=180)
     if not _probe(tmp)[1]:
         tmp.unlink(missing_ok=True); raise RuntimeError("no sound in the result")
     tmp.replace(video)
@@ -82,7 +88,7 @@ def add_missing(now):
             try:
                 if not vid.exists() or _probe(vid)[1]:           # your own voice or sound is never covered
                     continue
-                t = min(own, key=lambda x: (last.get(x.stem, ""), x.stem)); lay(vid, t, 8.0 * (n % 3))
+                t = min(own, key=lambda x: (last.get(x.stem, ""), x.stem)); lay(vid, t, 8.0 * (n % 3), p.get("sfx") or ())
             except Exception as e:
                 notes.append(f"Music for {p['id']} failed, it stays silent: {str(e)[:120]}"); continue
             last[t.stem] = p["slot"]; n += 1; changed = True; _note(p, t)

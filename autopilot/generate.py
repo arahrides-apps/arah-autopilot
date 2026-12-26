@@ -1158,6 +1158,7 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
                 b.notes.append(f"Skipped the {hhmm} post on {date}: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).")
                 continue
         nph = sum('<img src="file:' in h_ for h_, _ in pages)
+        from . import reel3 as _R3; post["_scenes"] = _R3.scenes(pages)        # which photo is behind which words: the Reel templates use it
         if nph < len(pages):
             post.setdefault("flags", []).append(f"{nph} of {len(pages)} slides have photos")
         for i, (html_, h) in enumerate(pages):
