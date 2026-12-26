@@ -2,47 +2,6 @@
  "date": "2026-12-28",
  "posts": [
   {
-   "id": "2026-12-28_0000_car_hero",
-   "date": "2026-12-28",
-   "slot": "2026-12-28T00:00:00-05:00",
-   "type": "car_hero",
-   "flags": [
-    "1 of 6 slides have photos"
-   ],
-   "images": [
-    "media/2026-12-28/2026-12-28_0000_car_hero_1.jpg",
-    "media/2026-12-28/2026-12-28_0000_car_hero_2.jpg",
-    "media/2026-12-28/2026-12-28_0000_car_hero_3.jpg",
-    "media/2026-12-28/2026-12-28_0000_car_hero_4.jpg",
-    "media/2026-12-28/2026-12-28_0000_car_hero_5.jpg",
-    "media/2026-12-28/2026-12-28_0000_car_hero_6.jpg"
-   ],
-   "_deal_k": 0,
-   "photo": {
-    "id": "drive:1lWo56nSfI-bu03rUKy5d8Fwq147aUW2Y",
-    "name": "583b43f9-3fc5-4d36-afcf-3b73902779da",
-    "source": "drive",
-    "credit": "Arah Rides"
-   },
-   "copy_text": "Your ride your route. 🚗\n\nChoose the car, dates and pickup spot at arahrides.com.",
-   "alt": "A rental car in Jamaica. Your ride your route. (carousel: swipe for more)",
-   "location": {
-    "name": "Ocho Rios, Jamaica",
-    "id": "111964835488149"
-   },
-   "caption": "Your ride your route. 🚗\n\nChoose the car, dates and pickup spot at arahrides.com.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #AirportPickupJamaica #DiscoverTheRealJamaica #SUVRentalJamaica #JamaicaCarRental",
-   "beat_lines": [
-    "Choose your ride.",
-    "Pick your route.",
-    "Pick it up.",
-    "Know the price before you land."
-   ],
-   "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/45476231a47cce4e.jpg"
-   ],
-   "status": "pending"
-  },
-  {
    "id": "2026-12-28_1400_footage",
    "date": "2026-12-28",
    "slot": "2026-12-28T14:00:00-05:00",
@@ -72,88 +31,6 @@
    "reel_kind": "your own footage, edited",
    "reel": "footage/montage-coast-drive-2026-12-24.mp4",
    "trial_reel": true
-  },
-  {
-   "id": "2026-12-28_1900_launch",
-   "date": "2026-12-28",
-   "slot": "2026-12-28T19:00:00-05:00",
-   "type": "launch",
-   "flags": [
-    "Number plate visible (kept sharp on purpose)",
-    "1 of 4 slides have photos"
-   ],
-   "images": [
-    "media/2026-12-28/2026-12-28_1900_launch_1.jpg",
-    "media/2026-12-28/2026-12-28_1900_launch_2.jpg",
-    "media/2026-12-28/2026-12-28_1900_launch_3.jpg",
-    "media/2026-12-28/2026-12-28_1900_launch_4.jpg"
-   ],
-   "photo": {
-    "id": "local:arah_listing_162_1_2019-toyota-ch-r",
-    "name": "arah_listing_162_1_2019-toyota-ch-r",
-    "source": "local",
-    "credit": "Arah Rides"
-   },
-   "copy_text": "Guess who is getting a new voice? 📞\n\nYou know Winston, our virtual assistant, from WhatsApp. On January 1 he does something new.",
-   "hook_line": "Guess who is getting a new voice?",
-   "beat_lines": [
-    "You know him on WhatsApp.",
-    "Now he is learning something new."
-   ],
-   "alt": "Guess who is getting a new voice? You already know his name. (carousel: swipe for more)",
-   "location": {
-    "name": "Sangster International Airport",
-    "id": "106111078512570"
-   },
-   "caption": "Guess who is getting a new voice? 📞\n\nYou know Winston, our virtual assistant, from WhatsApp. On January 1 he does something new.\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#SangsterAirport #JamaicaRentalCar #RentJamaican #JamaicaItinerary #JamaicaVacation",
-   "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/e1a86e0cef8777d5.jpg"
-   ],
-   "status": "pending"
-  },
-  {
-   "id": "2026-12-28_2200_deal",
-   "date": "2026-12-28",
-   "slot": "2026-12-28T22:00:00-05:00",
-   "type": "deal",
-   "flags": [
-    "NO COVER PHOTO FOUND: add photos to the library, this cover is text only",
-    "Stock photo of the Suzuki XL7 (same make and model as on the site)",
-    "2 of 5 slides have photos"
-   ],
-   "images": [
-    "media/2026-12-28/2026-12-28_2200_deal_1.jpg",
-    "media/2026-12-28/2026-12-28_2200_deal_2.jpg",
-    "media/2026-12-28/2026-12-28_2200_deal_3.jpg",
-    "media/2026-12-28/2026-12-28_2200_deal_4.jpg",
-    "media/2026-12-28/2026-12-28_2200_deal_5.jpg"
-   ],
-   "copy_text": "Suzuki XL7 from US$112 a day 🚗\n\nSecurity deposit: US$1000. Some units have a deposit of just US$300.\n7 Seater. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
-   "alt": "Suzuki XL7 rental car in Jamaica (carousel: swipe for more)",
-   "location": {
-    "name": "Sangster International Airport",
-    "id": "106111078512570"
-   },
-   "caption": "Suzuki XL7 from US$112 a day 🚗\n\nSecurity deposit: US$1000. Some units have a deposit of just US$300.\n7 Seater. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by MoCars, Wikimedia Commons (CC0)\n\n#SangsterAirport #RentACarJamaica #DiscoverTheRealJamaica #JamaicaTravel #JamaicaRentalCar",
-   "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/63afc2b6d6b69cef_noplate.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/2c9d53fc254d2a54_noplate.jpg"
-   ],
-   "_deal_k": 12,
-   "photo": {
-    "id": "wikimedia:149203506",
-    "name": "wikimedia-149203506",
-    "source": "wikimedia",
-    "credit": "Photo by MoCars, Wikimedia Commons (CC0)"
-   },
-   "beat_lines": [
-    "From US$112 a day",
-    "Deposit just US$300",
-    "Seats seven.",
-    "Book in minutes: website or WhatsApp Winston"
-   ],
-   "status": "pending",
-   "reel_format": "price story"
   }
  ]
 }
