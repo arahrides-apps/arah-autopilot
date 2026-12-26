@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-29",
+ "posts": [
+  {
+   "id": "2026-12-29_0000_car_hero",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T00:00:00-05:00",
+   "type": "car_hero",
+   "flags": [
+    "2 of 6 slides have photos",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2026-12-29/2026-12-29_0000_car_hero_1.jpg",
+    "media/2026-12-29/2026-12-29_0000_car_hero_2.jpg",
+    "media/2026-12-29/2026-12-29_0000_car_hero_3.jpg",
+    "media/2026-12-29/2026-12-29_0000_car_hero_4.jpg",
+    "media/2026-12-29/2026-12-29_0000_car_hero_5.jpg",
+    "media/2026-12-29/2026-12-29_0000_car_hero_6.jpg"
+   ],
+   "_deal_k": 0,
+   "photo": {
+    "id": "drive:15KGvGQNlvE3z0h9vJHcI9EoX5llTiJgY",
+    "name": "a252067f-6368-423b-bb47-cfb667ff183d",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Say Hi. Get a quote. 🚗\n\nWinston is on WhatsApp 24/7. No app to download.",
+   "alt": "A rental car in Jamaica. Say Hi. Get a quote. (carousel: swipe for more)",
+   "location": {
+    "name": "Kingston, Jamaica",
+    "id": "109489972411518"
+   },
+   "caption": "Say Hi. Get a quote. 🚗\n\nWinston is on WhatsApp 24/7. No app to download.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental in Kingston, Jamaica | Pickup at Norman Manley Airport\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#KingstonJamaica #JamaicaRentalCar #ArahRides #RoadTripJamaica #SelfDriveJamaica",
+   "beat_lines": [
+    "Choose your ride.",
+    "Pick your route.",
+    "Pick it up.",
+    "Know the price before you land."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:1XuAAvpgbKVImpjWXbiAMP2ILjqC2phWw",
+     "name": "IMG_9454"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/af10b10840b29159.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/4a789d2b17bb45b8.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2026-12-29/2026-12-29_0000_car_hero_story.jpg"
+  },
+  {
+   "id": "2026-12-29_1400_footage",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T14:00:00-05:00",
+   "type": "footage",
+   "flags": [
+    "⚠ Art director check: no car shown; photo not from Jamaica; blurry photo. Look closely before approving.",
+    "Your footage: montage Reel about the roadside coconut stop: 5 of your Drive videos, 12.2s long",
+    "1 of 3 slides have photos",
+    "Goes out as a Reel (your own footage, edited)."
+   ],
+   "images": [
+    "media/2026-12-29/2026-12-29_1400_footage_1.jpg",
+    "media/2026-12-29/2026-12-29_1400_footage_2.jpg",
+    "media/2026-12-29/2026-12-29_1400_footage_3.jpg"
+   ],
+   "footage": "montage-coconut-stop-2026-12-08",
+   "footage_video": "footage/montage-coconut-stop-2026-12-08.mp4",
+   "hook_line": "The stop every road trip needs",
+   "copy_text": "The stop every road trip needs\n\nNo Jamaican road trip complete without this stop. \nIce-cold jelly coconut, cut fresh right at the roadside. \nSupport the local vendors, cool down the family, and keep the journey rolling. \nWhere’s your favourite spot to pull over?",
+   "alt": "Reel: the roadside coconut stop",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "No Jamaican road trip complete without this stop. \nIce-cold jelly coconut, cut fresh right at the roadside. \nSupport the local vendors, cool down the family, and keep the journey rolling. \nWhere’s your favourite spot to pull over?\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#MontegoBayJamaica #CarRentalJamaica #ArahRides #TravelJamaica #RentACarJamaica",
+   "raw": [],
+   "status": "pending",
+   "reel_kind": "your own footage, edited",
+   "reel": "footage/montage-coconut-stop-2026-12-08.mp4",
+   "trial_reel": true
+  },
+  {
+   "id": "2026-12-29_1900_launch",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T19:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "⚠ Art director check: statue instead of a car; hat pasted on statue. Look closely before approving.",
+    "3 of 5 slides have photos",
+    "Goes out as a Reel (launch slides in motion, add a trending sound in the Instagram app)."
+   ],
+   "images": [
+    "media/2026-12-29/2026-12-29_1900_launch_1.jpg",
+    "media/2026-12-29/2026-12-29_1900_launch_2.jpg",
+    "media/2026-12-29/2026-12-29_1900_launch_3.jpg",
+    "media/2026-12-29/2026-12-29_1900_launch_4.jpg",
+    "media/2026-12-29/2026-12-29_1900_launch_5.jpg"
+   ],
+   "photo": {
+    "id": "drive:1U-2F2PbxnYNbVQO2VdVuKlvOOS9y9WMh",
+    "name": "IMG_9065",
+    "source": "drive",
+    "credit": ""
+   },
+   "photos_extra": [
+    {
+     "id": "drive:15w_fFExSHPiDQJi_oCZZLplCqoh1GU2R",
+     "name": "IMG_9060"
+    },
+    {
+     "id": "drive:1N1ROdSPqN0a4S66WslL-KnbU3EAiPIXY",
+     "name": "IMG_9728"
+    }
+   ],
+   "slide_reel": true,
+   "copy_text": "Flying down this winter? Start with the car. ✈️🚗\n\nPick your dates, your pickup place and your first drive. Then book early, because winter cars go fast.",
+   "hook_line": "Flying down this winter? Start with the car.",
+   "beat_lines": [
+    "Pick your dates.",
+    "Pick your place.",
+    "Pick your drive."
+   ],
+   "alt": "Flying down this winter? Start with the car. A simple plan. (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Flying down this winter? Start with the car. ✈️🚗\n\nPick your dates, your pickup place and your first drive. Then book early, because winter cars go fast.\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #AirportPickupJamaica #ArahRides #JamaicaVacation #SelfDriveJamaica",
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/0da7d211f791151b.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/ff8ca62f1197ffd5.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/ef952a7f78ce1c02.jpg"
+   ],
+   "status": "pending",
+   "reel_kind": "launch slides in motion, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-29/2026-12-29_1900_launch.mp4",
+   "trial_reel": false
+  },
+  {
+   "id": "2026-12-29_2200_car_hero",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T22:00:00-05:00",
+   "type": "car_hero",
+   "flags": [
+    "⚠ Art director check: blurry or dark photo; text hard to read. Look closely before approving.",
+    "2 of 6 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-29/2026-12-29_2200_car_hero_1.jpg",
+    "media/2026-12-29/2026-12-29_2200_car_hero_2.jpg",
+    "media/2026-12-29/2026-12-29_2200_car_hero_3.jpg",
+    "media/2026-12-29/2026-12-29_2200_car_hero_4.jpg",
+    "media/2026-12-29/2026-12-29_2200_car_hero_5.jpg",
+    "media/2026-12-29/2026-12-29_2200_car_hero_6.jpg"
+   ],
+   "photo": {
+    "id": "drive:1nnLu8tuP0icR8XA8fUbEX4qv85ikKRMz",
+    "name": "c3a08aef-b07c-45df-a9b4-1ebf5322c1e5",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Room for everyone. Room for the cooler. 🚗\n\nPick the ride that fits your crew.",
+   "alt": "A rental car in Jamaica. Room for everyone. Room for the cooler. (carousel: swipe for more)",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "caption": "Room for everyone. Room for the cooler. 🚗\n\nPick the ride that fits your crew.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#NormanManleyAirport #JamaicaRentalCar #RentJamaican #RoadTripJamaica #RentACarJamaica",
+   "beat_lines": [
+    "Choose your ride.",
+    "Pick your route.",
+    "Pick it up.",
+    "Know the price before you land."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:1OEY1va9BHvoES4Vmv9RReAhHwDgrTXkA",
+     "name": "IMG_9067"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/7caebaf8b8658e77.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/bcf3ac15c1b0264a.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2026-12-29/2026-12-29_2200_car_hero_story.jpg"
+  }
+ ]
+}
