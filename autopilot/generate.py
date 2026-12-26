@@ -1039,8 +1039,17 @@ def upcoming_events(moments, date):
             out.append((m, left))
     return sorted(out, key=lambda x: (max(x[1], 0), x[0]["date"]))
 
+def with_extra(cfg, date):
+    """The settings for one day: extra_slots in config.yaml adds one-off posts (time: type) on top of the usual schedule."""
+    ex = (cfg.get("extra_slots") or {}).get(str(date)) or {}
+    n = cfg["posts_per_day"]; slots = list(cfg["slots"][:n]); ex = {str(t): k for t, k in ex.items() if str(t) not in slots}
+    if not ex or cfg.get("_extra"):
+        return cfg
+    return dict(cfg, slots=slots + list(ex), pattern=list(cfg["pattern"][:n]) + list(ex.values()), posts_per_day=n + len(ex), _extra=sorted(ex))
+
 def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
     import time as _tm
+    cfg = with_extra(cfg, date)
     T.CURRENT_DATE = date                     # posts dated Nov 22 - Dec 26 carry the Christmas logo
     rng = random.Random(f"{date}-{now.timestamp() // 60}")
     b = DayBuilder(cfg, led, picker, date, rng, load_yaml("moments.yaml"))
@@ -1093,6 +1102,7 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
         if past:
             post["flags"].append(f"Its {hhmm} time has passed: approve it and it posts today, one late post every 30 minutes or so.")
         if is_promo: post["promo"] = promo["code"]
+        if hhmm in cfg.get("_extra", ()): post["extra"] = True      # a one-off post: always made as a Reel when it can be
         if typ == "deal": post["_deal_k"] = deal_k
         b.pk.picked = []
         pages = None; t = typ; _p0 = _tm.time()
@@ -1222,7 +1232,8 @@ def run(cfg, picker=None, led=None, render=True, days=None):
         # a day that already exists keeps its posts; only its empty slots still ahead are filled (posts skipped earlier get another try)
         gone = set() if cfg.get("draft_past_slots_today") else {s for s in cfg["slots"] if dt.datetime.fromisoformat(f"{d}T{s}:00").replace(tzinfo=now.tzinfo) <= now}
         skip = {p["slot"][11:16] for p in keep} | gone
-        if set(cfg["slots"][: cfg["posts_per_day"]]) <= skip:
+        dcfg = with_extra(cfg, d)
+        if set(dcfg["slots"][: dcfg["posts_per_day"]]) <= skip:
             continue
         picker.today = d; led_today = d
         posts = generate_day(cfg, led, picker, d, now, render, notes, skip=skip)

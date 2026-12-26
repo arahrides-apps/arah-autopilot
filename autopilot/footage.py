@@ -541,7 +541,8 @@ def montages(cfg, date, room):
     for e in done:
         if e.get("theme"):
             last[e["theme"]] = e.get("made", "")
-    order = sorted(MONTAGES, key=lambda t: last.get(t["key"], ""))
+    taken = themes_taken()                                    # an idea shown in the last 90 days would only be skipped on the day: do not make it again
+    order = sorted((t for t in MONTAGES if t["key"] not in taken), key=lambda t: last.get(t["key"], ""))
     made = []
     from . import config as C
     for i, t in enumerate(order):

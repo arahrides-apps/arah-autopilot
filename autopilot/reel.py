@@ -210,6 +210,7 @@ def add_reels(cfg, posts, date):
     keep = int(rc.get("carousels_per_day", 2))
     prom = [p for p in posts if p.get("promo") and len(p.get("images", [])) >= 2]       # the sale: every promo post is a Reel
     first = prom + [p for p in cand if p["type"] == "launch"] + [p for p in cand if p.get("footage_video") and p not in prom] + [p for p in cand if p.get("event_reel_src") and p not in prom] + [p for p in cand if p.get("event_reel_flag") and not p.get("event_reel_src") and p not in prom]
+    first += [p for p in cand if p.get("extra") and p not in first]                # one-off posts that stand in for a Reel
     keepers = [p for p in cand if p["type"] in KEEP_CAROUSEL and p not in first][:keep]
     rest = [p for p in cand if p not in first and p not in keepers]
     keepers += rest[:max(0, keep - len(keepers))]                                  # not enough carousel-type posts: keep a few others as carousels
