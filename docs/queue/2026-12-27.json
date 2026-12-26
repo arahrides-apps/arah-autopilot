@@ -171,61 +171,55 @@
    "story": "media/2026-12-27/2026-12-27_0700_journey_story.jpg"
   },
   {
-   "id": "2026-12-27_1100_deal",
+   "id": "2026-12-27_1100_journey",
    "date": "2026-12-27",
    "slot": "2026-12-27T11:00:00-05:00",
-   "type": "deal",
+   "type": "journey",
    "flags": [
-    "NO COVER PHOTO FOUND: add photos to the library, this cover is text only",
-    "Left out 1 slide(s) with no matching photo",
-    "Stock photo of the BMW 3 Series (same make and model as on the site)",
-    "1 of 5 slides have photos"
+    "Built by hand from our own unused photos, each one checked",
+    "Storyboard: 1. “A Sunday in Portland.” (photo) → 2. “Raft the Rio Grande.” (photo) → 3. “Take the slow road.” (photo) → end card (book at arahrides.com)",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (hook Reel, about 4s-6s, loops: 3 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app)."
    ],
    "images": [
-    "media/2026-12-27/2026-12-27_1100_deal_1.jpg",
-    "media/2026-12-27/2026-12-27_1100_deal_2.jpg",
-    "media/2026-12-27/2026-12-27_1100_deal_3.jpg",
-    "media/2026-12-27/2026-12-27_1100_deal_4.jpg",
-    "media/2026-12-27/2026-12-27_1100_deal_5.jpg"
+    "media/2026-12-27/2026-12-27_1100_journey_1.jpg",
+    "media/2026-12-27/2026-12-27_1100_journey_2.jpg",
+    "media/2026-12-27/2026-12-27_1100_journey_3.jpg",
+    "media/2026-12-27/2026-12-27_1100_journey_4.jpg"
    ],
-   "extra": true,
-   "copy_text": "BMW 3 Series from US$250 a day 🚗\n\nSecurity deposit: US$1000.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
-   "alt": "BMW 3 Series rental car in Jamaica (carousel: swipe for more)",
-   "location": {
-    "name": "Sangster International Airport",
-    "id": "106111078512570"
-   },
-   "caption": "BMW 3 Series from US$250 a day 🚗\n\nSecurity deposit: US$1000.\nLuxury Vehicles. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by David James, Wikimedia Commons (CC BY-SA 4.0)\n\n#SangsterAirport #SelfDriveJamaica #RentJamaican #JamaicaRoadTrip #JamaicaRentalCar",
+   "copy_text": "A Sunday in Portland. 🌿\n\nStart at Frenchman's Cove, where the river meets the sea. Raft the Rio Grande after lunch. Then take the slow road back with the windows down.\n\nChoose the car you want to drive and go at your own pace.",
+   "hook_line": "A Sunday in Portland.",
    "beat_lines": [
-    "From US$250 a day",
-    "Deposit US$1000",
-    "Arrive in style.",
-    "Book in minutes: website or WhatsApp Winston"
+    "Raft the Rio Grande.",
+    "Take the slow road."
    ],
+   "alt": "A Sunday in Portland. Cove, river, coconut trees.",
+   "raw": [],
+   "extra": true,
+   "status": "pending",
+   "location": {
+    "name": "Port Antonio, Jamaica",
+    "id": "110674215620951"
+   },
+   "caption": "A Sunday in Portland. 🌿\n\nStart at Frenchman's Cove, where the river meets the sea. Raft the Rio Grande after lunch. Then take the slow road back with the windows down.\n\nChoose the car you want to drive and go at your own pace.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\n📷 Photos: Jamaica Tourist Board\n\nCar rental for Port Antonio and Portland, Jamaica\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#PortAntonio #WinnifredBeach #SelfDriveJamaica #RentJamaican #VisitJamaica",
+   "reel_kind": "hook Reel, about 4s-6s, loops: 3 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-27/2026-12-27_1100_journey.mp4",
+   "photo": {
+    "id": "drive:1qo5LBEH9jC8e1tzGyLnMnRUpfdkoPn89",
+    "name": "FrenchmansCove0729",
+    "source": "drive",
+    "credit": "Photo: Jamaica Tourist Board"
+   },
    "photos_extra": [
     {
-     "id": "drive:167lRexMsFn7_2h_m8S25uWsX7jxVBRWf",
-     "name": "DJI_0864"
+     "id": "drive:1IV-bM1wa9iyPr1grplOgeqDnN6UHjJgf",
+     "name": "126_JTB_Brand_PortAntonio_RioGrande_Rafting1"
     },
     {
-     "id": "drive:1dNuu4QQllKVMmm5EfP4aSV4eKLqYYJzL",
-     "name": "img0006"
+     "id": "drive:1_EcfEauGVUlAKIt5sJX1_eArUFnc6MGj",
+     "name": "blue_corolla_coconut_palms"
     }
-   ],
-   "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b8ef51f02cb021d1.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/8a512687a835da6a.jpg"
-   ],
-   "_deal_k": 11,
-   "photo": {
-    "id": "wikimedia:120161284",
-    "name": "wikimedia-120161284",
-    "source": "wikimedia",
-    "credit": "Photo by David James, Wikimedia Commons (CC BY-SA 4.0)"
-   },
-   "status": "pending",
-   "reel_format": "POV",
-   "story": "media/2026-12-27/2026-12-27_1100_deal_story.jpg"
+   ]
   },
   {
    "id": "2026-12-27_1400_tip",
@@ -408,53 +402,55 @@
    "trial_reel": false
   },
   {
-   "id": "2026-12-27_2000_deal",
+   "id": "2026-12-27_2000_journey",
    "date": "2026-12-27",
    "slot": "2026-12-27T20:00:00-05:00",
-   "type": "deal",
+   "type": "journey",
    "flags": [
-    "Slide photo from wikimedia (licence-free): Photo by Goga504, Wikimedia Commons (CC BY-SA 4.0)",
-    "Left out a photo that could not be checked: The wedding is Saturday. Do not rely on a ride. WEDDING WEEK",
-    "Slide photo from wikimedia (licence-free): Photo by Blake Handley  from Victoria, Canada, Wikimedia Commons (CC BY 2.0)",
-    "Left out 3 slide(s) with no matching photo",
-    "Number plate visible (kept sharp on purpose)",
-    "Similar 7 seater shown for the Toyota Wish (same body style, from our fleet photos)",
-    "1 of 5 slides have photos"
+    "Built by hand from our own unused photos, each one checked",
+    "Storyboard: 1. “You, me and a full tank.” (photo) → 2. “Climb Dunn's River Falls.” (photo) → 3. “Find some shade.” (photo) → end card (book at arahrides.com)",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (hook Reel, about 4s-6s, loops: 3 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app)."
    ],
    "images": [
-    "media/2026-12-27/2026-12-27_2000_deal_1.jpg",
-    "media/2026-12-27/2026-12-27_2000_deal_2.jpg",
-    "media/2026-12-27/2026-12-27_2000_deal_3.jpg",
-    "media/2026-12-27/2026-12-27_2000_deal_4.jpg",
-    "media/2026-12-27/2026-12-27_2000_deal_5.jpg"
+    "media/2026-12-27/2026-12-27_2000_journey_1.jpg",
+    "media/2026-12-27/2026-12-27_2000_journey_2.jpg",
+    "media/2026-12-27/2026-12-27_2000_journey_3.jpg",
+    "media/2026-12-27/2026-12-27_2000_journey_4.jpg"
    ],
+   "copy_text": "You, me and a full tank. ❤️\n\nClimb Dunn's River Falls hand in hand. Find a shady spot for lunch. Take the long way back.\n\nChoose the car you want to drive and plan the day together.",
+   "hook_line": "You, me and a full tank.",
+   "beat_lines": [
+    "Climb Dunn's River Falls.",
+    "Find some shade."
+   ],
+   "alt": "You, me and a full tank. A day out in Ocho Rios.",
+   "raw": [],
    "extra": true,
-   "copy_text": "7-seaters from US$65 a day 🚗\n\nToyota Wish, Honda Stepwgn, Nissan X-Trail and more.\nDeposits from US$60. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
-   "alt": "7-seaters for rent in Jamaica (carousel: swipe for more)",
+   "status": "pending",
    "location": {
     "name": "Ocho Rios, Jamaica",
     "id": "111964835488149"
    },
-   "caption": "7-seaters from US$65 a day 🚗\n\nToyota Wish, Honda Stepwgn, Nissan X-Trail and more.\nDeposits from US$60. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #JamaicaRentalCar #RentJamaican #JamaicaItinerary #TravelJamaica",
-   "beat_lines": [
-    "From US$65 a day",
-    "Toyota Wish, Honda Stepwgn",
-    "Seats seven.",
-    "Check availability: arahrides.com or Winston"
-   ],
-   "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/66f2313155c828de.jpg"
-   ],
-   "_deal_k": 12,
+   "caption": "You, me and a full tank. ❤️\n\nClimb Dunn's River Falls hand in hand. Find a shady spot for lunch. Take the long way back.\n\nChoose the car you want to drive and plan the day together.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\n📷 Photos: Jamaica Tourist Board\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #OchoRiosJamaica #AirportPickupJamaica #RentJamaican #JamaicaVacation",
+   "reel_kind": "hook Reel, about 4s-6s, loops: 3 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-27/2026-12-27_2000_journey.mp4",
    "photo": {
-    "id": "drive:1oDBnpMfabCnzuNcvxyytHHT51ZEL7zOO",
-    "name": "Photoroom_20250531_033744",
+    "id": "drive:1fG-_wcAUhAmg12resIt4MthvgJ9Gef1Y",
+    "name": "3",
     "source": "drive",
     "credit": "Arah Rides"
    },
-   "status": "pending",
-   "reel_format": "price story",
-   "story": "media/2026-12-27/2026-12-27_2000_deal_story.jpg"
+   "photos_extra": [
+    {
+     "id": "drive:1-gshgpf8zdOI6zNeHFtQRB091PEXE0BN",
+     "name": "DunnsRiverFalls0253"
+    },
+    {
+     "id": "drive:1tYAqNJf4tWc5weFLD3Fs8spW1kIw8iH-",
+     "name": "white_subaru_impreza_park"
+    }
+   ]
   },
   {
    "id": "2026-12-27_2200_car_hero",
