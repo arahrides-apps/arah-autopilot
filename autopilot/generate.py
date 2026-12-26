@@ -722,7 +722,8 @@ class DayBuilder:
             ph = self.pk._load(src, it, "car", [], {"text": m.get("about") or ""})
             if not ph: continue
             asked += 1
-            if V.shows(ph.path, "a modern, clean car, SUV or van (outside, or its cabin) as the clear main subject, sharp, well lit and the right way up; not a race, a tennis or fashion event, a showroom, a gift bow, "
+            kind = post.get("_car_kind")
+            if V.shows(ph.path, (f"a {kind} seen from outside (the whole vehicle, clearly of that body type or model, not another type)" if kind else "a modern, clean car, SUV or van (outside, or its cabin)") + " as the clear main subject, sharp, well lit and the right way up; not a race, a tennis or fashion event, a showroom, a gift bow, "
                                 "an old, damaged or dirty car, smoking, a screenshot or a document") is not True:
                 for k_ in ph.keys(): self.led.data["photos"].pop(k_, None)
                 if ph.path in self.pk.picked: self.pk.picked.remove(ph.path)
@@ -1161,7 +1162,7 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             log.warning("photo credits not added: %s", e)
         if len(post["caption"]) > 2200 or post["caption"].count("#") > 5:
             raise ValueError("caption rules broken for " + post["id"])
-        post.pop("story_done", None); post.pop("_spots", None); post.pop("_car_shots", None)
+        post.pop("story_done", None); post.pop("_spots", None); post.pop("_car_shots", None); post.pop("_car_kind", None)
         post["status"] = "pending"
         posts.append(post)
         if post.get("footage") and post["type"] != "footage":     # your clip could not be used here: keep it for the next slot

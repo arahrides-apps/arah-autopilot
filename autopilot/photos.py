@@ -125,7 +125,8 @@ def rule_for(text):
         return lambda s: "beach" not in s or "road" in s    # a drive never gets a beach-only photo
     return None
 
-NEVER_USE = re.compile(r"tennis|jamaica[ _-]?cup|pickleball|racket|racquet", re.I)      # never used again, from any source (owner's rule)
+NEVER_USE = re.compile(r"tennis|jamaica[ _-]?cup|pickleball|racket|racquet|"
+                       r"\bkfc\b|mcdonald|burger ?king|pizza ?hut|starbucks|domino'?s pizza|\bhawks?\b|falcon|buzzard|vulture", re.I)      # never used again, from any source (owner's rule)
 
 @dataclass
 class Photo:
