@@ -1,96 +1,110 @@
 {
- "elapsed_min": 6.1,
+ "elapsed_min": 23.5,
  "times": {
-  "post deal": {
-   "count": 2,
-   "secs": 180
+  "download pixabay": {
+   "count": 1642,
+   "secs": 520
   },
-  "post spotlight": {
+  "post deal": {
+   "count": 4,
+   "secs": 373
+  },
+  "post place": {
+   "count": 2,
+   "secs": 316
+  },
+  "post journey": {
    "count": 1,
-   "secs": 93
+   "secs": 222
+  },
+  "post tip": {
+   "count": 1,
+   "secs": 217
   },
   "search pixabay": {
-   "count": 205,
-   "secs": 72
+   "count": 533,
+   "secs": 150
+  },
+  "download wikimedia": {
+   "count": 257,
+   "secs": 130
   },
   "search wikimedia": {
-   "count": 179,
-   "secs": 64
-  },
-  "download drive": {
-   "count": 79,
-   "secs": 62
+   "count": 345,
+   "secs": 117
   },
   "reels": {
-   "count": 3,
-   "secs": 45
+   "count": 4,
+   "secs": 113
   },
-  "download pixabay": {
-   "count": 116,
-   "secs": 40
+  "download drive": {
+   "count": 126,
+   "secs": 92
   },
-  "search openverse": {
-   "count": 205,
-   "secs": 20
+  "post launch": {
+   "count": 2,
+   "secs": 67
+  },
+  "post car_hero": {
+   "count": 1,
+   "secs": 39
   },
   "post deposits": {
    "count": 1,
-   "secs": 17
+   "secs": 30
   },
-  "post chat": {
-   "count": 1,
+  "search openverse": {
+   "count": 533,
+   "secs": 20
+  },
+  "art director checks": {
+   "count": 4,
    "secs": 16
   },
-  "download wikimedia": {
-   "count": 36,
+  "render pictures": {
+   "count": 77,
    "secs": 15
   },
   "search unsplash": {
-   "count": 45,
-   "secs": 13
-  },
-  "post launch": {
-   "count": 1,
-   "secs": 7
-  },
-  "render pictures": {
-   "count": 33,
-   "secs": 7
+   "count": 7,
+   "secs": 3
   },
   "download local": {
-   "count": 30,
+   "count": 46,
    "secs": 1
-  },
-  "art director checks": {
-   "count": 3,
-   "secs": 0
   }
  },
  "ai": {
-  "ok": 14,
+  "ok": 85,
   "fail": 1,
   "limit": 0,
   "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite",
   "model": "gemini-3.5-flash-lite",
   "streak": 0,
-  "secs": 19,
-  "read": 14
+  "secs": 111,
+  "read": 59,
+  "unread": 1,
+  "cached": 1
  },
  "clip": {
-  "checked": 25,
-  "refused": 8,
+  "checked": 156,
+  "refused": 18,
   "why": {
-   "showroom": 6,
+   "animal close-up": 4,
+   "plant close-up": 1,
+   "smoking": 1,
+   "showroom": 10,
    "car show": 1,
-   "race": 1
+   "snow": 1
   }
  },
  "plates": {
-  "photos": 17,
-  "plates": 3
+  "photos": 57,
+  "plates": 8
  },
  "run": "draft",
  "days_done": [
+  "2026-12-26",
   "2026-12-27",
   "2026-12-28",
   "2026-12-29"

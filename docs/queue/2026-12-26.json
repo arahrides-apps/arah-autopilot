@@ -219,6 +219,68 @@
    "trial_reel": true
   },
   {
+   "id": "2026-12-26_1400_tip",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T14:00:00-05:00",
+   "type": "tip",
+   "flags": [
+    "Own photo matched to topic: river",
+    "Slide photo (river): Photo: Jamaica Tourist Board",
+    "Slide photo (food): Arah Rides",
+    "Slide photo (road): Photo: Jamaica Tourist Board",
+    "Slide photo (road), checked against the words: Arah Rides",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2026-12-26/2026-12-26_1400_tip_1.jpg",
+    "media/2026-12-26/2026-12-26_1400_tip_2.jpg",
+    "media/2026-12-26/2026-12-26_1400_tip_3.jpg",
+    "media/2026-12-26/2026-12-26_1400_tip_4.jpg",
+    "media/2026-12-26/2026-12-26_1400_tip_5.jpg"
+   ],
+   "copy_text": "Safe Travel: Lock up, hide your things. 💡\n\nPark where it's allowed and keep valuables out of sight.",
+   "alt": "Tip graphic: Lock up, hide your things. (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "Safe Travel: Lock up, hide your things. 💡\n\nPark where it's allowed and keep valuables out of sight.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Jamaica Tourist Board\n\n#MontegoBayJamaica #RentACarJamaica #RentJamaican #TravelTips #AirportPickupJamaica",
+   "photo": {
+    "id": "drive:1zbIAdhoEWKrrd1wt-8yPq5xsu95-io5M",
+    "name": "212_JTB_Wellness_OchoRios_woman_on_platform_waterfall",
+    "source": "drive",
+    "credit": "Photo: Jamaica Tourist Board"
+   },
+   "beat_lines": [
+    "The detail.",
+    "On your trip.",
+    "Book in 3 steps."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:1BUqCrHsVoIdeLSCi5vfqQS69I9YtgpcJ",
+     "name": "094_JTB_Adventure_PortAnonio_Girl_Jumping_off_raft"
+    },
+    {
+     "id": "drive:1YDLtxTm5hwBTUQf0MB7XOqkCYo3rRxKk",
+     "name": "blue_corolla_two_women_palms"
+    },
+    {
+     "id": "drive:10khkJGhMSLjXPt51bqtgRv67ZU6kFFaC",
+     "name": "ReachFalls0029"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/9a5389b9cc5868eb.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/373a6c6753e18588.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/7f301b4907ff3fb2.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/e709b8974ab5316f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/15a239206ed17287.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2026-12-26/2026-12-26_1400_tip_story.jpg"
+  },
+  {
    "id": "2026-12-26_1600_place",
    "date": "2026-12-26",
    "slot": "2026-12-26T16:00:00-05:00",
