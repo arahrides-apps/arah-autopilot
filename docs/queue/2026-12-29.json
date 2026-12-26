@@ -60,9 +60,9 @@
    "flags": [
     "Left out 1 slide(s) with no matching photo",
     "Storyboard: 1. “Flying down this winter? Start with the…” (photo) → 2. “Pick your dates.” (photo) → 3. “Pick your drive.” (photo) → 4. “Book in minutes on ArahRides.com” (photo) → end card (book at arahrides.com)",
-    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
-    "Goes out as a Reel (hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app).",
-    "Art director check: cover looks good"
+    "Goes out as a Reel (hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat).",
+    "Art director check: cover looks good",
+    "Music: Tropical House (original instrumental, no licence or credit needed)"
    ],
    "images": [
     "media/2026-12-29/2026-12-29_1900_launch_1.jpg",
@@ -110,9 +110,10 @@
     "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/10c3c1452710360e.jpg"
    ],
    "status": "pending",
-   "reel_kind": "hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel_kind": "hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat",
    "reel": "media/2026-12-29/2026-12-29_1900_launch.mp4",
-   "trial_reel": false
+   "trial_reel": false,
+   "music": "tropical_house"
   },
   {
    "id": "2026-12-29_2200_car_hero",

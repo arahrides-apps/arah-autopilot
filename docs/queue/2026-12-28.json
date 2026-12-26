@@ -177,9 +177,9 @@
    "flags": [
     "Number plate visible (kept sharp on purpose)",
     "Storyboard: 1. “Guess who is getting a new voice?” (photo) → 2. “You know him on WhatsApp.” (photo) → 3. “Now he is learning something new.” (photo) → 4. “Book in minutes on ArahRides.com” (photo) → end card (book at arahrides.com)",
-    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
-    "Goes out as a Reel (hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app).",
-    "Art director check: cover looks good"
+    "Goes out as a Reel (hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat).",
+    "Art director check: cover looks good",
+    "Music: Steel Pan Beach (original instrumental, no licence or credit needed)"
    ],
    "images": [
     "media/2026-12-28/2026-12-28_1900_launch_1.jpg",
@@ -227,9 +227,10 @@
     "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/dd48e8ef1b57e595.jpg"
    ],
    "status": "pending",
-   "reel_kind": "hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel_kind": "hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat",
    "reel": "media/2026-12-28/2026-12-28_1900_launch.mp4",
-   "trial_reel": false
+   "trial_reel": false,
+   "music": "steel_pan_beach"
   },
   {
    "id": "2026-12-28_2200_deposits",
