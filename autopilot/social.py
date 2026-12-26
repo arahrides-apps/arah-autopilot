@@ -1,4 +1,4 @@
-"""Shares every post that went out on Instagram with TikTok, X and the Facebook Page, through Buffer (free plan: 3 channels).
+"""Shares every post that went out on Instagram with TikTok, X and the Instagram Story, through Buffer (free plan: 3 channels).
 
 - Only posts you approved and that were already sent to Instagram are shared, within a few minutes of each other.
 - Needs the secret BUFFER_API_KEY. Without it nothing happens, and Instagram posting is never affected by a problem here.
@@ -12,8 +12,8 @@ from .config import ROOT
 log = logging.getLogger("social")
 API = "https://api.buffer.com"
 FILE = ROOT / "docs" / "social.json"
-LABEL = {"tiktok": "TikTok", "twitter": "X", "facebook": "Facebook Page"}
-MAX_IMAGES = {"twitter": 4, "facebook": 10, "tiktok": 35}
+LABEL = {"instagram": "Instagram Story", "tiktok": "TikTok", "twitter": "X", "facebook": "Facebook Page"}
+MAX_IMAGES = {"instagram": 1, "twitter": 4, "facebook": 10, "tiktok": 35}
 CLOSE = "Check availability and book at www.arahrides.com or with Winston on WhatsApp"
 
 
@@ -78,6 +78,8 @@ def text_for(service, p, caption):
     tags = re.findall(r"#\w+", caption)
     if service == "facebook":
         return caption[:4900]
+    if service == "instagram":
+        return ""                              # a Story with words or a link is not posted automatically
     lead = _lead(p, caption)
     if service == "tiktok":
         return (lead[:1700] + "\n\n" + CLOSE + ": +1 201-371-3152\n\n" + " ".join(tags[:5])).strip()
@@ -93,11 +95,15 @@ def text_for(service, p, caption):
     return lead + end
 
 def build(service, channel_id, p, caption, base, as_reel):
-    if as_reel and p.get("reel"):
+    if service == "instagram" and not (as_reel and p.get("reel")):
+        assets = [{"image": {"url": base + p["story"]}}]
+    elif as_reel and p.get("reel"):
         assets = [{"video": {"url": base + p["reel"]}}]
     else:
         assets = [{"image": {"url": base + i}} for i in p["images"][:MAX_IMAGES[service]]]
     inp = {"channelId": channel_id, "text": text_for(service, p, caption), "schedulingType": "automatic", "mode": "shareNow", "assets": assets}
+    if service == "instagram":
+        inp["metadata"] = {"instagram": {"type": "story", "shouldShareToFeed": False}}
     if service == "facebook":
         inp["metadata"] = {"facebook": {"type": "reel" if "video" in assets[0] else "post"}}
     return inp
@@ -146,6 +152,8 @@ def share_due(cfg, now, posts, decisions, pub, base, session=None, dry_run=False
             e = done.setdefault(p["id"], {}).get(s, {})
             if e.get("status") in ("shared", "unsure") or e.get("tries", 0) >= 3:
                 continue
+            if s == "instagram" and not p.get("story") and not (as_reel and p.get("reel")):
+                continue                                  # drafted before Story pictures existed
             if dry_run:
                 out.append(f"DRY RUN would share {p['id']} on {LABEL[s]}: {text_for(s, p, caption)[:90]!r}"); continue
             try:
