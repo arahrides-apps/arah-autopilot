@@ -7186,22 +7186,15 @@
    "slot": "2026-12-28T07:00:00-05:00",
    "type": "deal",
    "flags": [
-    "Left out a photo that did not match: Back for the holidays? “Home for Christmas, need a car.”",
-    "Left out a photo that did not match: Back for the holidays? “Home for Christmas, need a car.”",
-    "NO COVER PHOTO FOUND: add photos to the library, this cover is text only",
-    "Slide photo matched to 'Jamaica Jamaica': Photo: Jamaica Tourist Board",
-    "Slide photo (solo): Arah Rides",
-    "Left out 1 slide(s) with no matching photo",
-    "Similar mini bus shown for the Toyota Hiace (same body style, from our fleet photos)",
-    "Left out 1 slide(s) with no matching photo",
-    "3 of 4 slides have photos",
-    "Art director check: cover looks good"
+    "Rebuilt by hand with our own fleet photos on every car slide",
+    "Number plate visible (kept sharp on purpose)"
    ],
    "images": [
     "media/2026-12-28/2026-12-28_0700_deal_1.jpg",
     "media/2026-12-28/2026-12-28_0700_deal_2.jpg",
     "media/2026-12-28/2026-12-28_0700_deal_3.jpg",
-    "media/2026-12-28/2026-12-28_0700_deal_4.jpg"
+    "media/2026-12-28/2026-12-28_0700_deal_4.jpg",
+    "media/2026-12-28/2026-12-28_0700_deal_5.jpg"
    ],
    "copy_text": "Minibuses from US$200 a day 🚗\n\nToyota Hiace, Foton View CS2 (15 seater) and more.\nDeposits from US$1000. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
    "alt": "Minibuses for rent in Jamaica (carousel: swipe for more)",
@@ -7212,30 +7205,27 @@
    "caption": "Minibuses from US$200 a day 🚗\n\nToyota Hiace, Foton View CS2 (15 seater) and more.\nDeposits from US$1000. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #JamaicaCarRental #RentJamaican #VisitJamaica #SelfDriveJamaica",
    "beat_lines": [
     "The price.",
-    "The deposit."
+    "The deposit.",
+    "Who it's for."
    ],
    "photos_extra": [
     {
-     "id": "drive:1Z_2xzIIzHMZVwtO33pPWvuMllFin075Z",
-     "name": "RioGrande0419"
+     "id": "local:arah_listing_221_2_toyota-hiace",
+     "name": "arah_listing_221_2_toyota-hiace"
     },
     {
-     "id": "drive:1Wp6d8pxjBoiw9Ca5kcCRCoxCl70rjeDG",
-     "name": "048_JTB_Spring_2025_Kingston_Lime_Cay_Float_Lady"
+     "id": "local:arah_b4_12_toyota-hiace-white",
+     "name": "arah_b4_12_toyota-hiace-white"
     },
     {
-     "id": "drive:167lRexMsFn7_2h_m8S25uWsX7jxVBRWf",
-     "name": "DJI_0864"
-    },
-    {
-     "id": "drive:1dNuu4QQllKVMmm5EfP4aSV4eKLqYYJzL",
-     "name": "img0006"
+     "id": "local:arah_b3_14_toyota-hiace-seats",
+     "name": "arah_b3_14_toyota-hiace-seats"
     }
    ],
    "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/0984f55c7333447c.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/8209cc892be591e5.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/a181d56ef516c871.jpg"
+    "photos/listings/arah_listing_221_2_toyota-hiace.jpg",
+    "photos/cars/arah_b4_12_toyota-hiace-white.jpg",
+    "photos/cars/arah_b3_14_toyota-hiace-seats.jpg"
    ],
    "_deal_k": 11,
    "photo": {
@@ -7253,11 +7243,8 @@
    "slot": "2026-12-28T14:00:00-05:00",
    "type": "deal",
    "flags": [
-    "⚠ Art director check: number plate covered by label. Look closely before approving.",
-    "NO COVER PHOTO FOUND: add photos to the library, this cover is text only",
-    "Number plate visible (kept sharp on purpose)",
-    "Similar 7 seater shown for the Toyota Wish (same body style, from our fleet photos)",
-    "1 of 5 slides have photos"
+    "Rebuilt by hand with our own fleet photos on every car slide",
+    "Number plate visible (kept sharp on purpose)"
    ],
    "images": [
     "media/2026-12-28/2026-12-28_1400_deal_1.jpg",
@@ -7266,33 +7253,48 @@
     "media/2026-12-28/2026-12-28_1400_deal_4.jpg",
     "media/2026-12-28/2026-12-28_1400_deal_5.jpg"
    ],
-   "copy_text": "7-seaters from US$65 a day 🚗\n\nToyota Wish, Honda Stepwgn, Nissan X-Trail and more.\nDeposits from US$60. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "copy_text": "7-seaters from US$65 a day 🚗\n\nToyota Wish, Toyota Voxy, Toyota Noah and more.\nDeposits from US$60. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
    "alt": "7-seaters for rent in Jamaica (carousel: swipe for more)",
    "location": {
     "name": "Montego Bay, Jamaica",
     "id": "115773858436055"
    },
-   "caption": "7-seaters from US$65 a day 🚗\n\nToyota Wish, Honda Stepwgn, Nissan X-Trail and more.\nDeposits from US$60. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by David James, Wikimedia Commons (CC BY-SA 4.0)\n\n#MontegoBayJamaica #AirportPickupJamaica #RentJamaican #JamaicaRoadTrip #CarRentalJamaica",
+   "caption": "7-seaters from US$65 a day 🚗\n\nToyota Wish, Toyota Voxy, Toyota Noah and more.\nDeposits from US$60. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#MontegoBayJamaica #AirportPickupJamaica #RentJamaican #JamaicaRoadTrip #CarRentalJamaica",
    "beat_lines": [
     "From US$65 a day",
-    "Toyota Wish, Honda Stepwgn",
+    "Toyota Wish, Toyota Voxy",
     "Seats seven.",
     "Check availability: arahrides.com or Winston"
    ],
    "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b063c84eb07e140a.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/66f2313155c828de.jpg"
+    "photos/listings/arah_listing_170_1_2020-toyota-voxy.jpg",
+    "photos/listings/arah_listing_115_2_2018-toyota-noah.jpg",
+    "photos/listings/arah_listing_170_2_2020-toyota-voxy.jpg",
+    "photos/cars/arah_b3_10_toyota-rush-black.jpg"
    ],
    "_deal_k": 12,
    "photo": {
-    "id": "drive:1oDBnpMfabCnzuNcvxyytHHT51ZEL7zOO",
-    "name": "Photoroom_20250531_033744",
-    "source": "drive",
+    "id": "local:arah_listing_170_1_2020-toyota-voxy",
+    "name": "arah_listing_170_1_2020-toyota-voxy",
+    "source": "local",
     "credit": "Arah Rides"
    },
    "status": "pending",
-   "reel_format": "POV",
-   "story": "media/2026-12-28/2026-12-28_1400_deal_story.jpg"
+   "story": "media/2026-12-28/2026-12-28_1400_deal_story.jpg",
+   "photos_extra": [
+    {
+     "id": "local:arah_listing_115_2_2018-toyota-noah",
+     "name": "arah_listing_115_2_2018-toyota-noah"
+    },
+    {
+     "id": "local:arah_listing_170_2_2020-toyota-voxy",
+     "name": "arah_listing_170_2_2020-toyota-voxy"
+    },
+    {
+     "id": "local:arah_b3_10_toyota-rush-black",
+     "name": "arah_b3_10_toyota-rush-black"
+    }
+   ]
   },
   {
    "id": "2026-12-28_1900_launch",
