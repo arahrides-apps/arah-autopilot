@@ -1,95 +1,98 @@
 {
- "elapsed_min": 14.8,
+ "elapsed_min": 6.1,
  "times": {
-  "download pixabay": {
-   "count": 1236,
-   "secs": 310
+  "post deal": {
+   "count": 2,
+   "secs": 180
   },
-  "post place": {
+  "post spotlight": {
    "count": 1,
-   "secs": 211
+   "secs": 93
   },
   "search pixabay": {
-   "count": 382,
-   "secs": 105
+   "count": 205,
+   "secs": 72
   },
   "search wikimedia": {
-   "count": 212,
-   "secs": 83
-  },
-  "download wikimedia": {
-   "count": 141,
-   "secs": 49
+   "count": 179,
+   "secs": 64
   },
   "download drive": {
-   "count": 69,
+   "count": 79,
+   "secs": 62
+  },
+  "reels": {
+   "count": 3,
    "secs": 45
+  },
+  "download pixabay": {
+   "count": 116,
+   "secs": 40
+  },
+  "search openverse": {
+   "count": 205,
+   "secs": 20
+  },
+  "post deposits": {
+   "count": 1,
+   "secs": 17
+  },
+  "post chat": {
+   "count": 1,
+   "secs": 16
+  },
+  "download wikimedia": {
+   "count": 36,
+   "secs": 15
+  },
+  "search unsplash": {
+   "count": 45,
+   "secs": 13
   },
   "post launch": {
    "count": 1,
-   "secs": 27
-  },
-  "search openverse": {
-   "count": 381,
-   "secs": 21
-  },
-  "reels": {
-   "count": 1,
-   "secs": 14
-  },
-  "search unsplash": {
-   "count": 30,
-   "secs": 9
-  },
-  "art director checks": {
-   "count": 1,
-   "secs": 3
+   "secs": 7
   },
   "render pictures": {
-   "count": 13,
-   "secs": 3
-  },
-  "download unsplash": {
-   "count": 6,
-   "secs": 2
-  },
-  "download openverse": {
-   "count": 3,
-   "secs": 1
+   "count": 33,
+   "secs": 7
   },
   "download local": {
-   "count": 47,
+   "count": 30,
    "secs": 1
+  },
+  "art director checks": {
+   "count": 3,
+   "secs": 0
   }
  },
  "ai": {
-  "ok": 38,
+  "ok": 14,
   "fail": 1,
   "limit": 0,
   "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite",
   "model": "gemini-3.5-flash-lite",
   "streak": 0,
-  "secs": 121,
-  "read": 30
+  "secs": 19,
+  "read": 14
  },
  "clip": {
-  "checked": 50,
-  "refused": 18,
+  "checked": 25,
+  "refused": 8,
   "why": {
-   "animal close-up": 2,
-   "showroom": 10,
-   "race": 2,
-   "car show": 2,
-   "gift bow": 1,
-   "smoking": 1
+   "showroom": 6,
+   "car show": 1,
+   "race": 1
   }
  },
  "plates": {
-  "photos": 32,
-  "plates": 9
+  "photos": 17,
+  "plates": 3
  },
  "run": "draft",
  "days_done": [
+  "2026-12-27",
+  "2026-12-28",
   "2026-12-29"
  ]
 }

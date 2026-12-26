@@ -54,6 +54,61 @@
    "story": "media/2026-12-28/2026-12-28_0000_car_hero_story.jpg"
   },
   {
+   "id": "2026-12-28_0700_chat",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T07:00:00-05:00",
+   "type": "chat",
+   "flags": [
+    "Slide photo matched to 'Jamaica Jamaica': Photo: Jamaica Tourist Board",
+    "Slide photo (solo): Arah Rides",
+    "Slide photo (solo), checked against the words: Photo: Jamaica Tourist Board",
+    "4 of 5 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-28/2026-12-28_0700_chat_1.jpg",
+    "media/2026-12-28/2026-12-28_0700_chat_2.jpg",
+    "media/2026-12-28/2026-12-28_0700_chat_3.jpg",
+    "media/2026-12-28/2026-12-28_0700_chat_4.jpg",
+    "media/2026-12-28/2026-12-28_0700_chat_5.jpg"
+   ],
+   "copy_text": "SUV for the hills? 💬\n\nWinston is your 24/7 WhatsApp assistant. Quote, book and pay by Stripe. No app.",
+   "alt": "WhatsApp chat with Winston: We are going to the Blue Mountains. / An SUV is best for the hills. Tell me your dates. (carousel: swipe for more)",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "SUV for the hills? 💬\n\nWinston is your 24/7 WhatsApp assistant. Quote, book and pay by Stripe. No app.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Jamaica Tourist Board\n\n#SangsterAirport #SelfDriveJamaica #DiscoverTheRealJamaica #TravelJamaica #JamaicaRentalCar",
+   "photo": {
+    "id": "drive:1mEopAt15qwjM_aduPvCLmBePHTWz12K6",
+    "name": "066_JTB_Spring_2025_Kingston_Norman_Manley_International_Airport",
+    "source": "drive",
+    "credit": "Photo: Jamaica Tourist Board"
+   },
+   "beat_lines": [
+    "Step 1: Say Hi.",
+    "Step 2: Get a quote.",
+    "Step 3: Book and pay."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:1tvASypyHpSh535wh35CaO0ZmuM25MYFl",
+     "name": "NegrilBeach0646"
+    },
+    {
+     "id": "drive:1Wp6d8pxjBoiw9Ca5kcCRCoxCl70rjeDG",
+     "name": "048_JTB_Spring_2025_Kingston_Lime_Cay_Float_Lady"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/bcc53f703870eff5.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/5aab78fe8c534f94.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/e2394511c21aad1f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/e5998137fb0d1c15.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2026-12-28/2026-12-28_0700_chat_story.jpg"
+  },
+  {
    "id": "2026-12-28_1400_footage",
    "date": "2026-12-28",
    "slot": "2026-12-28T14:00:00-05:00",
@@ -145,6 +200,53 @@
    "reel_kind": "hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
    "reel": "media/2026-12-28/2026-12-28_1900_launch.mp4",
    "trial_reel": false
+  },
+  {
+   "id": "2026-12-28_2200_deposits",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T22:00:00-05:00",
+   "type": "deposits",
+   "flags": [
+    "Left out 3 slide(s) with no matching photo",
+    "3 of 4 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-28/2026-12-28_2200_deposits_1.jpg",
+    "media/2026-12-28/2026-12-28_2200_deposits_2.jpg",
+    "media/2026-12-28/2026-12-28_2200_deposits_3.jpg",
+    "media/2026-12-28/2026-12-28_2200_deposits_4.jpg"
+   ],
+   "photo": {
+    "id": "drive:1BOE4VF-ydMtmHArHGf9c4RcePKN38-l2",
+    "name": "black_honda_hrv_arah",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Low deposit cars in Jamaica 🔑\n\n• Suzuki Baleno: deposit US$100, from US$57 a day\n• Toyota Corolla: deposit US$100, from US$65 a day\n• Toyota Corolla Touring: deposit US$100, from US$75 a day\n• Honda HR-V: deposit US$100, from US$85 a day\n\nDecember dates are filling fast. Lock in your car now.\nThe deposit is released after you return the car, under the rental terms. Base daily rates; holiday dates can differ.",
+   "alt": "Low security deposit rental cars in Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Low deposit cars in Jamaica 🔑\n\n• Suzuki Baleno: deposit US$100, from US$57 a day\n• Toyota Corolla: deposit US$100, from US$65 a day\n• Toyota Corolla Touring: deposit US$100, from US$75 a day\n• Honda HR-V: deposit US$100, from US$85 a day\n\nDecember dates are filling fast. Lock in your car now.\nThe deposit is released after you return the car, under the rental terms. Base daily rates; holiday dates can differ.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Captainmorlypogi1959, Wikimedia Commons (CC BY-SA 4.0); Jamaica Tourist Board\n\n#OchoRios #JamaicaCarRental #DiscoverTheRealJamaica #JamaicaTravel #CarRentalJamaica",
+   "hook_line": "Low deposit: Honda HR-V, just US$100",
+   "beat_lines": [
+    "Suzuki Baleno: US$100 deposit.",
+    "Honda HR-V: US$100 deposit."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:1w4qrbUsWbQjd815T9CqQx9-_R3r14gMD",
+     "name": "BlueLagoon0092"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/c34e7c52145d23cf.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/2f6c01626baee90b_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/1330c99cbf8d67d0.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2026-12-28/2026-12-28_2200_deposits_story.jpg"
   }
  ]
 }
