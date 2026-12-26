@@ -202,6 +202,68 @@
    "trial_reel": true
   },
   {
+   "id": "2026-12-27_1400_tip",
+   "date": "2026-12-27",
+   "slot": "2026-12-27T14:00:00-05:00",
+   "type": "tip",
+   "flags": [
+    "⚠ Art director check: no car; photo not from Jamaica. Look closely before approving.",
+    "Left out a photo that did not show Negril Lighthouse",
+    "Left out a photo that did not show Mandeville",
+    "Left out a photo that did not show Lovers' Leap",
+    "Left out a photo that did not match: The detail. The Blue Mountains are cooler than the coast. Br",
+    "Left out a photo that did not match: The detail. The Blue Mountains are cooler than the coast. Br",
+    "Slide photo matched to 'Blue Mountains Jamaica': Photo: Jamaica Tourist Board",
+    "Left out 1 slide(s) with no matching photo",
+    "3 of 4 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-27/2026-12-27_1400_tip_1.jpg",
+    "media/2026-12-27/2026-12-27_1400_tip_2.jpg",
+    "media/2026-12-27/2026-12-27_1400_tip_3.jpg",
+    "media/2026-12-27/2026-12-27_1400_tip_4.jpg"
+   ],
+   "copy_text": "Travel Tip: Pack for the hills. 💡\n\nThe Blue Mountains are cooler than the coast. Bring a light jacket.",
+   "alt": "Tip graphic: Pack for the hills. (carousel: swipe for more)",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "caption": "Travel Tip: Pack for the hills. 💡\n\nThe Blue Mountains are cooler than the coast. Bring a light jacket.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Sunnsonset.tumblr.co…, Wikimedia Commons (CC BY 3.0); Photo by Nigel20, Wikimedia Commons (CC BY-SA 3.0); Photo by AntanO, Wikimedia Commons (CC BY-SA 4.0); Jamaica Tourist Board\n\n#NormanManleyAirport #JamaicaRentalCar #RentJamaican #JamaicaTravelTips #SelfDriveJamaica",
+   "photo": {
+    "id": "drive:19T_XL_BA8Jqgrip_3RBv9h5tzoFFIimw",
+    "name": "141_JTB_Brand_PortAntonio_Woman_on_swing_Frenchmans_cove",
+    "source": "drive",
+    "credit": "Photo: Jamaica Tourist Board"
+   },
+   "beat_lines": [
+    "The detail.",
+    "On your trip."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:1dxe1fpSGfE7I530a_kdVNBt6zEXxs7xf",
+     "name": "230_JTB_Wellness_Mom_Entering_Outdoor_Shower"
+    },
+    {
+     "id": "drive:1JO0gVpBQz-fbTcdXXIyENw15SG01R-1V",
+     "name": "DSC_1519"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b60af6a93f4c5016.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/23303e36a437932f_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/03acc8d43af555b8.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/271bda660ba49024.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/86dedb0e9e71e7db.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/b96f642e09bd7e9e.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/ba70f729c08c39f8.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/0fad9f1caf539f39.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2026-12-27/2026-12-27_1400_tip_story.jpg"
+  },
+  {
    "id": "2026-12-27_1800_deal",
    "date": "2026-12-27",
    "slot": "2026-12-27T18:00:00-05:00",
