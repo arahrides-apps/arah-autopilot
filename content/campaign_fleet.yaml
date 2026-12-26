@@ -1,5 +1,5 @@
 # Fleet campaign: cars from the lowest daily price to the highest, then the lowest security deposit.
-# Three car posts a day (00:00, 02:00, 22:00, late night is when most bookings happen): all 50 models by about Dec 7.
+# Two car posts a day (00:00 and 22:00, late night is when most bookings happen).
 # Built from the fleet list you sent on Nov 20, 2026 (98 rental units grouped into 50 models; airport transfers, boats and 1-day listings left out).
 # Rates are base daily rates; holiday and date-specific prices can differ, and the posts say so.
 # price / deposit_at_price: the cheapest unit of that model and its deposit (shown together, always from the same unit).
@@ -11,8 +11,6 @@ campaign:
   start: '2026-11-21'
   deal_slots:
   - 0
-  - 1
-  - 7
   deposit_slot: 4
   deposit_max: 150
 cars:
