@@ -52,68 +52,6 @@
    "story": "media/2026-12-29/2026-12-29_0000_car_hero_story.jpg"
   },
   {
-   "id": "2026-12-29_1900_launch",
-   "date": "2026-12-29",
-   "slot": "2026-12-29T19:00:00-05:00",
-   "type": "launch",
-   "flags": [
-    "⚠ Art director check: No car visible in photo. Look closely before approving.",
-    "4 of 5 slides have photos",
-    "Goes out as a Reel (launch slides in motion, add a trending sound in the Instagram app)."
-   ],
-   "images": [
-    "media/2026-12-29/2026-12-29_1900_launch_1.jpg",
-    "media/2026-12-29/2026-12-29_1900_launch_2.jpg",
-    "media/2026-12-29/2026-12-29_1900_launch_3.jpg",
-    "media/2026-12-29/2026-12-29_1900_launch_4.jpg",
-    "media/2026-12-29/2026-12-29_1900_launch_5.jpg"
-   ],
-   "photo": {
-    "id": "drive:1U1WI8cxgZoWQUgB1YUbiwnCVRkHKkgRJ",
-    "name": "IMG_9133",
-    "source": "drive",
-    "credit": ""
-   },
-   "photos_extra": [
-    {
-     "id": "drive:1y22Uz1Sz7DNlqOv9UbX7Xc2TUHdyYdub",
-     "name": "DJI_0668"
-    },
-    {
-     "id": "drive:1qI0fotf2OktM8QUOxRo03UevWRmOkQ9E",
-     "name": "DSC_1514"
-    },
-    {
-     "id": "drive:1vLxptR2gPUKg6k4d2HH5xPNLAXl_tMk-",
-     "name": "IMG_9040"
-    }
-   ],
-   "slide_reel": true,
-   "copy_text": "Flying down this winter? Start with the car. ✈️🚗\n\nPick your dates, your pickup place and your first drive. Then book early, because winter cars go fast.",
-   "hook_line": "Flying down this winter? Start with the car.",
-   "beat_lines": [
-    "Pick your dates.",
-    "Pick your place.",
-    "Pick your drive."
-   ],
-   "alt": "Flying down this winter? Start with the car. A simple plan. (carousel: swipe for more)",
-   "location": {
-    "name": "Ocho Rios, Jamaica",
-    "id": "111964835488149"
-   },
-   "caption": "Flying down this winter? Start with the car. ✈️🚗\n\nPick your dates, your pickup place and your first drive. Then book early, because winter cars go fast.\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #AirportPickupJamaica #RentJamaican #JamaicaTravel #VisitJamaica",
-   "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/6e97920971fc1e17.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/37a984497a3b72da.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/eb0a5d0902b2be25.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/20dfcebddc7aa8a4.jpg"
-   ],
-   "status": "pending",
-   "reel_kind": "launch slides in motion, add a trending sound in the Instagram app",
-   "reel": "media/2026-12-29/2026-12-29_1900_launch.mp4",
-   "trial_reel": false
-  },
-  {
    "id": "2026-12-29_2200_car_hero",
    "date": "2026-12-29",
    "slot": "2026-12-29T22:00:00-05:00",
