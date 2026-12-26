@@ -359,46 +359,6 @@
    "reel_format": "price story"
   },
   {
-   "id": "2026-12-26_1900_launch",
-   "date": "2026-12-26",
-   "slot": "2026-12-26T19:00:00-05:00",
-   "type": "launch",
-   "flags": [
-    "⚠ Art director check: photo not from Jamaica. Look closely before approving.",
-    "1 of 5 slides have photos"
-   ],
-   "images": [
-    "media/2026-12-26/2026-12-26_1900_launch_1.jpg",
-    "media/2026-12-26/2026-12-26_1900_launch_2.jpg",
-    "media/2026-12-26/2026-12-26_1900_launch_3.jpg",
-    "media/2026-12-26/2026-12-26_1900_launch_4.jpg",
-    "media/2026-12-26/2026-12-26_1900_launch_5.jpg"
-   ],
-   "photo": {
-    "id": "drive:1_dz6wjdhFZsBlsZfL3A_mab06Uibknzd",
-    "name": "d01e2c19-4304-4ae2-b9fb-bf6230db2da2",
-    "source": "drive",
-    "credit": "Arah Rides"
-   },
-   "copy_text": "Something new is coming to Arah Rides. 👀\n\nSame Jamaican welcome, easier ways to book. The first surprise lands on January 1. What do you think it is?",
-   "hook_line": "Something new is coming.",
-   "beat_lines": [
-    "We have been busy.",
-    "Easier to reach.",
-    "Easier to book."
-   ],
-   "alt": "Something new is coming. Big changes at Arah Rides. (carousel: swipe for more)",
-   "location": {
-    "name": "Montego Bay, Jamaica",
-    "id": "115773858436055"
-   },
-   "caption": "Something new is coming to Arah Rides. 👀\n\nSame Jamaican welcome, easier ways to book. The first surprise lands on January 1. What do you think it is?\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#MontegoBayJamaica #JamaicaCarRental #DiscoverTheRealJamaica #JamaicaItinerary #VisitJamaica",
-   "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/b2e41723d6be36c7.jpg"
-   ],
-   "status": "pending"
-  },
-  {
    "id": "2026-12-26_2000_footage",
    "date": "2026-12-26",
    "slot": "2026-12-26T20:00:00-05:00",
