@@ -1,56 +1,60 @@
 {
- "elapsed_min": 18.4,
+ "elapsed_min": 14.8,
  "times": {
   "download pixabay": {
-   "count": 1243,
-   "secs": 434
+   "count": 1236,
+   "secs": 310
+  },
+  "post place": {
+   "count": 1,
+   "secs": 211
   },
   "search pixabay": {
-   "count": 384,
-   "secs": 115
+   "count": 382,
+   "secs": 105
   },
-  "download drive": {
-   "count": 79,
+  "search wikimedia": {
+   "count": 212,
    "secs": 83
   },
   "download wikimedia": {
-   "count": 182,
-   "secs": 82
+   "count": 141,
+   "secs": 49
   },
-  "search wikimedia": {
-   "count": 213,
-   "secs": 71
+  "download drive": {
+   "count": 69,
+   "secs": 45
   },
   "post launch": {
    "count": 1,
-   "secs": 43
+   "secs": 27
+  },
+  "search openverse": {
+   "count": 381,
+   "secs": 21
   },
   "reels": {
    "count": 1,
-   "secs": 30
-  },
-  "search openverse": {
-   "count": 384,
-   "secs": 19
+   "secs": 14
   },
   "search unsplash": {
    "count": 30,
-   "secs": 12
-  },
-  "download openverse": {
-   "count": 6,
-   "secs": 3
-  },
-  "render pictures": {
-   "count": 6,
-   "secs": 2
-  },
-  "download unsplash": {
-   "count": 1,
-   "secs": 1
+   "secs": 9
   },
   "art director checks": {
    "count": 1,
+   "secs": 3
+  },
+  "render pictures": {
+   "count": 13,
+   "secs": 3
+  },
+  "download unsplash": {
+   "count": 6,
+   "secs": 2
+  },
+  "download openverse": {
+   "count": 3,
    "secs": 1
   },
   "download local": {
@@ -59,30 +63,30 @@
   }
  },
  "ai": {
-  "ok": 44,
+  "ok": 38,
   "fail": 1,
   "limit": 0,
   "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite",
   "model": "gemini-3.5-flash-lite",
   "streak": 0,
-  "secs": 50,
-  "read": 38
+  "secs": 121,
+  "read": 30
  },
  "clip": {
-  "checked": 66,
-  "refused": 29,
+  "checked": 50,
+  "refused": 18,
   "why": {
-   "plant close-up": 1,
-   "race": 1,
-   "showroom": 21,
-   "snow": 1,
+   "animal close-up": 2,
+   "showroom": 10,
+   "race": 2,
    "car show": 2,
-   "gift bow": 3
+   "gift bow": 1,
+   "smoking": 1
   }
  },
  "plates": {
-  "photos": 36,
-  "plates": 18
+  "photos": 32,
+  "plates": 9
  },
  "run": "draft",
  "days_done": [
