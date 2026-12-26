@@ -261,53 +261,6 @@
    "reel_format": "price story"
   },
   {
-   "id": "2026-12-27_1900_launch",
-   "date": "2026-12-27",
-   "slot": "2026-12-27T19:00:00-05:00",
-   "type": "launch",
-   "flags": [
-    "⚠ Art director check: model year shown. Look closely before approving.",
-    "1 of 6 slides have photos",
-    "Goes out as a Reel (launch slides in motion, add a trending sound in the Instagram app)."
-   ],
-   "images": [
-    "media/2026-12-27/2026-12-27_1900_launch_1.jpg",
-    "media/2026-12-27/2026-12-27_1900_launch_2.jpg",
-    "media/2026-12-27/2026-12-27_1900_launch_3.jpg",
-    "media/2026-12-27/2026-12-27_1900_launch_4.jpg",
-    "media/2026-12-27/2026-12-27_1900_launch_5.jpg",
-    "media/2026-12-27/2026-12-27_1900_launch_6.jpg"
-   ],
-   "photo": {
-    "id": "drive:1N1ROdSPqN0a4S66WslL-KnbU3EAiPIXY",
-    "name": "IMG_9728",
-    "source": "drive",
-    "credit": ""
-   },
-   "slide_reel": true,
-   "copy_text": "Where will you drive first in 2027? 🇯🇲\n\nThe beach, the river, a waterfall or the mountains? Tell us your first stop.",
-   "hook_line": "Where will you drive first in 2027?",
-   "beat_lines": [
-    "A beach day.",
-    "A river day.",
-    "A waterfall.",
-    "The mountains."
-   ],
-   "alt": "Where will you drive first in 2027? Pick one. (carousel: swipe for more)",
-   "location": {
-    "name": "Norman Manley International Airport",
-    "id": "583154638527853"
-   },
-   "caption": "Where will you drive first in 2027? 🇯🇲\n\nThe beach, the river, a waterfall or the mountains? Tell us your first stop.\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#NormanManleyAirport #CarRentalJamaica #ArahRides #JamaicaItinerary #AirportPickupJamaica",
-   "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/ef952a7f78ce1c02.jpg"
-   ],
-   "status": "pending",
-   "reel_kind": "launch slides in motion, add a trending sound in the Instagram app",
-   "reel": "media/2026-12-27/2026-12-27_1900_launch.mp4",
-   "trial_reel": false
-  },
-  {
    "id": "2026-12-27_2000_footage",
    "date": "2026-12-27",
    "slot": "2026-12-27T20:00:00-05:00",
