@@ -1,11 +1,10 @@
 {
- "generated": "2026-12-25T22:18:21.931114-05:00",
+ "generated": "2026-12-25T22:46:42.036906-05:00",
  "notes": [
-  "Run check · Reels for 2026-12-26: 1 made",
   "Run check · Reels for 2026-12-27: 1 made",
   "Run check · Reels for 2026-12-28: 1 made",
-  "Run check · photos used 48 · openverse 311 searches / 80 results, pixabay 311 searches / 15319 results, unsplash 0 searches / 0 results, wikimedia 119 searches / 752 results · stopped early (limit or error): unsplash · Gemini checks answered 54 (from memory 1, paid calls today 131 of 150), not answered 1 (busy 0x): photos it could not check were left out · open-source photo checks (CLIP): 66 photos looked at, 26 left out (showroom 19, gift bow 2, animal close-up 2, car show 1, race 1, snow 1) · 15 number plates removed from web photos · web photos left out: 195× taken in another country (foreign streets, plates, weather), 25× its description mentions something we never show (smoking, drugs ...), 19× the photo check says: showroom, 12× photographer whose photos were twice wrong for Jamaica · 2 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia",
+  "Run check · photos used 39 · openverse 244 searches / 15 results, pixabay 244 searches / 12153 results, unsplash 0 searches / 0 results, wikimedia 89 searches / 716 results · stopped early (limit or error): unsplash · Gemini checks answered 40 (from memory 0, paid calls today 172 of 300), not answered 1 (busy 0x): photos it could not check were left out · open-source photo checks (CLIP): 49 photos looked at, 18 left out (showroom 9, gift bow 3, race 2, car show 2, insect 1, text 1) · 4 number plates removed from web photos · web photos left out: 152× taken in another country (foreign streets, plates, weather), 16× its description mentions something we never show (smoking, drugs ...), 12× photographer whose photos were twice wrong for Jamaica, 9× the photo check says: showroom · 2 planned posts became another type (no fitting photo)",
+  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia",
   "Skipped the 07:00 post on 2026-12-27: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 07:00 post on 2026-12-28: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 22:00 post on 2026-12-28: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
@@ -7430,9 +7429,10 @@
    "slot": "2026-12-27T19:00:00-05:00",
    "type": "launch",
    "flags": [
-    "⚠ Art director check: model year shown. Look closely before approving.",
-    "1 of 6 slides have photos",
-    "Goes out as a Reel (launch slides in motion, add a trending sound in the Instagram app)."
+    "⚠ Art director check: No car is shown; Missing year in headline. Look closely before approving.",
+    "Storyboard: 1. “Where will you drive first in 2027?” (photo) → 2. “A beach day.” (photo) → 3. “A river day.” (photo) → 4. “A waterfall.” (photo) → 5. “The mountains.” (photo) → end card (book at arahrides.com)",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (hook Reel, about 6s-8s, loops: 5 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app)."
    ],
    "images": [
     "media/2026-12-27/2026-12-27_1900_launch_1.jpg",
@@ -7443,12 +7443,34 @@
     "media/2026-12-27/2026-12-27_1900_launch_6.jpg"
    ],
    "photo": {
-    "id": "drive:1N1ROdSPqN0a4S66WslL-KnbU3EAiPIXY",
-    "name": "IMG_9728",
+    "id": "drive:1oCI--VV8kyWxB0_74ruoSPgbI7y9HYqs",
+    "name": "IMG_8965",
     "source": "drive",
     "credit": ""
    },
-   "slide_reel": true,
+   "photos_extra": [
+    {
+     "id": "drive:1dLxQoJ2OwjKKVwiAxP97-Eq-O7naDVDa",
+     "name": "DJI_0534"
+    },
+    {
+     "id": "drive:167lRexMsFn7_2h_m8S25uWsX7jxVBRWf",
+     "name": "DJI_0864"
+    },
+    {
+     "id": "drive:1dlYQSRvv-ZlI7mhccb5-ch8CgfTL8q2c",
+     "name": "DSC_1520"
+    },
+    {
+     "id": "drive:1m71G5b3pjsT62XmFZqW63q2ozHbIBzuo",
+     "name": "DSC_1431"
+    },
+    {
+     "id": "drive:1t7xVWK7XTvlSUVcwKduoVt6SPuuyzL2o",
+     "name": "DSC_1515"
+    }
+   ],
+   "slide_reel": false,
    "copy_text": "Where will you drive first in 2027? 🇯🇲\n\nThe beach, the river, a waterfall or the mountains? Tell us your first stop.",
    "hook_line": "Where will you drive first in 2027?",
    "beat_lines": [
@@ -7462,12 +7484,17 @@
     "name": "Norman Manley International Airport",
     "id": "583154638527853"
    },
-   "caption": "Where will you drive first in 2027? 🇯🇲\n\nThe beach, the river, a waterfall or the mountains? Tell us your first stop.\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#NormanManleyAirport #CarRentalJamaica #ArahRides #JamaicaItinerary #AirportPickupJamaica",
+   "caption": "Where will you drive first in 2027? 🇯🇲\n\nThe beach, the river, a waterfall or the mountains? Tell us your first stop.\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#NormanManleyAirport #AirportPickupJamaica #DiscoverTheRealJamaica #JamaicaItinerary #JamaicaTravel",
    "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/ef952a7f78ce1c02.jpg"
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/8c80d182b62f032b.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/10c3c1452710360e.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/8209cc892be591e5.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/5c589c1714b73cc5.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/a5aa773f79b636c1.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/354bd56018d2cc9d.jpg"
    ],
    "status": "pending",
-   "reel_kind": "launch slides in motion, add a trending sound in the Instagram app",
+   "reel_kind": "hook Reel, about 6s-8s, loops: 5 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
    "reel": "media/2026-12-27/2026-12-27_1900_launch.mp4",
    "trial_reel": false
   },
@@ -7550,49 +7577,48 @@
    "slot": "2026-12-28T00:00:00-05:00",
    "type": "car_hero",
    "flags": [
-    "⚠ Art director check: blurry or dark photo; photo not from Jamaica. Look closely before approving.",
-    "2 of 6 slides have photos"
+    "⚠ Art director check: photo not from Jamaica; text hard to read; blurry or dark photo. Look closely before approving.",
+    "Left out 2 slide(s) with no matching photo",
+    "3 of 4 slides have photos"
    ],
    "images": [
     "media/2026-12-28/2026-12-28_0000_car_hero_1.jpg",
     "media/2026-12-28/2026-12-28_0000_car_hero_2.jpg",
     "media/2026-12-28/2026-12-28_0000_car_hero_3.jpg",
-    "media/2026-12-28/2026-12-28_0000_car_hero_4.jpg",
-    "media/2026-12-28/2026-12-28_0000_car_hero_5.jpg",
-    "media/2026-12-28/2026-12-28_0000_car_hero_6.jpg"
+    "media/2026-12-28/2026-12-28_0000_car_hero_4.jpg"
    ],
    "_deal_k": 0,
    "photo": {
-    "id": "drive:1lWo56nSfI-bu03rUKy5d8Fwq147aUW2Y",
-    "name": "583b43f9-3fc5-4d36-afcf-3b73902779da",
+    "id": "drive:1YdLGbcAxiHPUQ4n4uKhIH8ferAzyHbvH",
+    "name": "3b0958d9-0600-4c01-9376-fd2e8e0d46d2",
     "source": "drive",
     "credit": "Arah Rides"
    },
-   "copy_text": "Waterfalls, beaches and a great ride. 🚗\n\nChoose the car you want to drive, then go see Jamaica.",
-   "alt": "A rental car in Jamaica. Waterfalls, beaches and a great ride. (carousel: swipe for more)",
+   "copy_text": "Jamaica is calling. 🚗\n\nAnswer with a set of keys.",
+   "alt": "A rental car in Jamaica. Jamaica is calling. (carousel: swipe for more)",
    "location": {
     "name": "Ocho Rios, Jamaica",
     "id": "111964835488149"
    },
-   "caption": "Waterfalls, beaches and a great ride. 🚗\n\nChoose the car you want to drive, then go see Jamaica.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by David James, Wikimedia Commons (CC BY-SA 4.0); Photo by Tokumeigakarinoaoshima, Wikimedia Commons (CC BY-SA 4.0); Photo by Captainmorlypogi1959, Wikimedia Commons (CC BY-SA 4.0)\n\n#OchoRios #SelfDriveJamaica #DiscoverTheRealJamaica #CarRentalJamaica #JamaicaRoadTrip",
+   "caption": "Jamaica is calling. 🚗\n\nAnswer with a set of keys.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #JamaicaCarRental #ArahRides #SUVRentalJamaica #AirportPickupJamaica",
    "beat_lines": [
     "Choose your ride.",
-    "Pick your route.",
-    "Pick it up.",
-    "Know the price before you land."
+    "Pick it up."
    ],
    "photos_extra": [
     {
-     "id": "drive:15w_fFExSHPiDQJi_oCZZLplCqoh1GU2R",
-     "name": "IMG_9060"
+     "id": "drive:15hBUr0IaWrDWxvsyQvbI24bCMIb5LgMk",
+     "name": "IMG_8966"
+    },
+    {
+     "id": "drive:1LzvKXzlHsb1hKbCwWFWZ295Sc-JwMmTe",
+     "name": "IMG_9063"
     }
    ],
    "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b8ef51f02cb021d1.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/578474db8dfbabd1_noplate.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/2f6c01626baee90b_noplate.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/45476231a47cce4e.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/ff8ca62f1197ffd5.jpg"
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/1008a71e84fb247b.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/5a2ad254f6fcfdd8.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/96eb3a12fb116013.jpg"
    ],
    "status": "pending",
    "story": "media/2026-12-28/2026-12-28_0000_car_hero_story.jpg"
@@ -7634,8 +7660,10 @@
    "slot": "2026-12-28T19:00:00-05:00",
    "type": "launch",
    "flags": [
-    "1 of 4 slides have photos",
-    "Goes out as a Reel (launch slides in motion, add a trending sound in the Instagram app).",
+    "Number plate visible (kept sharp on purpose)",
+    "Storyboard: 1. “Guess who is getting a new voice?” (photo) → 2. “You know him on WhatsApp.” (photo) → 3. “Now he is learning something new.” (photo) → 4. “Book in minutes on ArahRides.com” (photo) → end card (book at arahrides.com)",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app).",
     "Art director check: cover looks good"
    ],
    "images": [
@@ -7645,12 +7673,26 @@
     "media/2026-12-28/2026-12-28_1900_launch_4.jpg"
    ],
    "photo": {
-    "id": "drive:1D3Jan_oEAHOX3IfIvuCeL7BNvujOFJNY",
-    "name": "a8546fb0-ce3f-41b3-92d4-acd6de5d6e3d",
+    "id": "drive:1TzyoCvptPy_7zl6paEfvsPr6cnAZXfI0",
+    "name": "white_corolla_cross_front_highway_a",
     "source": "drive",
     "credit": "Arah Rides"
    },
-   "slide_reel": true,
+   "photos_extra": [
+    {
+     "id": "drive:1FIE-kOHzYoCjAVw9VfVo5CG0jeuIrumX",
+     "name": "DJI_0353"
+    },
+    {
+     "id": "drive:1BWm4lgY-wvO_asjlciJDvplBfwYeou33",
+     "name": "img0024"
+    },
+    {
+     "id": "drive:1aK9bBIv7prNE7TiT0Dxjkol33pIWSgIb",
+     "name": "img0005"
+    }
+   ],
+   "slide_reel": false,
    "copy_text": "Guess who is getting a new voice? 📞\n\nYou know Winston, our virtual assistant, from WhatsApp. On January 1 he does something new.",
    "hook_line": "Guess who is getting a new voice?",
    "beat_lines": [
@@ -7662,12 +7704,15 @@
     "name": "Sangster International Airport",
     "id": "106111078512570"
    },
-   "caption": "Guess who is getting a new voice? 📞\n\nYou know Winston, our virtual assistant, from WhatsApp. On January 1 he does something new.\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#SangsterAirport #SelfDriveJamaica #ArahRides #JamaicaItinerary #TravelJamaica",
+   "caption": "Guess who is getting a new voice? 📞\n\nYou know Winston, our virtual assistant, from WhatsApp. On January 1 he does something new.\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#SangsterAirport #SelfDriveJamaica #ArahRides #JamaicaRoadTrip #JamaicaVacation",
    "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/9f0868cf869ebda6.jpg"
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/e222fafa10238e49.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/07d8ed45c8f621bf.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/28ccdff6e9e19d67.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/dd48e8ef1b57e595.jpg"
    ],
    "status": "pending",
-   "reel_kind": "launch slides in motion, add a trending sound in the Instagram app",
+   "reel_kind": "hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
    "reel": "media/2026-12-28/2026-12-28_1900_launch.mp4",
    "trial_reel": false
   }

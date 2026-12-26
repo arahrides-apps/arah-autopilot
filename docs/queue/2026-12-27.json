@@ -261,6 +261,81 @@
    "reel_format": "price story"
   },
   {
+   "id": "2026-12-27_1900_launch",
+   "date": "2026-12-27",
+   "slot": "2026-12-27T19:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "⚠ Art director check: No car is shown; Missing year in headline. Look closely before approving.",
+    "Storyboard: 1. “Where will you drive first in 2027?” (photo) → 2. “A beach day.” (photo) → 3. “A river day.” (photo) → 4. “A waterfall.” (photo) → 5. “The mountains.” (photo) → end card (book at arahrides.com)",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (hook Reel, about 6s-8s, loops: 5 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app)."
+   ],
+   "images": [
+    "media/2026-12-27/2026-12-27_1900_launch_1.jpg",
+    "media/2026-12-27/2026-12-27_1900_launch_2.jpg",
+    "media/2026-12-27/2026-12-27_1900_launch_3.jpg",
+    "media/2026-12-27/2026-12-27_1900_launch_4.jpg",
+    "media/2026-12-27/2026-12-27_1900_launch_5.jpg",
+    "media/2026-12-27/2026-12-27_1900_launch_6.jpg"
+   ],
+   "photo": {
+    "id": "drive:1oCI--VV8kyWxB0_74ruoSPgbI7y9HYqs",
+    "name": "IMG_8965",
+    "source": "drive",
+    "credit": ""
+   },
+   "photos_extra": [
+    {
+     "id": "drive:1dLxQoJ2OwjKKVwiAxP97-Eq-O7naDVDa",
+     "name": "DJI_0534"
+    },
+    {
+     "id": "drive:167lRexMsFn7_2h_m8S25uWsX7jxVBRWf",
+     "name": "DJI_0864"
+    },
+    {
+     "id": "drive:1dlYQSRvv-ZlI7mhccb5-ch8CgfTL8q2c",
+     "name": "DSC_1520"
+    },
+    {
+     "id": "drive:1m71G5b3pjsT62XmFZqW63q2ozHbIBzuo",
+     "name": "DSC_1431"
+    },
+    {
+     "id": "drive:1t7xVWK7XTvlSUVcwKduoVt6SPuuyzL2o",
+     "name": "DSC_1515"
+    }
+   ],
+   "slide_reel": false,
+   "copy_text": "Where will you drive first in 2027? 🇯🇲\n\nThe beach, the river, a waterfall or the mountains? Tell us your first stop.",
+   "hook_line": "Where will you drive first in 2027?",
+   "beat_lines": [
+    "A beach day.",
+    "A river day.",
+    "A waterfall.",
+    "The mountains."
+   ],
+   "alt": "Where will you drive first in 2027? Pick one. (carousel: swipe for more)",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "caption": "Where will you drive first in 2027? 🇯🇲\n\nThe beach, the river, a waterfall or the mountains? Tell us your first stop.\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#NormanManleyAirport #AirportPickupJamaica #DiscoverTheRealJamaica #JamaicaItinerary #JamaicaTravel",
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/8c80d182b62f032b.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/10c3c1452710360e.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/8209cc892be591e5.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/5c589c1714b73cc5.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/a5aa773f79b636c1.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/354bd56018d2cc9d.jpg"
+   ],
+   "status": "pending",
+   "reel_kind": "hook Reel, about 6s-8s, loops: 5 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-27/2026-12-27_1900_launch.mp4",
+   "trial_reel": false
+  },
+  {
    "id": "2026-12-27_2000_footage",
    "date": "2026-12-27",
    "slot": "2026-12-27T20:00:00-05:00",

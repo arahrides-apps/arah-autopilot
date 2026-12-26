@@ -2,6 +2,58 @@
  "date": "2026-12-28",
  "posts": [
   {
+   "id": "2026-12-28_0000_car_hero",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T00:00:00-05:00",
+   "type": "car_hero",
+   "flags": [
+    "⚠ Art director check: photo not from Jamaica; text hard to read; blurry or dark photo. Look closely before approving.",
+    "Left out 2 slide(s) with no matching photo",
+    "3 of 4 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-28/2026-12-28_0000_car_hero_1.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_2.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_3.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_4.jpg"
+   ],
+   "_deal_k": 0,
+   "photo": {
+    "id": "drive:1YdLGbcAxiHPUQ4n4uKhIH8ferAzyHbvH",
+    "name": "3b0958d9-0600-4c01-9376-fd2e8e0d46d2",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Jamaica is calling. 🚗\n\nAnswer with a set of keys.",
+   "alt": "A rental car in Jamaica. Jamaica is calling. (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Jamaica is calling. 🚗\n\nAnswer with a set of keys.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #JamaicaCarRental #ArahRides #SUVRentalJamaica #AirportPickupJamaica",
+   "beat_lines": [
+    "Choose your ride.",
+    "Pick it up."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:15hBUr0IaWrDWxvsyQvbI24bCMIb5LgMk",
+     "name": "IMG_8966"
+    },
+    {
+     "id": "drive:1LzvKXzlHsb1hKbCwWFWZ295Sc-JwMmTe",
+     "name": "IMG_9063"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/1008a71e84fb247b.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/5a2ad254f6fcfdd8.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/96eb3a12fb116013.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2026-12-28/2026-12-28_0000_car_hero_story.jpg"
+  },
+  {
    "id": "2026-12-28_1400_footage",
    "date": "2026-12-28",
    "slot": "2026-12-28T14:00:00-05:00",
@@ -31,6 +83,68 @@
    "reel_kind": "your own footage, edited",
    "reel": "footage/montage-coast-drive-2026-12-24.mp4",
    "trial_reel": true
+  },
+  {
+   "id": "2026-12-28_1900_launch",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T19:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "Number plate visible (kept sharp on purpose)",
+    "Storyboard: 1. “Guess who is getting a new voice?” (photo) → 2. “You know him on WhatsApp.” (photo) → 3. “Now he is learning something new.” (photo) → 4. “Book in minutes on ArahRides.com” (photo) → end card (book at arahrides.com)",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app).",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2026-12-28/2026-12-28_1900_launch_1.jpg",
+    "media/2026-12-28/2026-12-28_1900_launch_2.jpg",
+    "media/2026-12-28/2026-12-28_1900_launch_3.jpg",
+    "media/2026-12-28/2026-12-28_1900_launch_4.jpg"
+   ],
+   "photo": {
+    "id": "drive:1TzyoCvptPy_7zl6paEfvsPr6cnAZXfI0",
+    "name": "white_corolla_cross_front_highway_a",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "photos_extra": [
+    {
+     "id": "drive:1FIE-kOHzYoCjAVw9VfVo5CG0jeuIrumX",
+     "name": "DJI_0353"
+    },
+    {
+     "id": "drive:1BWm4lgY-wvO_asjlciJDvplBfwYeou33",
+     "name": "img0024"
+    },
+    {
+     "id": "drive:1aK9bBIv7prNE7TiT0Dxjkol33pIWSgIb",
+     "name": "img0005"
+    }
+   ],
+   "slide_reel": false,
+   "copy_text": "Guess who is getting a new voice? 📞\n\nYou know Winston, our virtual assistant, from WhatsApp. On January 1 he does something new.",
+   "hook_line": "Guess who is getting a new voice?",
+   "beat_lines": [
+    "You know him on WhatsApp.",
+    "Now he is learning something new."
+   ],
+   "alt": "Guess who is getting a new voice? You already know his name. (carousel: swipe for more)",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "Guess who is getting a new voice? 📞\n\nYou know Winston, our virtual assistant, from WhatsApp. On January 1 he does something new.\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#SangsterAirport #SelfDriveJamaica #ArahRides #JamaicaRoadTrip #JamaicaVacation",
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/e222fafa10238e49.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/07d8ed45c8f621bf.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/28ccdff6e9e19d67.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/dd48e8ef1b57e595.jpg"
+   ],
+   "status": "pending",
+   "reel_kind": "hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-28/2026-12-28_1900_launch.mp4",
+   "trial_reel": false
   }
  ]
 }
