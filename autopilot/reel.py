@@ -246,7 +246,7 @@ def add_reels(cfg, posts, date):
                 make_clip_reel(_c, Q.DOCS / p["images"][-1], Q.DOCS / rel); p["reel_kind"] = "video clip"
             elif lib and not used_lib and _fresh_file(lib, date, peek=True) and p["type"] in ("moment", "chat", "tip"):      # one animated ad per day replaces a plain slideshow
                 shutil.copy(_fresh_file(lib, date), Q.DOCS / rel); used_lib = True; p["reel_kind"] = "animated ad"
-            elif not p.get("shots") and _hook(p, Q.DOCS / rel, Q.DOCS / p["images"][-1], date):
+            elif not p.get("shots") and not p.get("slide_reel") and _hook(p, Q.DOCS / rel, Q.DOCS / p["images"][-1], date):
                 pass
             elif p["type"] == "launch":                  # its own slides (with the website screenshots) as a moving Reel
                 make_reel([Q.DOCS / i for i in [p.get("clean") or p["images"][0]] + p["images"][1:]], Q.DOCS / rel, per_slide=2.6, style="dynamic")

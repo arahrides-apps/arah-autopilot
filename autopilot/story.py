@@ -214,6 +214,13 @@ def _slides(b, post, cover, items, closer, own_photos=None, typ=None):
             if i not in own_photos:
                 ph = _backdrop(b, post, f"{h} {body}", typ)
                 if ph: own_photos[i] = ph
+        for i, (h, body) in enumerate(items):                                  # still short of photos: our own unused ones (2 a post, so the library lasts)
+            if len(own_photos) >= 2: break
+            if i not in own_photos and hasattr(b, "launch_photo"):
+                ph = b.launch_photo(post, f"{h} {body}")
+                if ph:
+                    own_photos[i] = ph
+                    post.setdefault("photos_extra", []).append({"id": ph.id, "name": ph.name})
         if closer_ph is None:
             closer_ph = _backdrop(b, post, " ".join(closer[:2]), typ)
         if closer_ph is not None:

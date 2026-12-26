@@ -641,7 +641,8 @@ class DayBuilder:
                      (r"airport|land|fly|flight|bags|pick up|pickup", r"airport"), (r"kingston", r"devon.?house|new kingston|kingston"), (r"montego|hotel", r"doctors.?cave|hip strip|resort"),
                      (r"family|grandma|together|people|group|friends|arahpro|driver|who is|your turn|welcome|local", r"dad|mom|friends|family|\bpeople\b|women"),
                      (r"road|drive|rush|leave early|plan|car\b|cars\b|choose", r"road|holland bamboo|blue mountains"), (r"sunrise|night|tonight|2:00|sleep|january 1|2027", r"sunset|sunrise|sun\b"),
-                     (r"cool off|swim|beach|coast", r"beach|falls|river|cove|lagoon")]
+                     (r"waterfall", r"falls|waterfall"), (r"river", r"rio.?grande|river|rafting"), (r"mountain", r"mountain|hills"), (r"cool off|swim|beach|coast", r"beach|falls|river|cove|lagoon")]
+    LAUNCH_NAMED = r"portland|boston bay|reach falls|frenchman|negril|blue mountain|south coast|ys falls|bob marley|nine mile|kingston|montego|ocho rios"
     LAUNCH_MOOD = r"lime.?cay|hammock|swing|spbridge|beach|cove|falls|lagoon|rio.?grande|sunset|road trip|open_road|friends|dad|mom"
 
     def own_photo(self, post, rx, words):
@@ -674,7 +675,9 @@ class DayBuilder:
                     continue
                 if auto and V.ai_on() and V.shows(ph.path, f"a clear, good-looking recent travel photo of Jamaica that fits a slide saying '{words}'; not a screenshot, document, drawing, hotel bathroom, "
                                                            "blurry shot, smoking, a close portrait of a private person or a car with a readable number plate") is not True:
-                    self.led.data["photos"].pop(ph.id, None); continue
+                    self.led.data["photos"].pop(ph.id, None)
+                    if ph.path in self.pk.picked: self.pk.picked.remove(ph.path)      # turned down: not in the Reel either
+                    continue
                 return ph
         finally:
             self.pk.cfg = keep
@@ -685,7 +688,7 @@ class DayBuilder:
             if re.search(w, words, re.I):
                 ph = self.own_photo(post, rx, words)
                 if ph: return ph
-                if story.find_place(words)[0]:              # it names a place we have no fresh photo of: never show somewhere else
+                if re.search(self.LAUNCH_NAMED, words, re.I):   # it names a place we have no fresh photo of: never show somewhere else
                     return None
         return self.own_photo(post, self.LAUNCH_MOOD, words)
 
@@ -707,7 +710,7 @@ class DayBuilder:
             return None
         post["flags"] = [f for f in post["flags"] if not f.startswith("NO COVER PHOTO")]
         slides = [list(s) for s in e["slides"]]; total = len(slides) + 2
-        pages = [(T.ccover(ph.path, e["k"], e["h"], e["sub"]), 1350)]
+        used = [ph.path]; pages = [(T.ccover(ph.path, e["k"], e["h"], e["sub"]), 1350)]
         for i, s in enumerate(slides + [list(e["close"])]):
             last = i == len(slides); pic = ROOT / "content" / "launch" / s[2] if len(s) > 2 else None
             if pic and pic.exists():
@@ -720,7 +723,9 @@ class DayBuilder:
                 x = self.launch_photo(post, t_)
                 if x: note(x)
             x = x or story._matched(self, post, t_) or story._backdrop(self, post, t_, "journey")
+            if x: used.append(str(x.path))
             pages.append((T.photoslide(x.path, i + 2, total, s[0], s[1], cta=last) if x else T.slide(i + 2, total, s[0], s[1], alt=bool(i % 2), cta=last), 1350))
+        post["_raw"] = used; post["slide_reel"] = len(used) < total       # a slide without a photo: the Reel is made from the slides
         post["copy_text"] = e["text"]; post["hook_line"] = e["h"]; post["beat_lines"] = [s[0] for s in slides]
         post["alt"] = f"{e['h']} {e['sub'].split(' Swipe')[0]}"
         post["caption"] = self.cap(post, "launch", e["text"], credit=credit_for(ph), place=story.find_place(e["h"])[0] and e["h"])
@@ -1049,7 +1054,7 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             if post["type"] == "offer":
                 ol = (b.last_offer, "")
             pages = b.expand(post, post["type"], pages, ol)
-        post["raw"] = list(dict.fromkeys(str(x) for x in b.pk.picked))
+        post["raw"] = post.pop("_raw", None) or list(dict.fromkeys(str(x) for x in b.pk.picked))
         if (not pages or '<img src="file:' not in pages[0][0]) and camp and cfg["photos"].get("car_post_when_short", True):
             # no fresh photo that fits this post: rather than leave the slot empty, push one more car from the fleet list (we have hundreds of fleet photos)
             extra_deal = locals().get("extra_deal", 0) + 1
