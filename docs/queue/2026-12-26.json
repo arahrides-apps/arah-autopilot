@@ -395,6 +395,72 @@
    "trial_reel": false
   },
   {
+   "id": "2026-12-26_2000_journey",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T20:00:00-05:00",
+   "type": "journey",
+   "flags": [
+    "⚠ Art director check: no car shown; photo not from Jamaica; beach does not fit Blue Mountains headline. Look closely before approving.",
+    "Left out a photo that did not match: First time here? Start with the Blue Mountains. FIRST TIME I",
+    "Left out a photo that did not match: First time here? Start with the Blue Mountains. FIRST TIME I",
+    "Slide photo matched to 'kingston Jamaica': Arah Rides",
+    "Left out a photo that did not match: Rise early. Cool air, mist and views over Kingston.",
+    "Left out a photo that did not match: Rise early. Cool air, mist and views over Kingston.",
+    "Left out a photo that did not match: Rise early. Cool air, mist and views over Kingston.",
+    "Slide photo matched to 'Kingston': Photo by andrzj brown on Unsplash",
+    "Slide photo from unsplash (licence-free): Photo by Kristóf Vizy on Unsplash",
+    "Left out 2 slide(s) with no matching photo",
+    "3 of 4 slides have photos",
+    "Storyboard: 1. “Save this for your Jamaica trip: Blue…” (photo) → 2. “Rise early.” (photo) → 3. “Back to town.” (photo) → 4. “Book in minutes on ArahRides.com” (photo) → end card (book at arahrides.com)",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (save this Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app)."
+   ],
+   "images": [
+    "media/2026-12-26/2026-12-26_2000_journey_1.jpg",
+    "media/2026-12-26/2026-12-26_2000_journey_2.jpg",
+    "media/2026-12-26/2026-12-26_2000_journey_3.jpg",
+    "media/2026-12-26/2026-12-26_2000_journey_4.jpg"
+   ],
+   "extra": true,
+   "copy_text": "First time here? Start with the Blue Mountains. 🧳\n\nRise early. Cool air, mist and views over Kingston.\nCoffee at the source. Jamaica Blue Mountain coffee, close to where it grows.\nBack to town. Pick up at Norman Manley, return by evening, then go find dinner.",
+   "alt": "Story: First time here? Start with the Blue Mountains. (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "First time here? Start with the Blue Mountains. 🧳\n\nRise early. Cool air, mist and views over Kingston.\nCoffee at the source. Jamaica Blue Mountain coffee, close to where it grows.\nBack to town. Pick up at Norman Manley, return by evening, then go find dinner.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental for Blue Mountains, Jamaica\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Jamaica Tourist Board; Photo by Ajala Kings on Unsplash; Photo by Kenrick Baksh on Unsplash; Photo by andrzj brown on Unsplash; Photo by Kristóf Vizy on Unsplash\n\n#KingstonCarRental #KingstonJamaica #BlueMountains #JamaicaRentalCar #ArahRides",
+   "photos_extra": [
+    {
+     "id": "drive:1Wp6d8pxjBoiw9Ca5kcCRCoxCl70rjeDG",
+     "name": "048_JTB_Spring_2025_Kingston_Lime_Cay_Float_Lady"
+    },
+    {
+     "id": "unsplash:elolFlDP8TA",
+     "name": "unsplash-elolFlDP8TA"
+    }
+   ],
+   "beat_lines": [
+    "Rise early.",
+    "Back to town."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/1330c99cbf8d67d0.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/b1b3ac4fb8c71469.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/e2394511c21aad1f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/e5998137fb0d1c15.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/unsplash/8eb56236a22870c4.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/unsplash/2bef6aded0751b86.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/unsplash/d4a42c445bd01774.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/unsplash/2e5dc2e58defca58.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/unsplash/e7ea6543ede16d19.jpg"
+   ],
+   "status": "pending",
+   "reel_format": "save this",
+   "reel_kind": "save this Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-26/2026-12-26_2000_journey.mp4",
+   "trial_reel": true
+  },
+  {
    "id": "2026-12-26_2200_car_hero",
    "date": "2026-12-26",
    "slot": "2026-12-26T22:00:00-05:00",
