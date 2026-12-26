@@ -46,7 +46,7 @@ def make_reel(images, out, per_slide=2.4, fade=0.4, hold_last=1.8, style="classi
         raise RuntimeError("ffmpeg: " + r.stderr[-300:])
     return out
 
-REEL_TYPES = ("trend", "place", "experience", "trip", "moment", "car_hero", "tip", "review", "chat", "qa", "brand", "engage", "list", "offer", "trust", "versus", "carousel", "journey", "spotlight", "deal")
+REEL_TYPES = ("launch", "trend", "place", "experience", "trip", "moment", "car_hero", "tip", "review", "chat", "qa", "brand", "engage", "list", "offer", "trust", "versus", "carousel", "journey", "spotlight", "deal")
 KEEP_CAROUSEL = ("deposits", "offer", "review", "versus", "list", "carousel", "qa", "trust")   # these read best as swipeable carousels
 
 def make_clip_reel(clip, end_card, out, seconds=9, hold=2.0):
@@ -206,7 +206,7 @@ def add_reels(cfg, posts, date):
     if not n or not _have_ffmpeg():
         return ["Reels skipped: ffmpeg not found"] if n else []
     notes = []; lib = sorted(f for d in ("content/reels", "reels") for f in (Q.ROOT / d).glob("*_9x16.mp4")) if rc.get("library", True) else []
-    cand = [p for p in posts if p.get("footage_video") or len(p.get("images", [])) >= 4 and p["type"] in REEL_TYPES and not p.get("single") and not any("Illustration" in f for f in p.get("flags", []))]
+    cand = [p for p in posts if p.get("footage_video") or len(p.get("images", [])) >= 4 and p["type"] in REEL_TYPES and not p.get("single") and not p.get("shots") and not any("Illustration" in f for f in p.get("flags", []))]
     keep = int(rc.get("carousels_per_day", 2))
     prom = [p for p in posts if p.get("promo") and len(p.get("images", [])) >= 2]       # the sale: every promo post is a Reel
     first = prom + [p for p in cand if p.get("footage_video") and p not in prom] + [p for p in cand if p.get("event_reel_src") and p not in prom] + [p for p in cand if p.get("event_reel_flag") and not p.get("event_reel_src") and p not in prom]

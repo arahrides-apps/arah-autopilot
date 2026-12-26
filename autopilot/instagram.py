@@ -210,7 +210,7 @@ def publish_due(cfg, ig=None, dry_run=False, max_posts=None, spacing=True):
     log_ = []
     for pid, st, why in skipped:
         pub[pid] = {"status": st, "at": now.isoformat(), "note": why}; log_.append(f"{st}: {pid} ({why})")
-    cap = min(cfg["posts_per_day"], cfg["max_posts_per_day_hard_cap"])
+    cap = min(cfg.get("max_published_per_day", cfg["posts_per_day"]), cfg["max_posts_per_day_hard_cap"])
     today = str(now.date())
     count = sum(1 for v in pub.values() if v["status"] == "published" and v.get("at", "")[:10] == today)
     pubs = [dt.datetime.fromisoformat(v['at']) for v in pub.values() if v['status'] == 'published']

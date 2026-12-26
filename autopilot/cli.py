@@ -37,7 +37,15 @@ def main(argv=None):
         ig = None if a.dry_run else get_poster(cfg)
         if not a.dry_run and ig is None:
             print("Manual mode: no posting connection set (IG_USER_ID + IG_ACCESS_TOKEN, or POST_WEBHOOK_URL). Nothing posted."); return 0
-        out = publish_due(cfg, ig, a.dry_run, max_posts=5 if a.catch_up else None, spacing=not a.catch_up); print("\n".join(out) or "nothing due")
+        out = publish_due(cfg, ig, a.dry_run, max_posts=5 if a.catch_up else None, spacing=not a.catch_up)
+        if not a.catch_up:                              # the watcher shares it within 5 minutes; a catch-up run leaves that to the watcher, so nothing is shared twice
+            try:
+                from . import social as _S
+                from .instagram import media_base, now_fn
+                out += _S.share_due(cfg, now_fn(cfg), Q.all_posts(), Q.decisions(), Q.published(), media_base(cfg), dry_run=a.dry_run)
+            except Exception as e:
+                out.append(f"social: {type(e).__name__}: {e}")     # never stops Instagram posting
+        print("\n".join(out) or "nothing due")
     elif a.cmd == "resend":
         since = dt.datetime.fromisoformat(a.since).replace(tzinfo=config.now(cfg).tzinfo)
         pub = Q.published(); posts = {p["id"]: p for p in Q.all_posts()}; n = 0

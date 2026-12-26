@@ -14,7 +14,7 @@ import types
 from PIL import Image
 
 log = logging.getLogger("generate")
-EMOJI = {"review": "⭐", "trip": "🗺️", "experience": "✨", "car_hero": "🚗", "place": "🌴", "qa": "🤔", "tip": "💡", "brand": "🇯🇲", "engage": "💬", "list": "✅", "chat": "💬", "carousel": "👉", "moment": "🇯🇲", "offer": "🎟️", "trust": "🎥", "versus": "🆚", "journey": "🧳", "spotlight": "📍", "deal": "🚗", "deposits": "🔑", "guide": "📌"}
+EMOJI = {"review": "⭐", "trip": "🗺️", "experience": "✨", "car_hero": "🚗", "place": "🌴", "qa": "🤔", "tip": "💡", "brand": "🇯🇲", "engage": "💬", "list": "✅", "chat": "💬", "carousel": "👉", "moment": "🇯🇲", "offer": "🎟️", "trust": "🎥", "versus": "🆚", "journey": "🧳", "spotlight": "📍", "deal": "🚗", "deposits": "🔑", "guide": "📌", "launch": "🎉"}
 TYPE_TAG = {"experience": "#VisitJamaica", "car_hero": "#RoadTrip", "place": "#VisitJamaica", "qa": "#QandA", "tip": "#TravelTips", "brand": "#Jamaica", "engage": "#JamaicaVibes",
             "list": "#TravelJamaica", "chat": "#Winston", "carousel": "#VisitJamaica", "moment": "#Jamaica", "offer": "#Jamaica", "trust": "#Jamaica", "versus": "#Jamaica", "journey": "#JamaicaTravel", "spotlight": "#VisitJamaica", "deal": "#JamaicaCarRental", "deposits": "#JamaicaCarRental"}
 SWAPS = [0]           # planned posts that became another type this run (shown once, in the Run check line)
@@ -29,6 +29,14 @@ def _footage_waiting():
         return any(e["id"] not in FOOTAGE_USED for e in FT.ready())
     except Exception:
         return False
+
+def launch_posts(date):
+    """{'19:00': entry} of the launch campaign (content/launch.yaml) for this day."""
+    try:
+        d = load_yaml("launch.yaml") or {}
+    except Exception:
+        return {}
+    return {str(p["slot"]): p for p in d.get("posts", []) if str(p["date"]) == str(date)}
 
 def _pick(rng, lst, n=1, avoid=()):
     pool = [t for t in lst if t.lower() not in [x.lower() for x in avoid]]
@@ -65,7 +73,7 @@ ENGAGE_LINES = ["Which stop would you hit first? Tell us below 👇 Then save th
 
 def caption(cfg, typ, text, extra_tag=None, cta=None, credit=None, loc=None, rng=None):
     b = cfg["brand"]
-    if cfg.get("all_carousels", True) and rng is not None:
+    if cfg.get("all_carousels", True) and rng is not None and typ != "launch":      # launch posts ask their own question
         text = f"{text}\n\n{rng.choice(ENGAGE_LINES)}"
     if credit:
         text = f"{text}\n\n📷 {credit}"
@@ -146,7 +154,11 @@ class DayBuilder:
             end = dt.date.fromisoformat(str(pr["end"])); left = (end - self.date).days
             when = "Last day!" if left <= 0 else ("Ends tomorrow." if left == 1 else f"Ends {end.strftime('%b')} {end.day}.")
             text = f"{text}\n\n🎄🔥 Holiday {pr['name'].title()}: up to US${pr['amount']} off with code {pr['code']} at checkout. {when} {pr.get('terms', '')}".rstrip()
-        return caption(self.cfg, typ, text, extra_tag, cta, credit, loc, self.rng)
+        out = caption(self.cfg, typ, text, extra_tag, cta, credit, loc, self.rng)
+        ph = self.cfg["brand"].get("phone") or {}
+        if ph and str(self.date) >= str(ph.get("from", "0000")) and ph["number"] not in out:          # Winston answers calls since January 1, 2027
+            out = out.replace("\n💬 WhatsApp Winston, 24/7:", f"\n📞 Call Winston, 24/7: {ph['number']}\n💬 WhatsApp Winston, 24/7:", 1)
+        return out
 
     def cover_photo(self, post, text="", theme="road", place=None):
         """Every cover must be a real Jamaica photo that fits the post. Own labelled photos and checked web photos, from the most specific
@@ -622,6 +634,39 @@ class DayBuilder:
         cl = self.rng.choice(story.CLOSE_GENERAL)
         return [(T.posterfull(Q.DOCS / e["cover"]), 1350), (T.slide(2, 3, ph, pb, alt=True), 1350), (T.slide(3, 3, cl[0], cl[1], alt=False, cta=True), 1350)]
 
+    def launch(self, post, e):
+        """A launch campaign post (content/launch.yaml): a real photo cover, then short slides; a slide can show a screenshot in a phone."""
+        def note(ph):                                     # like every other slide photo: not used again for months
+            self.led.record(ph.keys(), ph.hash, self.today, ph.source, ph.series)
+            post.setdefault("photos_extra", []).append({"id": ph.id, "name": ph.name})
+        ph = None
+        for q in (e.get("photo") or e["h"], "Jamaica coastline", "Jamaica countryside road", "Jamaica beach"):
+            ph = self.cover_photo(post, q, "road")
+            if ph: break
+        if not ph:
+            ph = self.pk._own("car", exterior=True)       # a launch post is never dropped: one of our own cars on the cover
+            if ph: self.photo_flags(post, ph)
+        if not ph:
+            return None
+        post["flags"] = [f for f in post["flags"] if not f.startswith("NO COVER PHOTO")]
+        slides = [list(s) for s in e["slides"]]; total = len(slides) + 2
+        pages = [(T.ccover(ph.path, e["k"], e["h"], e["sub"]), 1350)]
+        for i, s in enumerate(slides + [list(e["close"])]):
+            last = i == len(slides); pic = ROOT / "content" / "launch" / s[2] if len(s) > 2 else None
+            if pic and pic.exists():
+                post["shots"] = True; pages.append((T.shot(pic, i + 2, total, s[0], s[1]), 1350)); continue
+            if pic:
+                post["flags"].append(f"Screenshot {s[2]} is missing: that slide has no screenshot")
+            x = story._matched(self, post, f"{s[0]} {s[1]}") or story._backdrop(self, post, f"{s[0]} {s[1]}", "journey")
+            pages.append((T.photoslide(x.path, i + 2, total, s[0], s[1], cta=last) if x else T.slide(i + 2, total, s[0], s[1], alt=bool(i % 2), cta=last), 1350))
+        post["copy_text"] = e["text"]; post["hook_line"] = e["h"]; post["beat_lines"] = [s[0] for s in slides]
+        post["alt"] = f"{e['h']} {e['sub'].split(' Swipe')[0]}"
+        post["caption"] = self.cap(post, "launch", e["text"], credit=credit_for(ph))
+        if e.get("hold"):
+            post["flags"].insert(0, "⚠ " + e["hold"])
+        post["story_done"] = True
+        return pages
+
     def journey(self, post):
         """A short human story (fly down, book a car, visit grandma...) told as a swipeable post with a real Jamaica photo on every slide."""
         js = load_yaml("journeys.yaml")["journeys"]
@@ -864,10 +909,10 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
         _cf = load_yaml("campaign_fleet.yaml"); camp = _cf["campaign"] if date >= dt.date.fromisoformat(str(_cf["campaign"]["start"])) and (not _cf["campaign"].get("end") or date <= dt.date.fromisoformat(str(_cf["campaign"]["end"]))) else None
     except Exception:
         camp = None
-    deal_k = 0
+    deal_k = 0; launch = launch_posts(date)
     promo = promo_mod.active(date); pslots = (promo or {}).get('slots', [5]); is_promo = False
     events = upcoming_events(b.moments, date); ev_slots = cfg.get("event_slots", [8, 11]); cur = (mom, left)
-    for idx, typ0 in enumerate(pattern):
+    for idx, typ0 in sorted(enumerate(pattern), key=lambda x: cfg["slots"][x[0]] not in launch):      # the launch post picks its photos first
         if "|" in typ0:
             opts = typ0.split("|"); typ0 = opts[(date.toordinal() + idx) % len(opts)]
         hhmm = cfg["slots"][idx]
@@ -880,7 +925,13 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
         if config.out_of_time(margin=reserve):          # minutes kept back so the day's Reels still get made
             break                                       # out of time: keep what this day has so far, the next run fills the rest
         typ = typ0; cur = (mom, left); is_promo = False
-        if camp and idx in camp.get("deal_slots", []):
+        if typ0 == "launch" and hhmm not in launch:       # no campaign post planned for this slot
+            if str(date) < str(cfg.get("launch_start", "0000")):
+                continue
+            typ = typ0 = "journey"
+        if hhmm in launch:
+            typ = "launch"
+        elif camp and idx in camp.get("deal_slots", []):
             typ = "deal"; deal_k = camp["deal_slots"].index(idx)
         elif camp and idx == camp.get("deposit_slot") and date.toordinal() % 2 == 0:
             typ = "deposits"
@@ -912,16 +963,23 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             elif t == "moment": pages = b.moment(post, *cur)
             elif t == "journey": pages = b.journey(post)
             elif t == "footage": pages = b.footage(post)
+            elif t == "launch": pages = b.launch(post, launch[hhmm])
             elif t == "spotlight": pages = b.spotlight(post)
             elif t == "guide": pages = b.guide(post)
             elif t == "deal": pages = b.deal(post, post.get("_deal_k", 0))
             elif t == "deposits": pages = b.deposits(post)
             elif t == "offer": pages = b.offer(post, *offer)
             else: pages = b.simple(post, t)
+            if pages is None and t == "launch":
+                break                                   # keep the slot for the launch post: the next run tries again
             if pages is None:
                 nt = FALLBACK.get(t)
                 log.info(f"No fitting photo for a {t} post on {date}: made a {nt} post instead"); SWAPS[0] += 1
                 t = nt; post["type"] = nt; post["id"] = f"{date}_{hhmm.replace(':', '')}_{nt}"
+        if pages is None:
+            b.notes.append(f"⚠ LAUNCH POST MISSING: {date} {hhmm} '{launch[hhmm]['h']}' found no fresh photo. The next run tries again.")
+            config.start_post(None)
+            continue
         if idx in cfg.get("single_slots", []) and len(pages) == 1 and date.toordinal() % 5 < cfg.get("single_days_per_5", 5):
             post["single"] = True                       # a deliberate single-picture post (about 20% of the day), not turned into a carousel
         elif cfg.get("all_carousels", True) and post["type"] != "carousel" and (len(pages) == 1 or post.get("story_done")):
@@ -1015,7 +1073,7 @@ def run(cfg, picker=None, led=None, render=True, days=None):
         # a day that already exists keeps its posts; only its empty slots still ahead are filled (posts skipped earlier get another try)
         gone = set() if cfg.get("draft_past_slots_today") else {s for s in cfg["slots"] if dt.datetime.fromisoformat(f"{d}T{s}:00").replace(tzinfo=now.tzinfo) <= now}
         skip = {p["slot"][11:16] for p in keep} | gone
-        if len(skip) >= len(cfg["slots"]):
+        if set(cfg["slots"][: cfg["posts_per_day"]]) <= skip:
             continue
         picker.today = d; led_today = d
         posts = generate_day(cfg, led, picker, d, now, render, notes, skip=skip)

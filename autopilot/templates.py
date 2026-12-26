@@ -209,6 +209,16 @@ def photoslide(path, n, t, h, b, cta=False, pos="50% 50%"):
                 f'<div style="width:110px;height:9px;border-radius:6px;background:{Y}"></div>'
                 f'<div style="font-size:38px;line-height:1.3;color:{C}">{E(b)}</div>{ctab}</div>', 1350, K, C)
 
+def shot(path, n, t, h, b):
+    """Carousel slide: a screenshot of the website or app inside a phone, under the words."""
+    G, Y, C, K = c()
+    return wrap(rings(Y, .12) + f'<div style="position:absolute;left:64px;right:64px;top:56px">{mark(C, f"{n}/{t}", "rgba(241,236,224,.6)")}</div>'
+                f'<div style="position:absolute;left:64px;right:64px;top:180px;display:flex;flex-direction:column;gap:18px">'
+                f'<h1 style="margin:0;{HD};font-size:{min(fs(h, 92), 92)}px;line-height:1;color:{C}">{hl(h, Y)}</h1>'
+                f'<div style="font-size:36px;line-height:1.3;color:{C}">{E(b)}</div></div>'
+                f'<div style="position:absolute;left:270px;width:540px;top:520px;height:900px;background:{K};border-radius:64px;padding:20px 20px 0;box-shadow:0 24px 60px rgba(0,0,0,.45);box-sizing:border-box">'
+                f'<div style="width:100%;height:100%;border-radius:46px 46px 0 0;overflow:hidden;background:#fff"><img src="file://{path}" style="width:100%;display:block"></div></div>', 1350, G, C)
+
 def versus(k, h, them, us):
     G, Y, C, K = c()
     no = f'<svg viewBox="0 0 24 24" width="48" height="48" style="flex:none"><circle cx="12" cy="12" r="12" fill="#B33A3A"/><path d="M8 8l8 8M16 8l-8 8" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>'
