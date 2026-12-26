@@ -1,60 +1,76 @@
 {
- "elapsed_min": 8.3,
+ "elapsed_min": 5.8,
  "times": {
-  "download pixabay": {
-   "count": 338,
-   "secs": 125
+  "post launch": {
+   "count": 3,
+   "secs": 131
   },
-  "post deal": {
-   "count": 2,
-   "secs": 89
+  "post car_hero": {
+   "count": 1,
+   "secs": 62
   },
   "search wikimedia": {
-   "count": 239,
-   "secs": 83
-  },
-  "search pixabay": {
-   "count": 273,
-   "secs": 77
-  },
-  "download wikimedia": {
-   "count": 88,
-   "secs": 31
-  },
-  "download drive": {
-   "count": 33,
-   "secs": 25
-  },
-  "search openverse": {
-   "count": 293,
-   "secs": 21
+   "count": 120,
+   "secs": 49
   },
   "reels": {
+   "count": 3,
+   "secs": 46
+  },
+  "post journey": {
    "count": 1,
-   "secs": 13
+   "secs": 42
+  },
+  "search pixabay": {
+   "count": 141,
+   "secs": 41
+  },
+  "post deal": {
+   "count": 1,
+   "secs": 34
+  },
+  "download pixabay": {
+   "count": 75,
+   "secs": 29
+  },
+  "download drive": {
+   "count": 37,
+   "secs": 27
+  },
+  "search openverse": {
+   "count": 141,
+   "secs": 21
+  },
+  "download wikimedia": {
+   "count": 51,
+   "secs": 17
   },
   "search unsplash": {
-   "count": 25,
-   "secs": 8
+   "count": 34,
+   "secs": 12
   },
   "render pictures": {
-   "count": 10,
-   "secs": 2
+   "count": 35,
+   "secs": 7
   },
   "download unsplash": {
-   "count": 4,
-   "secs": 2
+   "count": 8,
+   "secs": 4
+  },
+  "download local": {
+   "count": 48,
+   "secs": 1
   },
   "download openverse": {
    "count": 3,
-   "secs": 1
+   "secs": 0
   },
-  "download local": {
-   "count": 47,
-   "secs": 1
+  "post footage": {
+   "count": 1,
+   "secs": 0
   },
   "art director checks": {
-   "count": 1,
+   "count": 3,
    "secs": 0
   }
  },
@@ -62,30 +78,26 @@
   "ok": 0,
   "fail": 1,
   "limit": 0,
-  "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-flash-lite-latest, gemini-3.8-flash",
-  "last_error": "gemini-3.5-flash-lite \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can al",
-  "errors": [
-   "gemini-3.5-flash-lite \u2192 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can al"
-  ],
   "streak": 1,
   "secs": 0
  },
  "clip": {
-  "checked": 52,
-  "refused": 17,
+  "checked": 24,
+  "refused": 4,
   "why": {
-   "car show": 2,
-   "showroom": 11,
-   "race": 1,
-   "snow": 3
+   "insect": 1,
+   "gift bow": 2,
+   "car show": 1
   }
  },
  "plates": {
-  "photos": 32,
-  "plates": 9
+  "photos": 20,
+  "plates": 2
  },
  "run": "draft",
  "days_done": [
-  "2026-12-27"
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28"
  ]
 }
