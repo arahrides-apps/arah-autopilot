@@ -635,16 +635,16 @@ class DayBuilder:
         return [(T.posterfull(Q.DOCS / e["cover"]), 1350), (T.slide(2, 3, ph, pb, alt=True), 1350), (T.slide(3, 3, cl[0], cl[1], alt=False, cta=True), 1350)]
 
     # launch posts: what a slide says -> which of our own unused photos may stand behind it (matched on the photo's name and label)
-    LAUNCH_PHOTOS = [(r"waterfall", r"falls|waterfall"), (r"\briver", r"rio.?grande|river|rafting"), (r"beach day|white sand", r"beach|lime.?cay|cove"), (r"the mountains|green hills", r"blue mountains|mountain|hills"),
+    LAUNCH_PHOTOS = [(r"blue lagoon", r"blue.?lagoon"), (r"holland bamboo", r"holland.?bamboo"), (r"waterfall", r"falls|waterfall"), (r"\briver", r"rio.?grande|river|rafting"), (r"beach day|white sand", r"beach|lime.?cay|cove"), (r"the mountains|green hills", r"blue mountains|mountain|hills"),
                      (r"portland|boston bay|reach falls|frenchman", r"frenchmans?.?cove|reach.?falls|blue.?lagoon|rio.?grande|winifred|monkey.?island|port.?antonio"),
                      (r"negril|west end", r"negril"), (r"blue mountain", r"blue mountains"), (r"south coast|ys falls|treasure", r"holland bamboo|ys.?falls|treasure|black river"),
                      (r"bob|reggae|nine mile|playlist", r"bob marley"), (r"jerk", r"jerk chicken|chicken_on_grill"), (r"\bboat|on the water|by sea\b", r"lime.?cay.*(boat|float|drone)|\bboat"),
-                     (r"airport|land|fly|flight|bags|pick up|pickup", r"airport"), (r"kingston", r"devon.?house|new kingston|kingston"), (r"montego|hotel", r"doctors.?cave|hip strip|resort"),
+                     (r"airport|\bland\b|\blanding|fly|flight|bags|pick up|pickup", r"airport"), (r"kingston", r"devon.?house|new kingston|kingston"), (r"montego|hotel", r"doctors.?cave|hip strip|resort"),
                      (r"family|grandma|together|people|group|friends|arahpro|driver|who is|your turn|welcome|local", r"dad|mom|friends|family|\bpeople\b|women"),
                      (r"road|drive|rush|leave early|plan|car\b|cars\b|choose", r"road|holland bamboo|blue mountains"), (r"sunrise|night|tonight|2:00|sleep|january 1|2027", r"sunset|sunrise|sun\b"),
                      (r"mountain", r"mountain|hills"), (r"cool off|swim|beach|coast", r"beach|falls|river|cove|lagoon")]
-    LAUNCH_NAMED = r"portland|boston bay|reach falls|frenchman|negril|blue mountain|south coast|ys falls|bob marley|nine mile|kingston|montego|ocho rios"
-    LAUNCH_MOOD = r"lime.?cay|hammock|swing|spbridge|beach|cove|falls|lagoon|rio.?grande|sunset|road trip|open_road|friends|dad|mom"
+    LAUNCH_NAMED = r"blue lagoon|holland bamboo|waterfall|\briver|the mountains|beach day|portland|boston bay|reach falls|frenchman|negril|blue mountain|south coast|ys falls|bob marley|nine mile|kingston|montego|ocho rios"
+    LAUNCH_MOOD = r"lime.?cay|hammock|swing|spbridge|beach|cove|falls|lagoon|rio.?grande|sunset|road trip|open_road|friends|dad|mom|river|waterfall|mountain|bamboo|people|negril|hip strip|new kingston|salem|runaway bay"
 
     def own_photo(self, post, rx, words, checks=5):
         """One of our own photos, not used before, whose name or label matches rx; the best quality and people first. Photos labelled by the computer are looked at by the AI first."""
@@ -659,13 +659,16 @@ class DayBuilder:
                 if not m or m.get("kind") != "scenery" or m.get("quality", 0) < 3 or it["id"] in self.pk.tried:
                     continue
                 txt = re.sub(r" - Jamaica Tourist Board photo.*", "", m.get("about") or "") + " " + it["name"].replace("_", " ")
+                spot = re.sub(r"\s*[(|].*", "", m.get("about") or it["name"]).strip().lower()       # one photo of a spot per post
+                if spot in post.setdefault("_spots", []):
+                    continue
                 if not re.search(rx, txt + " " + it["name"], re.I) or re.search(r"selfie|behind-the-scenes|carnival|tennis|cup\b|shower|upside down|christmas|fashion|smok|horse|race", txt, re.I):
                     continue
                 if m.get("auto") and float(m.get("confidence") or 0) < .8 and "placed by GPS" not in txt:
                     continue
                 if self.led.blocked(["name:" + it["name"], it["id"]], None, self.today, self.cfg):
                     continue
-                got.append((bool(m.get("auto")), not m.get("people"), -m["quality"], self.rng.random(), src, it, m))
+                got.append((bool(m.get("auto")), not m.get("people"), -m["quality"], self.rng.random(), src, it, dict(m, _spot=spot)))
         got.sort(key=lambda g: g[:4])
         keep = self.pk.cfg; self.pk.cfg = dict(keep, photos=dict(keep["photos"], near_duplicate_distance=7))     # only a real look-alike is held back
         try:
@@ -683,6 +686,7 @@ class DayBuilder:
                     self.led.data["photos"].pop(ph.id, None)
                     if ph.path in self.pk.picked: self.pk.picked.remove(ph.path)      # turned down: not in the Reel either
                     continue
+                post["_spots"].append(m["_spot"])
                 return ph
         finally:
             self.pk.cfg = keep
@@ -695,7 +699,7 @@ class DayBuilder:
                 if ph: return ph
                 if re.search(self.LAUNCH_NAMED, words, re.I):   # it names a place we have no fresh photo of: never show somewhere else
                     return None
-        return self.own_photo(post, self.LAUNCH_MOOD, "")
+        return self.own_photo(post, self.LAUNCH_MOOD, "", checks=8)
 
     def launch(self, post, e):
         """A launch campaign post (content/launch.yaml): a real photo cover, then short slides; a slide can show a screenshot in a phone."""
@@ -1101,7 +1105,7 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
             log.warning("photo credits not added: %s", e)
         if len(post["caption"]) > 2200 or post["caption"].count("#") > 5:
             raise ValueError("caption rules broken for " + post["id"])
-        post.pop("story_done", None)
+        post.pop("story_done", None); post.pop("_spots", None)
         post["status"] = "pending"
         posts.append(post)
         if post.get("footage") and post["type"] != "footage":     # your clip could not be used here: keep it for the next slot
