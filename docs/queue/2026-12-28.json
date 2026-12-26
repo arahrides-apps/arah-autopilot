@@ -2,6 +2,54 @@
  "date": "2026-12-28",
  "posts": [
   {
+   "id": "2026-12-28_0000_car_hero",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T00:00:00-05:00",
+   "type": "car_hero",
+   "flags": [
+    "1 of 6 slides have photos",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2026-12-28/2026-12-28_0000_car_hero_1.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_2.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_3.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_4.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_5.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_6.jpg"
+   ],
+   "_deal_k": 0,
+   "photo": {
+    "id": "drive:1k2-UV5uvcwPd3b_nY99dpYa74YCig9kD",
+    "name": "b41dbce0-f672-4934-a90a-71d50918f2dc",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Early start. Longer day. 🚗\n\nPick up early. Explore more.",
+   "alt": "A rental car in Jamaica. Early start. Longer day. (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Early start. Longer day. 🚗\n\nPick up early. Explore more.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Tokumeigakarinoaoshima, Wikimedia Commons (CC BY-SA 4.0); Photo by Oq10pass, Wikimedia Commons (CC0); Photo by AIMHO'S REBELLION 8490s, Wikimedia Commons (CC BY-SA 4.0); Photo by Dhaval Surana, Wikimedia Commons (CC BY 4.0)\n\n#OchoRios #SelfDriveJamaica #DiscoverTheRealJamaica #CarRentalJamaica #RentACarJamaica",
+   "beat_lines": [
+    "Choose your ride.",
+    "Pick your route.",
+    "Pick it up.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/578474db8dfbabd1_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/0abd0afa059371e5_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/f94bfdc1ba25883f_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/eee7c705869688d8.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/813376ddc0423085_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/059ae030a0274632.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2026-12-28/2026-12-28_0000_car_hero_story.jpg"
+  },
+  {
    "id": "2026-12-28_1400_footage",
    "date": "2026-12-28",
    "slot": "2026-12-28T14:00:00-05:00",
@@ -31,6 +79,67 @@
    "reel_kind": "your own footage, edited",
    "reel": "footage/montage-coast-drive-2026-12-24.mp4",
    "trial_reel": true
+  },
+  {
+   "id": "2026-12-28_1900_launch",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T19:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "⚠ Art director check: photo not from Jamaica; box or label covering a number plate. Look closely before approving.",
+    "Number plate visible (kept sharp on purpose)",
+    "Storyboard: 1. “Guess who is getting a new voice?” (photo) → 2. “You know him on WhatsApp.” (photo) → 3. “Now he is learning something new.” (photo) → 4. “Book in minutes on ArahRides.com” (photo) → end card (book at arahrides.com)",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app)."
+   ],
+   "images": [
+    "media/2026-12-28/2026-12-28_1900_launch_1.jpg",
+    "media/2026-12-28/2026-12-28_1900_launch_2.jpg",
+    "media/2026-12-28/2026-12-28_1900_launch_3.jpg",
+    "media/2026-12-28/2026-12-28_1900_launch_4.jpg"
+   ],
+   "photo": {
+    "id": "local:arah_listing_262_1_cadillac-escalade",
+    "name": "arah_listing_262_1_cadillac-escalade",
+    "source": "local",
+    "credit": "Arah Rides"
+   },
+   "photos_extra": [
+    {
+     "id": "drive:1y22Uz1Sz7DNlqOv9UbX7Xc2TUHdyYdub",
+     "name": "DJI_0668"
+    },
+    {
+     "id": "drive:1dLxQoJ2OwjKKVwiAxP97-Eq-O7naDVDa",
+     "name": "DJI_0534"
+    },
+    {
+     "id": "drive:1BWm4lgY-wvO_asjlciJDvplBfwYeou33",
+     "name": "img0024"
+    }
+   ],
+   "copy_text": "Guess who is getting a new voice? 📞\n\nYou know Winston, our virtual assistant, from WhatsApp. On January 1 he does something new.",
+   "hook_line": "Guess who is getting a new voice?",
+   "beat_lines": [
+    "You know him on WhatsApp.",
+    "Now he is learning something new."
+   ],
+   "alt": "Guess who is getting a new voice? You already know his name. (carousel: swipe for more)",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "Guess who is getting a new voice? 📞\n\nYou know Winston, our virtual assistant, from WhatsApp. On January 1 he does something new.\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#SangsterAirport #CarRentalJamaica #ArahRides #JamaicaRoadTrip #VisitJamaica",
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/5bc850a9607fd390.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/37a984497a3b72da.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/10c3c1452710360e.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/28ccdff6e9e19d67.jpg"
+   ],
+   "status": "pending",
+   "reel_kind": "hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-28/2026-12-28_1900_launch.mp4",
+   "trial_reel": false
   }
  ]
 }
