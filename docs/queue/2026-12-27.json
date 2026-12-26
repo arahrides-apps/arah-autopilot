@@ -261,6 +261,51 @@
    "reel_format": "price story"
   },
   {
+   "id": "2026-12-27_1900_launch",
+   "date": "2026-12-27",
+   "slot": "2026-12-27T19:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "⚠ Art director check: model year shown. Look closely before approving.",
+    "Number plate visible (kept sharp on purpose)",
+    "Left out a photo that did not match: The South Coast. YS Falls, Black River and Treasure Beach.",
+    "1 of 6 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-27/2026-12-27_1900_launch_1.jpg",
+    "media/2026-12-27/2026-12-27_1900_launch_2.jpg",
+    "media/2026-12-27/2026-12-27_1900_launch_3.jpg",
+    "media/2026-12-27/2026-12-27_1900_launch_4.jpg",
+    "media/2026-12-27/2026-12-27_1900_launch_5.jpg",
+    "media/2026-12-27/2026-12-27_1900_launch_6.jpg"
+   ],
+   "photo": {
+    "id": "drive:1TzyoCvptPy_7zl6paEfvsPr6cnAZXfI0",
+    "name": "white_corolla_cross_front_highway_a",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Where will you drive first in 2027? 🇯🇲\n\nPortland, Negril, the Blue Mountains or the South Coast? Tell us your first stop.",
+   "hook_line": "Where will you drive first in 2027?",
+   "beat_lines": [
+    "Portland.",
+    "Negril.",
+    "The Blue Mountains.",
+    "The South Coast."
+   ],
+   "alt": "Where will you drive first in 2027? Pick one. (carousel: swipe for more)",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "caption": "Where will you drive first in 2027? 🇯🇲\n\nPortland, Negril, the Blue Mountains or the South Coast? Tell us your first stop.\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by halfpintohoney on Pixabay\n\n#NormanManleyAirport #JamaicaRentalCar #ArahRides #VisitJamaica #TravelJamaica",
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/e222fafa10238e49.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/pixabay/6057b383bdf99e5f_noplate.jpg"
+   ],
+   "status": "pending"
+  },
+  {
    "id": "2026-12-27_2000_footage",
    "date": "2026-12-27",
    "slot": "2026-12-27T20:00:00-05:00",
