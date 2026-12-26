@@ -333,10 +333,33 @@ def _in_queue():
             pass
     return used
 
+def theme_of(fid):
+    """'montage-coast-drive-2026-12-22' -> 'coast-drive'; other edits are their own theme (one Drive clip = one edit)."""
+    import re
+    m = re.match(r"montage-(.+)-\d{4}-\d{2}-\d{2}$", fid or "")
+    return m.group(1) if m else (fid or "")
+
+def themes_taken(before=None, days=90):
+    """{theme: date} of footage Reels posted, or still waiting in the queue, in the last `days` days: the same video idea is not shown again."""
+    import datetime as dt
+    try: pub = json.loads((DOCS / "published.json").read_text())
+    except Exception: pub = {}
+    since = str(dt.date.today() - dt.timedelta(days=days)); out = {}
+    for f in (DOCS / "queue").glob("*.json"):
+        try: d = json.loads(f.read_text())
+        except Exception: continue
+        for p in d.get("posts", d) if isinstance(d, dict) else d:
+            st = (pub.get(p.get("id")) or {}).get("status")
+            if p.get("footage") and p["date"] >= since and st not in ("skipped", "rejected", "failed"):
+                try: no = json.loads((DOCS / "decisions" / (p["id"] + ".json")).read_text()).get("decision") == "reject"
+                except Exception: no = False
+                if not no: out[theme_of(p["footage"])] = max(p["date"], out.get(theme_of(p["footage"]), ""))
+    return out
+
 def ready():
-    """Edits that are not in a post yet, oldest first."""
-    used = _in_queue()
-    return [e for e in _load() if e.get("id") not in used and (DOCS / e.get("video", "")).exists()]
+    """Edits that are not in a post yet and do not repeat a video idea of the last 90 days, oldest first."""
+    used = _in_queue(); taken = themes_taken()
+    return [e for e in _load() if e.get("id") not in used and theme_of(e.get("id")) not in taken and (DOCS / e.get("video", "")).exists()]
 
 
 def run(cfg):

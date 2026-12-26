@@ -95,9 +95,9 @@ def text_for(service, p, caption):
     return lead + end
 
 def build(service, channel_id, p, caption, base, as_reel):
-    if service == "instagram" and not (as_reel and p.get("reel")):
+    if service == "instagram" and p.get("story") and not (as_reel and p.get("reel")):
         assets = [{"image": {"url": base + p["story"]}}]
-    elif as_reel and p.get("reel"):
+    elif p.get("reel") and (as_reel or service == "instagram"):
         assets = [{"video": {"url": base + p["reel"]}}]
     else:
         assets = [{"image": {"url": base + i}} for i in p["images"][:MAX_IMAGES[service]]]
@@ -152,7 +152,7 @@ def share_due(cfg, now, posts, decisions, pub, base, session=None, dry_run=False
             e = done.setdefault(p["id"], {}).get(s, {})
             if e.get("status") in ("shared", "unsure") or e.get("tries", 0) >= 3:
                 continue
-            if s == "instagram" and not p.get("story") and not (as_reel and p.get("reel")):
+            if s == "instagram" and not p.get("story") and not p.get("reel"):
                 continue                                  # drafted before Story pictures existed
             if dry_run:
                 out.append(f"DRY RUN would share {p['id']} on {LABEL[s]}: {text_for(s, p, caption)[:90]!r}"); continue

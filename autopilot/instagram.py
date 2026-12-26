@@ -172,6 +172,11 @@ def refresh_token(cfg):
 def due_posts(cfg, now, posts, decisions, pub):
     """Yield (post, caption) for approved, due, unpublished posts inside the grace window, oldest first. Also reports what was skipped."""
     grace = dt.timedelta(hours=cfg["publish_grace_hours"]); out = []; skipped = []
+    from .footage import theme_of                 # a video idea already posted in the last 90 days is not posted again, even when approved
+    shown = {}
+    for q in posts:
+        if q.get("footage") and pub.get(q["id"], {}).get("status") == "published" and q["date"] >= str(now.date() - dt.timedelta(days=90)):
+            shown.setdefault(theme_of(q["footage"]), q["date"])
     for p in sorted(posts, key=lambda x: x["slot"]):
         d = decisions.get(p["id"])
         st = pub.get(p["id"], {}).get("status")
@@ -188,6 +193,11 @@ def due_posts(cfg, now, posts, decisions, pub):
             continue
         if not d or d["decision"] != "approve":
             continue
+        if p.get("footage") and theme_of(p["footage"]) in shown:
+            if st != "skipped":
+                skipped.append((p["id"], "skipped", f"repeat: this video was already posted on {shown[theme_of(p['footage'])]}"))
+            continue
+        if p.get("footage"): shown[theme_of(p["footage"])] = p["date"]
         out.append((p, d.get("caption") or p["caption"]))
     # late posts go out one at a time, at least 30 minutes apart, so the feed is not flooded
     gap = dt.timedelta(minutes=cfg.get("late_gap_minutes", 30))
