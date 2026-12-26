@@ -1,41 +1,41 @@
 {
- "elapsed_min": 13.2,
+ "elapsed_min": 15.0,
  "times": {
   "download pixabay": {
-   "count": 1282,
-   "secs": 282
+   "count": 1229,
+   "secs": 349
   },
   "post launch": {
    "count": 3,
-   "secs": 191
-  },
-  "reels": {
-   "count": 3,
-   "secs": 120
+   "secs": 264
   },
   "post car_hero": {
    "count": 1,
-   "secs": 108
+   "secs": 143
   },
   "search pixabay": {
    "count": 311,
-   "secs": 70
+   "secs": 82
   },
   "download drive": {
-   "count": 91,
-   "secs": 51
+   "count": 112,
+   "secs": 82
   },
-  "download wikimedia": {
-   "count": 97,
-   "secs": 33
+  "reels": {
+   "count": 3,
+   "secs": 68
   },
   "search wikimedia": {
-   "count": 117,
-   "secs": 33
+   "count": 119,
+   "secs": 54
+  },
+  "download wikimedia": {
+   "count": 68,
+   "secs": 34
   },
   "search openverse": {
    "count": 311,
-   "secs": 18
+   "secs": 21
   },
   "render pictures": {
    "count": 25,
@@ -46,40 +46,40 @@
    "secs": 4
   },
   "download local": {
-   "count": 49,
+   "count": 47,
    "secs": 1
   },
   "download openverse": {
-   "count": 3,
-   "secs": 1
+   "count": 1,
+   "secs": 0
   }
  },
  "ai": {
-  "ok": 49,
+  "ok": 54,
   "fail": 1,
   "limit": 0,
   "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite",
   "model": "gemini-3.5-flash-lite",
   "streak": 0,
-  "secs": 53,
-  "read": 33
+  "secs": 60,
+  "read": 46,
+  "cached": 1
  },
  "clip": {
-  "checked": 75,
-  "refused": 21,
+  "checked": 66,
+  "refused": 26,
   "why": {
-   "drawing": 2,
-   "insect": 1,
    "gift bow": 2,
-   "showroom": 12,
-   "car show": 2,
+   "showroom": 19,
+   "car show": 1,
    "race": 1,
-   "snow": 1
+   "snow": 1,
+   "animal close-up": 2
   }
  },
  "plates": {
-  "photos": 25,
-  "plates": 12
+  "photos": 23,
+  "plates": 15
  },
  "run": "draft",
  "days_done": [

@@ -359,6 +359,74 @@
    "reel_format": "price story"
   },
   {
+   "id": "2026-12-26_1900_launch",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T19:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "⚠ Art director check: No car is shown in the image for a car rental company. Look closely before approving.",
+    "Storyboard: 1. “Something new is coming.” (photo) → 2. “We have been busy.” (photo) → 3. “Easier to reach.” (photo) → 4. “Easier to book.” (photo) → end card (book at arahrides.com)",
+    "No music on this Reel: add a trending sound in the Instagram app after it posts (cuts are on a 120 BPM beat, so most trending sounds line up).",
+    "Goes out as a Reel (hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app)."
+   ],
+   "images": [
+    "media/2026-12-26/2026-12-26_1900_launch_1.jpg",
+    "media/2026-12-26/2026-12-26_1900_launch_2.jpg",
+    "media/2026-12-26/2026-12-26_1900_launch_3.jpg",
+    "media/2026-12-26/2026-12-26_1900_launch_4.jpg",
+    "media/2026-12-26/2026-12-26_1900_launch_5.jpg"
+   ],
+   "photo": {
+    "id": "drive:1HuzONahgfbzCde-DwVtg52PxlUxn7t7i",
+    "name": "026_JTB_Spring_2025_Kingston_Lime_Cay_Romance_Hands_Beach",
+    "source": "drive",
+    "credit": "Photo: Jamaica Tourist Board"
+   },
+   "photos_extra": [
+    {
+     "id": "drive:15n_Uj6hQfAjVRSisQ8Pgeu8pP4-jRXzE",
+     "name": "DoctorsCaveBeach0167"
+    },
+    {
+     "id": "drive:17WNAXeKjfS12iHKu656pvtKid2eSmtie",
+     "name": "DoctorsCaveBeach6342"
+    },
+    {
+     "id": "drive:1hmpf9pqHmyQCGxrCIpSXsLig3N3fCb7L",
+     "name": "ReachFalls4578"
+    },
+    {
+     "id": "drive:17tki2obwYtQLCOxZQRh4AfZoaZOu0MFt",
+     "name": "012_JTB_Spring_2025_Kingston_Lime_Cay_Boat"
+    }
+   ],
+   "slide_reel": false,
+   "copy_text": "Something new is coming to Arah Rides. 👀\n\nSame Jamaican welcome, easier ways to book. The first surprise lands on January 1. What do you think it is?",
+   "hook_line": "Something new is coming.",
+   "beat_lines": [
+    "We have been busy.",
+    "Easier to reach.",
+    "Easier to book."
+   ],
+   "alt": "Something new is coming. Big changes at Arah Rides. (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "Something new is coming to Arah Rides. 👀\n\nSame Jamaican welcome, easier ways to book. The first surprise lands on January 1. What do you think it is?\n\n📷 Photo: Jamaica Tourist Board\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#MontegoBayJamaica #SelfDriveJamaica #ArahRides #JamaicaVacation #VisitJamaica",
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/c0451d3a6d28657b.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/d9e6dff611f5ef87.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/d8000bc13ad02f40.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/cbb4db50ec69b6a1.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/f0c9e46af7298c75.jpg"
+   ],
+   "status": "pending",
+   "reel_kind": "hook Reel, about 5s-7s, loops: 4 photos + 0 video clips, cuts on a 120 BPM beat, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-26/2026-12-26_1900_launch.mp4",
+   "trial_reel": false
+  },
+  {
    "id": "2026-12-26_2000_footage",
    "date": "2026-12-26",
    "slot": "2026-12-26T20:00:00-05:00",

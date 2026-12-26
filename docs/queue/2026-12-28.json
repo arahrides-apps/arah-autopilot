@@ -2,6 +2,59 @@
  "date": "2026-12-28",
  "posts": [
   {
+   "id": "2026-12-28_0000_car_hero",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T00:00:00-05:00",
+   "type": "car_hero",
+   "flags": [
+    "⚠ Art director check: blurry or dark photo; photo not from Jamaica. Look closely before approving.",
+    "2 of 6 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-28/2026-12-28_0000_car_hero_1.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_2.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_3.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_4.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_5.jpg",
+    "media/2026-12-28/2026-12-28_0000_car_hero_6.jpg"
+   ],
+   "_deal_k": 0,
+   "photo": {
+    "id": "drive:1lWo56nSfI-bu03rUKy5d8Fwq147aUW2Y",
+    "name": "583b43f9-3fc5-4d36-afcf-3b73902779da",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Waterfalls, beaches and a great ride. 🚗\n\nChoose the car you want to drive, then go see Jamaica.",
+   "alt": "A rental car in Jamaica. Waterfalls, beaches and a great ride. (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Waterfalls, beaches and a great ride. 🚗\n\nChoose the car you want to drive, then go see Jamaica.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by David James, Wikimedia Commons (CC BY-SA 4.0); Photo by Tokumeigakarinoaoshima, Wikimedia Commons (CC BY-SA 4.0); Photo by Captainmorlypogi1959, Wikimedia Commons (CC BY-SA 4.0)\n\n#OchoRios #SelfDriveJamaica #DiscoverTheRealJamaica #CarRentalJamaica #JamaicaRoadTrip",
+   "beat_lines": [
+    "Choose your ride.",
+    "Pick your route.",
+    "Pick it up.",
+    "Know the price before you land."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:15w_fFExSHPiDQJi_oCZZLplCqoh1GU2R",
+     "name": "IMG_9060"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b8ef51f02cb021d1.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/578474db8dfbabd1_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/2f6c01626baee90b_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/45476231a47cce4e.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/ff8ca62f1197ffd5.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2026-12-28/2026-12-28_0000_car_hero_story.jpg"
+  },
+  {
    "id": "2026-12-28_1400_footage",
    "date": "2026-12-28",
    "slot": "2026-12-28T14:00:00-05:00",
@@ -31,6 +84,49 @@
    "reel_kind": "your own footage, edited",
    "reel": "footage/montage-coast-drive-2026-12-24.mp4",
    "trial_reel": true
+  },
+  {
+   "id": "2026-12-28_1900_launch",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T19:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "1 of 4 slides have photos",
+    "Goes out as a Reel (launch slides in motion, add a trending sound in the Instagram app).",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2026-12-28/2026-12-28_1900_launch_1.jpg",
+    "media/2026-12-28/2026-12-28_1900_launch_2.jpg",
+    "media/2026-12-28/2026-12-28_1900_launch_3.jpg",
+    "media/2026-12-28/2026-12-28_1900_launch_4.jpg"
+   ],
+   "photo": {
+    "id": "drive:1D3Jan_oEAHOX3IfIvuCeL7BNvujOFJNY",
+    "name": "a8546fb0-ce3f-41b3-92d4-acd6de5d6e3d",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "slide_reel": true,
+   "copy_text": "Guess who is getting a new voice? 📞\n\nYou know Winston, our virtual assistant, from WhatsApp. On January 1 he does something new.",
+   "hook_line": "Guess who is getting a new voice?",
+   "beat_lines": [
+    "You know him on WhatsApp.",
+    "Now he is learning something new."
+   ],
+   "alt": "Guess who is getting a new voice? You already know his name. (carousel: swipe for more)",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "Guess who is getting a new voice? 📞\n\nYou know Winston, our virtual assistant, from WhatsApp. On January 1 he does something new.\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#SangsterAirport #SelfDriveJamaica #ArahRides #JamaicaItinerary #TravelJamaica",
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/9f0868cf869ebda6.jpg"
+   ],
+   "status": "pending",
+   "reel_kind": "launch slides in motion, add a trending sound in the Instagram app",
+   "reel": "media/2026-12-28/2026-12-28_1900_launch.mp4",
+   "trial_reel": false
   }
  ]
 }
