@@ -153,6 +153,7 @@ def web_match(img_emb, refs, min_sim=0.86):
 
 
 # ---------------------------------------------------------------- which AI looks at the pictures: Gemini (GEMINI_API_KEY) or Claude (ANTHROPIC_API_KEY)
+_NO_CLAUDE = []          # why the Claude key was refused this run: Gemini takes over when it has a key
 def ai_provider():
     """('anthropic', key) or ('gemini', key) or (None, None). Claude (Haiku, the cheapest) is used whenever a Claude key exists
     (ANTHROPIC_API_KEY), else Gemini (GEMINI_API_KEY, GOOGLE_API_KEY, or a Gemini key saved under ANTHROPIC_API_KEY: they start with
@@ -166,7 +167,7 @@ def ai_provider():
     a = tidy(os.environ.get("ANTHROPIC_API_KEY"))
     if a.startswith("AIza"):
         g = g or a; a = ""
-    if a and not (g and (os.environ.get("AI_PROVIDER") or "").lower() == "gemini"):
+    if a and not (g and (_NO_CLAUDE or (os.environ.get("AI_PROVIDER") or "").lower() == "gemini")):
         return "anthropic", a
     if g:
         return "gemini", g
@@ -341,6 +342,10 @@ def _ask(parts, max_tokens=600):
             STATS["fail"] += 1
             why = f"Claude did not answer ({r.status_code}): {r.text[:160]}"
             if r.status_code in (401, 403) or re.search(r"credit balance", r.text, re.I):   # wrong key or no credit: stop asking this run
+                _NO_CLAUDE.append(why)
+                if ai_provider()[0] == "gemini":
+                    log.warning("Claude key refused, using Gemini instead: %s", why)
+                    return _ask(parts, max_tokens)
                 _BROKEN.append(why)
             raise RuntimeError(why)
         j = r.json(); u = j.get("usage") or {}
