@@ -3397,5 +3397,11 @@
   "status": "skipped",
   "at": "2026-12-26T11:01:48.041105-05:00",
   "note": "repeat: this video was already posted on 2026-12-16"
+ },
+ "2026-12-26_1400_tip": {
+  "status": "published",
+  "at": "2026-12-26T14:02:10.811123-05:00",
+  "media_id": "webhook",
+  "permalink": ""
  }
 }
