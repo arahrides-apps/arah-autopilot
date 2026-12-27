@@ -401,6 +401,7 @@ class DayBuilder:
 
     def free_car_photos(self, model):
         """How many of our own photos of this model could still be used today."""
+        outside = False
         words, no, n, seen = self._car_words(model), self.CAR_NOT.get(model.lower()) or [], 0, []; rested = False; gap = self.cfg["photos"].get("series_days_cars", 3)
         for src in self.pk.pool:
             try: items = src.list()
@@ -410,8 +411,8 @@ class DayBuilder:
                 if not m or m.get("kind") != "car" or m.get("quality", 0) < 3 or it["name"] in seen or it["id"] in self.pk.tried: continue
                 t = ((m.get("about") or "") + " " + it["name"]).lower().replace("_", " ")
                 if not any(w in t for w in words) or any(w in t for w in no) or self.led.blocked(["name:" + it["name"], it["id"]], None, self.today, self.cfg): continue
-                seen.append(it["name"]); n += 1; rested = rested or self.led.series_age(self.pk._series(it["name"]), self.today) >= gap
-        return n if rested else 0
+                seen.append(it["name"]); n += 1; outside = outside or not self.pk.INTERIOR.search(t); rested = rested or self.led.series_age(self.pk._series(it["name"]), self.today) >= gap
+        return n if rested and outside else 0                      # the cover shows the car from outside
 
     def deal(self, post, k):
         """One car per post, in order from the cheapest daily rate up (then the lowest deposit). A car with no photo is passed to the next one."""
@@ -736,6 +737,7 @@ class DayBuilder:
             except Exception: continue
             for it in items:
                 m = self.pk._meta(it["name"], it)
+                if post.get("_car_cat") and re.match(r"arah_", it["name"]): continue      # a labelled model of another body style never stands in (a 5-seat SUV on a 7-seater post)
                 if not m or m.get("kind") != "car" or not m.get("auto") or m.get("quality", 0) < 3 or it["id"] in self.pk.tried or self.pk.same_shoot(it["name"]):
                     continue
                 if any(r.lower() in it["name"].lower() for r in self.cfg["photos"].get("retired", [])) or self.led.blocked(["name:" + it["name"], it["id"]], None, self.today, self.cfg):
@@ -1174,6 +1176,13 @@ def generate_day(cfg, led, picker, date, now, render=True, notes=None, skip=()):
                 pages = alt; post["raw"] = list(dict.fromkeys(str(x) for x in b.pk.picked))
                 log.info(f"No fitting photo for the planned {hhmm} post on {date}: made it a car deal post instead"); SWAPS[0] += 1
             elif thin: post.clear(); post.update(before)
+            else:                                            # no car photo left either: a short story told with our own Jamaica photos, when it gets at least three
+                b.pk.picked = []
+                for k in ("photos_extra", "beat_lines", "photo", "_deal_k", "_car_kind", "_car_cat", "_car_shots", "story_done"): post.pop(k, None)
+                post["flags"] = []; post.update(type="journey", id=f"{date}_{hhmm.replace(':', '')}_journey")
+                alt = b.expand(post, "journey", b.journey(post), None)
+                if alt and '<img src="file:' in alt[0][0] and n_ph(alt) >= 3:
+                    pages = alt; post["raw"] = list(dict.fromkeys(str(x) for x in b.pk.picked)); SWAPS[0] += 1
         if not pages or '<img src="file:' not in pages[0][0]:
             if not cfg["photos"].get("allow_text_cover", False):        # every post opens on a real photo; no fresh photo = no post (never a text card cover)
                 b.notes.append(f"Skipped the {hhmm} post on {date}: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).")

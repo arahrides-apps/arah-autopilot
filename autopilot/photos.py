@@ -664,8 +664,8 @@ class Picker:
             im = Image.open(dest); w, h = im.size
         except Exception as e:
             log.warning("fetch failed %s: %s", item["id"], e); return None
-        if min(w, h) < self.cfg["photos"]["min_short_side"]:
-            return None
+        if min(w, h) < self.cfg["photos"]["min_short_side"] and not (max(w, h) >= 1500 and min(w, h) >= 700 and src.name in ("local", "drive")):      # a tall phone photo is shrunk to the same height as the rest: it is still sharp enough
+            log.info("skip %s: too small (%sx%s)", item["id"], w, h); return None
         if kind != "car" and too_old_looking(dest):
             log.info("skip %s: black-and-white or sepia look", item["id"]); return None
         if kind != "car" and src.name not in ("drive", "local"):
@@ -694,8 +694,10 @@ class Picker:
                 log.info("skip %s: %s", item["id"], reason); self.__dict__.setdefault("refused", {})[reason] = self.__dict__.setdefault("refused", {}).get(reason, 0) + 1
                 return None
             dest = self._no_plates(dest)                                  # number plates on web photos are removed
-        hv = L.dhash(dest)
-        why = self.led.blocked(["name:" + item["name"], item["id"]], hv, self.today, self.cfg)
+        hv = L.dhash(dest); rule = self.cfg
+        if kind == "car" and _m.get("series"):       # two labelled cars parked in the same yard look alike to the hash (14 apart): only a really identical picture counts as a repeat
+            rule = {**self.cfg, "photos": {**self.cfg["photos"], "near_duplicate_distance": min(8, self.cfg["photos"]["near_duplicate_distance"])}}
+        why = self.led.blocked(["name:" + item["name"], item["id"]], hv, self.today, rule)
         if why:
             log.info("skip %s: %s", item["id"], why); return None
         if not self.cfg["photos"]["allow_people_photos"] and not (kind == "scenery" and self.cfg["photos"].get("allow_people_scenery")) and has_face(dest):
