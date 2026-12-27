@@ -1,0 +1,43 @@
+name: Check Instagram token
+# Posts nothing. Reads how recent posts did (the learning step) and asks Instagram whether this token may publish.
+on:
+  workflow_dispatch:
+concurrency:
+  group: autopilot
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml requests
+      - name: Can this token publish
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          python - <<'PY'
+          from autopilot import config
+          from autopilot.instagram import IG
+          ig = IG(config.load())
+          for label, path, fields in (("account", "me", "user_id,username"), ("publishing", f"{ig.user}/content_publishing_limit", "quota_usage,config")):
+              try:
+                  print(f"::notice::{label} OK: {ig._call('GET', path, fields=fields)}")
+              except Exception as e:
+                  print(f"::error::{label} FAILED: {str(e)[:250]}")
+          PY
+      - name: Learn from recent posts
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          python -m autopilot learn | tee learn.txt
+          echo "::notice::learning: $(tr '\n' ' ' < learn.txt)"
+          rm learn.txt
+          bash scripts/save.sh "Learning results"
