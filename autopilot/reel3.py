@@ -214,7 +214,15 @@ def choose(p, names):
         if q.get("template") and q["id"] != p["id"]: last[q["template"]] = max(last.get(q["template"], ""), q["slot"]); near[q["slot"]] = q["template"]
     near.update({v: k for k, v in MADE.items()}); before = [near[s] for s in sorted(near) if s < p["slot"]][-1:]; after = [near[s] for s in sorted(near) if s > p["slot"]][:1]
     ok = [n for n in names if n not in before + after] or list(names)
-    return min(ok, key=lambda n: (last.get(n, ""), n))
+    order = sorted(ok, key=lambda n: (last.get(n, ""), n))       # longest unused first
+    try:                                                          # a style that does well may jump up to two places
+        from . import learn
+        import datetime as dt
+        s = learn.scores("template", dt.datetime.now(dt.timezone.utc))
+    except Exception:
+        s = {}
+    boost = lambda n: max(-1.0, min(2.5, (s.get(n, 1.0) - 1) * 2.5))
+    return min(order, key=lambda n: (order.index(n) - boost(n), order.index(n)))
 
 def _fonts():
     if os.environ.get("GITHUB_ACTIONS") == "true" and "Anton" not in subprocess.run(["fc-list"], capture_output=True, text=True).stdout:

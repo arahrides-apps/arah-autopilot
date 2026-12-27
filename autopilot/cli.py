@@ -13,7 +13,7 @@ def main(argv=None):
     g = sub.add_parser("generate"); g.add_argument("--days", type=int); g.add_argument("--no-render", action="store_true")
     r = sub.add_parser("regenerate"); r.add_argument("--from", dest="start"); r.add_argument("--no-render", action="store_true"); r.add_argument("--wipe", action="store_true", help="throw away every post not yet published, approved ones too, and start fresh")
     p = sub.add_parser("publish"); p.add_argument("--dry-run", action="store_true"); p.add_argument("--catch-up", action="store_true", help="post every approved due post now, ignoring the 20-minute spacing")
-    sub.add_parser("recaption"); rs = sub.add_parser("resend"); rs.add_argument("--since", required=True, help="e.g. 2026-11-01T08:00 (Jamaica time)"); sub.add_parser("refresh-token"); sub.add_parser("prune"); sub.add_parser("index-photos"); sub.add_parser("status"); tw = sub.add_parser("test-webhook"); tw.add_argument("--reel", action="store_true", help="send a sample reel (media_type REELS + video_url) so Make learns those fields")
+    sub.add_parser("recaption"); sub.add_parser("learn", help="read how our Instagram posts did"); rs = sub.add_parser("resend"); rs.add_argument("--since", required=True, help="e.g. 2026-11-01T08:00 (Jamaica time)"); sub.add_parser("refresh-token"); sub.add_parser("prune"); sub.add_parser("index-photos"); sub.add_parser("status"); tw = sub.add_parser("test-webhook"); tw.add_argument("--reel", action="store_true", help="send a sample reel (media_type REELS + video_url) so Make learns those fields")
     sub.add_parser("music", help="put an instrumental track under every Reel still to go out that has no sound")
     sub.add_parser("footage", help="edit new clips from the Drive folder 'Raw Footage' into Reels (pauses cut, captions, music, end card)")
     a = ap.parse_args(argv)
@@ -33,8 +33,13 @@ def main(argv=None):
         print("\n".join(_sound())); return 0
     if a.cmd == "generate":
         from .generate import run
+        try:                                                 # how our posts did: favours the Reel styles that work
+            from . import learn as _L
+            learned = _L.collect(cfg)
+        except Exception as e:
+            learned = [f"Learning step skipped: {type(e).__name__}: {e}"]
         made, notes = run(cfg, render=not a.no_render, days=a.days)
-        notes = list(notes) + ([] if a.no_render else _sound())
+        notes = list(notes) + ([] if a.no_render else _sound()) + learned
         print("generated:", made or "nothing new"); [print("note:", n) for n in notes]
     elif a.cmd == "regenerate":
         from .regen import run as regen
@@ -77,6 +82,9 @@ def main(argv=None):
         import collections
         c = collections.Counter(m.get("place") or m.get("kind", "?") for m in done.values())
         print("indexed %d new photo(s). By place:" % n, dict(c.most_common(25)))
+    elif a.cmd == "learn":
+        from . import learn as _L
+        print("\n".join(_L.collect(cfg)))
     elif a.cmd == "recaption":
         from .recaption import run as recap
         n = recap(cfg); print(f"rewrote the caption of {n} post(s): new hashtags, search line and location")
