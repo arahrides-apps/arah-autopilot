@@ -3395,8 +3395,8 @@
  },
  "2026-12-26_1100_footage": {
   "status": "skipped",
-  "at": "2026-12-26T11:01:48.041105-05:00",
-  "note": "repeat: this video was already posted on 2026-12-16"
+  "at": "2026-12-27T00:01:02.800116-05:00",
+  "note": "missed its window"
  },
  "2026-12-26_1400_tip": {
   "status": "published",
@@ -3425,6 +3425,17 @@
  "2026-12-26_2200_car_hero": {
   "status": "published",
   "at": "2026-12-26T22:00:34.856747-05:00",
+  "media_id": "webhook",
+  "permalink": ""
+ },
+ "2026-12-26_0000_car_hero": {
+  "status": "rejected",
+  "at": "2026-12-27T00:01:02.800116-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-27_0000_car_hero": {
+  "status": "published",
+  "at": "2026-12-27T00:01:02.800116-05:00",
   "media_id": "webhook",
   "permalink": ""
  }
