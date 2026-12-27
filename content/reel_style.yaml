@@ -1,0 +1,26 @@
+# The house style every Reel follows (fonts, captions, pacing, transitions). Edit by hand, or let Gemini write a new one from Reels
+# you love: put up to 5 of them in the Drive folder "References" (or YouTube links in content/reel_references.txt), run the
+# "Reel style" workflow, then approve it on the review page. An approved style from the review page wins over this file.
+fonts:
+  main: Poppins                 # bold sans for the words
+  accent: Playfair Display      # italic serif for the one word that carries the line
+caption:
+  look: gold_word               # gold_word = one key word in gold italic (like the reference video). box = last words in a gold box
+  color: "#FFFFFF"
+  accent: "#E8A93A"             # Arah gold
+  dark: "#1A1F1C"               # Arah dark green
+  size_hook: 104
+  size: 84
+  word_step: 0.07               # seconds between words popping in
+  words_per_caption: 3          # talking clips: words on screen at once
+pacing:
+  bpm: 120                      # cuts land on the beat
+  hook_beats: 3                 # hook shot 1.5 s
+  shot_beats: 2                 # photo shots 1 s
+  clip_beats: 4                 # video clips 2 s
+  end_beats: 4                  # end card 2 s
+  cut_pauses_over: 0.35         # talking clips: pauses longer than this are cut
+transitions: [fadeblack, slideleft, smoothup, slideright, fade, smoothleft]
+music:
+  under_voice: 0.10             # music volume under someone talking
+  alone: 0.9                    # music volume on scenery clips

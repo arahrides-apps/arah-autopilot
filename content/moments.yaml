@@ -1,0 +1,137 @@
+- date: '2026-10-19'
+  lead_days: 1
+  k: NATIONAL HEROES DAY
+  h: Happy Heroes Day.
+  b: Honouring the people who built Jamaica. Enjoy the holiday safely.
+- date: '2026-11-01'
+  lead_days: 0
+  k: NEW MONTH
+  h: Welcome to November.
+  b: Choose the car you want to drive. December is filling up and supply is limited. arahrides.com
+- date: '2026-11-06'
+  lead_days: 5
+  k: TREASURE BEACH FOOD, RUM AND REGGAE
+  h: Food, rum and reggae in Treasure Beach.
+  b: Nov 6 to 8 on the south coast. Jamaica has plenty going on, so book your car early.
+  badge: NOV 6–8
+- date: '2026-11-26'
+  lead_days: 2
+  k: THANKSGIVING WEEK
+  h: Visiting from the States?
+  b: Choose your car before you land. No same-day bookings, so plan ahead.
+- date: '2026-11-27'
+  lead_days: 0
+  k: BLACK FRIDAY
+  h: Black Friday.
+  b: '{offer}'
+  needs_offer: black_friday
+- date: '2026-11-30'
+  lead_days: 0
+  k: LAST CALL
+  h: December is almost here.
+  b: Cars are limited for the holidays. Secure the car you want today.
+- date: '2026-11-30'
+  lead_days: 0
+  k: CYBER MONDAY
+  h: Cyber Monday.
+  b: '{offer}'
+  needs_offer: black_friday
+- date: '2026-12-05'
+  lead_days: 5
+  k: DECEMBER IN JAMAICA
+  h: December is packed.
+  b: Racing at Caymanas Park Dec 4 and 5, Reggae Marathon Dec 6, Kingston International Festival Dec 6 to 13. Cars are limited. Book now.
+  badge: DEC 5–13
+- date: '2026-12-20'
+  lead_days: 3
+  k: PARTY SEASON
+  h: Boxing Day fetes are coming.
+  b: Kingston gets loud from Dec 24 to 31. No same-day bookings, so lock in your car now.
+  badge: DEC 24–31
+- date: '2026-12-24'
+  lead_days: 3
+  k: CHRISTMAS IN JAMAICA
+  h: Coming home for Christmas?
+  b: Book your ride before you land. arahrides.com
+  badge: DEC 24
+- date: '2026-12-25'
+  lead_days: 0
+  k: MERRY CHRISTMAS
+  h: Merry Christmas, Jamaica.
+  b: From all of us at Arah Rides.
+- date: '2026-12-26'
+  lead_days: 0
+  k: BOXING DAY
+  h: Boxing Day road trip?
+  b: Pick your car and your beach.
+- date: '2026-12-31'
+  lead_days: 1
+  k: NEW YEAR
+  h: See in the new year.
+  b: Wishing you safe roads and big adventures.
+- date: '2026-12-31'
+  lead_days: 2
+  k: FIREWORKS ON THE WATERFRONT
+  h: See the new year in, Kingston.
+  b: Dec 31 on the Kingston Waterfront. Plan your ride early.
+  badge: DEC 31
+- date: '2027-01-01'
+  lead_days: 0
+  k: HAPPY NEW YEAR
+  h: Happy New Year.
+  b: Here is to more road trips in 2027.
+- date: '2027-02-06'
+  lead_days: 1
+  k: REGGAE MONTH
+  h: Reggae Month is here.
+  b: Put the playlist on and hit the road.
+- date: '2027-02-14'
+  lead_days: 2
+  k: VALENTINE'S WEEKEND
+  h: Plan a date with a view.
+  b: Pick a car and a coastline.
+- date: '2027-03-28'
+  lead_days: 3
+  k: EASTER WEEKEND
+  h: Easter weekend plans?
+  b: Book early and plan your route.
+- date: '2027-05-09'
+  lead_days: 1
+  k: MOTHER'S DAY
+  h: Happy Mother's Day.
+  b: Take her somewhere beautiful.
+- date: '2027-08-01'
+  lead_days: 1
+  k: EMANCIPATION DAY
+  h: Emancipation Day.
+  b: Reflect, celebrate and travel safely.
+- date: '2027-08-06'
+  lead_days: 2
+  k: INDEPENDENCE DAY
+  h: Happy Independence Day, Jamaica.
+  b: Jamaica 🇯🇲 proud. Rent Jamaican.
+
+# ---- Upcoming events to highlight (event: true). They are posted twice a day while they are within `lead_days` (default 21) of starting.
+# Dates are from the organisers' announcements (checked Nov 2026). Add your own: date = first day, end = last day, badge = short date label, where = town/venue,
+# place = a place in stories.yaml (used for photos and the drive instructions), loc = place name for the Instagram location tag.
+- {event: true, date: '2026-11-11', end: '2026-11-16', k: JAMAICA CUP TENNIS, h: Jamaica Cup tennis at Half Moon., b: 'Six days of tennis in Montego Bay. Pick up at MBJ and drive there your way.', badge: NOV 11–16, where: 'Half Moon, Montego Bay', place: montego bay, loc: Montego Bay}
+- {event: true, date: '2026-11-19', end: '2026-11-22', k: JAMAICA FASHION WEEK 2026, h: Jamaica Fashion Week in Ocho Rios., b: 'Runway shows, live entertainment, and music and cultural experiences, Nov 19 to 22. Rent a car and see the rest of Ocho Rios too.', badge: NOV 19–22, where: 'Ocho Rios, St. Ann', place: ocho rios, loc: Ocho Rios}
+- {event: true, date: '2026-12-04', end: '2026-12-05', k: MOUTTET MILE, h: The Mouttet Mile at Caymanas Park., b: 'Two days of racing and Dancehall Glam on Dec 4 and 5, with a US$300,000 purse. Pick up in Kingston and drive to the track. Must be 18 or older to bet or play.', note: 'Betting and gaming are 18 and older.', badge: DEC 4–5, where: 'Caymanas Park, Portmore, St. Catherine', place: kingston, loc: Kingston}
+- {event: true, date: '2026-12-06', end: '2026-12-06', k: REGGAE MARATHON, h: Reggae Marathon weekend., b: 'Run, cheer or just enjoy the music on Sunday Dec 6. Book your car early: December fills up.', badge: DEC 6, where: 'Check reggaemarathon.com for the start line', place: negril, loc: Jamaica}
+- {event: true, date: '2027-01-01', end: '2027-01-01', k: FRENCHMEN PARTY CLIMAX, h: Start 2027 with a party., b: 'Frenchmen Party Climax is Friday Jan 1 at Caymanas Golf Course. Plan your ride before you land.', badge: JAN 1, where: 'Caymanas Golf Course, Kingston', place: kingston, loc: Kingston}
+- {event: true, date: '2027-01-06', end: '2027-01-06', k: ACCOMPONG MAROON FESTIVAL, h: Accompong Maroon Festival., b: 'Drumming, history and food in the Maroon town of Accompong, in the hills of St. Elizabeth. Go by road, on your own timetable.', badge: JAN 6, where: 'Accompong, St. Elizabeth', place: mandeville, loc: Jamaica}
+- {event: true, date: '2027-02-01', end: '2027-02-28', lead_days: 14, k: REGGAE MONTH, h: February is Reggae Month., b: 'Concerts, tributes and dancehall all over the island. Put the playlist on and hit the road.', badge: FEB 1–28, where: 'All across Jamaica', place: kingston, loc: Kingston}
+- {event: true, date: '2027-02-06', end: '2027-02-06', k: BOB MARLEY BIRTHDAY, h: Bob Marley Day., b: 'Celebrate Bob Marley on Feb 6. Visit the Bob Marley Museum in Kingston or drive up to Nine Mile in St. Ann.', badge: FEB 6, where: 'Bob Marley Museum, Kingston', place: bob marley museum, loc: Kingston}
+- {event: true, date: '2027-02-20', end: '2027-02-27', k: JAMAICA FAT TYRE FESTIVAL, h: Mountain bike week in Jamaica., b: 'The Fat Tyre Festival rides through St. Mary, St. Ann and the Blue Mountains. Drive the same hills your way.', badge: FEB 20–27, where: 'St. Mary, St. Ann and the Blue Mountains', place: blue mountains, loc: Jamaica}
+- {event: true, date: '2027-03-04', end: '2027-03-07', k: JAMAICA FOOD AND DRINK FESTIVAL, h: Jamaica Food and Drink Festival., b: 'Four days of Jamaican food and drink in Kingston. Pick up your car and eat your way across the city.', badge: MAR 4–7, where: 'Kingston', place: kingston, loc: Kingston}
+- {event: true, date: '2027-04-02', end: '2027-04-02', k: BACCHANAL J'OUVERT, h: Carnival season in Kingston., b: "Bacchanal J'Ouvert Mas Camp is Friday Apr 2 in Kingston. Book your car before Carnival week.", badge: APR 2, where: 'Kingston', place: kingston, loc: Kingston}
+
+# ---- Christmas campaign 2026 (theme: xmas = Christmas photos on cover and slides). Each shows from lead_days before its date.
+- {date: '2026-12-10', lead_days: 12, theme: xmas, k: 'GIVE A ROAD TRIP', h: 'Give the gift of a Jamaica road trip.', s1: 'Why it makes the best gift.', b: 'Skip the socks. A rental car gets the whole family to the waterfalls, beaches and markets. Choose the car you want to drive.', badge: DEC}
+- {date: '2026-12-12', lead_days: 12, theme: xmas, k: 'FAMILY REUNION', h: 'Whole family coming home?', s1: 'Seven, 12 and 15 seaters.', b: 'Seven, 12 and 15 seat vehicles are in limited supply. Book before December sells out.', badge: DEC}
+- {date: '2026-12-14', lead_days: 12, theme: xmas, k: 'HOME FOR CHRISTMAS', h: 'Landing for Christmas?', s1: 'Your car is waiting.', b: 'Pick up at MBJ, Norman Manley or Ian Fleming and drive home your way. No same-day bookings, so reserve now.', badge: DEC 24}
+- {date: '2026-12-17', lead_days: 12, theme: xmas, k: 'GRAND MARKET', h: 'Christmas Grand Market night.', s1: 'Where to go.', b: 'Lights, food, music and crowds on Christmas Eve. Drive yourself and park where you like.', badge: DEC 24}
+- {date: '2027-01-09', lead_days: 24, theme: xmas, k: 'HOLIDAY SELLOUT', h: '85% sold out through January 9.', s1: 'Merry Christmas from Arah Rides.', b: 'Our fleet is 85% booked between now and January 9, 2027. Choose the car you want to drive and book before the last ones go. Happy holidays and Merry Christmas!', badge: 85% BOOKED}
+- {date: '2026-12-19', lead_days: 12, theme: xmas, k: 'CHRISTMAS ROAD TRIP', h: 'A Jamaican Christmas road trip.', s1: 'Plan the loop.', b: 'Sorrel in the cooler, music on and a long coast road. Pick up in one town and finish in another.', badge: DEC}
+- {date: '2026-12-21', lead_days: 14, theme: xmas, k: 'LAST CARS BEFORE CHRISTMAS', h: 'Christmas cars are going fast.', s1: 'Do not wait.', b: 'Hosts are filling up for Dec 20 to Jan 2. Pick your car and book on arahrides.com today.', badge: DEC 20–JAN 2}
+- {date: '2026-12-23', lead_days: 10, theme: xmas, k: 'CHRISTMAS ON THE BEACH', h: 'Christmas Day at the beach.', s1: 'Where to go.', b: 'Negril, Treasure Beach, Frenchman’s Cove. Skip the crowds and go on your own timetable.', badge: DEC 25}

@@ -1,0 +1,3845 @@
+hero:
+- kicker: ROAD TRIP MODE
+  h1: Palm trees optional.
+  h2: Road trip required.
+  sub: Pick a route, then pick a car.
+- kicker: RENT JAMAICAN
+  h1: Your ride
+  h2: your route.
+  sub: Choose the car, dates and pickup spot at arahrides.com.
+- kicker: READY WHEN YOU LAND
+  h1: Land.
+  h2: Pick up. Go.
+  sub: Pickup at MBJ, OCJ, Norman Manley and more.
+- kicker: SEE IT FIRST
+  h1: Choose the car
+  h2: you want to drive.
+  sub: Browse real cars on arahrides.com.
+- kicker: THE REAL JAMAICA
+  h1: Skip the highway.
+  h2: Find the back road.
+  sub: Rent Jamaican. Discover the Real Jamaica.
+- kicker: WINDOWS DOWN
+  h1: Windows down.
+  h2: Plans open.
+  sub: Your Jamaica road trip starts at arahrides.com.
+- kicker: BOOK IN WHATSAPP
+  h1: Say Hi.
+  h2: Get a quote.
+  sub: Winston is on WhatsApp 24/7. No app to download.
+- kicker: FAMILY TRIP
+  h1: Room for everyone.
+  h2: Room for the cooler.
+  sub: Pick the ride that fits your crew.
+- kicker: WEEKEND PLANS
+  h1: Where to
+  h2: this weekend?
+  sub: Pick the car first. The route will follow.
+- kicker: LOCAL ROADS
+  h1: Local cars.
+  h2: Local roads.
+  sub: Rent Jamaican and discover the real Jamaica.
+- kicker: 1 DAY RENTALS
+  h1: Need it for a day?
+  h2: Book 24 hours ahead.
+  sub: Kingston (Windward Road) and Norman Manley. No same-day.
+- kicker: BEACH DAY
+  h1: Sand. Sun.
+  h2: And a ride.
+  sub: Beach day starts with the keys.
+- kicker: GOLDEN HOUR
+  h1: Chase the
+  h2: golden hour.
+  sub: Pick a car and a coastline.
+- kicker: TAKE YOUR TIME
+  h1: Take the long way.
+  h2: It's the best way.
+  sub: Choose your dates at arahrides.com.
+- kicker: CHOOSE YOUR RIDE
+  h1: Compact or SUV?
+  h2: You choose.
+  sub: Browse cars on arahrides.com.
+- kicker: EXPLORE
+  h1: Hills, coast
+  h2: or city?
+  sub: Pick a car and point it somewhere new.
+- kicker: EASY PICKUP
+  h1: Five pickup spots.
+  h2: One easy booking.
+  sub: Kingston ArahPro, Norman Manley, Montego Bay, MBJ and OCJ.
+- kicker: PLAN AHEAD
+  h1: Book ahead.
+  h2: Drive happy.
+  sub: Choose your dates and pickup at arahrides.com.
+- kicker: OPEN ROAD
+  h1: Jamaica
+  h2: is calling.
+  sub: Answer with a set of keys.
+- kicker: 3 DAYS OR MORE
+  h1: Three days
+  h2: or more?
+  sub: Rentals other than 1 Day Rentals have a 3-day minimum. Plan your trip.
+- kicker: GOOD VIBES
+  h1: Good vibes.
+  h2: Good ride.
+  sub: Rent Jamaican.
+- kicker: ROAD TRIP CREW
+  h1: Tag your
+  h2: road trip crew.
+  sub: Then book the car at arahrides.com.
+- kicker: NO APP NEEDED
+  h1: Skip the app.
+  h2: Use WhatsApp.
+  sub: 'Winston: quote, book and pay by Stripe.'
+- kicker: EARLY START
+  h1: Early start.
+  h2: Longer day.
+  sub: Pick up early. Explore more.
+- kicker: BEYOND THE BEACH
+  h1: Go past
+  h2: the resort wall.
+  sub: Rent a car and go find the real thing. Book at arahrides.com.
+- kicker: SKIP THE TOUR BUS
+  h1: Your Jamaica.
+  h2: Your timetable.
+  sub: Choose the car. Choose the route. Go.
+- kicker: TASTE JAMAICA
+  h1: Follow the smoke.
+  h2: Find the jerk.
+  sub: Great food is a road trip away.
+- kicker: CHASE THE FALLS
+  h1: Waterfalls
+  h2: are waiting.
+  sub: Pick a car and point it at the hills.
+- kicker: FEEL JAMAICA
+  h1: Music. Food.
+  h2: Views. Wheels.
+  sub: Rent Jamaican and take it all in.
+- kicker: DIASPORA, COME HOME
+  h1: Home for a visit?
+  h2: Drive the island.
+  sub: Book for family, friends and everywhere between.
+- kicker: GROUP CHAT TRIP
+  h1: Group chat trip?
+  h2: Book the car.
+  sub: Pick up and be on your way.
+- kicker: LOCAL KNOWLEDGE
+  h1: Rent Jamaican.
+  h2: Go where locals go.
+  sub: Find the Jamaica beyond the resort.
+- kicker: YOUR CHOICE
+  h1: This is the car
+  h2: you want to drive.
+  sub: Choose your make and model on arahrides.com.
+- kicker: SEE BEFORE YOU BOOK
+  h1: Real car.
+  h2: Real photos.
+  sub: Choose the car you want to drive at arahrides.com.
+- kicker: CHOOSE YOUR RIDE
+  h1: Pick the car,
+  h2: not a category.
+  sub: Your choice of car, ready when you land.
+- kicker: LIMITED SUPPLY
+  h1: Your December
+  h2: ride is waiting.
+  sub: Cars are limited. Secure yours today.
+- kicker: ROAD TRIP READY
+  h1: Pick it.
+  h2: Book it. Go.
+  sub: Choose the car you want to drive and see Jamaica your way.
+- kicker: THE REAL JAMAICA
+  h1: Waterfalls,
+  h2: beaches and a great ride.
+  sub: Choose the car you want to drive, then go see Jamaica.
+- kicker: HOLIDAY SEASON
+  h1: Coming home?
+  h2: Your car is ready.
+  sub: Choose your car before you land.
+- kicker: KINGSTON PICKUP
+  h1: Kingston to
+  h2: everywhere.
+  sub: Pick up in Kingston and the road is yours.
+place:
+- place: Blue Mountains
+  query: Blue Mountains Jamaica
+  h1: Blue Mountains.
+  h2: Cool air. Big views.
+  sub: Coffee country above Kingston. Drive up and look out.
+- place: Port Antonio
+  query: Port Antonio Jamaica
+  h1: Port Antonio.
+  h2: Beaches and waterfalls.
+  sub: Portland is green, wild and worth the drive.
+- place: Negril
+  query: Negril Jamaica beach
+  h1: Negril.
+  h2: Seven Mile Beach.
+  sub: Long sand and big sunsets on the west coast.
+- place: Ocho Rios
+  query: Ocho Rios Jamaica
+  h1: Ocho Rios.
+  h2: Falls and north coast.
+  sub: Land at OCJ and start exploring.
+- place: Treasure Beach
+  query: Treasure Beach Jamaica
+  h1: Treasure Beach.
+  h2: Slow down.
+  sub: South coast calm. Worth the long way round.
+- place: Montego Bay
+  query: Montego Bay Jamaica
+  h1: Montego Bay.
+  h2: Land at MBJ.
+  sub: Pick up at the airport or our local offices.
+- place: Kingston
+  query: Kingston Jamaica
+  h1: Kingston.
+  h2: City, culture, music.
+  sub: Pick up at our Kingston offices or Norman Manley.
+- place: Port Royal
+  query: Port Royal Jamaica
+  h1: Port Royal.
+  h2: History at the end of the road.
+  sub: Out along the Palisadoes from Kingston.
+- place: Bamboo Avenue
+  query: Bamboo Avenue Jamaica
+  h1: Bamboo Avenue.
+  h2: A tunnel of green.
+  sub: St Elizabeth. Windows down for this one.
+- place: YS Falls
+  query: YS Falls Jamaica
+  h1: YS Falls.
+  h2: Swim spot in St Elizabeth.
+  sub: Make it a south coast road trip.
+- place: Dunn's River Falls
+  query: Dunn's River Falls Jamaica
+  h1: Dunn's River Falls.
+  h2: An Ocho Rios classic.
+  sub: Rent Jamaican and go see it.
+- place: Devon House
+  query: Devon House Kingston
+  h1: Devon House.
+  h2: Heritage in Kingston.
+  sub: Stroll the grounds and treat yourself.
+- place: Boston Bay
+  query: Boston Bay Portland Jamaica
+  h1: Boston Bay.
+  h2: Jerk country.
+  sub: Portland on a plate. Bring an appetite.
+- place: Martha Brae
+  query: Martha Brae river Jamaica
+  h1: Martha Brae.
+  h2: River rafting.
+  sub: A calm drift near Falmouth.
+- place: Cockpit Country
+  query: Cockpit Country Jamaica
+  h1: Cockpit Country.
+  h2: Wild green hills.
+  sub: Jamaica away from the crowds.
+- place: Rio Grande
+  query: Rio Grande Portland Jamaica rafting
+  h1: Rio Grande.
+  h2: Bamboo rafting.
+  sub: Portland river days.
+- place: Mayfield Falls
+  query: Mayfield Falls Jamaica
+  h1: Mayfield Falls.
+  h2: A waterfall walk.
+  sub: Westmoreland, near Negril.
+- place: Hellshire
+  query: Hellshire Beach Jamaica
+  h1: Hellshire.
+  h2: Sea breeze near Kingston.
+  sub: A beach day close to the city.
+- place: Lover's Leap
+  query: Lover's Leap Jamaica
+  h1: Lover's Leap.
+  h2: A cliff view in St Elizabeth.
+  sub: Big drop, bigger view over the south coast.
+- place: Reach Falls
+  query: Reach Falls Jamaica
+  h1: Reach Falls.
+  h2: Portland's hidden pools.
+  sub: Cool water and green hills near Manchioneal.
+- place: Winnifred Beach
+  query: Winnifred Beach Jamaica
+  h1: Winnifred Beach.
+  h2: A Portland local favourite.
+  sub: Soft sand and calm water on the Portland coast.
+- place: Frenchman's Cove
+  query: Frenchman's Cove Jamaica
+  h1: Frenchman's Cove.
+  h2: River meets sea.
+  sub: A small, pretty cove near Port Antonio.
+- place: Fort Charles
+  query: Fort Charles Port Royal
+  h1: Fort Charles.
+  h2: History in Port Royal.
+  sub: Stroll the old fort at the end of the Palisadoes.
+- place: Rose Hall
+  query: Rose Hall Great House Jamaica
+  h1: Rose Hall.
+  h2: A Montego Bay landmark.
+  sub: Historic great house outside Montego Bay.
+- place: Doctor's Cave Beach
+  query: Doctor's Cave Beach Montego Bay
+  h1: Doctor's Cave Beach.
+  h2: Montego Bay beach day.
+  sub: Clear water a short drive from MBJ.
+- place: Falmouth
+  query: Falmouth Trelawny Jamaica
+  h1: Falmouth.
+  h2: Georgian streets in Trelawny.
+  sub: Old buildings and a great base for the north coast.
+- place: Bluefields Beach
+  query: Bluefields Beach Jamaica
+  h1: Bluefields Beach.
+  h2: Westmoreland calm.
+  sub: A quiet stretch of sand on the south west coast.
+- place: Lime Cay
+  query: Lime Cay Jamaica
+  h1: Lime Cay.
+  h2: A cay day from Kingston.
+  sub: A small sandy island off Port Royal.
+- place: Hope Gardens
+  query: Hope Gardens Kingston
+  h1: Hope Gardens.
+  h2: Green space in Kingston.
+  sub: A breather in the middle of the city.
+- place: Black River
+  query: Black River St Elizabeth Jamaica
+  h1: Black River.
+  h2: St Elizabeth on the water.
+  sub: River, mangroves and a slow south coast pace.
+- place: Dunn's River Falls
+  query: Dunn's River Falls Jamaica
+  h1: Dunn's River Falls.
+  h2: Climb the waterfall.
+  sub: Ocho Rios, St. Ann. Rent a car and go see it for yourself.
+  also:
+  - dunn
+  - falls
+  - ocho rios
+- place: YS Falls
+  query: YS Falls Jamaica
+  h1: YS Falls.
+  h2: Rope swings and rivers.
+  sub: St. Elizabeth. A great day trip with the right ride.
+- place: Blue Hole
+  query: Blue Hole Ocho Rios Jamaica
+  h1: The Blue Hole.
+  h2: Jump in.
+  sub: Ocho Rios. Cool water, hidden spots, a day to remember.
+- place: Reach Falls
+  query: Reach Falls Portland Jamaica
+  h1: Reach Falls.
+  h2: Portland at its best.
+  sub: Pools and cascades in the hills. Drive out and find them.
+- place: Seven Mile Beach
+  query: Seven Mile Beach Negril Jamaica
+  h1: Seven Mile Beach.
+  h2: Sand, sun, sunset.
+  sub: Negril. Rent a car and stay for the sunset.
+- place: Rio Grande
+  query: Rio Grande rafting Port Antonio Jamaica
+  h1: Rio Grande.
+  h2: Float through Portland.
+  sub: Bamboo rafts and green hills. Drive to Port Antonio.
+- place: Pelican Bar
+  query: Pelican Bar Treasure Beach Jamaica
+  h1: Pelican Bar.
+  h2: A bar in the sea.
+  sub: A little shack on stilts off the south coast. Take a boat out.
+- place: Fern Gully
+  query: Fern Gully Ocho Rios Jamaica
+  h1: Fern Gully.
+  h2: A tunnel of ferns.
+  sub: A cool, shady road near Ocho Rios.
+- place: Green Grotto Caves
+  query: Green Grotto Caves Jamaica
+  h1: Green Grotto Caves.
+  h2: Go underground.
+  sub: Caves on the north coast, a good stop in any weather.
+- place: Glistening Waters
+  query: Glistening Waters Falmouth Jamaica
+  h1: Glistening Waters.
+  h2: The lagoon that glows.
+  sub: An evening boat tour near Falmouth.
+- place: Rick's Cafe
+  query: Rick's Cafe Negril Jamaica
+  h1: Rick's Cafe.
+  h2: Cliffs and sunsets.
+  sub: Negril's famous cliff-side spot. Come for the sunset.
+- place: Cornwall Beach
+  query: Cornwall Beach Montego Bay Jamaica
+  h1: Cornwall Beach.
+  h2: A Montego Bay beach day.
+  sub: Lively, close to town and an easy drive from MBJ.
+- place: Nine Mile
+  query: Nine Mile St Ann Jamaica
+  h1: Nine Mile.
+  h2: Where Bob Marley was born.
+  sub: Drive into the hills of St Ann.
+- place: Trench Town
+  query: Trench Town Kingston Jamaica
+  h1: Trench Town.
+  h2: Reggae history.
+  sub: The Culture Yard in Kingston, where the story lives.
+- place: Somerset Falls
+  query: Somerset Falls Portland Jamaica
+  h1: Somerset Falls.
+  h2: A green gorge in Portland.
+  sub: Cool pools and shade near Hope Bay.
+- place: Blue Lagoon
+  query: Blue Lagoon Portland Jamaica
+  h1: Blue Lagoon.
+  h2: Deep, clear and blue.
+  sub: Near Port Antonio. Bring your swimsuit.
+- place: Roaring River
+  query: Roaring River Westmoreland Jamaica
+  h1: Roaring River.
+  h2: Caves and cool water.
+  sub: A green park in Westmoreland.
+- place: Holywell
+  query: Holywell Blue Mountains Jamaica
+  h1: Holywell.
+  h2: Forest trails in the clouds.
+  sub: Fresh air in the Blue Mountains above Kingston.
+- place: Emancipation Park
+  query: Emancipation Park Kingston Jamaica
+  h1: Emancipation Park.
+  h2: A green pause in the city.
+  sub: A peaceful stroll in New Kingston.
+- place: National Gallery
+  query: National Gallery of Jamaica Kingston
+  h1: National Gallery.
+  h2: Jamaican art by the water.
+  sub: Downtown Kingston, on the waterfront.
+- place: Burwood Beach
+  query: Burwood Beach Trelawny Jamaica
+  h1: Burwood Beach.
+  h2: A quiet stretch of sand.
+  sub: East of Falmouth in Trelawny.
+- place: Mandeville
+  query: Mandeville Manchester Jamaica
+  h1: Mandeville.
+  h2: Cool hills, slow mornings.
+  sub: A relaxed market town in Manchester.
+- place: Bob Marley Museum
+  query: Bob Marley Museum Kingston
+  h1: Bob Marley Museum.
+  h2: Tuff Gong, Hope Road.
+  sub: His Kingston home, now a museum.
+- place: Blue Mountain Peak
+  query: Blue Mountain Peak Jamaica
+  h1: Blue Mountain Peak.
+  h2: Sunrise above the clouds.
+  sub: Jamaica's highest point. Start before dawn.
+- place: Blue Mountain Coffee
+  query: Blue Mountain coffee farm Jamaica
+  h1: Blue Mountain coffee.
+  h2: Straight from the hills.
+  sub: Visit a coffee farm above Kingston.
+- place: Negril
+  query: Negril West End cliffs Jamaica
+  h1: Negril West End.
+  h2: Cliffs and clear water.
+  sub: A swim off the rocks and a sunset to follow.
+- place: Port Antonio
+  query: Port Antonio harbour Jamaica
+  h1: Port Antonio.
+  h2: Green, quiet, beautiful.
+  sub: Portland's harbour town, a world away from the crowds.
+- place: Treasure Beach
+  query: Treasure Beach fishing boats Jamaica
+  h1: Treasure Beach.
+  h2: Fishing boats and calm.
+  sub: South coast days move slowly. Stay for sunset.
+- place: Kingston
+  query: Kingston Jamaica waterfront
+  h1: Kingston.
+  h2: Music, food and art.
+  sub: Jamaica's capital rewards a slow day.
+- place: Ocho Rios
+  query: Ocho Rios Jamaica coast
+  h1: Ocho Rios.
+  h2: The north coast base.
+  sub: Falls, caves and beaches within an easy drive.
+- place: Hope Gardens
+  query: Hope Gardens Kingston
+  h1: Hope Gardens.
+  h2: A green escape.
+  sub: Shady paths in Kingston, an easy morning out.
+- place: Seven Mile Beach
+  query: Seven Mile Beach Negril
+  h1: Seven Mile Beach.
+  h2: White sand, long walks.
+  sub: Negril's famous beach, best at golden hour.
+- place: Firefly Estate
+  query: Firefly Estate St Mary Jamaica
+  h1: Firefly.
+  h2: The view Noel Coward loved.
+  sub: A hilltop house in St Mary looking over the north coast. Drive up for the view.
+- place: Bath Fountain
+  query: Bath Fountain St Thomas Jamaica
+  h1: Bath Fountain.
+  h2: Hot springs in the hills.
+  sub: Mineral spring baths in St Thomas. A quiet drive east of Kingston.
+- place: Scatter Falls
+  query: Scatter Falls Portland Jamaica
+  h1: Scatter Falls.
+  h2: Bamboo, river, waterfall.
+  sub: A short bamboo raft ride and a swim in Portland's Rio Grande valley.
+- place: San San Beach
+  query: San San Beach Portland Jamaica
+  h1: San San Beach.
+  h2: Calm, clear and green.
+  sub: A small Portland beach with clear water. Pair it with Frenchman's Cove.
+- place: Long Bay
+  query: Long Bay Portland Jamaica
+  h1: Long Bay.
+  h2: Wild east coast.
+  sub: A long sweep of sand on Portland's east coast. Big waves, few crowds.
+- place: Trident Castle
+  query: Trident Castle Port Antonio Jamaica
+  h1: Trident Castle.
+  h2: A castle by the sea.
+  sub: The white castle on the coast road east of Port Antonio. Slow down and look.
+- place: Folly Ruins
+  query: Folly Ruins Port Antonio Jamaica
+  h1: Folly Ruins.
+  h2: A mansion left to the sea.
+  sub: Old concrete ruins on a Port Antonio point. Great light in the late afternoon.
+- place: Cane River Falls
+  query: Cane River Falls Jamaica
+  h1: Cane River Falls.
+  h2: Close to Kingston.
+  sub: A river and falls east of the city. A short drive for a cool dip.
+- place: Strawberry Hill
+  query: Strawberry Hill Irish Town Jamaica
+  h1: Strawberry Hill.
+  h2: Lunch with a view.
+  sub: Up in the hills above Kingston. Drive the winding road and look out over the city.
+- place: Holywell
+  query: Holywell National Park Blue Mountains Jamaica
+  h1: Holywell.
+  h2: Pine air and trails.
+  sub: Cool mountain air and easy walks in the Blue Mountains. Bring a light jacket.
+- place: Oracabessa Bay
+  query: Oracabessa Bay St Mary Jamaica
+  h1: Oracabessa Bay.
+  h2: The quiet side of St Mary.
+  sub: Small beaches and a fishing village feel, east of Ocho Rios.
+- place: James Bond Beach
+  query: James Bond Beach Oracabessa Jamaica
+  h1: James Bond Beach.
+  h2: Sand with a story.
+  sub: A beach near GoldenEye in Oracabessa. Make a day of the north coast.
+- place: Coronation Market
+  query: Coronation Market Kingston Jamaica
+  h1: Coronation Market.
+  h2: Kingston's big market.
+  sub: Fruit, spices and noise in downtown Kingston. Go early on a Saturday.
+- place: Peter Tosh Museum
+  query: Peter Tosh Museum Kingston Jamaica
+  h1: Peter Tosh Museum.
+  h2: Reggae history.
+  sub: On Hope Road in Kingston, close to the Bob Marley Museum. See both in one day.
+- place: Middle Quarters
+  query: Middle Quarters pepper shrimp Jamaica
+  h1: Middle Quarters.
+  h2: Pepper shrimp stop.
+  sub: The roadside pepper shrimp village in St Elizabeth, on the way to YS Falls.
+- place: Faith's Pen
+  query: Faith's Pen food stalls Jamaica
+  h1: Faith's Pen.
+  h2: The road food stop.
+  sub: Food stalls on the hill road between Kingston and Ocho Rios. Come hungry.
+- place: Hope Botanical Gardens
+  query: Hope Botanical Gardens Kingston Jamaica
+  h1: Hope Botanical Gardens.
+  h2: A walk in the garden.
+  sub: Bring the camera. Hope Botanical Gardens is a peaceful Kingston stop on your drive.
+- place: National Heroes Park
+  query: National Heroes Park Kingston Jamaica
+  h1: National Heroes Park.
+  h2: A walk in the garden.
+  sub: Bring the camera. National Heroes Park is a peaceful Kingston stop on your drive.
+- place: Maiden Cay
+  query: Maiden Cay Kingston Jamaica
+  h1: Maiden Cay.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Maiden Cay, Kingston.
+- place: Fort Rocky
+  query: Fort Rocky Kingston Jamaica
+  h1: Fort Rocky.
+  h2: Jamaica's story, up close.
+  sub: Fort Rocky in Kingston. History you can walk through, on your own schedule.
+- place: Ward Theatre
+  query: Ward Theatre Kingston Jamaica
+  h1: Ward Theatre.
+  h2: Step back in time.
+  sub: A Kingston heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Holy Trinity Cathedral
+  query: Holy Trinity Cathedral Kingston Jamaica
+  h1: Holy Trinity Cathedral.
+  h2: Step back in time.
+  sub: A Kingston heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Coke Methodist Church
+  query: Coke Methodist Church Kingston Jamaica
+  h1: Coke Methodist Church.
+  h2: Worth the stop.
+  sub: 'Coke Methodist Church: one of Kingston''s stories, an easy add to your road trip.'
+- place: Hope Zoo
+  query: Hope Zoo Kingston Jamaica
+  h1: Hope Zoo.
+  h2: Slow down here.
+  sub: 'Hope Zoo, Kingston: an easy, green break between beach days.'
+- place: Rockfort Mineral Bath
+  query: Rockfort Mineral Bath Kingston Jamaica
+  h1: Rockfort Mineral Bath.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. Rockfort Mineral Bath, Kingston.
+- place: Ferry River Cave
+  query: Ferry River Cave Kingston Jamaica
+  h1: Ferry River Cave.
+  h2: Go underground.
+  sub: A Kingston cave stop. Wear good shoes and bring a sense of adventure.
+- place: Skyline Drive
+  query: Skyline Drive Kingston Jamaica
+  h1: Skyline Drive.
+  h2: Views worth the climb.
+  sub: A Kingston hill drive. Go in the morning for clear skies.
+- place: Holywell National Park
+  query: Holywell National Park St. Andrew Jamaica
+  h1: Holywell National Park.
+  h2: Views worth the climb.
+  sub: A St. Andrew hill drive. Go in the morning for clear skies.
+- place: Cinchona Botanical Gardens
+  query: Cinchona Botanical Gardens St. Andrew Jamaica
+  h1: Cinchona Botanical Gardens.
+  h2: A walk in the garden.
+  sub: Bring the camera. Cinchona Botanical Gardens is a peaceful St. Andrew stop on your drive.
+- place: Wag Water River
+  query: Wag Water River St. Andrew Jamaica
+  h1: Wag Water River.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. Wag Water River, St. Andrew.
+- place: Red Light District mountain viewpoints
+  query: Red Light District mountain viewpoints St. Andrew Jamaica
+  h1: Red Light District mountain viewpoints.
+  h2: Up in the hills.
+  sub: Red Light District mountain viewpoints in St. Andrew. Cooler air and big views. Take your time on the bends.
+- place: Dallas Castle
+  query: Dallas Castle St. Andrew Jamaica
+  h1: Dallas Castle.
+  h2: Step back in time.
+  sub: A St. Andrew heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Cane River Park
+  query: Cane River Park St. Andrew Jamaica
+  h1: Cane River Park.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. Cane River Park, St. Andrew.
+- place: Blue Mountain coffee farms
+  query: Blue Mountain coffee farms St. Andrew Jamaica
+  h1: Blue Mountain coffee farms.
+  h2: Views worth the climb.
+  sub: A St. Andrew hill drive. Go in the morning for clear skies.
+- place: Papine Market
+  query: Papine Market St. Andrew Jamaica
+  h1: Papine Market.
+  h2: Road trip fuel.
+  sub: 'Papine Market: real Jamaican food in St. Andrew, easy to reach with your own car.'
+- place: Gordon Town Mineral Spring
+  query: Gordon Town Mineral Spring St. Andrew Jamaica
+  h1: Gordon Town Mineral Spring.
+  h2: Take a dip.
+  sub: 'Gordon Town Mineral Spring in St. Andrew: fresh water and shade, a short drive off the main road.'
+- place: Portland Gap hiking area
+  query: Portland Gap hiking area St. Andrew Jamaica
+  h1: Portland Gap hiking area.
+  h2: Cool air, wide views.
+  sub: 'Portland Gap hiking area: the other side of Jamaica, up in St. Andrew. Bring a light jacket.'
+- place: Reggae Falls
+  query: Reggae Falls St. Thomas Jamaica
+  h1: Reggae Falls.
+  h2: Cool off in St. Thomas.
+  sub: 'Reggae Falls: cold water and green views, an easy drive with your own car.'
+- place: Bath Fountain and Mineral Spa
+  query: Bath Fountain and Mineral Spa St. Thomas Jamaica
+  h1: Bath Fountain and Mineral Spa.
+  h2: Cool water, green banks.
+  sub: A St. Thomas river stop for a slow afternoon. Drive in, cool off, drive on.
+- place: Bath Botanical Gardens
+  query: Bath Botanical Gardens St. Thomas Jamaica
+  h1: Bath Botanical Gardens.
+  h2: Green, calm, beautiful.
+  sub: Bath Botanical Gardens in St. Thomas. Flowers, shade and quiet. A slow morning with your own car.
+- place: Morant Bay Courthouse
+  query: Morant Bay Courthouse St. Thomas Jamaica
+  h1: Morant Bay Courthouse.
+  h2: Jamaica's story, up close.
+  sub: Morant Bay Courthouse in St. Thomas. History you can walk through, on your own schedule.
+- place: Lyssons Beach
+  query: Lyssons Beach St. Thomas Jamaica
+  h1: Lyssons Beach.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Lyssons Beach is an easy day out in St. Thomas with your own car.
+- place: Holland Bay
+  query: Holland Bay St. Thomas Jamaica
+  h1: Holland Bay.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Holland Bay is an easy day out in St. Thomas with your own car.
+- place: Yallahs Salt Ponds
+  query: Yallahs Salt Ponds St. Thomas Jamaica
+  h1: Yallahs Salt Ponds.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. Yallahs Salt Ponds, St. Thomas.
+- place: Prospect Beach
+  query: Prospect Beach St. Thomas Jamaica
+  h1: Prospect Beach.
+  h2: Sand, sea, your pace.
+  sub: A St. Thomas beach worth the drive. Pick up your car and make a day of it.
+- place: Albion Mountain scenery
+  query: Albion Mountain scenery St. Thomas Jamaica
+  h1: Albion Mountain scenery.
+  h2: Up in the hills.
+  sub: Albion Mountain scenery in St. Thomas. Cooler air and big views. Take your time on the bends.
+- place: Plantain Garden River
+  query: Plantain Garden River St. Thomas Jamaica
+  h1: Plantain Garden River.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. Plantain Garden River, St. Thomas.
+- place: Potosi Springs
+  query: Potosi Springs St. Thomas Jamaica
+  h1: Potosi Springs.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. Potosi Springs, St. Thomas.
+- place: Morant Point Lighthouse
+  query: Morant Point Lighthouse St. Thomas Jamaica
+  h1: Morant Point Lighthouse.
+  h2: End of the road views.
+  sub: 'Morant Point Lighthouse: a St. Thomas landmark on your coastal drive.'
+- place: Hector's River
+  query: Hector's River St. Thomas Jamaica
+  h1: Hector's River.
+  h2: Cool water, green banks.
+  sub: A St. Thomas river stop for a slow afternoon. Drive in, cool off, drive on.
+- place: Banana River Cave
+  query: Banana River Cave St. Thomas Jamaica
+  h1: Banana River Cave.
+  h2: Go underground.
+  sub: A St. Thomas cave stop. Wear good shoes and bring a sense of adventure.
+- place: Rio Grande Rafting
+  query: Rio Grande Rafting Portland Jamaica
+  h1: Rio Grande Rafting.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. Rio Grande Rafting, Portland.
+- place: Boston Beach
+  query: Boston Beach Portland Jamaica
+  h1: Boston Beach.
+  h2: Sand, sea, your pace.
+  sub: A Portland beach worth the drive. Pick up your car and make a day of it.
+- place: Nonsuch Caves
+  query: Nonsuch Caves Portland Jamaica
+  h1: Nonsuch Caves.
+  h2: Into the cool dark.
+  sub: Nonsuch Caves in Portland. A cave visit is a different kind of Jamaica day.
+- place: Nonsuch Falls
+  query: Nonsuch Falls Portland Jamaica
+  h1: Nonsuch Falls.
+  h2: Hear it before you see it.
+  sub: Nonsuch Falls in Portland. Climb, swim or just look. Drive there on your own time.
+- place: Turtle Bay
+  query: Turtle Bay Portland Jamaica
+  h1: Turtle Bay.
+  h2: Sand, sea, your pace.
+  sub: A Portland beach worth the drive. Pick up your car and make a day of it.
+- place: Fairy Hill Beach
+  query: Fairy Hill Beach Portland Jamaica
+  h1: Fairy Hill Beach.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Fairy Hill Beach, Portland.
+- place: Long Bay Beach
+  query: Long Bay Beach Portland Jamaica
+  h1: Long Bay Beach.
+  h2: Sand, sea, your pace.
+  sub: A Portland beach worth the drive. Pick up your car and make a day of it.
+- place: Norwich Public Beach
+  query: Norwich Public Beach Portland Jamaica
+  h1: Norwich Public Beach.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Norwich Public Beach, Portland.
+- place: Folly Point Lighthouse
+  query: Folly Point Lighthouse Portland Jamaica
+  h1: Folly Point Lighthouse.
+  h2: Coast views from the top.
+  sub: Folly Point Lighthouse in Portland. A short stop with long views over the sea.
+- place: San San Lagoon
+  query: San San Lagoon Portland Jamaica
+  h1: San San Lagoon.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. San San Lagoon, Portland.
+- place: Moore Town Maroon community
+  query: Moore Town Maroon community Portland Jamaica
+  h1: Moore Town Maroon community.
+  h2: Step back in time.
+  sub: A Portland heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Charles Town Maroon community
+  query: Charles Town Maroon community Portland Jamaica
+  h1: Charles Town Maroon community.
+  h2: Step back in time.
+  sub: A Portland heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Buff Bay
+  query: Buff Bay Portland Jamaica
+  h1: Buff Bay.
+  h2: Sand, sea, your pace.
+  sub: A Portland beach worth the drive. Pick up your car and make a day of it.
+- place: Rio Grande Valley viewpoints
+  query: Rio Grande Valley viewpoints Portland Jamaica
+  h1: Rio Grande Valley viewpoints.
+  h2: Up in the hills.
+  sub: Rio Grande Valley viewpoints in Portland. Cooler air and big views. Take your time on the bends.
+- place: Blue Mountains coffee farms
+  query: Blue Mountains coffee farms Portland Jamaica
+  h1: Blue Mountains coffee farms.
+  h2: Cool air, wide views.
+  sub: 'Blue Mountains coffee farms: the other side of Jamaica, up in Portland. Bring a light jacket.'
+- place: White River
+  query: White River St. Mary Jamaica
+  h1: White River.
+  h2: Take a dip.
+  sub: 'White River in St. Mary: fresh water and shade, a short drive off the main road.'
+- place: GoldenEye
+  query: GoldenEye St. Mary Jamaica
+  h1: GoldenEye.
+  h2: Slow down here.
+  sub: 'GoldenEye, St. Mary: an easy, green break between beach days.'
+- place: Cranbrook Flower Forest
+  query: Cranbrook Flower Forest St. Mary Jamaica
+  h1: Cranbrook Flower Forest.
+  h2: Slow down here.
+  sub: 'Cranbrook Flower Forest, St. Mary: an easy, green break between beach days.'
+- place: Castleton Botanical Gardens
+  query: Castleton Botanical Gardens St. Mary Jamaica
+  h1: Castleton Botanical Gardens.
+  h2: Green, calm, beautiful.
+  sub: Castleton Botanical Gardens in St. Mary. Flowers, shade and quiet. A slow morning with your own car.
+- place: Robin's Bay
+  query: Robin's Bay St. Mary Jamaica
+  h1: Robin's Bay.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Robin's Bay, St. Mary.
+- place: Pagee Beach
+  query: Pagee Beach St. Mary Jamaica
+  h1: Pagee Beach.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Pagee Beach is an easy day out in St. Mary with your own car.
+- place: Galina Lighthouse
+  query: Galina Lighthouse St. Mary Jamaica
+  h1: Galina Lighthouse.
+  h2: End of the road views.
+  sub: 'Galina Lighthouse: a St. Mary landmark on your coastal drive.'
+- place: Annotto Bay
+  query: Annotto Bay St. Mary Jamaica
+  h1: Annotto Bay.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Annotto Bay is an easy day out in St. Mary with your own car.
+- place: Fort Haldane
+  query: Fort Haldane St. Mary Jamaica
+  h1: Fort Haldane.
+  h2: Jamaica's story, up close.
+  sub: Fort Haldane in St. Mary. History you can walk through, on your own schedule.
+- place: Oracabessa Fish Sanctuary
+  query: Oracabessa Fish Sanctuary St. Mary Jamaica
+  h1: Oracabessa Fish Sanctuary.
+  h2: Green, calm, beautiful.
+  sub: Oracabessa Fish Sanctuary in St. Mary. Flowers, shade and quiet. A slow morning with your own car.
+- place: Boscobel Beach
+  query: Boscobel Beach St. Mary Jamaica
+  h1: Boscobel Beach.
+  h2: Sand, sea, your pace.
+  sub: A St. Mary beach worth the drive. Pick up your car and make a day of it.
+- place: White River Valley
+  query: White River Valley St. Mary Jamaica
+  h1: White River Valley.
+  h2: Take a dip.
+  sub: 'White River Valley in St. Mary: fresh water and shade, a short drive off the main road.'
+- place: Castleton River
+  query: Castleton River St. Mary Jamaica
+  h1: Castleton River.
+  h2: Cool water, green banks.
+  sub: A St. Mary river stop for a slow afternoon. Drive in, cool off, drive on.
+- place: Port Maria heritage buildings
+  query: Port Maria heritage buildings St. Mary Jamaica
+  h1: Port Maria heritage buildings.
+  h2: Step back in time.
+  sub: A St. Mary heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Athenry Gardens
+  query: Athenry Gardens St. Mary Jamaica
+  h1: Athenry Gardens.
+  h2: Slow down here.
+  sub: 'Athenry Gardens, St. Mary: an easy, green break between beach days.'
+- place: Mystic Mountain
+  query: Mystic Mountain St. Ann Jamaica
+  h1: Mystic Mountain.
+  h2: Cool air, wide views.
+  sub: 'Mystic Mountain: the other side of Jamaica, up in St. Ann. Bring a light jacket.'
+- place: Dolphin Cove
+  query: Dolphin Cove St. Ann Jamaica
+  h1: Dolphin Cove.
+  h2: Big day out.
+  sub: A St. Ann adventure stop. Go early and make a day of it.
+- place: Konoko Falls
+  query: Konoko Falls St. Ann Jamaica
+  h1: Konoko Falls.
+  h2: Hear it before you see it.
+  sub: Konoko Falls in St. Ann. Climb, swim or just look. Drive there on your own time.
+- place: Seville Heritage Park
+  query: Seville Heritage Park St. Ann Jamaica
+  h1: Seville Heritage Park.
+  h2: Worth the stop.
+  sub: 'Seville Heritage Park: one of St. Ann''s stories, an easy add to your road trip.'
+- place: Nine Mile Bob Marley Mausoleum
+  query: Nine Mile Bob Marley Mausoleum St. Ann Jamaica
+  h1: Nine Mile Bob Marley Mausoleum.
+  h2: Worth the stop.
+  sub: 'Nine Mile Bob Marley Mausoleum: one of St. Ann''s stories, an easy add to your road trip.'
+- place: Puerto Seco Beach
+  query: Puerto Seco Beach St. Ann Jamaica
+  h1: Puerto Seco Beach.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Puerto Seco Beach, St. Ann.
+- place: Shaw Park Gardens
+  query: Shaw Park Gardens St. Ann Jamaica
+  h1: Shaw Park Gardens.
+  h2: A walk in the garden.
+  sub: Bring the camera. Shaw Park Gardens is a peaceful St. Ann stop on your drive.
+- place: Turtle River Falls and Gardens
+  query: Turtle River Falls and Gardens St. Ann Jamaica
+  h1: Turtle River Falls and Gardens.
+  h2: Hear it before you see it.
+  sub: Turtle River Falls and Gardens in St. Ann. Climb, swim or just look. Drive there on your own time.
+- place: Little Dunn's River Beach
+  query: Little Dunn's River Beach St. Ann Jamaica
+  h1: Little Dunn's River Beach.
+  h2: Sand, sea, your pace.
+  sub: A St. Ann beach worth the drive. Pick up your car and make a day of it.
+- place: Reggae Beach
+  query: Reggae Beach St. Ann Jamaica
+  h1: Reggae Beach.
+  h2: Sand, sea, your pace.
+  sub: A St. Ann beach worth the drive. Pick up your car and make a day of it.
+- place: Cardiff Hall Beach
+  query: Cardiff Hall Beach St. Ann Jamaica
+  h1: Cardiff Hall Beach.
+  h2: Sand, sea, your pace.
+  sub: A St. Ann beach worth the drive. Pick up your car and make a day of it.
+- place: Priory Beach
+  query: Priory Beach St. Ann Jamaica
+  h1: Priory Beach.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Priory Beach is an easy day out in St. Ann with your own car.
+- place: Salem Beach
+  query: Salem Beach St. Ann Jamaica
+  h1: Salem Beach.
+  h2: Sand, sea, your pace.
+  sub: A St. Ann beach worth the drive. Pick up your car and make a day of it.
+- place: Runaway Bay Beach
+  query: Runaway Bay Beach St. Ann Jamaica
+  h1: Runaway Bay Beach.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Runaway Bay Beach, St. Ann.
+- place: Chukka Cove
+  query: Chukka Cove St. Ann Jamaica
+  h1: Chukka Cove.
+  h2: Try something new.
+  sub: 'Chukka Cove, St. Ann: thrills first, then lunch on the way back.'
+- place: Cranbrook River
+  query: Cranbrook River St. Ann Jamaica
+  h1: Cranbrook River.
+  h2: Take a dip.
+  sub: 'Cranbrook River in St. Ann: fresh water and shade, a short drive off the main road.'
+- place: White River Valley swimming areas
+  query: White River Valley swimming areas St. Ann Jamaica
+  h1: White River Valley swimming areas.
+  h2: Cool water, green banks.
+  sub: A St. Ann river stop for a slow afternoon. Drive in, cool off, drive on.
+- place: Discovery Bay historical sites
+  query: Discovery Bay historical sites St. Ann Jamaica
+  h1: Discovery Bay historical sites.
+  h2: Jamaica's story, up close.
+  sub: Discovery Bay historical sites in St. Ann. History you can walk through, on your own schedule.
+- place: 32 Market Street heritage site
+  query: 32 Market Street heritage site St. Ann Jamaica
+  h1: 32 Market Street heritage site.
+  h2: Jamaica's story, up close.
+  sub: 32 Market Street heritage site in St. Ann. History you can walk through, on your own schedule.
+- place: Marcus Garvey birthplace area
+  query: Marcus Garvey birthplace area St. Ann Jamaica
+  h1: Marcus Garvey birthplace area.
+  h2: Worth the stop.
+  sub: 'Marcus Garvey birthplace area: one of St. Ann''s stories, an easy add to your road trip.'
+- place: Shaw Park lookout points
+  query: Shaw Park lookout points St. Ann Jamaica
+  h1: Shaw Park lookout points.
+  h2: Views worth the climb.
+  sub: A St. Ann hill drive. Go in the morning for clear skies.
+- place: Martha Brae River Rafting
+  query: Martha Brae River Rafting Trelawny Jamaica
+  h1: Martha Brae River Rafting.
+  h2: Take a dip.
+  sub: 'Martha Brae River Rafting in Trelawny: fresh water and shade, a short drive off the main road.'
+- place: Glistening Waters Luminous Lagoon
+  query: Glistening Waters Luminous Lagoon Trelawny Jamaica
+  h1: Glistening Waters Luminous Lagoon.
+  h2: Cool water, green banks.
+  sub: A Trelawny river stop for a slow afternoon. Drive in, cool off, drive on.
+- place: Good Hope Estate
+  query: Good Hope Estate Trelawny Jamaica
+  h1: Good Hope Estate.
+  h2: Slow down here.
+  sub: 'Good Hope Estate, Trelawny: an easy, green break between beach days.'
+- place: Falmouth Historic District
+  query: Falmouth Historic District Trelawny Jamaica
+  h1: Falmouth Historic District.
+  h2: Step back in time.
+  sub: A Trelawny heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Bengal Beach
+  query: Bengal Beach Trelawny Jamaica
+  h1: Bengal Beach.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Bengal Beach, Trelawny.
+- place: Greenwood Great House
+  query: Greenwood Great House Trelawny Jamaica
+  h1: Greenwood Great House.
+  h2: Worth the stop.
+  sub: 'Greenwood Great House: one of Trelawny''s stories, an easy add to your road trip.'
+- place: Silver Sands Beach
+  query: Silver Sands Beach Trelawny Jamaica
+  h1: Silver Sands Beach.
+  h2: Sand, sea, your pace.
+  sub: A Trelawny beach worth the drive. Pick up your car and make a day of it.
+- place: Duncans Bay
+  query: Duncans Bay Trelawny Jamaica
+  h1: Duncans Bay.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Duncans Bay, Trelawny.
+- place: Coral Spring
+  query: Coral Spring Trelawny Jamaica
+  h1: Coral Spring.
+  h2: Cool water, green banks.
+  sub: A Trelawny river stop for a slow afternoon. Drive in, cool off, drive on.
+- place: Bengal Bay
+  query: Bengal Bay Trelawny Jamaica
+  h1: Bengal Bay.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Bengal Bay, Trelawny.
+- place: Hampden Estate
+  query: Hampden Estate Trelawny Jamaica
+  h1: Hampden Estate.
+  h2: A walk in the garden.
+  sub: Bring the camera. Hampden Estate is a peaceful Trelawny stop on your drive.
+- place: Luminous Lagoon shoreline
+  query: Luminous Lagoon shoreline Trelawny Jamaica
+  h1: Luminous Lagoon shoreline.
+  h2: Take a dip.
+  sub: 'Luminous Lagoon shoreline in Trelawny: fresh water and shade, a short drive off the main road.'
+- place: Windsor Cave
+  query: Windsor Cave Trelawny Jamaica
+  h1: Windsor Cave.
+  h2: Hidden Jamaica.
+  sub: 'Windsor Cave, Trelawny: worth the drive for something different.'
+- place: White Cave
+  query: White Cave Trelawny Jamaica
+  h1: White Cave.
+  h2: Go underground.
+  sub: A Trelawny cave stop. Wear good shoes and bring a sense of adventure.
+- place: Maroon Town
+  query: Maroon Town Trelawny Jamaica
+  h1: Maroon Town.
+  h2: Worth the stop.
+  sub: 'Maroon Town: one of Trelawny''s stories, an easy add to your road trip.'
+- place: Historic Falmouth buildings and Georgian architecture
+  query: Historic Falmouth buildings and Georgian architecture Trelawny Jamaica
+  h1: Historic Falmouth buildings and Georgian architecture.
+  h2: Jamaica's story, up close.
+  sub: Historic Falmouth buildings and Georgian architecture in Trelawny. History you can walk through, on your own schedule.
+- place: Rose Hall Great House
+  query: Rose Hall Great House St. James Jamaica
+  h1: Rose Hall Great House.
+  h2: Jamaica's story, up close.
+  sub: Rose Hall Great House in St. James. History you can walk through, on your own schedule.
+- place: Martha Brae and Great River excursions
+  query: Martha Brae and Great River excursions St. James Jamaica
+  h1: Martha Brae and Great River excursions.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. Martha Brae and Great River excursions, St. James.
+- place: Rocklands Bird Sanctuary
+  query: Rocklands Bird Sanctuary St. James Jamaica
+  h1: Rocklands Bird Sanctuary.
+  h2: Green, calm, beautiful.
+  sub: Rocklands Bird Sanctuary in St. James. Flowers, shade and quiet. A slow morning with your own car.
+- place: Ahhh…Ras Natango Gallery and Garden
+  query: Ahhh…Ras Natango Gallery and Garden St. James Jamaica
+  h1: Ahhh…Ras Natango Gallery and Garden.
+  h2: Slow down here.
+  sub: 'Ahhh…Ras Natango Gallery and Garden, St. James: an easy, green break between beach days.'
+- place: Montego Bay Marine Park
+  query: Montego Bay Marine Park St. James Jamaica
+  h1: Montego Bay Marine Park.
+  h2: Try something new.
+  sub: 'Montego Bay Marine Park, St. James: thrills first, then lunch on the way back.'
+- place: Sam Sharpe Square
+  query: Sam Sharpe Square St. James Jamaica
+  h1: Sam Sharpe Square.
+  h2: Worth the stop.
+  sub: 'Sam Sharpe Square: one of St. James''s stories, an easy add to your road trip.'
+- place: Bellefield Great House
+  query: Bellefield Great House St. James Jamaica
+  h1: Bellefield Great House.
+  h2: Step back in time.
+  sub: A St. James heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Montego Bay Cultural Centre
+  query: Montego Bay Cultural Centre St. James Jamaica
+  h1: Montego Bay Cultural Centre.
+  h2: Step back in time.
+  sub: A St. James heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Dead End Beach
+  query: Dead End Beach St. James Jamaica
+  h1: Dead End Beach.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Dead End Beach, St. James.
+- place: Walter Fletcher Beach
+  query: Walter Fletcher Beach St. James Jamaica
+  h1: Walter Fletcher Beach.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Walter Fletcher Beach, St. James.
+- place: Harmony Beach Park
+  query: Harmony Beach Park St. James Jamaica
+  h1: Harmony Beach Park.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Harmony Beach Park, St. James.
+- place: Dump-Up Beach and Events Park
+  query: Dump-Up Beach and Events Park St. James Jamaica
+  h1: Dump-Up Beach and Events Park.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Dump-Up Beach and Events Park is an easy day out in St. James with your own car.
+- place: One Man Beach
+  query: One Man Beach St. James Jamaica
+  h1: One Man Beach.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. One Man Beach, St. James.
+- place: Tropical Bliss Beach
+  query: Tropical Bliss Beach St. James Jamaica
+  h1: Tropical Bliss Beach.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Tropical Bliss Beach is an easy day out in St. James with your own car.
+- place: Reading Beach
+  query: Reading Beach St. James Jamaica
+  h1: Reading Beach.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Reading Beach, St. James.
+- place: Montpelier Jungle Outpost
+  query: Montpelier Jungle Outpost St. James Jamaica
+  h1: Montpelier Jungle Outpost.
+  h2: Big day out.
+  sub: A St. James adventure stop. Go early and make a day of it.
+- place: Lethe River
+  query: Lethe River St. James Jamaica
+  h1: Lethe River.
+  h2: Take a dip.
+  sub: 'Lethe River in St. James: fresh water and shade, a short drive off the main road.'
+- place: Great River rafting
+  query: Great River rafting St. James Jamaica
+  h1: Great River rafting.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. Great River rafting, St. James.
+- place: Barry Cave
+  query: Barry Cave St. James Jamaica
+  h1: Barry Cave.
+  h2: Into the cool dark.
+  sub: Barry Cave in St. James. A cave visit is a different kind of Jamaica day.
+- place: Barnett Estate historic areas
+  query: Barnett Estate historic areas St. James Jamaica
+  h1: Barnett Estate historic areas.
+  h2: Step back in time.
+  sub: A St. James heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Fort Charlotte
+  query: Fort Charlotte Hanover Jamaica
+  h1: Fort Charlotte.
+  h2: Worth the stop.
+  sub: 'Fort Charlotte: one of Hanover''s stories, an easy add to your road trip.'
+- place: Half Moon Beach
+  query: Half Moon Beach Hanover Jamaica
+  h1: Half Moon Beach.
+  h2: Sand, sea, your pace.
+  sub: A Hanover beach worth the drive. Pick up your car and make a day of it.
+- place: Bloody Bay
+  query: Bloody Bay Hanover Jamaica
+  h1: Bloody Bay.
+  h2: Sand, sea, your pace.
+  sub: A Hanover beach worth the drive. Pick up your car and make a day of it.
+- place: Lucea Clock Tower
+  query: Lucea Clock Tower Hanover Jamaica
+  h1: Lucea Clock Tower.
+  h2: Jamaica's story, up close.
+  sub: Lucea Clock Tower in Hanover. History you can walk through, on your own schedule.
+- place: Blenheim Birthplace of Alexander Bustamante
+  query: Blenheim Birthplace of Alexander Bustamante Hanover Jamaica
+  h1: Blenheim Birthplace of Alexander Bustamante.
+  h2: Step back in time.
+  sub: A Hanover heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Dolphin Head Mountain
+  query: Dolphin Head Mountain Hanover Jamaica
+  h1: Dolphin Head Mountain.
+  h2: Cool air, wide views.
+  sub: 'Dolphin Head Mountain: the other side of Jamaica, up in Hanover. Bring a light jacket.'
+- place: Orange Bay
+  query: Orange Bay Hanover Jamaica
+  h1: Orange Bay.
+  h2: Sand, sea, your pace.
+  sub: A Hanover beach worth the drive. Pick up your car and make a day of it.
+- place: Sandy Bay
+  query: Sandy Bay Hanover Jamaica
+  h1: Sandy Bay.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Sandy Bay, Hanover.
+- place: Cousins Cove
+  query: Cousins Cove Hanover Jamaica
+  h1: Cousins Cove.
+  h2: Sand, sea, your pace.
+  sub: A Hanover beach worth the drive. Pick up your car and make a day of it.
+- place: Flint River
+  query: Flint River Hanover Jamaica
+  h1: Flint River.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. Flint River, Hanover.
+- place: Rejoin Cave
+  query: Rejoin Cave Hanover Jamaica
+  h1: Rejoin Cave.
+  h2: Hidden Jamaica.
+  sub: 'Rejoin Cave, Hanover: worth the drive for something different.'
+- place: Mosquito Cove
+  query: Mosquito Cove Hanover Jamaica
+  h1: Mosquito Cove.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Mosquito Cove, Hanover.
+- place: Little Bay
+  query: Little Bay Hanover Jamaica
+  h1: Little Bay.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Little Bay, Hanover.
+- place: Round Hill coastal scenery
+  query: Round Hill coastal scenery Hanover Jamaica
+  h1: Round Hill coastal scenery.
+  h2: Cool air, wide views.
+  sub: 'Round Hill coastal scenery: the other side of Jamaica, up in Hanover. Bring a light jacket.'
+- place: Negril Lighthouse
+  query: Negril Lighthouse Westmoreland Jamaica
+  h1: Negril Lighthouse.
+  h2: End of the road views.
+  sub: 'Negril Lighthouse: a Westmoreland landmark on your coastal drive.'
+- place: Roaring River and Blue Hole
+  query: Roaring River and Blue Hole Westmoreland Jamaica
+  h1: Roaring River and Blue Hole.
+  h2: Cool water, green banks.
+  sub: A Westmoreland river stop for a slow afternoon. Drive in, cool off, drive on.
+- place: Peter Tosh Memorial
+  query: Peter Tosh Memorial Westmoreland Jamaica
+  h1: Peter Tosh Memorial.
+  h2: Step back in time.
+  sub: A Westmoreland heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Savanna-la-Mar
+  query: Savanna-la-Mar Westmoreland Jamaica
+  h1: Savanna-la-Mar.
+  h2: Step back in time.
+  sub: A Westmoreland heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Bluefields Bay
+  query: Bluefields Bay Westmoreland Jamaica
+  h1: Bluefields Bay.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Bluefields Bay, Westmoreland.
+- place: Paradise Park
+  query: Paradise Park Westmoreland Jamaica
+  h1: Paradise Park.
+  h2: A walk in the garden.
+  sub: Bring the camera. Paradise Park is a peaceful Westmoreland stop on your drive.
+- place: Belmont Beach
+  query: Belmont Beach Westmoreland Jamaica
+  h1: Belmont Beach.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Belmont Beach is an easy day out in Westmoreland with your own car.
+- place: Negril Royal Palm Reserve
+  query: Negril Royal Palm Reserve Westmoreland Jamaica
+  h1: Negril Royal Palm Reserve.
+  h2: Green, calm, beautiful.
+  sub: Negril Royal Palm Reserve in Westmoreland. Flowers, shade and quiet. A slow morning with your own car.
+- place: Cabarita River
+  query: Cabarita River Westmoreland Jamaica
+  h1: Cabarita River.
+  h2: Take a dip.
+  sub: 'Cabarita River in Westmoreland: fresh water and shade, a short drive off the main road.'
+- place: Roaring River Cave
+  query: Roaring River Cave Westmoreland Jamaica
+  h1: Roaring River Cave.
+  h2: Go underground.
+  sub: A Westmoreland cave stop. Wear good shoes and bring a sense of adventure.
+- place: Negril Great Morass
+  query: Negril Great Morass Westmoreland Jamaica
+  h1: Negril Great Morass.
+  h2: Cool water, green banks.
+  sub: A Westmoreland river stop for a slow afternoon. Drive in, cool off, drive on.
+- place: Morgan's Bridge
+  query: Morgan's Bridge Westmoreland Jamaica
+  h1: Morgan's Bridge.
+  h2: Up in the hills.
+  sub: Morgan's Bridge in Westmoreland. Cooler air and big views. Take your time on the bends.
+- place: Black River Safari
+  query: Black River Safari St. Elizabeth Jamaica
+  h1: Black River Safari.
+  h2: Cool water, green banks.
+  sub: A St. Elizabeth river stop for a slow afternoon. Drive in, cool off, drive on.
+- place: Appleton Estate Rum Experience
+  query: Appleton Estate Rum Experience St. Elizabeth Jamaica
+  h1: Appleton Estate Rum Experience.
+  h2: A walk in the garden.
+  sub: Bring the camera. Appleton Estate Rum Experience is a peaceful St. Elizabeth stop on your drive.
+- place: Floyd's Pelican Bar
+  query: Floyd's Pelican Bar St. Elizabeth Jamaica
+  h1: Floyd's Pelican Bar.
+  h2: Worth the detour.
+  sub: A St. Elizabeth food stop. Pull over, eat well, keep driving.
+- place: Accompong Maroon Village
+  query: Accompong Maroon Village St. Elizabeth Jamaica
+  h1: Accompong Maroon Village.
+  h2: Step back in time.
+  sub: A St. Elizabeth heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Parottee Beach
+  query: Parottee Beach St. Elizabeth Jamaica
+  h1: Parottee Beach.
+  h2: Sand, sea, your pace.
+  sub: A St. Elizabeth beach worth the drive. Pick up your car and make a day of it.
+- place: Billy's Bay
+  query: Billy's Bay St. Elizabeth Jamaica
+  h1: Billy's Bay.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Billy's Bay, St. Elizabeth.
+- place: Frenchman's Bay
+  query: Frenchman's Bay St. Elizabeth Jamaica
+  h1: Frenchman's Bay.
+  h2: Sand, sea, your pace.
+  sub: A St. Elizabeth beach worth the drive. Pick up your car and make a day of it.
+- place: Calabash Bay
+  query: Calabash Bay St. Elizabeth Jamaica
+  h1: Calabash Bay.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Calabash Bay, St. Elizabeth.
+- place: Great Bay
+  query: Great Bay St. Elizabeth Jamaica
+  h1: Great Bay.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Great Bay is an easy day out in St. Elizabeth with your own car.
+- place: Jack Sprat Beach
+  query: Jack Sprat Beach St. Elizabeth Jamaica
+  h1: Jack Sprat Beach.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Jack Sprat Beach is an easy day out in St. Elizabeth with your own car.
+- place: Wallingford Main Cave
+  query: Wallingford Main Cave St. Elizabeth Jamaica
+  h1: Wallingford Main Cave.
+  h2: Go underground.
+  sub: A St. Elizabeth cave stop. Wear good shoes and bring a sense of adventure.
+- place: Apple Valley Park
+  query: Apple Valley Park St. Elizabeth Jamaica
+  h1: Apple Valley Park.
+  h2: A walk in the garden.
+  sub: Bring the camera. Apple Valley Park is a peaceful St. Elizabeth stop on your drive.
+- place: Black River historic town and waterfront
+  query: Black River historic town and waterfront St. Elizabeth Jamaica
+  h1: Black River historic town and waterfront.
+  h2: Take a dip.
+  sub: 'Black River historic town and waterfront in St. Elizabeth: fresh water and shade, a short drive off the main road.'
+- place: The Black River Great Morass
+  query: The Black River Great Morass St. Elizabeth Jamaica
+  h1: The Black River Great Morass.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. The Black River Great Morass, St. Elizabeth.
+- place: Cecil Charlton Park
+  query: Cecil Charlton Park Manchester Jamaica
+  h1: Cecil Charlton Park.
+  h2: Green, calm, beautiful.
+  sub: Cecil Charlton Park in Manchester. Flowers, shade and quiet. A slow morning with your own car.
+- place: Marshall's Pen Great House
+  query: Marshall's Pen Great House Manchester Jamaica
+  h1: Marshall's Pen Great House.
+  h2: Jamaica's story, up close.
+  sub: Marshall's Pen Great House in Manchester. History you can walk through, on your own schedule.
+- place: Roxborough
+  query: Roxborough Manchester Jamaica
+  h1: Roxborough.
+  h2: Jamaica's story, up close.
+  sub: Roxborough in Manchester. History you can walk through, on your own schedule.
+- place: Spur Tree Hill viewpoint
+  query: Spur Tree Hill viewpoint Manchester Jamaica
+  h1: Spur Tree Hill viewpoint.
+  h2: Up in the hills.
+  sub: Spur Tree Hill viewpoint in Manchester. Cooler air and big views. Take your time on the bends.
+- place: Manchester Parish Church
+  query: Manchester Parish Church Manchester Jamaica
+  h1: Manchester Parish Church.
+  h2: Step back in time.
+  sub: A Manchester heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Milk River Mineral Bath
+  query: Milk River Mineral Bath Clarendon Jamaica
+  h1: Milk River Mineral Bath.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. Milk River Mineral Bath, Clarendon.
+- place: Portland Ridge
+  query: Portland Ridge Clarendon Jamaica
+  h1: Portland Ridge.
+  h2: Views worth the climb.
+  sub: A Clarendon hill drive. Go in the morning for clear skies.
+- place: Halse Hall Great House
+  query: Halse Hall Great House Clarendon Jamaica
+  h1: Halse Hall Great House.
+  h2: Worth the stop.
+  sub: 'Halse Hall Great House: one of Clarendon''s stories, an easy add to your road trip.'
+- place: Jackson Bay
+  query: Jackson Bay Clarendon Jamaica
+  h1: Jackson Bay.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Jackson Bay is an easy day out in Clarendon with your own car.
+- place: Salt River
+  query: Salt River Clarendon Jamaica
+  h1: Salt River.
+  h2: Cool water, green banks.
+  sub: A Clarendon river stop for a slow afternoon. Drive in, cool off, drive on.
+- place: Longville Park
+  query: Longville Park Clarendon Jamaica
+  h1: Longville Park.
+  h2: Slow down here.
+  sub: 'Longville Park, Clarendon: an easy, green break between beach days.'
+- place: Milk River waterfront
+  query: Milk River waterfront Clarendon Jamaica
+  h1: Milk River waterfront.
+  h2: Cool water, green banks.
+  sub: A Clarendon river stop for a slow afternoon. Drive in, cool off, drive on.
+- place: Salt River mineral springs
+  query: Salt River mineral springs Clarendon Jamaica
+  h1: Salt River mineral springs.
+  h2: Take a dip.
+  sub: 'Salt River mineral springs in Clarendon: fresh water and shade, a short drive off the main road.'
+- place: White Goat Cave
+  query: White Goat Cave Clarendon Jamaica
+  h1: White Goat Cave.
+  h2: Go underground.
+  sub: A Clarendon cave stop. Wear good shoes and bring a sense of adventure.
+- place: Mason River Protected Area
+  query: Mason River Protected Area Clarendon Jamaica
+  h1: Mason River Protected Area.
+  h2: River day, your way.
+  sub: Bring your swimsuit and go when you are ready. Mason River Protected Area, Clarendon.
+- place: Spanish Town Historic District
+  query: Spanish Town Historic District St. Catherine Jamaica
+  h1: Spanish Town Historic District.
+  h2: Worth the stop.
+  sub: 'Spanish Town Historic District: one of St. Catherine''s stories, an easy add to your road trip.'
+- place: Emancipation Square
+  query: Emancipation Square St. Catherine Jamaica
+  h1: Emancipation Square.
+  h2: Worth the stop.
+  sub: 'Emancipation Square: one of St. Catherine''s stories, an easy add to your road trip.'
+- place: Old King's House
+  query: Old King's House St. Catherine Jamaica
+  h1: Old King's House.
+  h2: Jamaica's story, up close.
+  sub: Old King's House in St. Catherine. History you can walk through, on your own schedule.
+- place: Hellshire Beach
+  query: Hellshire Beach St. Catherine Jamaica
+  h1: Hellshire Beach.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Hellshire Beach, St. Catherine.
+- place: Fort Clarence Beach
+  query: Fort Clarence Beach St. Catherine Jamaica
+  h1: Fort Clarence Beach.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Fort Clarence Beach is an easy day out in St. Catherine with your own car.
+- place: Worthy Park Estate
+  query: Worthy Park Estate St. Catherine Jamaica
+  h1: Worthy Park Estate.
+  h2: Slow down here.
+  sub: 'Worthy Park Estate, St. Catherine: an easy, green break between beach days.'
+- place: Colbeck Castle
+  query: Colbeck Castle St. Catherine Jamaica
+  h1: Colbeck Castle.
+  h2: Step back in time.
+  sub: A St. Catherine heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Bog Walk Gorge
+  query: Bog Walk Gorge St. Catherine Jamaica
+  h1: Bog Walk Gorge.
+  h2: Big day out.
+  sub: A St. Catherine adventure stop. Go early and make a day of it.
+- place: Flat Bridge
+  query: Flat Bridge St. Catherine Jamaica
+  h1: Flat Bridge.
+  h2: Views worth the climb.
+  sub: A St. Catherine hill drive. Go in the morning for clear skies.
+- place: White Marl Taino Museum
+  query: White Marl Taino Museum St. Catherine Jamaica
+  h1: White Marl Taino Museum.
+  h2: Worth the stop.
+  sub: 'White Marl Taino Museum: one of St. Catherine''s stories, an easy add to your road trip.'
+- place: Old Harbour Bay
+  query: Old Harbour Bay St. Catherine Jamaica
+  h1: Old Harbour Bay.
+  h2: Your beach day, your schedule.
+  sub: Leave when you want, stay for sunset. Old Harbour Bay, St. Catherine.
+- place: Salt Pond Beach
+  query: Salt Pond Beach St. Catherine Jamaica
+  h1: Salt Pond Beach.
+  h2: Pack a towel and go.
+  sub: Swim, eat, relax. Salt Pond Beach is an easy day out in St. Catherine with your own car.
+- place: Linstead Market
+  query: Linstead Market St. Catherine Jamaica
+  h1: Linstead Market.
+  h2: Road trip fuel.
+  sub: 'Linstead Market: real Jamaican food in St. Catherine, easy to reach with your own car.'
+- place: Spanish Town historic churches
+  query: Spanish Town historic churches St. Catherine Jamaica
+  h1: Spanish Town historic churches.
+  h2: Worth the stop.
+  sub: 'Spanish Town historic churches: one of St. Catherine''s stories, an easy add to your road trip.'
+- place: Mount Nebo Baptist Church
+  query: Mount Nebo Baptist Church St. Catherine Jamaica
+  h1: Mount Nebo Baptist Church.
+  h2: Step back in time.
+  sub: A St. Catherine heritage stop. Drive in, take the tour, drive on to lunch.
+- place: Gloria's, Port Royal
+  query: Gloria's, Port Royal Kingston Jamaica
+  h1: Gloria's, Port Royal.
+  h2: Road trip fuel.
+  sub: 'Gloria''s, Port Royal: real Jamaican food in Kingston, easy to reach with your own car.'
+- place: Boston Bay jerk
+  query: Boston Bay jerk Portland Jamaica
+  h1: Boston Bay jerk.
+  h2: Come hungry.
+  sub: Boston Bay jerk in Portland. The kind of food stop you plan the drive around.
+- place: Hellshire Beach fried fish
+  query: Hellshire Beach fried fish St. Catherine Jamaica
+  h1: Hellshire Beach fried fish.
+  h2: Road trip fuel.
+  sub: 'Hellshire Beach fried fish: real Jamaican food in St. Catherine, easy to reach with your own car.'
+- place: Little Ochie, Alligator Pond
+  query: Little Ochie, Alligator Pond St. Elizabeth Jamaica
+  h1: Little Ochie, Alligator Pond.
+  h2: Worth the detour.
+  sub: A St. Elizabeth food stop. Pull over, eat well, keep driving.
+- place: Scotchies, Drax Hall
+  query: Scotchies, Drax Hall St. Ann Jamaica
+  h1: Scotchies, Drax Hall.
+  h2: Road trip fuel.
+  sub: 'Scotchies, Drax Hall: real Jamaican food in St. Ann, easy to reach with your own car.'
+- place: Negril jerk and seafood
+  query: Negril jerk and seafood Westmoreland Jamaica
+  h1: Negril jerk and seafood.
+  h2: Come hungry.
+  sub: Negril jerk and seafood in Westmoreland. The kind of food stop you plan the drive around.
+- place: Port Antonio and the Rio Grande
+  query: Port Antonio and the Rio Grande Portland Jamaica
+  h1: Port Antonio and the Rio Grande.
+  h2: Road trip fuel.
+  sub: 'Port Antonio and the Rio Grande: real Jamaican food in Portland, easy to reach with your own car.'
+- place: Blue Mountain coffee stop
+  query: Blue Mountain coffee stop St. Andrew Jamaica
+  h1: Blue Mountain coffee stop.
+  h2: Come hungry.
+  sub: Blue Mountain coffee stop in St. Andrew. The kind of food stop you plan the drive around.
+neutral:
+- h1: Discover
+  h2: the real Jamaica.
+  sub: Where will you drive first?
+- h1: Rent Jamaican.
+  h2: Go see it all.
+  sub: Pick a car at arahrides.com.
+- h1: This is
+  h2: why we drive.
+  sub: Pick your car and your route.
+- h1: Island time.
+  h2: Your road, your pace.
+  sub: Rent Jamaican at arahrides.com.
+- h1: Wake up
+  h2: somewhere beautiful.
+  sub: Start with the keys.
+- h1: Jamaica
+  h2: from the driver's seat.
+  sub: Book at arahrides.com or with Winston.
+qa:
+- q: Where can I pick up my car?
+  a: Kingston ArahPro offices, Norman Manley International, Montego Bay local offices, MBJ (Sangster) and OCJ (Ian Fleming).
+- q: What is a 1 Day Rental?
+  a: Available in Kingston (Windward Road) and at Norman Manley only. Book with 24 hours' notice. No same-day.
+- q: Do I need to download an app?
+  a: No. Winston works in WhatsApp. Say Hi, get a quote, book and pay by Stripe.
+- q: How do I book?
+  a: Browse cars on arahrides.com, or say Hi to Winston on WhatsApp at +1 201-371-3152.
+- q: How do I pay?
+  a: You pay by Stripe when you book. Winston will guide you in WhatsApp.
+- q: Is Winston available at night?
+  a: Yes. Winston is your 24/7 WhatsApp assistant.
+- q: What is Arah Rides?
+  a: The Airbnb of car rentals in Jamaica. Pick the car you want and rent Jamaican.
+- q: How long can I rent for?
+  a: 1 Day Rentals are available in Kingston and at Norman Manley. Other rentals have a 3-day minimum.
+- q: Can I pick up at the airport?
+  a: Yes. Pickup is available at Norman Manley, MBJ (Sangster) and OCJ (Ian Fleming).
+- q: Which side of the road do we drive on?
+  a: The left. Keep left, look right at junctions, and take your time on your first day.
+- q: What do the speed limit signs show?
+  a: Kilometres per hour (km/h). Check your speedometer units before you set off.
+- q: Can I book a car for tomorrow?
+  a: 1 Day Rentals need 24 hours' notice. Message Winston to plan your dates.
+- q: What is Winston's number?
+  a: +1 201-371-3152 on WhatsApp. Say Hi and get a quote.
+- q: Can I choose my own car?
+  a: Yes. Browse the listings on arahrides.com and pick the one you like.
+- q: What currency does Jamaica use?
+  a: The Jamaican dollar (JMD). Plan a little cash for roadside stops.
+- q: What time zone is Jamaica in?
+  a: UTC-5 all year. No daylight saving, so the clocks never change.
+- q: Can I pick up in Montego Bay?
+  a: Yes. Choose MBJ (Sangster) or our local Montego Bay offices.
+- q: Can I pick up near Ocho Rios?
+  a: Yes. OCJ (Ian Fleming International Airport) is a pickup option.
+- q: What is there to do besides the beach?
+  a: Waterfalls, river rafting, Blue Mountain coffee, jerk in Portland, reggae in Kingston and plenty more. A car makes it easy.
+- q: Why rent a car in Jamaica?
+  a: You go on your own timetable. Waterfalls, food stops and hidden beaches are easier with your own wheels.
+- q: Where is jerk famous?
+  a: Boston Bay in Portland is famous for jerk. Rent a car and make it a food trip.
+- q: Where does Blue Mountain coffee grow?
+  a: In the Blue Mountains above Kingston. A morning drive up is worth it.
+- q: How high is Blue Mountain Peak?
+  a: 2,256 metres. It is Jamaica's highest point.
+- q: Do I choose my car?
+  a: Yes. You choose the car you want to drive on arahrides.com, not just a category.
+- q: Can I book a car for today?
+  a: No. We do not do same-day bookings. Book at least a day ahead and your car will be ready.
+- q: Do you have vans for big groups?
+  a: Yes. We have 7, 12 and 15 seaters. Supply is limited, so book early.
+- q: Can I rent for just one day?
+  a: Yes. One-day rentals are available with pickup and drop-off in the Kingston area.
+- q: Is there a lounge pass offer?
+  a: Book a rental for 7 days or more and get a Club Mobay or Club Kingston departure pass for 1 guest. Conditions apply.
+- q: Can I combine the lounge pass with other promos?
+  a: No. It cannot be combined with other promo codes or discounts. Conditions apply.
+- q: Why book with Arah Rides?
+  a: You choose the car you want to drive, check its photos and book it. No category guessing.
+- q: Will cars sell out for December?
+  a: Supply is limited and the holidays are busy. Book early to secure the car you want.
+- q: Can I pick up in Kingston?
+  a: Yes. Choose our Kingston ArahPro offices or Norman Manley International.
+- q: How far is Negril from MBJ?
+  a: About 1 to 1.5 hours by road.
+- q: Which airport is closest to Ocho Rios?
+  a: OCJ, Ian Fleming International Airport.
+- q: Which airport is closest to Kingston?
+  a: Norman Manley International Airport.
+- q: How far is Port Antonio from Kingston?
+  a: About 2 to 2.5 hours by road.
+- q: How big is Jamaica?
+  a: About 235 km long and 80 km at its widest.
+- q: What is the national dish?
+  a: Ackee and saltfish.
+- q: What is bammy?
+  a: A flatbread made from cassava. It goes well with fried fish.
+- q: What is festival?
+  a: A sweet fried dumpling that goes with jerk and fish.
+- q: What is escovitch fish?
+  a: Fried fish topped with tangy pickled onions and peppers.
+- q: What is jerk?
+  a: Meat seasoned with pimento and pepper and cooked slowly, often over pimento wood.
+- q: What language do people speak?
+  a: English is the official language. Many people also speak Patois.
+- q: Where is Dunn's River Falls?
+  a: Just outside Ocho Rios in St Ann.
+- q: Can I rent a 7 seater?
+  a: Yes. We have 7, 12 and 15 seaters. Supply is limited, so book early.
+- q: What is the best way to see Jamaica?
+  a: By road, on your own timetable.
+- q: Is Jamaica good for road trips?
+  a: Yes. Hills, coast and villages are all a drive apart. Take it slowly and enjoy it.
+- q: Is mileage limited?
+  a: No. Unlimited mileage is included.
+- q: Is insurance included?
+  a: Liability insurance is included, as Jamaican law requires. The rental company provides it.
+- q: Is airport pickup free?
+  a: On most car listings, yes. Some hosts charge a small delivery fee, and it is always shown upfront on the listing.
+- q: Can I get the car delivered to my hotel?
+  a: Yes. Islandwide delivery covers airports, hotels, resorts, Airbnbs and private homes.
+- q: Can I pay in installments?
+  a: Yes. Klarna lets you pay in 4 interest-free installments. Visa, Mastercard, Apple Pay and Google Pay also work.
+- q: How old must I be to rent?
+  a: The minimum age is 21, and it can vary by rental company. You need a valid licence in your name held for at least 2 years.
+- q: Do I need an app?
+  a: No. There is no app. Book on arahrides.com or say Hi to Winston on WhatsApp.
+- q: Can I rent a car seat?
+  a: Yes. Many rental companies offer car seats from about $5 a day. Arrange it with your host after booking.
+- q: Can I pick up in one city and drop off in another?
+  a: Yes, one-way rentals are available, for example Montego Bay to Kingston. A one-way fee applies and shows in your quote.
+- q: What else can I book on Arah Rides?
+  a: Boats and yachts, 15-seater buses and airport transfers, as well as cars and SUVs.
+- q: How much is the security deposit?
+  a: It depends on the vehicle and the rental company, from about $65 for an economy car. It is collected at pickup and released after you return the car refueled, on time and undamaged.
+- q: What does a rental day mean?
+  a: A rental day is 24 hours from your pickup time.
+- q: How can I pay at checkout?
+  a: Card, Klarna, Affirm, Link, Google Pay or Apple Pay. Book your car rental in minutes on arahrides.com.
+- q: Is there a deal right now?
+  a: Yes. Use code PureCyber at checkout for up to US$40 off. Conditions apply.
+- q: Can I book without talking to anyone?
+  a: Yes. Choose your car on arahrides.com and book in minutes. Winston is on WhatsApp 24/7 if you have questions.
+- q: Can I see the car before I book?
+  a: Yes. Every listing on arahrides.com shows photos of the car, so you choose the car you want to drive.
+- q: Are the cars new?
+  a: Our listings are 2017 or newer, and many are brand new models.
+- q: Can I book for my family arriving from abroad?
+  a: Yes. Book on arahrides.com and add the driver's details. Pickup is at Norman Manley, MBJ or OCJ.
+- q: What if my flight lands late at night?
+  a: Tell Winston on WhatsApp. He is up 24/7 and can help plan a late pickup with your host.
+- q: Is it easy to drive from MBJ to Ocho Rios?
+  a: Yes. It is about 1.5 hours along the north coast highway.
+- q: How far is Kingston from Ocho Rios?
+  a: About 1.5 hours over the hills on the highway.
+- q: Do I need a deposit?
+  a: Yes. A security deposit is held at pickup and released after you return the car. Many cars have low deposits.
+- q: Can two people share the driving?
+  a: Ask your host when you book. Each driver needs a valid licence held for at least 2 years.
+- q: Where should I go in Portland?
+  a: Frenchman's Cove, Blue Lagoon, Reach Falls, Boston Bay jerk and a raft on the Rio Grande.
+- q: Where should I go on the south coast?
+  a: Treasure Beach, YS Falls, Black River, Pelican Bar and pepper shrimp at Middle Quarters.
+- q: What should I eat on a road trip?
+  a: Jerk in Boston Bay, pepper shrimp in Middle Quarters, fried fish and festival in Hellshire, and a patty anywhere.
+- q: How long can I rent for?
+  a: Choose your dates on arahrides.com. The shortest rental depends on the car and host; Winston can check it for you.
+- q: Do I get unlimited mileage?
+  a: Yes. Unlimited mileage is included, so you can drive the whole island.
+- q: Can I pick up at the airport?
+  a: Yes. MBJ, Norman Manley and OCJ pickups are available. Choose it when you book.
+- q: Can I pay with Apple Pay?
+  a: Yes. Apple Pay, Google Pay, Link, Klarna, Affirm and cards all work at checkout.
+- q: How fast is booking?
+  a: Minutes. Choose your car on arahrides.com, pay at checkout, done.
+- q: Is there a holiday deal?
+  a: Yes. Code PureCyber gives up to US$40 off at checkout. Conditions apply.
+- q: Can someone else drive?
+  a: Ask your host when you book. Each driver needs a valid licence held for at least 2 years.
+- q: Do you have 7 seaters?
+  a: Yes, some hosts list 7 seaters. Ask Winston with your dates.
+- q: Do you have SUVs?
+  a: Yes. Ask Winston with your dates and he will show you the SUVs that are free.
+- q: Is there a security deposit?
+  a: Yes. It is held at pickup and released after return. Many cars have low deposits.
+- q: Can I return the car somewhere else?
+  a: Yes. One-way rentals are available; the fee shows in your quote.
+- q: Who is Winston?
+  a: Winston is our booking assistant on WhatsApp. He answers 24/7 and gets you a quote in minutes.
+tip:
+- k: DRIVING TIP
+  h: Keep left.
+  b: Jamaica drives on the left. Take it easy on your first drive and look right at junctions.
+- k: DRIVING TIP
+  h: Roundabout rule.
+  b: Give way to traffic already in the roundabout, coming from your right.
+- k: DRIVING TIP
+  h: Check the units.
+  b: Speed limit signs are in kilometres per hour (km/h).
+- k: TRAVEL TIP
+  h: Download offline maps.
+  b: Signal can drop in the hills. Save your route before you go.
+- k: TRAVEL TIP
+  h: Leave early.
+  b: City traffic builds at rush hour. An early start gives you a calmer drive.
+- k: TRAVEL TIP
+  h: Carry a little cash.
+  b: Roadside fruit, coconut water and jerk are best with small bills.
+- k: DRIVING TIP
+  h: Hills take time.
+  b: Mountain roads wind. Slow down, enjoy the view and plan extra time.
+- k: BEACH DAY TIP
+  h: Pack for the sun.
+  b: Water, sunscreen, a hat and a towel. Then go.
+- k: BEFORE YOU GO
+  h: Confirm your pickup.
+  b: Check the pickup spot and time before you travel.
+- k: PATOIS 101
+  h: Wah gwaan?
+  b: It means What's going on? Say it with a smile.
+- k: PATOIS 101
+  h: Irie.
+  b: It means all good. Perfect for a good road trip day.
+- k: PATOIS 101
+  h: Likkle more.
+  b: It means see you later. Say it at drop-off.
+- k: PATOIS 101
+  h: Soon come.
+  b: It means it's on the way, in island time.
+- k: SAFE TRAVEL
+  h: Lock up, hide your things.
+  b: Park where it's allowed and keep valuables out of sight.
+- k: DRIVING TIP
+  h: Fuel up early.
+  b: Before a long drive in the countryside, top up your tank.
+- k: DRIVING TIP
+  h: Daylight for new roads.
+  b: Plan unfamiliar drives for daylight and arrive relaxed.
+- k: DRIVING TIP
+  h: Buckle up.
+  b: Seatbelts on for everyone, every trip.
+- k: PICKUP TIP
+  h: Take photos at pickup.
+  b: A quick walk-around with photos helps everyone at drop-off.
+- k: TRAVEL TIP
+  h: Beat the crowds.
+  b: Popular beaches fill up on weekends and holidays. Go early.
+- k: TRAVEL TIP
+  h: Bring a phone mount.
+  b: Hands-free navigation makes the drive easier.
+- k: NOT SURE?
+  h: Ask Winston.
+  b: Dates, pickup spots or how booking works. WhatsApp +1 201-371-3152.
+- k: BOOKING TIP
+  h: Book early for December.
+  b: Cars are limited around the holidays. Reserve the car you want to drive today.
+- k: BOOKING TIP
+  h: No same-day bookings.
+  b: Book at least a day ahead so your car is prepared and waiting.
+- k: BOOKING TIP
+  h: Check the photos.
+  b: Every Arah Rides car is listed with real photos. Choose the one you want to drive.
+- k: GROUP TIP
+  h: Travelling with a crowd?
+  b: We have 7, 12 and 15 seaters. They are limited, so book early.
+- k: KINGSTON TIP
+  h: Just need one day?
+  b: One-day rentals are available with pickup and drop-off in the Kingston area.
+- k: TRAVEL TIP
+  h: Staying a week or more?
+  b: Book a rental of 7 days or more and get a Club Mobay or Club Kingston departure pass for 1 guest. Conditions apply.
+- k: TRAVEL TIP
+  h: Stay hydrated.
+  b: Keep water in the car, especially on hot beach days.
+- k: DRIVING TIP
+  h: Watch for potholes.
+  b: Country roads can be uneven. Slow down and keep your eyes up.
+- k: DRIVING TIP
+  h: Share the road.
+  b: Expect pedestrians, bikes and animals in towns and villages.
+- k: DRIVING TIP
+  h: Take it slow in the rain.
+  b: Wet roads need more space and more time.
+- k: TRAVEL TIP
+  h: Pack a power bank.
+  b: Maps and photos drain your phone fast.
+- k: TRAVEL TIP
+  h: Bring water shoes.
+  b: Waterfalls and rivers are better with grip.
+- k: TRAVEL TIP
+  h: Check entrance fees.
+  b: Some falls and parks charge an entrance fee. Ask before you go.
+- k: TRAVEL TIP
+  h: Start waterfall days early.
+  b: Mornings are quieter and cooler.
+- k: TRAVEL TIP
+  h: Ask for directions.
+  b: Locals know the best road and the best stop.
+- k: PICKUP TIP
+  h: Check the fuel at pickup.
+  b: Note the fuel level when you collect your car.
+- k: TRAVEL TIP
+  h: Plan your drop-off.
+  b: Allow extra time to return your car before a flight.
+- k: TRAVEL TIP
+  h: Mix it up.
+  b: Pair a beach with a river, a hill or a food stop.
+- k: DRIVING TIP
+  h: Keep your licence handy.
+  b: Carry your driver's licence every time you drive.
+- k: TRAVEL TIP
+  h: Watch the sunset time.
+  b: It gets dark earlier in winter.
+- k: BEACH DAY TIP
+  h: Sunscreen after every swim.
+  b: Reapply after swimming.
+- k: TRAVEL TIP
+  h: Pick a playlist.
+  b: Make a road trip playlist before you go.
+- k: DRIVING TIP
+  h: Mind the speed limits.
+  b: Limits are posted in km/h. Watch for changes near towns.
+- k: DRIVING TIP
+  h: Use your horn lightly.
+  b: A short tap on blind corners tells others you are coming.
+- k: DRIVING TIP
+  h: Dip your lights.
+  b: Dip high beams for oncoming drivers on dark hill roads.
+- k: DRIVING TIP
+  h: Park with care.
+  b: Choose a spot in view of the road, and take your valuables with you.
+- k: TRAVEL TIP
+  h: Bring a light jacket.
+  b: Blue Mountain mornings are cool, even in summer.
+- k: TRAVEL TIP
+  h: Charge before you go.
+  b: Hills and valleys can mean patchy signal.
+- k: TRAVEL TIP
+  h: Carry a reusable bottle.
+  b: You will refill it all day.
+- k: TRAVEL TIP
+  h: Try the local snack.
+  b: Roadside stalls sell fruit, peppered shrimp, roasted corn and more.
+- k: TRAVEL TIP
+  h: Stay flexible.
+  b: The best stop is often unplanned.
+- k: TRAVEL TIP
+  h: Check opening times.
+  b: Some attractions close early or have set days.
+- k: TRAVEL TIP
+  h: Share the driving.
+  b: Long days are easier with two drivers.
+- k: TRAVEL TIP
+  h: Tell someone your plan.
+  b: Share your route and arrival time with a friend or family member.
+- k: PICKUP TIP
+  h: Land, then relax.
+  b: Message Winston your flight details before you travel.
+- k: PICKUP TIP
+  h: Bring your documents.
+  b: Have your driver's licence and booking details ready at pickup.
+- k: BOOKING TIP
+  h: Compare before you book.
+  b: Look at real photos, seats and pickup spots on arahrides.com.
+- k: BOOKING TIP
+  h: Book for the whole trip.
+  b: If your plans change, tell Winston early.
+- k: BOOKING TIP
+  h: Plan the return.
+  b: Think about where you will drop off your car before your flight.
+- k: DRIVING TIP
+  h: Fill up early.
+  b: Gas stations are fewer in the hills and on the south coast. Top up before a long drive.
+- k: DRIVING TIP
+  h: Honk on the bends.
+  b: On narrow country roads, a short honk before a blind corner is normal and polite.
+- k: DRIVING TIP
+  h: Watch for potholes.
+  b: Country roads can be rough after rain. Slow down and keep a little distance.
+- k: DRIVING TIP
+  h: Use the highway.
+  b: The toll highway gets you from Kingston to Ocho Rios or MoBay faster. Keep some cash handy for the tolls.
+- k: DRIVING TIP
+  h: Plan for daylight.
+  b: Mountain roads are easier in daylight. Leave the Blue Mountains before dark.
+- k: DRIVING TIP
+  h: Park smart.
+  b: Use guarded or hotel parking at night and keep bags out of sight.
+- k: DRIVING TIP
+  h: Download your map.
+  b: Signal can drop in the hills. Download offline maps before a country drive.
+- k: TRAVEL TIP
+  h: Land and go.
+  b: Pick up your car at MBJ, Norman Manley or OCJ and start your trip straight from the airport.
+- k: TRAVEL TIP
+  h: Book December early.
+  b: Holiday dates fill fast. Book your car now while there is still a choice.
+- k: TRAVEL TIP
+  h: Carry small cash.
+  b: Roadside jerk, fruit stands and patties are often cash only. Keep some Jamaican dollars handy.
+- k: TRAVEL TIP
+  h: Beat the crowds.
+  b: Get to Dunn's River, YS Falls and Blue Hole early, before the tour buses.
+- k: TRAVEL TIP
+  h: Pack for the hills.
+  b: The Blue Mountains are cooler than the coast. Bring a light jacket.
+- k: BOOKING TIP
+  h: Pay your way.
+  b: Card, Klarna, Affirm, Link, Google Pay or Apple Pay at checkout on arahrides.com.
+- k: BOOKING TIP
+  h: Low deposit cars.
+  b: Many cars on arahrides.com have a low security deposit. Ask Winston to show you.
+- k: BOOKING TIP
+  h: Questions at midnight?
+  b: Winston answers on WhatsApp 24/7. Get a quote in minutes, any time.
+- k: DRIVING TIP
+  h: Roundabouts go clockwise.
+  b: Give way to traffic already on the roundabout, coming from your right.
+- k: DRIVING TIP
+  h: Mind the goats.
+  b: In the country, goats and cows share the road. Slow down on blind bends.
+- k: DRIVING TIP
+  h: Night drives, take it easy.
+  b: Many country roads have no street lights. Drive slower after dark.
+- k: DRIVING TIP
+  h: Seat belts on.
+  b: Everyone in the car buckles up, front and back.
+- k: DRIVING TIP
+  h: No phone in hand.
+  b: Set your map before you drive and use a phone holder.
+- k: DRIVING TIP
+  h: Rain changes roads.
+  b: After a heavy shower, roads get slippery. Leave more space.
+- k: DRIVING TIP
+  h: Flash means go ahead.
+  b: A quick flash of headlights from another driver often means they are letting you through. Still check before you go.
+- k: DRIVING TIP
+  h: Plan your fuel.
+  b: Fill up in the towns before a long country drive.
+- k: TRAVEL TIP
+  h: Start early.
+  b: The best beaches and falls are quietest before 10 am.
+- k: TRAVEL TIP
+  h: Sunscreen and water.
+  b: The Jamaican sun is strong. Keep water in the car.
+- k: TRAVEL TIP
+  h: Keep it light.
+  b: Pack a small bag for day trips so the car stays tidy and bags stay out of sight.
+- k: TRAVEL TIP
+  h: Say yes to the roadside fruit.
+  b: 'Mangoes, june plum, otaheite apple: buy from the roadside stands when in season.'
+- k: TRAVEL TIP
+  h: Try the patty.
+  b: Every town has a patty shop. Grab one for the road.
+- k: TRAVEL TIP
+  h: Sunday is family day.
+  b: Beaches and food spots fill up on Sundays. Go early.
+- k: TRAVEL TIP
+  h: See more than one parish.
+  b: With your own car, you can see three parishes in a day.
+- k: TRAVEL TIP
+  h: Bring cash for entrance fees.
+  b: Some attractions take cash only. Keep some Jamaican dollars.
+- k: BOOKING TIP
+  h: Book your dates first.
+  b: Holiday dates fill fast. Lock in your car, then plan the trip.
+- k: BOOKING TIP
+  h: Airport pickup made easy.
+  b: Pick up at MBJ, Norman Manley or OCJ. Choose it when you book.
+- k: BOOKING TIP
+  h: Delivery to your stay.
+  b: Hotels, resorts, Airbnbs and homes. Choose delivery when you book.
+- k: BOOKING TIP
+  h: Ask Winston anything.
+  b: Winston answers on WhatsApp 24/7. Prices, cars, pickup, all in minutes.
+- k: BOOKING TIP
+  h: One-way works.
+  b: Pick up in MoBay, drop off in Kingston. One-way rentals are available.
+- k: BOOKING TIP
+  h: Choose the car you want to drive.
+  b: Every listing shows photos, so you choose the car you want.
+- k: BOOKING TIP
+  h: Pay later options.
+  b: Klarna and Affirm at checkout let you split the cost.
+- k: BOOKING TIP
+  h: Unlimited miles.
+  b: Drive the whole island. Unlimited mileage is included.
+- k: BOOKING TIP
+  h: Cyber deal now.
+  b: Use code PureCyber at checkout for up to US$40 off. Conditions apply.
+brand:
+- k: RENT JAMAICAN
+  h: Discover the real Jamaica.
+  b: Pick the car you like and go where the locals go.
+- k: ARAH RIDES
+  h: The Airbnb of car rentals.
+  b: A car rental marketplace built for Jamaica.
+- k: MEET WINSTON
+  h: Your 24/7 assistant.
+  b: 'Say Hi on WhatsApp: +1 201-371-3152. Quote, book and pay by Stripe.'
+- k: PICKUP SPOTS
+  h: Five ways to start.
+  b: Kingston ArahPro offices, Norman Manley, Montego Bay offices, MBJ and OCJ.
+- k: NO APP NEEDED
+  h: Just WhatsApp.
+  b: Winston does the quote and the booking in chat.
+- k: HOW IT WORKS
+  h: Pick. Choose. Go.
+  b: Pick your car, choose your dates and pickup spot, then go.
+- k: MADE FOR JAMAICA
+  h: Local roads.
+  b: Local rides. Real Jamaica.
+- k: FOLLOW ALONG
+  h: Road trips start here.
+  b: Follow @arahrides for routes, tips and local ideas.
+- k: VISIT US
+  h: arahrides.com
+  b: Browse cars, choose your dates and your pickup spot.
+- k: 1 DAY RENTALS
+  h: Just need a day?
+  b: Kingston (Windward Road) and Norman Manley. 24 hours' notice.
+- k: RENT JAMAICAN
+  h: Support local.
+  b: Rent Jamaican and see Jamaica from the driver's seat.
+- k: ALWAYS ON
+  h: Winston never sleeps.
+  b: Message any time. Winston replies on WhatsApp, 24/7.
+- k: BOOK IT
+  h: Weekend out the group chat?
+  b: Pick the car at arahrides.com or say Hi to Winston on WhatsApp.
+- k: BOOK IT
+  h: Three ways to start.
+  b: Browse arahrides.com, tap wa.me/12013713152, or say Hi to Winston.
+- k: BEYOND THE RESORT
+  h: Beyond the resort.
+  b: Waterfalls, jerk, coffee, music and views. Rent a car and find them.
+- k: FOR THE DIASPORA
+  h: Coming home to visit?
+  b: Book your ride before you land at arahrides.com or with Winston.
+- k: RENT JAMAICAN
+  h: Experience Jamaica.
+  b: Rent a car, pick a parish and say yes to the next turn.
+- k: CHOOSE YOUR CAR
+  h: Choose the car you want to drive.
+  b: Big rental companies sell a category and you find out at the counter. At Arah Rides you choose the make and model on our site.
+- k: NO COUNTER SURPRISES
+  h: You pick the ride.
+  b: Choose the car you want from the listing, check the photos, then book. That is the Arah Rides way.
+- k: CATEGORY VS CAR
+  h: Category or the car you want?
+  b: 'Other companies: book "midsize SUV" and hope. Arah Rides: choose the SUV you want to drive.'
+- k: LIMITED SUPPLY
+  h: December is filling up.
+  b: Our cars are limited and the holidays are close. Secure the car you want today at arahrides.com.
+- k: PLAN AHEAD
+  h: No same-day bookings.
+  b: We prepare your car in advance. Book at least a day ahead and walk straight to it.
+- k: ONE-DAY RENTALS
+  h: Need a car for just one day?
+  b: One-day rentals are available with pickup and drop-off in the Kingston area. Book a day ahead.
+- k: BIG GROUPS
+  h: 7, 12 and 15 seaters.
+  b: Family reunion, church trip or team outing? Choose the big vehicle you want on our site. Supply is limited, so book early.
+- k: FAMILY TRIP
+  h: One big ride. Everybody in.
+  b: Our 7, 12 and 15 seaters keep the whole group together. Reserve yours before December sells out.
+- k: HOLIDAY SEASON
+  h: Coming home for the holidays?
+  b: Lock in your car before you land. Cars are limited in December.
+- k: SEE IT. BOOK IT.
+  h: See it. Book it. Drive it.
+  b: Real cars, real photos, real prices on arahrides.com.
+- k: BOOK EARLY
+  h: Jamaica is busy this season.
+  b: Festivals, holidays and visitors coming home. Our cars are limited, so book the car you want now, not last minute.
+- k: DON'T WAIT
+  h: Last-minute means no car.
+  b: We do not do same-day bookings and December sells out. Reserve the car you want today.
+- k: HOLIDAY SEASON
+  h: Plan your Jamaica December.
+  b: Markets, music, beaches and family. Secure the car you want early at arahrides.com.
+- k: LIMITED SUPPLY
+  h: Cars are going.
+  b: Every booking takes a car off the site. Choose yours before someone else does.
+engage:
+- h: Beach, hills or river?
+  b: Comment your pick for the perfect Jamaica day.
+- h: Patty or bun and cheese?
+  b: Road trip snack. Choose one.
+- h: Window up or window down?
+  b: Be honest.
+- h: Sunrise or sunset drive?
+  b: Tell us your favourite.
+- h: Tag your road trip crew.
+  b: Who is riding with you?
+- h: Mango or June plum?
+  b: Roadside fruit stop. Pick a side.
+- h: Reggae or dancehall?
+  b: What is on your road trip playlist?
+- h: Who drives and who DJs?
+  b: Settle it in the comments.
+- h: Where should we drive next?
+  b: Drop a parish or a place below.
+- h: Name a hidden gem.
+  b: Share a place in Jamaica everyone should see.
+- h: Beach day or waterfall day?
+  b: Choose your Saturday.
+- h: Your best Jamaica road trip?
+  b: Tell us about the drive you still talk about.
+- h: A perfect Jamaica day starts with ___.
+  b: Fill in the blank.
+- h: Morning drive or evening drive?
+  b: When do you like the road best?
+- h: Coast or countryside?
+  b: Where is your next trip?
+- h: Which parish is next on your list?
+  b: Pick one and we will help you plan the drive.
+- h: Road trip snack must-have?
+  b: Share yours below.
+- h: Which Jamaican word should we teach next?
+  b: Drop your favourite patois word.
+- h: Hot take
+  b: The best road trips have no plan. Agree?
+- h: Small town or big city?
+  b: Tell us where you love to drive.
+- h: Share your favourite view.
+  b: A hill, a bay or a sunset. Describe it.
+- h: First stop after pickup?
+  b: Beach, food or hotel?
+- h: Weekend plan?
+  b: Tell us where you are headed.
+- h: Tell a friend.
+  b: Send this to someone who needs a road trip.
+- h: Jerk chicken or jerk pork?
+  b: Comment your pick.
+- h: Waterfall or beach today?
+  b: Comment your pick.
+- h: 'Patty with coco bread: yes or no?'
+  b: Tell us your order.
+- h: Best Jamaican breakfast?
+  b: Ackee and saltfish, or something else?
+- h: Reggae or dancehall for the drive?
+  b: Comment your pick.
+- h: What is your favourite Jamaican river?
+  b: Tell us where you would go.
+- h: Where is the first place you visit when you land?
+  b: Tell us below.
+- h: Who is your road trip crew?
+  b: Tag them below.
+list:
+- k: HOW IT WORKS
+  h: Book in 3 steps
+  items:
+  - Say Hi to Winston on WhatsApp
+  - Get your quote
+  - Book and pay by Stripe
+  cta: Say Hi to Winston
+- k: PICKUP SPOTS
+  h: Where you can pick up
+  items:
+  - Kingston ArahPro offices
+  - Norman Manley International
+  - Montego Bay local offices
+  - MBJ (Sangster)
+  - OCJ (Ian Fleming)
+  cta: arahrides.com
+- k: BEACH DAY
+  h: Pack for the beach
+  items:
+  - Water and snacks
+  - Sunscreen and a hat
+  - A towel
+  - A little cash
+  cta: arahrides.com
+- k: ROAD TRIPS
+  h: 4 road trips from Kingston
+  items:
+  - Blue Mountains
+  - Port Antonio
+  - Ocho Rios
+  - Treasure Beach
+  cta: arahrides.com
+- k: BEFORE YOU DRIVE
+  h: Quick checklist
+  items:
+  - Pickup spot and time confirmed
+  - Phone charged and map saved
+  - Driver's licence ready
+  - Fuel and water on board
+  cta: Ask Winston
+- k: PATOIS 101
+  h: Words to learn
+  items:
+  - Wah gwaan = What's going on?
+  - Irie = All good
+  - Likkle more = See you later
+  - Soon come = On the way
+  cta: arahrides.com
+- k: ROAD TRIP SNACKS
+  h: Roadside favourites
+  items:
+  - Fresh coconut water
+  - Jerk by the roadside
+  - Seasonal fruit
+  - A patty for the road
+  cta: arahrides.com
+- k: DRIVING IN JAMAICA
+  h: 4 things to know
+  items:
+  - Drive on the left
+  - Speed limits are in km/h
+  - Give way in roundabouts
+  - Hills take extra time
+  cta: arahrides.com
+- k: WHY ARAH
+  h: Why rent with Arah
+  items:
+  - Pick the car you want
+  - Five pickup spots
+  - Winston on WhatsApp 24/7
+  - Pay by Stripe
+  cta: arahrides.com
+- k: BOOKING RULES
+  h: Know before you book
+  items:
+  - '1 Day Rentals: 24 hours'' notice'
+  - No same-day 1 Day Rentals
+  - 'Other rentals: 3-day minimum'
+  - Kingston and Norman Manley for 1 Day
+  cta: Ask Winston
+- k: WORTH THE DRIVE
+  h: 5 experiences to drive to
+  items:
+  - Waterfall day at YS Falls
+  - Jerk in Boston Bay
+  - Blue Mountain coffee
+  - Bamboo rafting in Portland
+  - Sunset in Negril
+  cta: 'Book: arahrides.com'
+- k: EAT JAMAICA
+  h: Taste your way around
+  items:
+  - Jerk in Portland
+  - Fried fish and bammy by the sea
+  - Ice cream at Devon House
+  - Fresh coconut water by the road
+  - A hot patty for the road
+  cta: 'Book: arahrides.com'
+- k: BEYOND THE BEACH
+  h: 4 things that are not the beach
+  items:
+  - A waterfall swim
+  - A mountain coffee morning
+  - A river raft
+  - A Kingston music story
+  cta: Ask Winston
+- k: MUSIC LOVERS
+  h: A reggae road trip
+  items:
+  - Kingston, the home of the sound
+  - Nine Mile, St Ann
+  - Beachside playlists in Negril
+  - Sunset drives with the windows down
+  cta: 'Book: arahrides.com'
+- k: FAMILY TRIP
+  h: Family day out ideas
+  items:
+  - River rafting
+  - Beach day with a picnic
+  - A waterfall visit
+  - Ice cream stop in Kingston
+  cta: 'Book: arahrides.com'
+- k: WHY ARAH RIDES
+  h: Choose the car you want
+  items:
+  - Choose the car you want to drive
+  - Check the real photos
+  - Book and pay by Stripe
+  - Walk straight to your car
+  cta: See cars at arahrides.com
+- k: BIG GROUPS
+  h: Vehicles for the whole crew
+  items:
+  - 7 seaters
+  - 12 seaters
+  - 15 seaters
+  - 'Limited supply: book early'
+  cta: Reserve at arahrides.com
+- k: GOOD TO KNOW
+  h: Before you book
+  items:
+  - No same-day bookings
+  - 'One-day rentals: Kingston area'
+  - '7+ rental days: free lounge pass'
+  - Cars are limited for December
+  cta: Ask Winston
+- k: LOUNGE PASS OFFER
+  h: Rent 7+ days, fly out in style
+  items:
+  - Book 7 days or more
+  - Get a Club Mobay or Club Kingston pass
+  - Pass is for 1 guest
+  - Conditions apply
+  cta: Book at arahrides.com
+chat:
+- h: Say Hi. Get a quote.
+  u: Hi
+  b: Hi! I am Winston. Tell me your dates and pickup spot.
+- h: Need a car tomorrow?
+  u: Can I get a car tomorrow?
+  b: 1 Day Rentals need 24 hours' notice. I can help you plan your dates.
+- h: Where can I pick up?
+  u: Where can I pick up?
+  b: Kingston ArahPro, Norman Manley, Montego Bay offices, MBJ and OCJ.
+- h: It is 2am. Winston is up.
+  u: Anyone there?
+  b: Always. I am here 24/7. Want a quote?
+- h: Book and pay in chat.
+  u: I want to book.
+  b: Great. I will get your quote. You pay by Stripe to confirm.
+- h: Landing at MBJ?
+  u: I land at MBJ on Friday.
+  b: Welcome! Tell me your dates and I will set up your pickup.
+- h: No app. No stress.
+  u: Do I need to download anything?
+  b: No. Everything happens right here in WhatsApp.
+- h: How long can I rent?
+  u: What is the minimum rental?
+  b: 1 Day Rentals in Kingston and at Norman Manley. Other rentals are 3 days minimum.
+- h: Landing late?
+  u: I land late at night.
+  b: I am here 24/7. Tell me your dates and pickup spot and I will help you plan.
+- h: Big group?
+  u: We are 12 people.
+  b: We have 7, 12 and 15 seaters. Supply is limited, so book early.
+- h: Lounge pass?
+  u: Is there a lounge pass offer?
+  b: Book 7 days or more and get a Club Mobay or Club Kingston departure pass for 1 guest. Conditions apply.
+- h: Pick your car.
+  u: Can I choose my car?
+  b: Yes. Browse arahrides.com and pick the car you want to drive.
+- h: Pay in chat.
+  u: How do I pay?
+  b: You pay by Stripe to confirm your booking.
+- h: One day in Kingston?
+  u: I need a car for one day in Kingston.
+  b: 1 Day Rentals need 24 hours' notice. Tell me your date and I will help.
+- h: Near Ocho Rios?
+  u: Can I pick up near Ocho Rios?
+  b: Yes. OCJ (Ian Fleming) is a pickup spot.
+- h: Booking for December?
+  u: Should I book for December?
+  b: Yes. Cars are limited around the holidays, so book early.
+- h: Pay your way.
+  u: Can I pay with Klarna?
+  b: Yes. Klarna, Affirm, Link, Google Pay and Apple Pay all work at checkout.
+- h: Cyber deal?
+  u: Any deals this week?
+  b: Yes! Use code PureCyber at checkout for up to US$40 off. Conditions apply.
+- h: Low deposit cars.
+  u: Do you have cars with a low deposit?
+  b: Yes. Tell me your dates and I will show you the cars with the lowest deposits.
+- h: Family trip?
+  u: We are 5 with luggage.
+  b: An SUV or a 7 seater works best. Tell me your dates and pickup spot.
+- h: Visiting grandma?
+  u: I need a car to visit family in St Elizabeth.
+  b: Lovely. Pick up at MBJ or Kingston and drive down. Tell me your dates.
+- h: Wedding weekend?
+  u: I need a nice car for a wedding.
+  b: Congratulations! Tell me the date and I will show you our nicest cars.
+- h: Book in minutes.
+  u: How long does booking take?
+  b: Minutes. Choose your car on arahrides.com, pay at checkout and you are done.
+- h: Hotel delivery?
+  u: Can you bring the car to my hotel?
+  b: Yes. Delivery covers hotels, resorts, Airbnbs and homes. Tell me where you are staying.
+- h: One-way trip?
+  u: Can I pick up in MoBay and drop off in Kingston?
+  b: Yes. One-way rentals are available. The fee shows in your quote.
+- h: Unlimited miles?
+  u: Is mileage limited?
+  b: No. Unlimited mileage is included, so drive the whole island.
+- h: First time driving here?
+  u: I have never driven in Jamaica.
+  b: Keep left, take your time and use your map. I can suggest an easy first route.
+- h: Road trip ideas?
+  u: Where should I drive this weekend?
+  b: Try Portland. Frenchman's Cove, Blue Lagoon and jerk at Boston Bay.
+- h: Saw a car you like?
+  u: I like the SUV on your page.
+  b: Great choice. Tell me your dates and I will check it for you.
+- h: Back home for Christmas?
+  u: I am coming home for Christmas.
+  b: Welcome home! Book early, cars go fast around the holidays.
+- h: Coming for a wedding?
+  u: We need a car for a wedding in Negril.
+  b: Congratulations! Tell me the dates and how many people, and I will show you the best fits.
+- h: Business trip?
+  u: I have meetings in Kingston all week.
+  b: Easy. Pick up at Norman Manley and drive straight to your meetings. What are your dates?
+- h: Late flight?
+  u: My flight lands at 11 pm.
+  b: No problem. Tell me your flight and I will help set up your pickup.
+- h: Need a big car?
+  u: We are 7 people.
+  b: A 7 seater works. Tell me your dates and pickup spot.
+- h: Cheapest car?
+  u: What is your cheapest car?
+  b: Tell me your dates and I will show you the lowest prices and the lowest deposits.
+- h: Want a deal?
+  u: Is there a code?
+  b: Yes! PureCyber at checkout gives up to US$40 off. Conditions apply.
+- h: Pay later?
+  u: Can I pay with Affirm?
+  b: Yes. Affirm, Klarna, Link, Google Pay and Apple Pay all work at checkout.
+- h: Road trip?
+  u: We want to see the whole island.
+  b: Love it. Unlimited mileage is included. Want a route idea too?
+- h: Kids coming?
+  u: Do you have car seats?
+  b: Ask me with your dates and I will check what your host offers.
+- h: Students visiting?
+  u: I am 21, can I rent?
+  b: Tell me your dates and I will check the cars that fit your age and licence.
+- h: Visiting family?
+  u: I am going to see my cousins in Clarendon.
+  b: Nice! Pick up at Kingston and drive down. What are your dates?
+- h: SUV for the hills?
+  u: We are going to the Blue Mountains.
+  b: An SUV is best for the hills. Tell me your dates.
+- h: Same day booking?
+  u: Can I book a car for today?
+  b: Try me. Tell me where you are and I will check what is free.
+- h: Extending your trip?
+  u: Can I keep the car 2 more days?
+  b: Tell me the new return date and I will check it with your host.
+- h: Back for the holidays?
+  u: Home for Christmas, need a car.
+  b: Welcome home! Book early, December cars go fast.
+carousel:
+- k: 3 ROAD TRIPS FROM KINGSTON
+  title: Where to this weekend?
+  sub: Swipe for three drives.
+  query: Blue Mountains Jamaica
+  slides:
+  - - Blue Mountains
+    - Cool air and big views.
+  - - Port Antonio
+    - Beaches and waterfalls in Portland.
+  - - Ocho Rios
+    - Falls and the north coast.
+- k: Q&A
+  title: Your top questions, answered.
+  sub: Swipe for the answers.
+  query: Jamaica road
+  slides:
+  - - Where can I pick up?
+    - Kingston ArahPro, Norman Manley, Montego Bay offices, MBJ and OCJ.
+  - - What is a 1 Day Rental?
+    - Kingston (Windward Road) and Norman Manley. 24 hours' notice, no same-day.
+  - - Do I need an app?
+    - No. Winston works in WhatsApp.
+- k: HOW IT WORKS
+  title: Book in 3 steps.
+  sub: Swipe to see how.
+  query: Jamaica beach
+  slides:
+  - - 1. Say Hi
+    - Message Winston on WhatsApp.
+  - - 2. Get a quote
+    - Share your dates and pickup spot.
+  - - 3. Book and pay
+    - Pay by Stripe to confirm.
+- k: DRIVING IN JAMAICA
+  title: Driving 101.
+  sub: Swipe for the basics.
+  query: Jamaica countryside road
+  slides:
+  - - Keep left
+    - Jamaica drives on the left.
+  - - Speeds in km/h
+    - Check your speedometer units.
+  - - Roundabouts
+    - Give way to traffic from your right.
+- k: PATOIS 101
+  title: Learn 3 words.
+  sub: Swipe to learn.
+  query: Jamaica sunset
+  slides:
+  - - Wah gwaan?
+    - What's going on?
+  - - Irie
+    - All good.
+  - - Likkle more
+    - See you later.
+- k: PICKUP GUIDE
+  title: Where to pick up.
+  sub: Swipe for all five.
+  query: Jamaica airport
+  slides:
+  - - Kingston
+    - ArahPro offices and Norman Manley International.
+  - - Montego Bay
+    - Local offices and MBJ (Sangster).
+  - - Ocho Rios area
+    - OCJ (Ian Fleming).
+- k: ROAD TRIP PLAN
+  title: A Portland weekend.
+  sub: Swipe for the route.
+  query: Portland Jamaica coast
+  slides:
+  - - Port Antonio
+    - Start on the coast and settle in.
+  - - Boston Bay
+    - Jerk country. Bring an appetite.
+  - - Reach Falls
+    - Hidden pools in the green hills.
+  - - Winnifred Beach
+    - End the day on the sand.
+  - - Book your car
+    - 'arahrides.com or WhatsApp Winston: wa.me/12013713152'
+- k: ROAD TRIP PLAN
+  title: Blue Mountains morning.
+  sub: Swipe for the plan.
+  query: Blue Mountains Jamaica
+  slides:
+  - - Start early
+    - Leave Kingston before sunrise.
+  - - Coffee
+    - Taste Blue Mountain coffee where it grows.
+  - - Hike
+    - Blue Mountain Peak is 2,256 m.
+  - - Book your car
+    - 'arahrides.com or WhatsApp Winston: wa.me/12013713152'
+- k: ROAD TRIP PLAN
+  title: South coast slow loop.
+  sub: Swipe for the stops.
+  query: Treasure Beach Jamaica
+  slides:
+  - - Bamboo Avenue
+    - A tunnel of green in St Elizabeth.
+  - - Black River
+    - Cruise the river.
+  - - YS Falls
+    - Cool off with a swim.
+  - - Treasure Beach
+    - Fresh fish and a slow pace.
+  - - Book your car
+    - 'arahrides.com or WhatsApp Winston: wa.me/12013713152'
+- k: ROAD TRIP PLAN
+  title: North coast favourites.
+  sub: Swipe for the stops.
+  query: Ocho Rios Jamaica
+  slides:
+  - - Dunn's River Falls
+    - An Ocho Rios classic.
+  - - Martha Brae
+    - Bamboo rafting near Falmouth.
+  - - Falmouth
+    - Georgian streets to wander.
+  - - Rose Hall
+    - A Montego Bay landmark.
+  - - Book your car
+    - 'arahrides.com or WhatsApp Winston: wa.me/12013713152'
+- k: DAY PLAN
+  title: Kingston in a day.
+  sub: Swipe for the plan.
+  query: Kingston Jamaica
+  slides:
+  - - Music
+    - Kingston is the home of reggae.
+  - - Devon House
+    - Heritage grounds and ice cream.
+  - - Hope Gardens
+    - Green space in the city.
+  - - Port Royal
+    - History at the end of the Palisadoes.
+  - - Book your car
+    - 'arahrides.com or WhatsApp Winston: wa.me/12013713152'
+- k: ROAD TRIP PLAN
+  title: Montego Bay to Negril.
+  sub: Swipe for the stops.
+  query: Montego Bay Negril Jamaica
+  slides:
+  - - Doctor's Cave Beach
+    - Start with a Montego Bay swim.
+  - - Mayfield Falls
+    - A river and waterfall walk.
+  - - Seven Mile Beach
+    - Long sand and calm water.
+  - - Negril sunset
+    - Finish with the west coast sky.
+  - - Book your car
+    - 'arahrides.com or WhatsApp Winston: wa.me/12013713152'
+- k: WHY ARAH RIDES
+  title: Choose the car you want to drive.
+  sub: Swipe to see how it works.
+  query: Jamaica road trip
+  slides:
+  - - Choose your car
+    - Browse real cars with real photos on arahrides.com.
+  - - No category guessing
+    - Pick the make and model you want to drive.
+  - - Book at least a day ahead
+    - No same-day bookings, so your car is ready when you arrive.
+  - - Secure it today
+    - Supply is limited for December. Book at arahrides.com.
+- k: BIG GROUPS
+  title: Vehicles for the whole crew.
+  sub: Swipe for the options.
+  query: Jamaica family beach
+  slides:
+  - - 7 seaters
+    - Family trips and airport runs.
+  - - 12 seaters
+    - Church groups, teams and reunions.
+  - - 15 seaters
+    - The biggest group, one vehicle.
+  - - Limited supply
+    - Book early at arahrides.com.
+- k: LOUNGE PASS OFFER
+  title: Free lounge pass with 7+ days.
+  sub: Swipe for the details.
+  query: Jamaica airport sunset
+  slides:
+  - - Rent 7 days or more
+    - Book your rental.
+  - - Get a departure pass
+    - Club Mobay or Club Kingston, for 1 guest.
+  - - Not combinable
+    - Cannot be used with other promo codes or discounts.
+  - - Conditions apply
+    - Book at arahrides.com or ask Winston.
+- k: TASTE OF JAMAICA
+  title: Eat your way around the island.
+  sub: Swipe for the stops.
+  query: Jamaica food jerk
+  slides:
+  - - Jerk in Portland
+    - Smoke, spice and a view.
+  - - Fried fish by the sea
+    - Festival on the side.
+  - - Patties on the road
+    - The best snack stop.
+  - - Rent a car
+    - Make every stop yours at arahrides.com.
+- k: 3 WATERFALLS TO CHASE
+  title: Three waterfalls. One road trip.
+  sub: Swipe for the plan.
+  query: Dunn's River Falls Jamaica
+  slides:
+  - - Dunn's River Falls
+    - Climb the terraced falls near Ocho Rios.
+  - - YS Falls
+    - Swim and play on the rope swings in St Elizabeth.
+  - - Reach Falls
+    - Find cool pools in Portland's green hills.
+  - - Drive there yourself
+    - Choose the car you want to drive at arahrides.com.
+- k: YOUR FIRST HOUR
+  title: Your first hour in Jamaica.
+  sub: Swipe for a calm start.
+  query: Jamaica road
+  slides:
+  - - Pick up your car
+    - Collect it at the airport or one of our offices.
+  - - Keep left
+    - Take the first drive slowly and look right at junctions.
+  - - Save your route
+    - Download offline maps before you head into the hills.
+  - - Book before you land
+    - Choose your car at arahrides.com.
+- k: BEACH DAY
+  title: Pack the car for a beach day.
+  sub: Swipe for the checklist.
+  query: Jamaica beach
+  slides:
+  - - Water and snacks
+    - Keep plenty in the car.
+  - - Sunscreen and a hat
+    - Reapply after every swim.
+  - - Towel and cash
+    - Small bills for stalls and parking.
+  - - Go early
+    - Popular beaches fill up on weekends.
+  - - Choose your ride
+    - Pick the car you want to drive at arahrides.com.
+- k: LANDING AT MBJ
+  title: Landing at MBJ? Three first drives.
+  sub: Swipe for ideas.
+  query: Negril Jamaica
+  slides:
+  - - Negril
+    - About 1 to 1.5 hours west for sand and sunset.
+  - - Martha Brae
+    - Drift on a bamboo raft near Falmouth, about 30 to 45 minutes east.
+  - - Doctor's Cave Beach
+    - A swim close to the airport.
+  - - Pick up at MBJ
+    - Choose the car you want to drive at arahrides.com.
+- k: LANDING AT OCJ
+  title: Landing at OCJ? Start on the north coast.
+  sub: Swipe for ideas.
+  query: Ocho Rios Jamaica
+  slides:
+  - - Dunn's River Falls
+    - Climb the falls just outside Ocho Rios.
+  - - Blue Hole
+    - Cool, clear water close to town.
+  - - Fern Gully
+    - A shady drive under a canopy of ferns.
+  - - Pick up at OCJ
+    - Choose the car you want to drive at arahrides.com.
+- k: LANDING IN KINGSTON
+  title: Landing in Kingston? Three easy days out.
+  sub: Swipe for ideas.
+  query: Kingston Jamaica
+  slides:
+  - - Blue Mountains
+    - Allow an hour or more up for cool air and coffee.
+  - - Port Royal
+    - Out along the Palisadoes for pirate history.
+  - - Devon House
+    - Heritage grounds and famous ice cream.
+  - - Pick up in Kingston
+    - Choose the car you want to drive at arahrides.com.
+- k: GROUP TRIP PLANNER
+  title: Planning a group trip?
+  sub: Swipe for four steps.
+  query: Jamaica road
+  slides:
+  - - Count your crew
+    - We have 7, 12 and 15 seaters.
+  - - Choose your stops
+    - Two or three places keep the day relaxed.
+  - - Book early
+    - Big vehicles are limited, especially in December.
+  - - Choose your vehicle
+    - Pick the one you want on arahrides.com.
+- k: HOME FOR CHRISTMAS
+  title: Home for Christmas? Plan it now.
+  sub: Swipe for the plan.
+  query: Jamaica beach
+  slides:
+  - - Grand Market
+    - Night markets, street food and music on Dec 24.
+  - - A beach day
+    - Take the family to a calm beach.
+  - - Family visits
+    - Your own car means you see everyone on your timetable.
+  - - Book early
+    - Cars are limited in December. Choose yours at arahrides.com.
+- k: ONE-DAY RENTAL
+  title: One day. Three Kingston stops.
+  sub: Swipe for the plan.
+  query: Kingston Jamaica
+  slides:
+  - - Devon House
+    - Start with the grounds and the ice cream.
+  - - Hellshire
+    - Fried fish and a beach near the city.
+  - - Port Royal
+    - Finish with history at the end of the Palisadoes.
+  - - Book a day ahead
+    - 1 Day Rentals need 24 hours' notice. Pickup is in the Kingston area.
+- k: A WEEK BY CAR
+  title: A week in Jamaica by car.
+  sub: Swipe for the route.
+  query: Jamaica road trip
+  slides:
+  - - Days 1 to 2
+    - Kingston and the Blue Mountains.
+  - - Days 3 to 4
+    - 'Portland: Port Antonio, Boston Bay and Reach Falls.'
+  - - Days 5 to 6
+    - Ocho Rios and the north coast.
+  - - Day 7
+    - Rent 7 days or more and get a Club Mobay or Club Kingston departure pass for 1 guest. Conditions apply.
+- k: PATOIS FOR THE ROAD
+  title: Patois for the road.
+  sub: Swipe to learn.
+  query: Jamaica road
+  slides:
+  - - Wah gwaan
+    - What is going on?
+  - - Irie
+    - All good.
+  - - Likkle more
+    - See you later.
+  - - Use them on your trip
+    - Choose the car you want to drive at arahrides.com.
+- k: PICKUP SPOTS
+  title: Five ways to start your trip.
+  sub: Swipe for the spots.
+  query: Jamaica airport
+  slides:
+  - - Kingston and Norman Manley
+    - Start in the city or on the east side.
+  - - Montego Bay and MBJ
+    - Start on the west side.
+  - - OCJ (Ian Fleming)
+    - Start on the north coast.
+  - - Choose your pickup
+    - Pick your spot and your car at arahrides.com.
+- k: EAT JAMAICA
+  title: Eat your way around Jamaica.
+  sub: Swipe for the stops.
+  query: Jamaica food jerk
+  slides:
+  - - Jerk in Boston Bay
+    - Portland is famous for it.
+  - - Fish and bammy at Hellshire
+    - A classic beach lunch near Kingston.
+  - - Ice cream at Devon House
+    - Treat yourself in Kingston.
+  - - Make the stops yours
+    - Choose the car you want to drive at arahrides.com.
+- k: SUNSET DRIVES
+  title: Three sunset spots.
+  sub: Swipe for the plan.
+  query: Jamaica sunset
+  slides:
+  - - Negril
+    - Seven Mile Beach is a classic sunset spot.
+  - - Rick's Cafe
+    - Watch the sky and the cliff jumpers.
+  - - Treasure Beach
+    - A slow south coast sunset.
+  - - Plan the drive
+    - Arrive early and choose your car at arahrides.com.
+- k: INCLUDED
+  title: What you get with every rental.
+  sub: Swipe for the list.
+  query: Jamaica road trip
+  slides:
+  - - Unlimited mileage
+    - Drive as far as the road goes.
+  - - Liability insurance
+    - Included, as Jamaican law requires.
+  - - Free airport pickup
+    - On most listings. Any fee shows upfront.
+  - - Pay your way
+    - Visa, Mastercard, Apple Pay, Google Pay or Klarna in 4 installments.
+  - - Book it
+    - Choose the car you want to drive at arahrides.com.
+this_or_that:
+- - Beach
+  - River
+- - Mountains
+  - Coast
+- - Sunrise
+  - Sunset
+- - Patty
+  - Bun and cheese
+- - Jerk chicken
+  - Jerk pork
+- - Sorrel
+  - Ginger beer
+- - Mango
+  - June plum
+- - Reggae
+  - Dancehall
+- - Road trip
+  - Staycation
+- - Day trip
+  - Weekend away
+- - Morning drive
+  - Evening drive
+- - Kingston
+  - Montego Bay
+- - North coast
+  - South coast
+- - Waterfall
+  - Beach
+- - Early bird
+  - Night owl
+- - Playlist
+  - Podcast
+- - Driver
+  - DJ
+- - Coconut water
+  - Sugar cane juice
+- - Fried fish
+  - Steamed fish
+- - Festival
+  - Bammy
+- - Rice and peas
+  - White rice
+- - Ackee and saltfish
+  - Callaloo
+- - Hike
+  - Swim
+- - Ocho Rios
+  - Negril
+- - Port Antonio
+  - Treasure Beach
+- - Cool breeze
+  - Hot sun
+- - Window up
+  - Window down
+- - Big SUV
+  - Small car
+- - Sea breeze
+  - Mountain air
+- - Roadside fruit
+  - Roadside jerk
+- - Cliffs
+  - Coves
+- - Rafting
+  - Hiking
+- - City lights
+  - Starry nights
+- - Sandy toes
+  - Muddy boots
+- - Early start
+  - Sleep in
+- - Road snacks
+  - Beach lunch
+- - Pack light
+  - Pack everything
+- - Maps
+  - Gut feeling
+- - Sunset
+  - Sunrise
+- - Quiet beach
+  - Busy beach
+patois:
+- - Wah gwaan
+  - What's going on?
+- - Irie
+  - All good.
+- - Likkle more
+  - See you later.
+- - Soon come
+  - On the way, island time.
+- - Yaad
+  - Home.
+- - Nuh worry
+  - Don't worry.
+- - Big up
+  - A shout-out or praise.
+- - Bless up
+  - A warm blessing.
+- - Walk good
+  - Travel safely.
+- - Likkle bit
+  - A little bit.
+- - Link up
+  - Meet up.
+- - Nyam
+  - To eat.
+- - Seen
+  - Understood. Got it.
+- - Bredda
+  - Brother or friend.
+- - Mi deh yah
+  - I'm here, I'm fine.
+- - Everyting criss
+  - Everything is good.
+- - Wi deh yah
+  - We are here.
+- - Respect
+  - A friendly greeting or thanks.
+- - Gwaan
+  - Go on, carry on.
+- - Pickney
+  - Child.
+parishes:
+- Kingston
+- St Andrew
+- St Thomas
+- Portland
+- St Mary
+- St Ann
+- Trelawny
+- St James
+- Hanover
+- Westmoreland
+- St Elizabeth
+- Manchester
+- Clarendon
+- St Catherine
+experience:
+- k: EAT · PORTLAND
+  place: Boston Bay
+  query: Boston Bay jerk Jamaica
+  h1: Jerk,
+  h2: the Boston Bay way.
+  sub: Portland is famous for jerk. Rent a car and follow the smoke.
+  also:
+  - jerk
+- k: SIP · BLUE MOUNTAINS
+  place: Blue Mountain
+  query: Blue Mountain coffee Jamaica
+  h1: Coffee
+  h2: where it grows.
+  sub: Drive up into the Blue Mountains and taste it at the source.
+  also:
+  - coffee
+- k: SWIM · ST ELIZABETH
+  place: YS Falls
+  query: YS Falls Jamaica
+  h1: Waterfall days
+  h2: start with the keys.
+  sub: YS Falls is a south coast favourite. Pack a towel.
+  also:
+  - falls
+- k: CLIMB · OCHO RIOS
+  place: Dunn's River
+  query: Dunn's River Falls Jamaica
+  h1: Climb the falls.
+  h2: Drive to Ocho Rios.
+  sub: Dunn's River Falls is a north coast classic.
+  also:
+  - dunn
+- k: FLOAT · TRELAWNY
+  place: Martha Brae
+  query: Martha Brae rafting Jamaica
+  h1: Drift down
+  h2: the Martha Brae.
+  sub: Bamboo rafting near Falmouth. Slow down and look around.
+  also:
+  - raft
+  - martha
+- k: FLOAT · PORTLAND
+  place: Rio Grande
+  query: Rio Grande rafting Portland Jamaica
+  h1: Bamboo raft,
+  h2: big green hills.
+  sub: Portland's Rio Grande is a river day you will remember.
+  also:
+  - raft
+  - rio grande
+- k: WATCH · NEGRIL
+  place: Negril
+  query: Negril sunset Jamaica
+  h1: Negril sunsets
+  h2: are a plan.
+  sub: Chase the sun on the west coast. Drive there with Arah.
+  also:
+  - sunset
+  - negril
+- k: RELAX · NEGRIL
+  place: Seven Mile
+  query: Seven Mile Beach Negril
+  h1: Seven miles
+  h2: of sand.
+  sub: Negril's beach is made for slow days.
+  also:
+  - seven mile
+  - negril
+- k: HIKE · BLUE MOUNTAINS
+  place: Blue Mountain Peak
+  query: Blue Mountain Peak Jamaica
+  h1: Rise early.
+  h2: See Jamaica's highest peak.
+  sub: Blue Mountain Peak stands at 2,256 m. Start before sunrise.
+  also:
+  - blue mountain
+- k: LISTEN · KINGSTON
+  place: Kingston
+  query: Kingston Jamaica reggae mural
+  h1: Reggae
+  h2: was born here.
+  sub: Kingston is the home of Jamaican music. Go to the source.
+  also:
+  - reggae
+  - kingston
+  - mural
+- k: TASTE · KINGSTON
+  place: Devon House
+  query: Devon House Kingston ice cream
+  h1: Devon House,
+  h2: a Kingston treat.
+  sub: Heritage grounds and a famous ice cream stop.
+  also:
+  - devon
+- k: EXPLORE · ST ELIZABETH
+  place: Black River
+  query: Black River safari Jamaica
+  h1: Cruise the
+  h2: Black River.
+  sub: St Elizabeth on the water. Make it part of a south coast loop.
+  also:
+  - black river
+  - mangrove
+- k: WANDER · ST ELIZABETH
+  place: Bamboo Avenue
+  query: Bamboo Avenue Jamaica
+  h1: Drive through
+  h2: a bamboo tunnel.
+  sub: Bamboo Avenue is better with the windows down.
+  also:
+  - bamboo
+- k: SAIL · KINGSTON
+  place: Lime Cay
+  query: Lime Cay Jamaica beach
+  h1: Escape to
+  h2: a cay.
+  sub: Lime Cay is a small island day trip from Kingston.
+  also:
+  - cay
+  - lime
+- k: WALK · WESTMORELAND
+  place: Mayfield Falls
+  query: Mayfield Falls Jamaica
+  h1: Walk the
+  h2: river and falls.
+  sub: Mayfield Falls near Negril is an easy day out.
+  also:
+  - mayfield
+  - falls
+- k: WANDER · PORT ROYAL
+  place: Port Royal
+  query: Port Royal Jamaica fort
+  h1: Pirate history
+  h2: at your pace.
+  sub: Port Royal, at the end of the Palisadoes, rewards a slow visit.
+  also:
+  - port royal
+  - fort
+- k: EXPLORE · ST JAMES
+  place: Rose Hall
+  query: Rose Hall Great House Jamaica
+  h1: Step into
+  h2: Jamaican history.
+  sub: Rose Hall is a Montego Bay landmark. Pick up at MBJ and go.
+  also:
+  - rose hall
+- k: SWIM · PORTLAND
+  place: Winnifred Beach
+  query: Winnifred Beach Portland
+  h1: Beach days,
+  h2: Portland style.
+  sub: Winnifred Beach is a local favourite on the north east coast.
+  also:
+  - winnifred
+  - portland
+- k: SEE · PORTLAND
+  place: Reach Falls
+  query: Reach Falls Portland Jamaica
+  h1: Chase a hidden
+  h2: waterfall.
+  sub: Reach Falls is deep in Portland's green hills.
+  also:
+  - reach
+  - falls
+- k: DRIVE · COUNTRYSIDE
+  place: Jamaica
+  query: Jamaica countryside road mountains
+  h1: The road is
+  h2: the experience.
+  sub: Hills, villages and views you cannot see from a resort.
+  also:
+  - road
+  - mountain
+  - hills
+- k: EAT · SOUTH COAST
+  place: Treasure Beach
+  query: Treasure Beach fishing Jamaica
+  h1: Fresh fish,
+  h2: sea in sight.
+  sub: Treasure Beach is a laid-back south coast stop.
+  also:
+  - treasure beach
+  - fish
+- k: EAT · KINGSTON
+  place: Hellshire
+  query: Hellshire Beach fried fish Jamaica
+  h1: Fried fish
+  h2: and bammy.
+  sub: A classic beach lunch near Kingston.
+  also:
+  - hellshire
+  - fish
+- k: EAT · JERK
+  place: jerk
+  query: jerk chicken Jamaica
+  h1: Jerk,
+  h2: straight off the pit.
+  sub: Smoke, spice and pimento wood. Rent a car and follow your nose.
+  also:
+  - jerk
+- k: EAT · BREAKFAST
+  place: ackee
+  query: ackee and saltfish Jamaica
+  h1: Ackee and saltfish.
+  h2: The national dish.
+  sub: Start the day the Jamaican way.
+  also:
+  - ackee
+  - saltfish
+- k: EAT · PATTIES
+  place: patty
+  query: Jamaican patty
+  h1: Patty and coco bread.
+  h2: Road trip fuel.
+  sub: Rent a car and make the stops.
+  also:
+  - patty
+  - patties
+- k: EAT · SEAFOOD
+  place: fish
+  query: fried fish festival Jamaica beach
+  h1: Fish, festival,
+  h2: and the sea.
+  sub: Beachside food stops are better with your own ride.
+  also:
+  - fish
+  - festival
+- k: DRINK · COFFEE
+  place: Blue Mountain coffee
+  query: Blue Mountain coffee Jamaica
+  h1: Blue Mountain coffee.
+  h2: From the source.
+  sub: Drive up into the hills for the world-famous cup.
+  also:
+  - coffee
+  - blue mountain
+- k: CULTURE · MUSIC
+  place: reggae
+  query: reggae Jamaica music
+  h1: Reggae roots.
+  h2: Feel the rhythm.
+  sub: Kingston is where the music lives. Rent a car and listen.
+  also:
+  - reggae
+  - marley
+  - music
+- k: CULTURE · KINGSTON
+  place: Bob Marley Museum
+  query: Bob Marley Museum Kingston Jamaica
+  h1: Bob Marley Museum.
+  h2: Kingston history.
+  sub: Visit the home of the reggae legend.
+  also:
+  - marley
+- k: CULTURE · STREET ART
+  place: Kingston
+  query: Kingston Jamaica street art mural
+  h1: Kingston colour.
+  h2: Murals and music.
+  sub: Cruise the city and find the art.
+  also:
+  - mural
+  - street art
+  - kingston
+- k: ENTERTAINMENT · NIGHT
+  place: Montego Bay
+  query: Montego Bay Jamaica nightlife
+  h1: Montego Bay nights.
+  h2: Music and lights.
+  sub: Rent a car and make your own plan.
+  also:
+  - montego bay
+- k: NATURE · RIVERS
+  place: river
+  query: river Jamaica nature
+  h1: Jamaica's rivers.
+  h2: Cool, clear, calm.
+  sub: Drive out and take a dip.
+  also:
+  - river
+- k: NATURE · WATERFALLS
+  place: waterfall
+  query: waterfall Jamaica
+  h1: Chase waterfalls.
+  h2: Jamaica has plenty.
+  sub: Rent a car and find your favourite.
+  also:
+  - waterfall
+  - falls
+- k: BEACH DAY
+  place: beach
+  query: beach Jamaica
+  h1: Beach day.
+  h2: Every day.
+  sub: Rent a car and pick your sand.
+  also:
+  - beach
+- k: THE PEOPLE
+  place: Jamaica
+  query: Jamaica people culture
+  h1: Meet Jamaica.
+  h2: Warm people. Big spirit.
+  sub: The best part of the trip is the welcome.
+  also:
+  - jamaica
+- k: SUNSET
+  place: Negril
+  query: Negril sunset Jamaica
+  h1: Negril sunsets.
+  h2: Worth the drive.
+  sub: Plan the drive. Catch the sky.
+  also:
+  - negril
+  - sunset
+- k: CULTURE · CHRISTMAS
+  place: Grand Market
+  query: Jamaica Christmas Grand Market
+  h1: Grand Market.
+  h2: A Jamaican Christmas tradition.
+  sub: Night markets, street food and music on Dec 24. Rent a car and join in.
+  also:
+  - market
+  - christmas
+- k: CULTURE · FOOD AND RUM
+  place: Treasure Beach
+  query: Treasure Beach Jamaica
+  h1: Food, rum and reggae.
+  h2: South coast style.
+  sub: Treasure Beach has the vibe. Drive down and see.
+  also:
+  - treasure beach
+- k: ACTIVE · RUN
+  place: Kingston
+  query: Kingston Jamaica morning
+  h1: Reggae and running.
+  h2: Kingston in December.
+  sub: The city comes alive this season. Rent a car and see it.
+  also:
+  - kingston
+- k: CULTURE · FASHION
+  place: Ocho Rios
+  query: Ocho Rios Jamaica
+  h1: Style on the coast.
+  h2: Ocho Rios, St. Ann.
+  sub: Fashion, falls and sea. Rent a car and make a weekend of it.
+  also:
+  - ocho rios
+- k: CHASE · SUNSET
+  place: sunset
+  query: Jamaica sunset
+  h1: Plan the drive.
+  h2: Catch the sunset.
+  sub: Arrive early and pick your spot on the west coast.
+  also:
+  - sunset
+- k: EAT · BAMMY
+  place: bammy
+  query: Jamaica bammy fish
+  h1: Bammy and
+  h2: fried fish.
+  sub: A cassava flatbread by the sea. Rent a car and find your spot.
+  also:
+  - bammy
+  - fish
+- k: EAT · FESTIVAL
+  place: festival
+  query: Jamaica festival jerk
+  h1: Festival.
+  h2: Sweet, fried, perfect.
+  sub: A fried dumpling made for jerk and fish. Follow the smoke.
+  also:
+  - festival
+  - jerk
+- k: EAT · ESCOVITCH
+  place: escovitch
+  query: Jamaica fried fish
+  h1: Escovitch fish.
+  h2: Tangy and crisp.
+  sub: Fried fish with pickled onions and peppers. A south coast classic.
+  also:
+  - escovitch
+  - fish
+- k: DRINK · ROADSIDE
+  place: coconut water
+  query: Jamaica coconut
+  h1: Coconut water,
+  h2: cold from the stall.
+  sub: The best drink for a long drive. Keep small bills handy.
+  also:
+  - coconut
+- k: TASTE · ROADSIDE
+  place: roadside fruit
+  query: Jamaica fruit stall
+  h1: Fruit stalls,
+  h2: every few miles.
+  sub: Mangoes, pineapples and more when in season. Stop whenever you like.
+  also:
+  - fruit
+  - mango
+  - market
+- k: DRIVE · HILLS
+  place: hills
+  query: Jamaica hills road
+  h1: Winding roads,
+  h2: misty hills.
+  sub: The best views come with a slow drive.
+  also:
+  - hills
+  - mountain
+  - road
+- k: RAINY DAY
+  place: rainy day
+  query: Jamaica caves
+  h1: Rain on the way?
+  h2: Go underground.
+  sub: Caves, museums and markets make a good rainy day plan.
+  also:
+  - cave
+  - museum
+- k: FAMILY DAY
+  place: family day
+  query: Jamaica family beach
+  h1: A family day out.
+  h2: Your own pace.
+  sub: Calm beaches, river rafts and ice cream stops. Rent a car and go.
+  also:
+  - family
+  - beach
+  - river
+- k: PHOTO STOPS
+  place: photos
+  query: Jamaica waterfall view
+  h1: Photo stops
+  h2: on every road.
+  sub: Waterfalls, bamboo tunnels and mountain views.
+  also:
+  - waterfall
+  - bamboo
+  - mountain
+  - view
+- k: SOLO TRIP
+  place: solo trip
+  query: Jamaica road
+  h1: Travelling solo?
+  h2: Freedom helps.
+  sub: Your own car means your own plan, one stop at a time.
+  also:
+  - road
+  - coast
+- k: COUPLES
+  place: couples trip
+  query: Jamaica sunset beach
+  h1: Slow beach days.
+  h2: Sunset drives.
+  sub: A rental car makes it easy to find the quiet spots.
+  also:
+  - beach
+  - sunset
+- k: WEEKEND AWAY
+  place: weekend away
+  query: Port Antonio Jamaica
+  h1: One weekend.
+  h2: Two coasts.
+  sub: Go from the city to the green hills and the sea.
+  also:
+  - portland
+  - port antonio
+  - coast
+- k: COMING HOME
+  place: family visit
+  query: Jamaica countryside
+  h1: Visiting family?
+  h2: Do it your way.
+  sub: Your own car means you see everyone on your timetable.
+  also:
+  - countryside
+  - family
+- k: MORNING DRIVE
+  place: Blue Mountains
+  query: Blue Mountains Jamaica morning
+  h1: Mornings in the hills.
+  h2: Coffee and clouds.
+  sub: Leave early and the views are yours.
+  also:
+  - coffee
+  - mountain
+- k: COAST TO COAST
+  place: Jamaica
+  query: Jamaica coast road
+  h1: Coast to coast.
+  h2: One small island.
+  sub: Beaches, hills and cities are all within a day's drive.
+  also:
+  - coast
+  - road
+- k: SPLASH DAY
+  place: waterfall
+  query: Jamaica waterfall swim
+  h1: Splash day.
+  h2: Waterfalls await.
+  sub: Bring water shoes and a dry towel for the car.
+  also:
+  - waterfall
+- k: JERK RUN
+  place: jerk
+  query: Jamaica jerk
+  h1: Follow the smoke.
+  h2: Jerk stop.
+  sub: Roadside jerk tastes best when you chose the stop yourself.
+  also:
+  - jerk
+- k: SLOW DAY
+  place: beach
+  query: Jamaica quiet beach
+  h1: A slow beach day.
+  h2: No rush.
+  sub: Find a quiet cove and stay until sunset.
+  also:
+  - beach
+- k: TOWN TO TOWN
+  place: Kingston
+  query: Jamaica town market
+  h1: Town to town.
+  h2: Market to market.
+  sub: Stop wherever it looks good.
+  also:
+  - market
+  - town
+- k: RIVER DAY
+  place: river
+  query: Jamaica river
+  h1: River day.
+  h2: Float and swim.
+  sub: Rafts, pools and shady banks, all a short drive from the coast.
+  also:
+  - river
+- k: EAT LOCAL
+  place: fish
+  query: Jamaica fish festival
+  h1: Eat local.
+  h2: Fish and festival.
+  sub: Beach shacks and roadside stalls serve the best lunch.
+  also:
+  - fish
+  - festival
+neutral_exp:
+- h1: Jamaica goes
+  h2: far beyond the beach.
+  sub: Rent a car and find the rest.
+- h1: Taste it.
+  h2: See it. Drive there.
+  sub: Jamaica is best explored on your own time.
+- h1: Skip the tour bus.
+  h2: Take the back road.
+  sub: Pick your car, pick your route, discover the real Jamaica.
+- h1: The real Jamaica
+  h2: is a short drive away.
+  sub: Rent Jamaican and go where the locals go.
+- h1: Your Jamaica,
+  h2: your timetable.
+  sub: Rent a car and stay as long as you like.
+- h1: Beyond the beach
+  h2: is where it gets good.
+  sub: Waterfalls, food, music and views. All on the road.
+- h1: Wake up,
+  h2: go somewhere new.
+  sub: Rent a car and say yes to the next turn.
+- h1: Jamaica
+  h2: is a road trip.
+  sub: Pick up your car and start exploring.
+offer:
+- k: BOARDING NOW
+  h: Last stop of your trip is the lounge.
+  b: Rent for 7 days or more and your Club Mobay or Club Kingston departure pass for 1 guest is free. Conditions apply.
+- k: FREE DEPARTURE PASS
+  h: 7 days on the road. 1 free pass at the gate.
+  b: Every rental of 7 days or more comes with a departure lounge pass for 1 guest. Conditions apply.
+- k: LOUNGE PASS
+  h: Flying out of Jamaica soon?
+  b: Buy a Club Mobay or Club Kingston lounge pass on its own, or rent 7 days or more and get one free. Conditions apply.
+  buy: true
+- k: TRAVEL IN COMFORT
+  h: Beach days. Then lounge time.
+  b: Stay on the road 7 days or more and relax before your flight with a free lounge pass for 1 guest. Conditions apply.
+- k: FREE LOUNGE PASS
+  h: Your car comes with a bonus.
+  b: Book 7 days or more and get a free Club Mobay or Club Kingston departure pass for 1 guest. Conditions apply.
+- k: LOUNGE PASS
+  h: Wi-Fi. Food. Calm. Before your flight.
+  b: Buy a departure lounge pass without renting, or book 7 days or more and get one free. Conditions apply.
+  buy: true
+- k: FREE DEPARTURE PASS
+  h: Make it a full week. We cover the lounge.
+  b: Rent for 7 days or more and the departure lounge pass for 1 guest is on us. Club Mobay or Club Kingston. Conditions apply.
+- k: LOUNGE PASS OFFER
+  h: Rent 7+ days. Fly out with a free lounge pass.
+  b: Book a rental for 7 days or more and get a Club Mobay or Club Kingston departure pass for 1 guest. Cannot be combined with other promos. Conditions apply.
+- k: FREE DEPARTURE PASS
+  h: Relax before your flight.
+  b: Rent for 7 days or more? Your rental includes a departure lounge pass for 1 guest at Club Mobay or Club Kingston. Conditions apply.
+- k: FREE DEPARTURE PASS
+  h: Book 7 days. Get the lounge.
+  b: A Club Mobay or Club Kingston departure pass for 1 guest comes with every rental of 7 days or more. Conditions apply.
+- k: LOUNGE PASS
+  h: Want the lounge without renting?
+  b: Buy a departure lounge pass on its own, or rent for 7 days or more and get one free. Details at arahrides.com.
+  buy: true
+- k: TRAVEL IN COMFORT
+  h: A better goodbye to Jamaica.
+  b: Rent 7+ days and your departure lounge pass for 1 guest is on us. Conditions apply.
+- k: FREE LOUNGE PASS
+  h: 7 days or more. One free pass.
+  b: Club Mobay or Club Kingston, for 1 guest, with your 7-day-plus rental. Not combinable with other promo codes or discounts.
+- k: LOUNGE PASS
+  h: Skip the airport rush.
+  b: Buy a lounge pass without a rental, or book 7 days or more and get one free. Conditions apply.
+  buy: true
+- k: LOUNGE PASS OFFER
+  h: The longer you stay, the more you get.
+  b: Book 7 days or more for a free departure lounge pass for 1 guest. Conditions apply.
+- k: FREE LOUNGE PASS
+  h: A week on the road. A free lounge on the way out.
+  b: Rent for 7 days or more and get a Club Mobay or Club Kingston departure pass for 1 guest. Conditions apply.
+- k: FREE DEPARTURE PASS
+  h: Seven days. One free lounge pass.
+  b: Your 7-day-plus rental comes with a Club Mobay or Club Kingston departure pass for 1 guest. Conditions apply.
+- k: LOUNGE PASS OFFER
+  h: End your trip in the lounge.
+  b: Book 7 days or more and your departure lounge pass for 1 guest is free. Club Mobay or Club Kingston. Conditions apply.
+- k: TRAVEL IN COMFORT
+  h: Fly out relaxed.
+  b: Rent for 7 days or more and relax in the lounge before your flight. One free departure pass for 1 guest. Conditions apply.
+- k: LOUNGE PASS
+  h: Lounge pass, no rental needed.
+  b: You can buy a Club Mobay or Club Kingston departure pass on its own, or rent for 7 days or more and get one free. Conditions apply.
+  buy: true
+- k: FREE DEPARTURE PASS
+  h: Long trip? Longer perks.
+  b: Book a rental for 7 days or more and get a departure lounge pass for 1 guest at Club Mobay or Club Kingston. Conditions apply.
+- k: LOUNGE PASS OFFER
+  h: Pick your car. Get the lounge too.
+  b: Choose the car you want to drive on arahrides.com and book it for 7 days or more and your departure pass for 1 guest is on us. Conditions apply.
+- k: FREE LOUNGE PASS
+  h: Your flight home just got better.
+  b: Club Mobay or Club Kingston departure pass for 1 guest, free with a rental of 7 days or more. Not combinable with other promo codes or discounts.
+- k: LOUNGE PASS
+  h: Need a lounge pass for your flight?
+  b: Buy a departure lounge pass without renting a car, or book 7 days or more and get one free. Conditions apply.
+  buy: true
+- k: TRAVEL IN COMFORT
+  h: Rent. Explore. Relax.
+  b: See Jamaica your way for 7 days or more, then relax in the lounge. One free departure pass for 1 guest. Conditions apply.
+- k: FREE DEPARTURE PASS
+  h: A week or more? We have a gift.
+  b: Rent for 7 days or more and get a Club Mobay or Club Kingston departure pass for 1 guest. Conditions apply.
+- k: LOUNGE PASS OFFER
+  h: Make the last hour the best hour.
+  b: Your free departure lounge pass for 1 guest comes with any rental of 7 days or more. Conditions apply.
+- k: LOUNGE PASS
+  h: Skip the queue. Take the lounge.
+  b: Buy a Club Mobay or Club Kingston pass on its own, or get one free when you rent for 7 days or more. Conditions apply.
+  buy: true
+- k: FREE LOUNGE PASS
+  h: Book 7 days. Skip the crowd.
+  b: Rent for 7 days or more and get a departure lounge pass for 1 guest. Club Mobay or Club Kingston. Conditions apply.
+- k: LOUNGE PASS OFFER
+  h: Travelling for the holidays?
+  b: Rent for 7 days or more and your departure lounge pass for 1 guest is free. Cars and dates are limited, so book early. Conditions apply.
+- k: FREE DEPARTURE PASS
+  h: Your week in Jamaica ends in style.
+  b: Book 7 days or more and enjoy a Club Mobay or Club Kingston departure pass for 1 guest, free. Conditions apply.
+- k: LOUNGE PASS
+  h: Lounge first. Flight second.
+  b: No rental? You can still buy a departure lounge pass. Renting 7 days or more? It is free for 1 guest. Conditions apply.
+  buy: true
+- k: TRAVEL IN COMFORT
+  h: The perfect last stop.
+  b: Rent 7 days or more and finish your trip at Club Mobay or Club Kingston with a free departure pass for 1 guest. Conditions apply.
+- k: FREE LOUNGE PASS
+  h: Stay longer. Save the stress.
+  b: A free departure lounge pass for 1 guest with every rental of 7 days or more. Not combinable with other promo codes or discounts.
+- k: LOUNGE PASS OFFER
+  h: 7 days gets you in.
+  b: Rent for 7 days or more and get into Club Mobay or Club Kingston with 1 free departure pass. Conditions apply.
+- k: LOUNGE PASS
+  h: Treat someone to the lounge.
+  b: Buy a departure lounge pass on its own, or book 7 days or more and get one free for 1 guest. Conditions apply.
+  buy: true
+- k: FREE DEPARTURE PASS
+  h: More days. More perks.
+  b: Book your car for 7 days or more and your Club Mobay or Club Kingston pass for 1 guest is on us. Conditions apply.
+trust:
+- k: AS SEEN ON SMILE JAMAICA
+  h: Meet the team behind Arah Rides.
+  b: Watch our Smile Jamaica interview and see why people rent Jamaican.
+- k: OUR STORY
+  h: Rent Jamaican. Meet Arah Rides.
+  b: Watch the Smile Jamaica interview and get to know who you are booking with.
+- k: WHO WE ARE
+  h: See us on Smile Jamaica.
+  b: A local company, real cars and real service. Watch the interview.
+- k: TRUST
+  h: Know who you rent from.
+  b: Watch our Smile Jamaica interview. Link in bio.
+- k: SMILE JAMAICA
+  h: Our Smile Jamaica interview.
+  b: Watch the team talk about Arah Rides.
+- k: MEET THE TEAM
+  h: Put a face to the name.
+  b: Watch our Smile Jamaica interview and meet who you are renting from.
+- k: RENT JAMAICAN
+  h: Rent from people you can see.
+  b: Our Smile Jamaica interview is online. Take a look.
+- k: WATCH
+  h: See us on Smile Jamaica.
+  b: An interview about Arah Rides and renting Jamaican.
+- k: TRUST
+  h: Real people. Real cars.
+  b: Watch our Smile Jamaica interview and browse real cars on arahrides.com.
+- k: WHO WE ARE
+  h: Local team. Local roads.
+  b: Watch the Smile Jamaica interview to see who is behind Arah Rides.
+- k: NEW HERE?
+  h: New to Arah Rides?
+  b: Start with our Smile Jamaica interview, then browse the cars.
+- k: BEHIND THE BRAND
+  h: Meet Arah Rides.
+  b: The Smile Jamaica interview is the best place to start.
+- k: LOCAL TEAM
+  h: Jamaican owned. Jamaican roads.
+  b: Watch the Smile Jamaica interview and meet the team.
+- k: REAL PEOPLE
+  h: Rent from real people.
+  b: See our Smile Jamaica interview, then message Winston.
+- k: SEEN ON TV
+  h: As seen on Smile Jamaica.
+  b: Watch the interview and see what Arah Rides is about.
+- k: OUR STORY
+  h: Why we started Arah Rides.
+  b: Our Smile Jamaica interview tells the story.
+- k: NO SURPRISES
+  h: Know who you rent from.
+  b: Meet the team in our Smile Jamaica interview.
+- k: RENT JAMAICAN
+  h: Support Jamaican business.
+  b: See us on Smile Jamaica and choose your car at arahrides.com.
+hero_big:
+- kicker: BIG GROUPS
+  h1: The whole crew,
+  h2: one vehicle.
+  sub: 7, 12 and 15 seaters. Limited supply, so book early.
+- kicker: 12 AND 15 SEATERS
+  h1: Room for everybody.
+  h2: Choose the one you want.
+  sub: Family trips, church groups and teams. Reserve at arahrides.com.
+- kicker: GROUP TRAVEL
+  h1: Bring everyone.
+  h2: Book early.
+  sub: Big vehicles go first in December. Secure yours today.
+- kicker: BIG VEHICLES
+  h1: Family reunion?
+  h2: We have the ride.
+  sub: 7, 12 and 15 seaters on arahrides.com. Limited supply.
+versus:
+- k: CHOOSE YOUR CAR
+  h: Category or the car you want?
+  them:
+  - You book a category
+  - Any car in that class
+  - Find out at the counter
+  us:
+  - You choose the car you want
+  - Real photos on our site
+  - Know the make and model before you land
+- k: NO COUNTER SURPRISES
+  h: Same price tag, different promise.
+  them:
+  - Midsize SUV, any SUV
+  - Car assigned at pickup
+  - Hope for the best
+  us:
+  - This SUV, your choice
+  - Chosen by you online
+  - Ready when you arrive
+- k: WHY ARAH RIDES
+  h: Choose the car you want to drive.
+  them:
+  - Stock photo of a car
+  - Whatever is available on the day
+  - Surprise at the counter
+  us:
+  - Our own photos
+  - Your choice of make and model
+  - No category guessing
+- k: GROUP TRAVEL
+  h: Big group? Choose the big ride.
+  them:
+  - Book "large van" and wait
+  - Size not guaranteed
+  - Last-minute scramble
+  us:
+  - 7, 12 and 15 seaters listed
+  - Choose the one you want
+  - Limited, so book early

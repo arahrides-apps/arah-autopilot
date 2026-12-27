@@ -1,0 +1,42 @@
+name: Clear old history
+# One-time job: replaces the whole change history with a single snapshot of the current files.
+# It shares the watcher's group, so starting it stops the watcher and keeps a new one waiting until it is done.
+on:
+  workflow_dispatch:
+concurrency:
+  group: publisher-watcher
+  cancel-in-progress: true
+permissions:
+  contents: write
+  actions: write
+jobs:
+  clear:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Stop if anything else is working
+        run: |
+          for s in in_progress queued; do
+            gh run list -R "$GITHUB_REPOSITORY" --status "$s" --limit 50 --json databaseId,workflowName \
+              --jq ".[] | select(.databaseId != $GITHUB_RUN_ID) | select(.workflowName != \"Post approved\" and .workflowName != \"pages-build-deployment\") | .workflowName"
+          done > busy.txt
+          if [ -s busy.txt ]; then echo "Still running:"; cat busy.txt; exit 1; fi
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Replace history with one snapshot
+        run: |
+          old=$(git rev-parse HEAD)
+          git config user.name "arah-autopilot"
+          git config user.email "autopilot@users.noreply.github.com"
+          new=$(git commit-tree "HEAD^{tree}" -m "Start a fresh history")
+          test "$(git rev-parse "$new^{tree}")" = "$(git rev-parse "$old^{tree}")"
+          if git ls-tree -r --name-only "$new" | grep -E '^content/launch'; then echo "readable plan still present"; exit 1; fi
+          git ls-tree -r --name-only "$new" | grep -qx content/plan.enc
+          git push --force-with-lease="main:$old" origin "$new:refs/heads/main"
+          echo "old $old new $new tree $(git rev-parse "$new^{tree}")"
+      - name: Start the watcher again
+        if: always()
+        run: gh workflow run publish.yml -R "$GITHUB_REPOSITORY" --ref main -f catch_up=false -f dry_run=false

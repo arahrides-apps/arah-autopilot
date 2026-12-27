@@ -1,0 +1,605 @@
+# Story content for carousels. Every carousel tells ONE story about ONE topic:
+#   cover (hook) > what you'll love > getting there by car > make a day of it > book.
+# Edit freely. Drive times are approximate: please check any you know better.
+#
+# places:  keyed by the place name in lower case (the generator matches the longest name that fits).
+#   do    = what you will enjoy there            (one or two short sentences)
+#   drive = how to get there with an Arah car    (pickup spot + rough drive)
+#   near  = what to add to make a full day       (a real stop close by)
+#   region= which day-trip group it belongs to
+#   theme = true for food/culture themes that are not a single place
+
+regions:
+  kingston:
+    hook: A Kingston day in 3 stops
+    sub: Swipe for the plan, then grab the keys.
+    pickup: Pick up at Norman Manley or our Kingston offices.
+    stops:
+    - devon house
+    - bob marley museum
+    - blue mountains
+    - port royal
+    - hellshire
+    - hope gardens
+    - trench town
+    - emancipation park
+    - national gallery
+    - holywell
+  portland:
+    hook: A Portland day in 3 stops
+    sub: Green hills, jerk and cool water. Swipe for the plan.
+    pickup: Pick up at Norman Manley or our Kingston offices and head east. Allow about 2 to 2.5 hours.
+    stops:
+    - boston bay
+    - reach falls
+    - winnifred beach
+    - rio grande
+    - frenchman's cove
+    - port antonio
+    - somerset falls
+    - blue lagoon
+  north coast:
+    hook: A north coast day in 3 stops
+    sub: Falls, sea and good food. Swipe for the plan.
+    pickup: Pick up at OCJ (Ian Fleming) and the north coast is on your doorstep.
+    stops:
+    - dunn's river falls
+    - blue hole
+    - ocho rios
+    - fern gully
+    - green grotto caves
+    - nine mile
+  west:
+    hook: A Negril day in 3 stops
+    sub: Sand, falls and a big sunset. Swipe for the plan.
+    pickup: Pick up at MBJ or our Montego Bay offices and drive west. Allow about 1 to 1.5 hours.
+    stops:
+    - seven mile beach
+    - mayfield falls
+    - bluefields beach
+    - negril
+    - rick's cafe
+    - roaring river
+  montego bay:
+    hook: A Montego Bay day in 3 stops
+    sub: Beach, history and a river drift. Swipe for the plan.
+    pickup: Pick up at MBJ (Sangster) or our Montego Bay offices.
+    stops:
+    - doctor's cave beach
+    - rose hall
+    - martha brae
+    - falmouth
+    - cornwall beach
+    - glistening waters
+    - burwood beach
+  south coast:
+    hook: A south coast day in 3 stops
+    sub: Falls, bamboo and fresh fish. Swipe for the plan.
+    pickup: Pick up at MBJ and head south. Allow about 2 hours.
+    stops:
+    - ys falls
+    - bamboo avenue
+    - black river
+    - treasure beach
+    - lover's leap
+    - pelican bar
+    - mandeville
+places:
+  blue mountains:
+    region: kingston
+    do: Wind up through cool, misty hills to coffee farms and big views over Kingston.
+    drive: Pick up at Norman Manley or our Kingston offices. Allow an hour or more up, and take the winding roads slowly.
+    near: Taste Blue Mountain coffee where it grows, then come back down for dinner in Kingston.
+  blue mountain peak:
+    region: kingston
+    do: Start before sunrise and hike to the highest point in Jamaica, 2,256 metres.
+    drive: Pick up at Norman Manley or our Kingston offices. Plan extra time for steep, winding roads.
+    near: Warm up after the hike with Blue Mountain coffee and a slow lunch in the hills.
+  blue mountain coffee:
+    region: kingston
+    theme: true
+    do: Taste the world-famous coffee where it grows, high in the hills above Kingston.
+    drive: Pick up at Norman Manley or our Kingston offices. Allow an hour or more, and take it easy on the bends.
+    near: Make it a Blue Mountains morning, then come down for lunch in Kingston.
+  kingston:
+    region: kingston
+    do: Music, murals, food and history in a city with a pulse.
+    drive: Pick up at Norman Manley or our Kingston offices and you are in the middle of it.
+    near: Devon House for ice cream, the Bob Marley Museum and Hope Gardens are all in town.
+  devon house:
+    region: kingston
+    do: Stroll the heritage grounds and treat yourself to the famous ice cream.
+    drive: It is in Kingston. Pick up at Norman Manley or our Kingston offices.
+    near: The Bob Marley Museum is a short drive away, so make it a Kingston culture day.
+  bob marley museum:
+    region: kingston
+    do: Walk through the home of the reggae legend and hear the story.
+    drive: It is on Hope Road in Kingston. Pick up at Norman Manley or our Kingston offices.
+    near: Devon House is close by for ice cream afterwards.
+  hope gardens:
+    region: kingston
+    do: A green breather in the middle of the city.
+    drive: It is in Kingston. Pick up at Norman Manley or our Kingston offices.
+    near: Add Devon House for ice cream and make it a relaxed city day.
+  port royal:
+    region: kingston
+    do: Walk old fort walls and streets where pirate history comes alive.
+    drive: Pick up at Norman Manley, then follow the Palisadoes road out along the harbour.
+    near: Take a boat from Port Royal to Lime Cay for a swim.
+  fort charles:
+    region: kingston
+    do: Stroll the old fort and look out over the harbour.
+    drive: Pick up at Norman Manley, then follow the Palisadoes road to the end.
+    near: Wander the rest of Port Royal, then take a boat to Lime Cay.
+  lime cay:
+    region: kingston
+    do: A small sandy island with clear water for a simple day out.
+    drive: Drive the Palisadoes road from Norman Manley to Port Royal, then take a boat across.
+    near: Visit Fort Charles in Port Royal before or after your swim.
+  hellshire:
+    region: kingston
+    do: Fried fish, bammy and a beach close to the city.
+    drive: West of Kingston. Pick up in Kingston and allow about 30 to 45 minutes.
+    near: Order fish and bammy by the sea and stay for the sunset.
+  port antonio:
+    region: portland
+    do: Green hills, calm bays and waterfalls. Portland is where Jamaica slows down.
+    drive: Pick up at Norman Manley or our Kingston offices. Allow about 2 to 2.5 hours going east.
+    near: Boston Bay for jerk, Reach Falls and Winnifred Beach are all in Portland.
+  boston bay:
+    region: portland
+    do: Jerk pits, smoke and pimento wood. This is where jerk is a way of life.
+    drive: It is in Portland, a short drive from Port Antonio. Allow about 2.5 hours from Kingston.
+    near: Walk it off at Winnifred Beach or swim at Frenchman's Cove.
+  reach falls:
+    region: portland
+    do: Cool pools and cascades hidden in Portland's green hills.
+    drive: It is near Manchioneal in Portland. Allow about 45 minutes from Port Antonio.
+    near: Stop for jerk in Boston Bay on your way back.
+  winnifred beach:
+    region: portland
+    do: Soft sand, calm water and a local-favourite vibe.
+    drive: It is east of Port Antonio. Allow about 2.5 hours from Kingston.
+    near: Jerk in Boston Bay is close by, so plan lunch.
+  rio grande:
+    region: portland
+    do: Float on a bamboo raft through green Portland hills.
+    drive: It is near Port Antonio. Allow about 2 to 2.5 hours from Kingston.
+    near: Finish with jerk in Boston Bay.
+  frenchman's cove:
+    region: portland
+    do: Where a river meets the sea in a small, pretty cove.
+    drive: It is near Port Antonio. Allow about 2 to 2.5 hours from Kingston.
+    near: Add Winnifred Beach or jerk in Boston Bay.
+  ocho rios:
+    region: north coast
+    do: Waterfalls, sea and lively streets on Jamaica's north coast.
+    drive: Pick up at OCJ (Ian Fleming). Ocho Rios is a short drive away.
+    near: Add Dunn's River Falls and the Blue Hole for a full north coast day.
+  dunn's river falls:
+    region: north coast
+    do: Climb the terraced falls and cool off in the pools.
+    drive: Pick up at OCJ (Ian Fleming). Dunn's River Falls is just outside Ocho Rios.
+    near: Add the Blue Hole or time in Ocho Rios to fill the day.
+  dunn's river:
+    region: north coast
+    do: Climb the terraced falls and cool off in the pools.
+    drive: Pick up at OCJ (Ian Fleming). Dunn's River Falls is just outside Ocho Rios.
+    near: Add the Blue Hole or time in Ocho Rios to fill the day.
+  blue hole:
+    region: north coast
+    do: Cool, clear water and hidden spots near Ocho Rios. Jump in.
+    drive: Pick up at OCJ (Ian Fleming). It is a short drive from Ocho Rios.
+    near: Pair it with Dunn's River Falls for a full waterfall day.
+  negril:
+    region: west
+    do: Seven miles of sand, calm water and some of the best sunsets on the island.
+    drive: Pick up at MBJ or our Montego Bay offices. Allow about 1 to 1.5 hours going west.
+    near: Beach in the afternoon, sunset after. Mayfield Falls is a short drive away.
+  seven mile beach:
+    region: west
+    do: Long sand, calm water and a sunset that is worth planning around.
+    drive: Pick up at MBJ or our Montego Bay offices. Allow about 1 to 1.5 hours to Negril.
+    near: Visit Mayfield Falls earlier in the day, then settle in for the sunset.
+  seven mile:
+    region: west
+    do: Long sand, calm water and a sunset that is worth planning around.
+    drive: Pick up at MBJ or our Montego Bay offices. Allow about 1 to 1.5 hours to Negril.
+    near: Visit Mayfield Falls earlier in the day, then settle in for the sunset.
+  mayfield falls:
+    region: west
+    do: Walk the river and wade through a chain of cool pools.
+    drive: It is in Westmoreland, near Negril. Pick up at MBJ and allow about 1.5 hours.
+    near: Finish the day with the sunset on Seven Mile Beach.
+  bluefields beach:
+    region: west
+    do: A quiet stretch of sand on the south west coast.
+    drive: It is in Westmoreland. Pick up at MBJ and allow about 1.5 hours.
+    near: Add Mayfield Falls or a Negril sunset on the way back.
+  montego bay:
+    region: montego bay
+    do: Beaches, history and music, all close to the airport.
+    drive: Pick up at MBJ (Sangster) or our Montego Bay offices and you are moving in minutes.
+    near: Doctor's Cave Beach, Rose Hall and Martha Brae are all within easy reach.
+  doctor's cave beach:
+    region: montego bay
+    do: Clear water and a classic beach day in Montego Bay.
+    drive: It is a short drive from MBJ. Pick up at the airport or our Montego Bay offices.
+    near: Rose Hall's great house is close by for some history.
+  rose hall:
+    region: montego bay
+    do: Walk through the historic great house and its grounds.
+    drive: It is outside Montego Bay. Pick up at MBJ and it is a short drive.
+    near: Add Doctor's Cave Beach for a swim afterwards.
+  martha brae:
+    region: montego bay
+    do: Drift down the river on a bamboo raft. Slow down and look around.
+    drive: It is near Falmouth in Trelawny. Pick up at MBJ and allow about 30 to 45 minutes.
+    near: Wander the old Georgian streets of Falmouth afterwards.
+  falmouth:
+    region: montego bay
+    do: Wander old Georgian streets and soak up the history.
+    drive: It is in Trelawny. Pick up at MBJ and allow about 30 to 45 minutes going east.
+    near: Raft the Martha Brae nearby.
+  cockpit country:
+    region: montego bay
+    do: Rolling green hills and quiet roads, away from the crowds.
+    drive: Pick up at MBJ and head inland. Take it slowly and plan extra time on country roads.
+    near: Add the Martha Brae for a river drift on the way back.
+  ys falls:
+    region: south coast
+    do: Swim in cool pools below tiered falls and play on the rope swings.
+    drive: It is in St Elizabeth. Pick up at MBJ and allow about 2 hours going south.
+    near: Drive through Bamboo Avenue and finish with fresh fish on the south coast.
+  bamboo avenue:
+    region: south coast
+    do: Drive under a tunnel of arching bamboo. Windows down, music on.
+    drive: It is on the road through St Elizabeth. Pick up at MBJ and allow about 2 hours going south.
+    near: Pair it with YS Falls and the Black River.
+  black river:
+    region: south coast
+    do: Cruise the river, spot the mangroves and slow down.
+    drive: It is in St Elizabeth. Pick up at MBJ and allow about 2 hours going south.
+    near: Add Bamboo Avenue and YS Falls to make it a full south coast loop.
+  treasure beach:
+    region: south coast
+    do: Fishing villages, fresh fish and calm. The south coast at its slowest.
+    drive: Pick up at MBJ and allow about 2.5 hours. It is worth the long way round.
+    near: Lover's Leap is not far for a big view over the coast.
+  lover's leap:
+    region: south coast
+    do: Stand on the cliff and look out over the south coast.
+    drive: It is in St Elizabeth. Pick up at MBJ and allow about 2.5 hours.
+    near: Head to Treasure Beach for fresh fish and a swim.
+  jerk:
+    theme: true
+    do: Smoke, spice and pimento wood, straight off the pit.
+    drive: Follow the smoke. Boston Bay in Portland is famous for it.
+    near: Cool off at Winnifred Beach after lunch.
+  ackee:
+    theme: true
+    do: Ackee and saltfish is the national dish and the best start to a day.
+    drive: Most towns have a breakfast spot. Your own car lets you find the best one.
+    near: Then hit the road for the Blue Mountains or Port Antonio.
+  patty:
+    theme: true
+    do: A hot patty with coco bread is classic road trip fuel.
+    drive: You will find a shop in almost every town. Your own car means you can stop at every one.
+    near: Pair it with fresh coconut water and a beach stop.
+  fish:
+    theme: true
+    do: Fried fish, festival and the sea in sight.
+    drive: Hellshire near Kingston and Treasure Beach on the south coast are classic spots.
+    near: Make lunch the plan and the beach the bonus.
+  reggae:
+    theme: true
+    do: Kingston is where reggae lives. Follow the music to the source.
+    drive: Pick up at Norman Manley or our Kingston offices and head into the city.
+    near: Add the Bob Marley Museum and ice cream at Devon House.
+  river:
+    theme: true
+    do: Cool, clear and calm. Jamaica's rivers are made for a lazy day.
+    drive: Try the Rio Grande in Portland or the Martha Brae near Falmouth.
+    near: Pack a towel and stay for lunch nearby.
+  waterfall:
+    theme: true
+    do: Jamaica has plenty of waterfalls, from Dunn's River to YS Falls and Reach Falls.
+    drive: Pick the north coast, the south coast or Portland and drive there on your own timetable.
+    near: Pack water shoes and a towel and plan one more stop nearby.
+  beach:
+    theme: true
+    do: Calm bays, long sand and clear water. Pick your favourite.
+    drive: Negril, Montego Bay, Portland and the south coast all have a beach worth the drive.
+    near: Pack water, sunscreen and a towel, and go early to beat the crowds.
+  grand market:
+    theme: true
+    do: Night markets, street food and music on December 24. A Jamaican Christmas tradition.
+    drive: Plan your pickup for the holidays and head to your nearest town centre.
+    near: Eat, wander and take it all in.
+  jamaica:
+    theme: true
+    do: Hills, villages and views you cannot see from a resort.
+    drive: Pick up at any of our five spots and choose a road.
+    near: Leave time for roadside stops. They are half the trip.
+  pelican bar:
+    region: south coast
+    do: Sit in a little bar built on stilts in the sea.
+    drive: Drive to Treasure Beach, about 2.5 hours from MBJ, then take a boat out.
+    near: Add Lover's Leap for a view over the coast.
+  fern gully:
+    region: north coast
+    do: Drive under a canopy of ferns and tall trees on a cool, shady road.
+    drive: It starts near Ocho Rios. Pick up at OCJ (Ian Fleming).
+    near: Pair it with Dunn's River Falls or the Blue Hole.
+  green grotto caves:
+    region: north coast
+    do: Explore underground caves on the north coast.
+    drive: They are on the north coast, between Ocho Rios and Montego Bay. Pick up at OCJ or MBJ.
+    near: Add a beach stop or Dunn's River Falls.
+  glistening waters:
+    region: montego bay
+    do: Take an evening boat tour and watch the water glow around you.
+    drive: It is near Falmouth in Trelawny. Pick up at MBJ and allow about 45 minutes.
+    near: Stop in Falmouth's Georgian streets first.
+  rick's cafe:
+    region: west
+    do: Grab a spot on the cliffs, catch the sunset and watch the cliff jumpers.
+    drive: It is on the West End in Negril. Pick up at MBJ and allow about 1 to 1.5 hours.
+    near: Spend the afternoon on Seven Mile Beach first.
+  cornwall beach:
+    region: montego bay
+    do: Swim and relax on a lively Montego Bay beach.
+    drive: It is a short drive from MBJ. Pick up at the airport or our Montego Bay offices.
+    near: Doctor's Cave Beach and Rose Hall are close by.
+  nine mile:
+    region: north coast
+    do: Visit the village in St Ann where Bob Marley was born.
+    drive: It is in the hills of St Ann. Pick up at OCJ and allow extra time for winding country roads.
+    near: Pair it with Fern Gully or time in Ocho Rios.
+  trench town:
+    region: kingston
+    do: Visit the Culture Yard and hear the story of reggae.
+    drive: It is in Kingston. Pick up at Norman Manley or our Kingston offices.
+    near: The Bob Marley Museum is close by.
+  somerset falls:
+    region: portland
+    do: Wade and swim in the pools of a shady green gorge.
+    drive: It is near Hope Bay in Portland. Allow about 2 hours from Kingston.
+    near: Add Blue Lagoon or jerk in Boston Bay.
+  blue lagoon:
+    region: portland
+    do: Swim in deep, clear blue water near Port Antonio.
+    drive: It is near Port Antonio. Allow about 2.5 hours from Kingston.
+    near: Add Frenchman's Cove or Boston Bay.
+  roaring river:
+    region: west
+    do: Explore caves and cool blue water in a green park.
+    drive: It is in Westmoreland. Pick up at MBJ and allow about 1.5 hours.
+    near: Add Bluefields Beach or Mayfield Falls.
+  holywell:
+    region: kingston
+    do: Walk forest trails in the cool air of the Blue Mountains.
+    drive: It is in the hills above Kingston. Allow an hour or more from the city.
+    near: Stop for Blue Mountain coffee on the way back.
+  emancipation park:
+    region: kingston
+    do: Stroll a green park in the middle of New Kingston.
+    drive: It is in Kingston. Pick up at Norman Manley or our Kingston offices.
+    near: Add Devon House for ice cream.
+  national gallery:
+    region: kingston
+    do: See Jamaican art, from classic to contemporary, on the Kingston waterfront.
+    drive: It is in downtown Kingston. Pick up at Norman Manley or our Kingston offices.
+    near: Add Devon House or the Bob Marley Museum.
+  burwood beach:
+    region: montego bay
+    do: Find a quiet stretch of sand on the north coast.
+    drive: It is east of Falmouth in Trelawny. Pick up at MBJ and allow about 45 minutes.
+    near: Add the Martha Brae or Falmouth.
+  mandeville:
+    region: south coast
+    do: Cool hills, a market town and a relaxed pace in Manchester.
+    drive: Allow about 1.5 hours from Kingston.
+    near: Carry on south to Treasure Beach.
+  sunset:
+    region: west
+    do: Plan the drive so you arrive for golden hour on the west coast.
+    drive: Pick up at MBJ and head to Negril. Allow about 1 to 1.5 hours.
+    near: Eat nearby and stay for the colours.
+    theme: true
+  bammy:
+    region: south coast
+    do: Bammy is a cassava flatbread. Try it with fried fish by the sea.
+    drive: Hellshire near Kingston and Treasure Beach on the south coast are classic spots.
+    near: Add a swim before or after lunch.
+    theme: true
+  festival:
+    region: south coast
+    do: Festival is a sweet fried dumpling. It goes with jerk and fish.
+    drive: Look for it at jerk stops and beach restaurants. Your own car means you can stop at every one.
+    near: Add a beach stop and make it a day.
+    theme: true
+  escovitch:
+    region: south coast
+    do: Escovitch fish is fried fish topped with tangy pickled onions and peppers.
+    drive: Hellshire near Kingston and the south coast are classic spots.
+    near: Add a swim and stay for the sunset.
+    theme: true
+  coconut water:
+    region: kingston
+    do: Fresh coconut water from a roadside stall is the best drink for the drive.
+    drive: Look for stalls along the main roads. Keep small bills handy.
+    near: Pair it with a beach stop.
+    theme: true
+  roadside fruit:
+    region: kingston
+    do: Mangoes, pineapples and more at roadside stalls when in season.
+    drive: Your own car means you can stop at any stall you like.
+    near: Add a river or beach stop.
+    theme: true
+  hills:
+    region: kingston
+    do: Winding roads, cool air and big views over the island.
+    drive: Pick up at Norman Manley or our Kingston offices and head into the Blue Mountains.
+    near: Take it slowly and stop for coffee.
+    theme: true
+  rainy day:
+    region: north coast
+    do: Caves, museums and markets make a good rainy day plan.
+    drive: Try Green Grotto Caves on the north coast or the Bob Marley Museum in Kingston.
+    near: Wait out the shower, then head to the coast.
+    theme: true
+  family day:
+    region: montego bay
+    do: Calm beaches, river rafts and ice cream stops make an easy family day.
+    drive: Try Doctor's Cave Beach near MBJ or the Martha Brae near Falmouth.
+    near: Pack water, snacks and towels.
+    theme: true
+  photos:
+    region: portland
+    do: Waterfalls, bamboo tunnels and mountain views make the best photos.
+    drive: Try Portland, Bamboo Avenue in St Elizabeth or the Blue Mountains.
+    near: Go early for the best light.
+    theme: true
+  solo trip:
+    region: kingston
+    do: A rental car gives solo travellers freedom to explore at their own pace.
+    drive: Pick up at any of our five spots and choose a road.
+    near: Leave time for roadside stops.
+    theme: true
+  couples trip:
+    region: west
+    do: Slow beach days and sunset drives, at your own pace.
+    drive: Pick up at MBJ and head to Negril or the south coast.
+    near: Find a quiet beach and stay for sunset.
+    theme: true
+  weekend away:
+    region: portland
+    do: Go from the city to the green hills and the sea in one weekend.
+    drive: Pick up at Norman Manley or our Kingston offices and head east. Allow about 2 to 2.5 hours.
+    near: Add Boston Bay and Reach Falls.
+    theme: true
+  family visit:
+    region: kingston
+    do: Coming home? Your own car means you see everyone on your timetable.
+    drive: Pick up at the airport you land at and head out.
+    near: Plan a beach day for the whole family.
+    theme: true
+qa_so:
+  Where can I pick up my car?: Pick the spot closest to where you land and go straight to your car.
+  What is a 1 Day Rental?: Need Kingston for a day? Book 24 hours ahead and pick up at Windward Road or Norman Manley.
+  Do I need to download an app?: Open WhatsApp, say Hi to Winston and you are on your way.
+  How do I book?: Two ways in, one car you choose. Pick yours today.
+  How do I pay?: Pay by Stripe in the chat and your car is booked.
+  Is Winston available at night?: Landing late or planning at 2am? Message Winston any time.
+  What is Arah Rides?: Browse real cars, pick the one you like and book it.
+  How long can I rent for?: Plan your days, then check the minimum before you book.
+  Can I pick up at the airport?: Land, collect your car and go.
+  Which side of the road do we drive on?: Take the first drive slowly. By day two it feels natural.
+  What do the speed limit signs show?: Check which units your speedometer shows before you set off.
+  Can I book a car for tomorrow?: Plan ahead and message Winston for dates.
+  What is Winston's number?: Save it now so Winston is one tap away.
+  Can I choose my own car?: Choose the car you want to drive and book it.
+  What currency does Jamaica use?: Keep small bills in the car for fruit, coconut water and jerk.
+  What time zone is Jamaica in?: No clock changes, so your plans stay the same all year.
+  Can I pick up in Montego Bay?: Land at MBJ or head to our local offices and start exploring.
+  Can I pick up near Ocho Rios?: Land at OCJ and the north coast is minutes away.
+  What is there to do besides the beach?: Waterfalls, rivers, coffee and jerk are all a drive away.
+  Why rent a car in Jamaica?: Your timetable, your stops, your Jamaica.
+  Where is jerk famous?: Follow the smoke to Boston Bay.
+  Where does Blue Mountain coffee grow?: Go up for the morning and taste it at the source.
+  How high is Blue Mountain Peak?: Start before sunrise and hike it on your own schedule.
+  Do I choose my car?: That is the Arah Rides promise. Choose it, check it, book it.
+  Can I book a car for today?: Book at least a day before you need the car.
+  Do you have vans for big groups?: Bring the whole crew in one vehicle and book early.
+  Can I rent for just one day?: Book a day ahead and pick up in the Kingston area.
+  Is there a lounge pass offer?: Rent 7 days or more and fly out relaxed.
+  Can I combine the lounge pass with other promos?: Check the conditions, then book the car you want.
+  Why book with Arah Rides?: No category guessing. Choose the car you want to drive.
+  Will cars sell out for December?: Secure your car now, before December fills up.
+  Can I pick up in Kingston?: Pick the spot closest to where you are staying.
+  How far is Negril from MBJ?: Pick up at MBJ and be on the beach for the afternoon.
+  Which airport is closest to Ocho Rios?: Pick up there and the north coast is on your doorstep.
+  Which airport is closest to Kingston?: Pick up there and you are minutes from the city.
+  How far is Port Antonio from Kingston?: Leave early and make a full day of Portland.
+  How big is Jamaica?: Small enough to see a lot in one trip.
+  What is the national dish?: Start a road trip day with it.
+  What is bammy?: Look for it at roadside spots by the sea.
+  What is festival?: Order it at your next jerk stop.
+  What is escovitch fish?: Add it to your south coast lunch plan.
+  What is jerk?: Follow the smoke to Boston Bay.
+  What language do people speak?: Learn a few phrases for the road.
+  Where is Dunn's River Falls?: Land at OCJ and it is a short drive.
+  Can I rent a 7 seater?: Bring the whole crew in one vehicle.
+  What is the best way to see Jamaica?: Choose your car and go.
+  Is Jamaica good for road trips?: Plan a few stops and leave room for detours.
+  Is mileage limited?: Plan the long loop. Portland, the south coast and back is all fair game.
+  Is insurance included?: Read the listing for deposit and any extras, then book with confidence.
+  Is airport pickup free?: Land at KIN, MBJ or OCJ and your car is waiting.
+  Can I get the car delivered to my hotel?: Tell Winston where you are staying.
+  Can I pay in installments?: Pick the car now and spread the cost.
+  How old must I be to rent?: Check your licence date before you book.
+  Do I need an app?: Nothing to download. Just message Winston.
+  Can I rent a car seat?: Traveling with kids? Add it after you book.
+  Can I pick up in one city and drop off in another?: Fly into MBJ and out of KIN? It works.
+  What else can I book on Arah Rides?: Cars are just the start of your trip.
+  How much is the security deposit?: Check the listing for the exact deposit before you book.
+  What does a rental day mean?: Return at the same time you picked up to get the most from your day.
+tip_so:
+  Keep left.: Take your first drive slowly. By day two it feels natural.
+  Roundabout rule.: Slow down, look right, then go when it is clear.
+  Check the units.: Check which units your speedometer shows before you set off.
+  Download offline maps.: Save your route the night before and drive with confidence.
+  Leave early.: Leave early for empty roads and the best parking.
+  Carry a little cash.: Keep small bills in the car for the best roadside stops.
+  Hills take time.: Add an hour to any mountain route and enjoy the stops.
+  Pack for the sun.: Keep a bag in the car so a beach stop is always possible.
+  Confirm your pickup.: Winston can confirm your pickup spot and time on WhatsApp.
+  Lock up, hide your things.: A quick check before you walk away keeps the trip stress free.
+  Fuel up early.: Top up before you leave town so the road is all about the view.
+  Daylight for new roads.: Aim to arrive before dark, then settle in.
+  Buckle up.: Everyone buckles up before the car moves.
+  Take photos at pickup.: Two minutes at pickup keeps drop-off easy.
+  Beat the crowds.: Be there early and the best spots are yours.
+  Bring a phone mount.: Mount it before you set off and keep both hands on the wheel.
+  Ask Winston.: 'Dates, pickup spots, how it works: he answers on WhatsApp, 24/7.'
+  Book early for December.: Reserve now and land with your car waiting.
+  No same-day bookings.: Book a day ahead and walk straight to your car.
+  Check the photos.: Browse the photos, pick your car and book it.
+  Travelling with a crowd?: Book the big one early so the whole crew rides together.
+  Just need one day?: Pick up and drop off in the Kingston area.
+  Staying a week or more?: Stay 7 days or more and get a lounge pass for 1 guest.
+  Stay hydrated.: Stop often and drink up.
+  Watch for potholes.: A steady pace beats a rushed one.
+  Share the road.: Slow down through villages.
+  Take it slow in the rain.: Wait out a heavy shower, then carry on.
+  Pack a power bank.: Charge up before you leave town.
+  Bring water shoes.: Keep them in the car.
+  Check entrance fees.: Keep cash for the gate.
+  Start waterfall days early.: Be there early and have the pools to yourself.
+  Ask for directions.: Smile, ask and enjoy the detour.
+  Check the fuel at pickup.: Take a photo of the gauge.
+  Plan your drop-off.: Build in a buffer.
+  Mix it up.: Jamaica is small, so you can do a lot.
+  Keep your licence handy.: Check it before you set off.
+  Watch the sunset time.: Plan new roads for daylight.
+  Sunscreen after every swim.: Keep a bottle in the car.
+  Pick a playlist.: Reggae, dancehall, anything that fits the view.
+  default_patois: Try it at your first roadside stop.
+  Mind the speed limits.: Check the sign, then check your speed.
+  Use your horn lightly.: Short and friendly works best.
+  Dip your lights.: Visibility matters most at night.
+  Park with care.: Lock up and keep the car tidy.
+  Bring a light jacket.: Keep one in the boot.
+  Charge before you go.: Download maps while you have Wi-Fi.
+  Carry a reusable bottle.: One less thing to buy at every stop.
+  Try the local snack.: Ask what is fresh.
+  Stay flexible.: Leave an hour free in every day.
+  Check opening times.: Look it up the night before.
+  Share the driving.: Ask Winston about adding a driver.
+  Tell someone your plan.: Safe trips are happy trips.
+  Land, then relax.: Your pickup is easier when we know your landing time.
+  Bring your documents.: Keep them together in your bag.
+  Compare before you book.: Pick the car that suits your trip.
+  Book for the whole trip.: Ask about your dates before you land.
+  Plan the return.: Choose a pickup and drop-off that suit your route.

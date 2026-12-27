@@ -1,0 +1,230 @@
+# Arah Rides Instagram Autopilot - settings you may want to change.
+timezone: America/Jamaica          # UTC-5 all year, no daylight saving
+posts_per_day: 5                   # 2 car posts (00:00, 22:00), 2 Jamaica posts (07:00, 14:00) and 1 launch campaign post (19:00)
+max_published_per_day: 10          # posts drafted under the older 10-a-day schedule can still go out
+days_ahead: 3                      # keep this many future days drafted for your review
+max_run_minutes: 40                # a run stops starting new work after this and saves; GitHub cancels jobs at 75 min, so nothing is lost
+publish_grace_hours: 4             # posts from earlier days that were never approved are skipped after this long
+late_same_day: true                 # today's posts whose time has passed still post once you approve them (one every late_gap_minutes)
+late_gap_minutes: 30
+art_director: true                  # Claude reviews every finished cover (old/racing cars, wrong place, unreadable text, plate boxes...) and flags problems on the review card
+draft_past_slots_today: true        # when you draft or redraft, today's earlier time slots are drafted too, so you can approve and post them
+max_posts_per_day_hard_cap: 15
+min_gap_minutes: 20               # posts approved late are spaced at least this far apart
+max_posts_per_run: 1              # the publisher runs every 10 minutes
+
+# Times in Jamaica time. Must contain at least posts_per_day entries. (The 12-a-day schedule was 00:00 to 22:00 every 2 hours.)
+slots: ["00:00", "07:00", "14:00", "19:00", "22:00"]
+
+# Order of post types inside one day (length = posts_per_day). 'a|b' alternates day by day. Own car photos are limited, so only 1 car post a day.
+launch_start: 2026-12-26           # the launch campaign (content/launch.yaml) runs December 26 to January 18
+pattern: ["car_hero", "journey|chat", "spotlight|guide", "launch", "car_hero"]
+# One-off posts on top of the usual schedule (date: {time: type}), made as Reels. Days that have passed are ignored.
+extra_slots:                       # these replace three video Reels that repeated an idea already shown
+  "2026-12-26": {"20:00": "journey"}
+  "2026-12-27": {"11:00": "spotlight", "20:00": "journey"}
+event_slots: [1]                    # the 07:00 post highlights an upcoming event (only on event_days)
+single_days_per_5: 0               # no single-picture posts: video reaches more people
+event_days: [1, 4]                 # events are highlighted only on Tuesday and Friday (2 event posts a week)
+single_slots: [0]                   # the midnight car post
+# Night slots (00:00 to 04:00) carry the booking posts: car photo, lounge offer or brand, Winston chat. Day slots carry destination plans, reviews and tips.
+# The old 15-a-day pattern, to go back to: ["car_hero", "qa", "experience", "tip", "brand|chat", "carousel|list", "trip", "experience", "tip", "place", "qa|trust|review", "trip", "brand|versus", "place", "list|carousel"]
+all_carousels: true               # every feed post is a swipeable carousel (cover + 4 slides); Instagram favours carousels for non-followers
+copy_cooldown_days: 30             # same wording is not reused sooner than this (photos follow the stricter rule below)
+
+brand:
+  holiday_logo:                       # the Christmas logo replaces the regular mark on posts dated in this window, then the regular logo comes back
+    file: content/logo_holiday.png
+    start: 2026-11-22
+    end: 2026-12-26
+  name: Arah Rides
+  book_line: Book your car rental in minutes on ArahRides.com
+  pay_options: Klarna, Affirm, Link, Google Pay and Apple Pay      # shown on sale ads and in captions
+  handle: "@arahrides"
+  site: arahrides.com
+  whatsapp: "+1 201-371-3152"
+  phone: {number: "(855) 975-1497", from: 2027-01-01}     # Winston takes calls: added to every caption from this date
+  wa_link: "wa.me/12013713152"        # opens a WhatsApp chat with Winston
+  price_from: "holiday rates: cars from US$50 a day, SUVs from US$72 a day"   # from Winston's knowledge base; change it here when rates change, or make it "" to show no price
+  tagline: "Rent Jamaican. Discover the Real Jamaica."
+  green: "#0B6B3A"
+  gold: "#E8A93A"
+  cream: "#F1ECE0"
+  dark: "#1A1F1C"
+
+hashtags:
+  max_total: 5                     # Instagram allows at most 5 per post
+  # Each post gets 5: the place's own tag + 1-2 for its region + 1 'rent a car' tag + 1 core/brand tag + 1 for the kind of post. They rotate within each group.
+  core: ["#ArahRides", "#RentJamaican", "#DiscoverTheRealJamaica"]
+  rent: ["#JamaicaCarRental", "#RentACarJamaica", "#CarRentalJamaica", "#SelfDriveJamaica", "#AirportPickupJamaica", "#JamaicaRentalCar"]
+  discover: ["#VisitJamaica", "#TravelJamaica", "#JamaicaTravel", "#JamaicaItinerary", "#JamaicaRoadTrip", "#JamaicaVacation"]
+  region:                          # keys are the regions in content/stories.yaml
+    kingston: ["#KingstonJamaica", "#KingstonCarRental", "#NormanManleyAirport", "#BlueMountainsJamaica"]
+    portland: ["#PortlandJamaica", "#PortAntonio", "#BostonBay", "#ReachFalls", "#WinnifredBeach"]
+    north coast: ["#OchoRios", "#OchoRiosJamaica", "#DunnsRiverFalls", "#BlueHoleJamaica", "#IanFlemingAirport"]
+    west: ["#NegrilJamaica", "#SevenMileBeach", "#NegrilSunset", "#NegrilCarRental", "#BluefieldsBeach"]
+    montego bay: ["#MontegoBay", "#MontegoBayCarRental", "#SangsterAirport", "#MBJAirport", "#HipStripMontegoBay"]
+    south coast: ["#SouthCoastJamaica", "#TreasureBeach", "#YSFalls", "#BlackRiverJamaica", "#StElizabethJamaica"]
+  place_tags:                      # a tag for the exact place, used first when the post is about it
+    reach falls: "#ReachFalls"
+    winnifred beach: "#WinnifredBeach"
+    boston bay: "#BostonBay"
+    port antonio: "#PortAntonio"
+    seven mile beach: "#SevenMileBeach"
+    dunn's river falls: "#DunnsRiverFalls"
+    blue hole: "#BlueHoleJamaica"
+    ys falls: "#YSFalls"
+    black river: "#BlackRiverJamaica"
+    treasure beach: "#TreasureBeach"
+    bamboo avenue: "#BambooAvenue"
+    negril: "#NegrilJamaica"
+    ocho rios: "#OchoRios"
+    kingston: "#KingstonJamaica"
+    bluefields beach: "#BluefieldsBeach"
+    manchioneal: "#Manchioneal"
+  by_type:
+    experience: ["#JamaicaTravel", "#ExploreJamaica", "#JamaicaVacation"]
+    place: ["#ExploreJamaica", "#JamaicaTravel", "#VisitJamaica"]
+    carousel: ["#JamaicaTravelTips", "#RoadTripJamaica", "#TravelJamaica"]
+    trip: ["#RoadTripJamaica", "#JamaicaTravelTips", "#TravelJamaica"]
+    tip: ["#JamaicaTravelTips", "#DrivingInJamaica", "#TravelTips"]
+    list: ["#JamaicaTravelTips", "#TravelJamaica", "#JamaicaVacation"]
+    car_hero: ["#RoadTripJamaica", "#SUVRentalJamaica", "#CarRentalJamaica"]
+    review: ["#JamaicaCarRental", "#RentACarJamaica", "#CarRentalJamaica"]
+    offer: ["#JamaicaVacation", "#JamaicaTravel", "#AirportPickupJamaica"]
+    moment: ["#VisitJamaica", "#ExploreJamaica", "#JamaicaEvents"]
+    chat: ["#CarRentalJamaica", "#JamaicaTravelTips", "#TravelJamaica"]
+    qa: ["#JamaicaTravelTips", "#CarRentalJamaica", "#TravelJamaica"]
+
+# Locations tagged on posts. Each post is tagged with a real place so it can show up in that place's page and in search.
+# id = the Facebook/Instagram place ID for the tag (optional: leave "" until you have it; the post still goes out, just without the pin).
+# kw = the line added to the caption so Instagram search finds the post.
+locations:
+  default_rotation: [kingston, montego_bay, norman_manley, sangster, ocho_rios]
+  kingston:       {name: "Kingston, Jamaica",                        id: "109489972411518", tag: "#KingstonJamaica",      kw: "Car rental in Kingston, Jamaica | Pickup at Norman Manley Airport"}
+  montego_bay:    {name: "Montego Bay, Jamaica",                     id: "115773858436055", tag: "#MontegoBayJamaica",    kw: "Car rental in Montego Bay, Jamaica | Airport pickup"}
+  norman_manley:  {name: "Norman Manley International Airport",     id: "583154638527853", tag: "#NormanManleyAirport",  kw: "Car rental at Norman Manley Airport, Kingston | Airport pickup"}
+  sangster:       {name: "Sangster International Airport",          id: "106111078512570", tag: "#SangsterAirport",      kw: "Car rental at Sangster Airport, Montego Bay | Airport pickup"}
+  ocho_rios:      {name: "Ocho Rios, Jamaica",                       id: "111964835488149", tag: "#OchoRios",             kw: "Car rental for Ocho Rios and the north coast"}
+  # Extra places (optional). A post about one of these tags it only when its id is filled in; otherwise it uses one of the five above that has an id.
+  negril:         {name: "Negril, Jamaica",                          id: "110074689016001", tag: "#NegrilJamaica",        kw: "Car rental for Negril, Jamaica | Pickup at MBJ"}
+  # Verified Meta place IDs. "match" = words in a post's place name that pick this tag.
+  ian_fleming:    {name: "Ian Fleming International Airport",         id: "166559740056858", tag: "#IanFlemingAirport",   kw: "Car rental near Ian Fleming Airport, Ocho Rios | Airport pickup", match: ["ian fleming", "boscobel"]}
+  dunns_river:    {name: "Dunns River Falls and Beach",              id: "115498645267334", tag: "#DunnsRiverFalls",     kw: "Car rental for Dunn's River Falls, Ocho Rios", match: ["dunn"]}
+  seven_mile:     {name: "Negril Seven Mile Beach",                  id: "481929168524298", tag: "#SevenMileBeach",      kw: "Car rental for Seven Mile Beach, Negril", match: ["seven mile", "7 mile"]}
+  ricks_cafe:     {name: "Rick's Cafe",                              id: "180299872028723", tag: "#RicksCafe",           kw: "Car rental for Negril and Rick's Cafe sunsets", match: ["rick"]}
+  doctors_cave:   {name: "Doctor's Cave Beach",                      id: "108275249199808", tag: "#DoctorsCaveBeach",    kw: "Car rental for Doctor's Cave Beach, Montego Bay", match: ["doctor"]}
+  port_antonio:   {name: "Port Antonio, Jamaica",                    id: "110674215620951", tag: "#PortAntonio",          kw: "Car rental for Port Antonio and Portland, Jamaica"}
+  treasure_beach: {name: "Treasure Beach, Jamaica",                  id: "109565452394927", tag: "#TreasureBeach",        kw: "Car rental for Treasure Beach and the south coast"}
+
+reels:
+  per_day: 4                      # Reels a day: up to 4 of 5 posts are video
+  reserve_minutes: 12              # minutes kept free at the end of each run to build the day's Reels
+  carousels_per_day: 1             # one swipeable post a day (the low-deposit list or a guide)
+  clips: true                      # videos you drop in content/reels/ named clip_*.mp4 are used in Reels
+  max_clip_mb: 250                 # biggest Drive video clip it will download
+  library: true                   # one a day uses an animated ad from content/reels/
+  music_tracks: 20                 # instrumental, commercial-use tracks pulled from Openverse each run (your own tracks in content/music come first)
+  web_video: true                  # Reels mix in real Jamaica video clips found on Pixabay (same key as photos), each checked by Claude
+  video_reuse_days: 365            # a video clip or animated ad is never used again within a year
+  publish_as_reel: true            # true = post the video as a Reel (Make has the Reel route). false = post the carousels instead
+
+# Your own footage: phone clips you put in the Drive folder "Raw Footage" (inside the Arah Drive folder) are edited into Reels every
+# evening at 5 pm Jamaica time: pauses cut, word-by-word captions (Whisper), music, end card.
+# The house style is content/reel_style.yaml (edit it by hand).
+footage:
+  enabled: true
+  slots: [2]                       # the 14:00 post becomes your edited clip when one is waiting
+  per_run: 4                       # clips edited per evening
+  max_seconds: 90                  # longest finished Reel from a talking clip
+  broll_seconds: 14                # scenery clips (nobody talking) are cut to their best 14 seconds
+  max_mb: 400                      # biggest clip it will download
+  whisper_model: small             # Whisper size for the captions: base (faster) or small (better with Jamaican accents)
+  keep_ready: 4                    # until new Raw Footage arrives: keep this many Reels waiting, made as montages from the videos already in Drive
+  montages_per_run: 2              # montage Reels made per evening at most
+  montage_min_shots: 4             # a montage needs at least 4 fresh clips (never a clip used before)
+  montage_web: true                # fill missing shots with free Pixabay clips tagged Jamaica (each confirmed as Jamaica by Gemini)
+
+# Trial reels: shown to people who do not follow us first (Instagram API, since Dec 2025). SS_PERFORMANCE = Instagram
+# shares a trial reel with our followers by itself when it does well; MANUAL = you decide in the Instagram app.
+trial_reels:
+  enabled: true
+  strategy: SS_PERFORMANCE
+  skip_types: [deal, deposits, car_hero, launch]   # car offers and launch news go to followers as normal Reels
+  max_30_days: 230                 # Instagram allows 240 trial reels in 30 days
+  direct_api: true                 # with an Instagram token (IG_USER_ID + IG_ACCESS_TOKEN secrets) trial reels go straight through the API
+
+# TikTok, X and the Instagram Story get each approved post right after it is posted, through Buffer (secret BUFFER_API_KEY).
+# Posts and Reels themselves keep going out through Make. The Story shows the Reel, or a tall picture of the cover.
+social:
+  enabled: true                    # does nothing until the secret BUFFER_API_KEY is saved
+  channels: [instagram, tiktok, twitter]  # instagram = Stories only. twitter = X. The free Buffer plan allows 3 channels
+  max_age_hours: 3                 # older posts are not shared
+
+# Other way to post Stories: straight through the Instagram API (secrets IG_USER_ID and IG_ACCESS_TOKEN). Keep it off while Buffer does it.
+stories:
+  enabled: false
+
+photos:
+  retired: [jamaica_cup, tennis]            # never use photos whose file name contains these (the Jamaica Cup tennis is over; remove the line to bring them back next year)
+  reuse_days: 365                  # a photo (your Drive library or any web source) is never used again within a year
+  near_duplicate_days: 365         # a near-identical shot (burst photos, same view) is held back just as long
+  near_duplicate_distance: 14       # higher = stricter about 'looks the same'
+  web_share: 0.85                  # share of photos that come from licence-free web photos of Jamaica first (Unsplash, Pexels, Pixabay, Wikimedia public domain), each checked by Claude
+  allow_text_cover: false          # false = a post with no fresh photo for its cover is skipped, never posted as a text card
+  illustrations: false             # real photos only. true = allow drawn placeholder scenes when no photo can be found
+  remove_plate_boxes: true          # Claude finds the 'Arah Rides' box some fleet photos have over the number plate, and it is painted out (originals untouched)
+  stock_car_share: 0                # never: web stock photos of car models brought in old and racing cars. Car posts use our fleet photos only
+  stock_composites: false      # true = paste stock car photos onto Jamaica backgrounds (looked rough, so off)
+  fleet_models: [BMW 2 Series, BMW 3 Series, BMW 5 Series GT, Foton View CS2, GWM Haval GT, GWM Haval H6, Honda CR-V, Honda Fit, Honda Grace, Honda HR-V, Hyundai Creta, Hyundai Tucson, Jetour T2, Kia Cerato, Kia Seltos, Kia Soluto, Kia Sportage, Mazda Demio, MG ZS, Nissan Sylphy, Nissan Teana, Nissan X-Trail, Subaru G4, Subaru Impreza, Subaru Legacy, Subaru XV, Suzuki Baleno, Suzuki Swift, Suzuki Vitara, Suzuki XL7, Toyota Aqua, Toyota Axio, Toyota Corolla, Toyota Corolla Cross, Toyota Corolla Touring, Toyota Hiace, Toyota Noah, Toyota RAV4, Toyota Rush, Toyota Vitz, Toyota Voxy, Toyota Yaris, Toyota Yaris Cross]     # the models on arahrides.com
+  series_days_cars: 7              # the same car (any photo of it) is shown at most once a week; a photo is never used twice
+  series_days: 21                  # photos from the same shoot (same car, same spot) are spaced at least this many days apart
+  series_strict: true              # never break that rule when the library runs thin: the post uses another topic instead
+  min_short_side: 1000
+  allow_unreviewed_drive: false    # true = also use Drive photos I have not looked at. Only switch on after checking the Drive folder holds nothing private
+  allow_people_scenery: true       # Jamaica scenery/lifestyle photos may show people (couples, families, groups). Car photos still follow the next line
+  allow_people_photos: false       # photos with identifiable people stay out unless content/photo_meta.yaml says consent: true
+
+sources:
+  drive:
+    enabled: true
+    folder_ids: ["1IDnQxdig0etzbxv_Z98iotUDpi9HiFg3"]   # Arah Rides Content (sub-folders are scanned too)
+    service_account_env: GDRIVE_SA_JSON                  # GitHub secret holding the service account key
+    max_download_mb: 40
+  local:
+    enabled: true
+    dir: photos                                          # optional: drop extra photos here
+  unsplash:
+    enabled: true                                        # free key: unsplash.com/developers (New Application > Access Key)
+    api_key_env: UNSPLASH_ACCESS_KEY
+  pexels:
+    enabled: false                                       # Pexels has paused new API keys; turn on if you ever get one
+    api_key_env: PEXELS_API_KEY
+  pixabay:
+    enabled: true                                        # free key: pixabay.com/api/docs  (secret PIXABAY_API_KEY)
+    api_key_env: PIXABAY_API_KEY
+  wikimedia:
+    enabled: true                                        # Wikimedia Commons, no key; only public-domain / CC0 files are used
+  openverse:
+    enabled: true                                        # public search, no key needed (free OPENVERSE_CLIENT_ID / SECRET only raise the limit)
+    licenses: "by,cc0,pdm"                               # CC BY is credited in the caption; never NonCommercial / NoDerivatives / ShareAlike
+
+# Offers I could not confirm. Posts about them stay OFF until you fill the text and enable them.
+offers:
+  lounge_pass:
+    enabled: true
+    pause_until: '2027-01-01'      # no lounge pass posts or wording before this date (paused for the Black Friday / Christmas sales). It comes back by itself on Jan 1
+    text: "Book a rental for 7 days or more and get a Club Mobay or Club Kingston departure pass for 1 guest. Cannot be combined with other promo codes or discounts. Conditions apply."
+    buy_url: "https://booking.vipattractions.com/affiliate/8285"     # buy a lounge pass without renting
+  black_friday:
+    enabled: false
+    text: ""        # waiting for the terms
+  smile_jamaica:
+    enabled: true
+    url: "https://youtu.be/vMKRKG8bN-8"
+
+instagram:
+  api_host: "https://graph.instagram.com"   # Instagram API with Instagram Login
+  api_version: "v21.0"
+  user_id_env: IG_USER_ID
+  token_env: IG_ACCESS_TOKEN

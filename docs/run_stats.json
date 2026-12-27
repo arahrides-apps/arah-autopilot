@@ -1,0 +1,89 @@
+{
+ "elapsed_min": 8.7,
+ "times": {
+  "post deal": {
+   "count": 1,
+   "secs": 271
+  },
+  "download pixabay": {
+   "count": 984,
+   "secs": 219
+  },
+  "search pixabay": {
+   "count": 314,
+   "secs": 69
+  },
+  "download drive": {
+   "count": 86,
+   "secs": 50
+  },
+  "search wikimedia": {
+   "count": 184,
+   "secs": 40
+  },
+  "search openverse": {
+   "count": 314,
+   "secs": 18
+  },
+  "download wikimedia": {
+   "count": 77,
+   "secs": 18
+  },
+  "search unsplash": {
+   "count": 19,
+   "secs": 4
+  },
+  "download unsplash": {
+   "count": 8,
+   "secs": 2
+  },
+  "render pictures": {
+   "count": 6,
+   "secs": 2
+  },
+  "art director checks": {
+   "count": 1,
+   "secs": 2
+  },
+  "download local": {
+   "count": 43,
+   "secs": 1
+  },
+  "reels": {
+   "count": 1,
+   "secs": 0
+  }
+ },
+ "ai": {
+  "ok": 38,
+  "fail": 1,
+  "limit": 0,
+  "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite",
+  "model": "gemini-3.5-flash-lite",
+  "streak": 0,
+  "secs": 39,
+  "read": 29,
+  "cached": 1,
+  "unread": 1
+ },
+ "clip": {
+  "checked": 33,
+  "refused": 7,
+  "why": {
+   "smoking": 1,
+   "animal close-up": 1,
+   "gift bow": 1,
+   "showroom": 2,
+   "car show": 1,
+   "race": 1
+  }
+ },
+ "plates": {
+  "photos": 26,
+  "plates": 8
+ },
+ "run": "draft",
+ "days_done": [
+  "2026-12-29"
+ ]
+}
