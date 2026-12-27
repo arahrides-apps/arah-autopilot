@@ -53,68 +53,6 @@
    "story": "media/2026-12-29/2026-12-29_0000_car_hero_story.jpg"
   },
   {
-   "id": "2026-12-29_0700_deal",
-   "date": "2026-12-29",
-   "slot": "2026-12-29T07:00:00-05:00",
-   "type": "deal",
-   "flags": [
-    "⚠ Art director check: Car name mismatch. Look closely before approving.",
-    "Number plate visible (kept sharp on purpose)",
-    "Similar 7 seater shown for the Nissan X-Trail (same body style, from our fleet photos)",
-    "4 of 5 slides have photos"
-   ],
-   "images": [
-    "media/2026-12-29/2026-12-29_0700_deal_1.jpg",
-    "media/2026-12-29/2026-12-29_0700_deal_2.jpg",
-    "media/2026-12-29/2026-12-29_0700_deal_3.jpg",
-    "media/2026-12-29/2026-12-29_0700_deal_4.jpg",
-    "media/2026-12-29/2026-12-29_0700_deal_5.jpg"
-   ],
-   "copy_text": "7-seaters from US$95 a day 🚗\n\nNissan X-Trail, Toyota Wish, Honda Stepwgn and more.\nDeposits from US$60. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
-   "event_id": "ACCOMPONG MAROON FESTIVAL",
-   "alt": "7-seaters for rent in Jamaica (carousel: swipe for more)",
-   "caption": "7-seaters from US$95 a day 🚗\n\nNissan X-Trail, Toyota Wish, Honda Stepwgn and more.\nDeposits from US$60. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #JamaicaRentalCar #ArahRides #JamaicaItinerary #VisitJamaica",
-   "raw": [
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/66f2313155c828de.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/5082ab53bdbc8496.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/9f0868cf869ebda6.jpg",
-    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/c1136470016bbca7.jpg"
-   ],
-   "_deal_k": 11,
-   "photo": {
-    "id": "drive:1oDBnpMfabCnzuNcvxyytHHT51ZEL7zOO",
-    "name": "Photoroom_20250531_033744",
-    "source": "drive",
-    "credit": "Arah Rides"
-   },
-   "location": {
-    "name": "Ocho Rios, Jamaica",
-    "id": "111964835488149"
-   },
-   "beat_lines": [
-    "From US$95 a day",
-    "Nissan X-Trail, Toyota Wish",
-    "Seats seven.",
-    "Check availability: arahrides.com or Winston"
-   ],
-   "photos_extra": [
-    {
-     "id": "local:arah_b7_8_gwm-tank-300-grey",
-     "name": "arah_b7_8_gwm-tank-300-grey"
-    },
-    {
-     "id": "drive:1D3Jan_oEAHOX3IfIvuCeL7BNvujOFJNY",
-     "name": "a8546fb0-ce3f-41b3-92d4-acd6de5d6e3d"
-    },
-    {
-     "id": "drive:1oBumXXG2-O7J--OZ2XKB5kF7WbapsTC1",
-     "name": "f485e071-fddd-4e4b-88dd-e444f6e0075f"
-    }
-   ],
-   "status": "pending",
-   "story": "media/2026-12-29/2026-12-29_0700_deal_story.jpg"
-  },
-  {
    "id": "2026-12-29_1900_launch",
    "date": "2026-12-29",
    "slot": "2026-12-29T19:00:00-05:00",
