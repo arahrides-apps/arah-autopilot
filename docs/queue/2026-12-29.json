@@ -53,6 +53,106 @@
    "story": "media/2026-12-29/2026-12-29_0000_car_hero_story.jpg"
   },
   {
+   "id": "2026-12-29_0700_deal",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T07:00:00-05:00",
+   "type": "deal",
+   "flags": [
+    "Number plate visible (kept sharp on purpose)",
+    "4 of 5 slides have photos",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2026-12-29/2026-12-29_0700_deal_1.jpg",
+    "media/2026-12-29/2026-12-29_0700_deal_2.jpg",
+    "media/2026-12-29/2026-12-29_0700_deal_3.jpg",
+    "media/2026-12-29/2026-12-29_0700_deal_4.jpg",
+    "media/2026-12-29/2026-12-29_0700_deal_5.jpg"
+   ],
+   "copy_text": "Toyota Corolla from US$57 a day 🚗\n\nSecurity deposit: US$500. Some units have a deposit of just US$100.\nSedan. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.",
+   "event_id": "ACCOMPONG MAROON FESTIVAL",
+   "alt": "Toyota Corolla rental car in Jamaica (carousel: swipe for more)",
+   "caption": "Toyota Corolla from US$57 a day 🚗\n\nSecurity deposit: US$500. Some units have a deposit of just US$100.\nSedan. Choose the car you want to drive at arahrides.com, or ask Winston on WhatsApp.\n\nDecember dates are filling fast. Lock in your car now.\nBase daily rate; holiday and date-specific prices can differ. Your quote shows the full price before you pay.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#OchoRios #SelfDriveJamaica #RentJamaican #JamaicaItinerary #JamaicaRentalCar",
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/85c77b4b55b7b942.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/f258af46b7872bfa.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/9fb4b80a7b36e53c.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/d28158cf7dd7a9c1.jpg"
+   ],
+   "_deal_k": 11,
+   "photo": {
+    "id": "local:arah_listing_265_2_2019-toyota-corolla",
+    "name": "arah_listing_265_2_2019-toyota-corolla",
+    "source": "local",
+    "credit": "Arah Rides"
+   },
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "beat_lines": [
+    "From US$57 a day",
+    "Deposit just US$100",
+    "Room for four and the luggage.",
+    "Book in minutes: website or WhatsApp Winston"
+   ],
+   "status": "pending",
+   "story": "media/2026-12-29/2026-12-29_0700_deal_story.jpg"
+  },
+  {
+   "id": "2026-12-29_1400_place",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T14:00:00-05:00",
+   "type": "place",
+   "flags": [
+    "⚠ Art director check: no car visible; wrong photo for a car rental post. Look closely before approving.",
+    "Photo of Fort Haldane found online (wikimedia)",
+    "Place named in the photo's own title or article",
+    "Left out a photo that did not match: Fort Haldane: What you will love. Hills, villages and views ",
+    "Left out a photo that did not match: Fort Haldane: What you will love. Hills, villages and views ",
+    "Left out a photo that did not match: Fort Haldane: What you will love. Hills, villages and views ",
+    "Left out 3 slide(s) with no matching photo",
+    "2 of 3 slides have photos"
+   ],
+   "images": [
+    "media/2026-12-29/2026-12-29_1400_place_1.jpg",
+    "media/2026-12-29/2026-12-29_1400_place_2.jpg",
+    "media/2026-12-29/2026-12-29_1400_place_3.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia-file:File:QuartersFortHaldane 20231007 123542.jpg",
+    "name": "wikimedia-c76fa763b70b",
+    "source": "wikimedia",
+    "credit": "Photo by CaptJayRuffins, Wikimedia Commons (CC BY-SA 4.0)"
+   },
+   "copy_text": "Fort Haldane Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nFort Haldane. Jamaica's story, up close. 🌴\n\nFort Haldane in St. Mary. History you can walk through, on your own schedule.\n\nHills, villages and views you cannot see from a resort. Your own car means your own timetable.\n\nGetting there: Pick up at Kingston, Norman Manley, Montego Bay offices, MBJ or OCJ and choose a road.\n\nLeave room for roadside stops. Waterfalls, beaches, jerk and coffee are all a drive away.",
+   "alt": "Scenery in Fort Haldane, Jamaica (carousel: swipe for more)",
+   "location": {
+    "name": "Kingston, Jamaica",
+    "id": "109489972411518"
+   },
+   "caption": "Fort Haldane Jamaica by rental car: how to get there, what to do nearby and how to book.\n\nFort Haldane. Jamaica's story, up close. 🌴\n\nFort Haldane in St. Mary. History you can walk through, on your own schedule.\n\nHills, villages and views you cannot see from a resort. Your own car means your own timetable.\n\nGetting there: Pick up at Kingston, Norman Manley, Montego Bay offices, MBJ or OCJ and choose a road.\n\nLeave room for roadside stops. Waterfalls, beaches, jerk and coffee are all a drive away.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental for Fort Haldane, Jamaica\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by CaptJayRuffins, Wikimedia Commons (CC BY-SA 4.0); Jamaica Tourist Board\n\n#FortHaldane #SelfDriveJamaica #ArahRides #ExploreJamaica #CarRentalJamaica",
+   "subject_place": "Fort Haldane",
+   "beat_lines": [
+    "Know the price before you land."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:1dNuu4QQllKVMmm5EfP4aSV4eKLqYYJzL",
+     "name": "img0006"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/70984a40e7140dbd.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/b1b3ac4fb8c71469.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/e5998137fb0d1c15.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/1330c99cbf8d67d0.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/a181d56ef516c871.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2026-12-29/2026-12-29_1400_place_story.jpg"
+  },
+  {
    "id": "2026-12-29_1900_launch",
    "date": "2026-12-29",
    "slot": "2026-12-29T19:00:00-05:00",
