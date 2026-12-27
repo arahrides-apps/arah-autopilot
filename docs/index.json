@@ -7549,7 +7549,9 @@
    "flags": [
     "Number plate visible (kept sharp on purpose)",
     "4 of 5 slides have photos",
-    "Art director check: cover looks good"
+    "Art director check: cover looks good",
+    "Goes out as a Reel (swipe deck template, 8s).",
+    "Music: Afro Coast (original instrumental, no licence or credit needed)"
    ],
    "images": [
     "media/2026-12-29/2026-12-29_0700_deal_1.jpg",
@@ -7586,7 +7588,12 @@
     "Book in minutes: website or WhatsApp Winston"
    ],
    "status": "pending",
-   "story": "media/2026-12-29/2026-12-29_0700_deal_story.jpg"
+   "story": "media/2026-12-29/2026-12-29_0700_deal_story.jpg",
+   "template": "swipe",
+   "reel": "media/2026-12-29/2026-12-29_0700_deal.mp4",
+   "reel_kind": "swipe deck template, 8s",
+   "trial_reel": false,
+   "music": "afro_coast"
   },
   {
    "id": "2026-12-29_1400_place",
