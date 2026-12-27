@@ -10,12 +10,19 @@ log = logging.getLogger("instagram")
 class IGError(Exception):
     pass
 
+def facebook_token(token):
+    """Tokens made on Meta's "Unified login" page start with EA and only work at graph.facebook.com."""
+    return (token or "").startswith("EA")
+
+def api_host(cfg, token):
+    return "https://graph.facebook.com" if facebook_token(token) else cfg["instagram"]["api_host"]
+
 class IG:
     def __init__(self, cfg, session=None):
         c = cfg["instagram"]
-        self.base = f"{c['api_host']}/{c['api_version']}"
         self.user = os.environ.get(c["user_id_env"], "")
         self.token = os.environ.get(c["token_env"], "")
+        self.base = f"{api_host(cfg, self.token)}/{c['api_version']}"
         self.s = session or requests.Session()
     def _call(self, method, path, **params):
         params["access_token"] = self.token

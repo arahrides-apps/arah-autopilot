@@ -110,7 +110,10 @@ def main(argv=None):
             wp.post(urls, "TEST ONLY - this is a connection test from Arah Autopilot. Do not publish.", "test", meta=sample)
             print("Test sent to Make with image", urls[0])
     elif a.cmd == "refresh-token":
-        from .instagram import refresh_token
+        from .instagram import refresh_token, facebook_token
+        if facebook_token(os.environ.get(cfg["instagram"]["token_env"], "")):
+            print("::warning::This is a Facebook-login token: it cannot be renewed from here. Make a new one before it expires.")
+            return
         tok, exp = refresh_token(cfg)
         out = os.environ.get("GITHUB_OUTPUT")
         print("::add-mask::" + tok)
