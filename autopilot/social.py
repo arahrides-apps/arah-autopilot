@@ -5,7 +5,7 @@
 - What was shared is kept in docs/social.json. When Buffer's answer is lost (a timeout), the post is NOT sent again, so nothing posts twice.
 - Facebook groups are not possible: Meta does not let tools post there.
 """
-import datetime as dt, json, logging, os, re
+import datetime as dt, json, logging, os, re, time
 import requests
 from .config import ROOT
 
@@ -119,6 +119,30 @@ def send(inp, session=None):
     if r.get("message"):
         raise SocialError(r["message"][:200])
     raise Unsure("no post id came back")
+
+
+POST = "query P($i: PostInput!) { post(input: $i) { status } }"
+TRIAL = {"SS_PERFORMANCE": "automatic", "MANUAL": "manual"}
+
+def trial_reel(video_url, caption, strategy, session=None, tries=18, pause=10):
+    """Sends a Reel to Instagram as a trial reel (shown to non-followers first). -> (buffer post id, 'sent' or 'pending').
+    SocialError: it did not go out, safe to post it the normal way. Unsure: it may be out, never send it again."""
+    ch = channels(["instagram"], session).get("instagram")
+    if not ch:
+        raise SocialError("Instagram is not connected in Buffer")
+    pid = send({"channelId": ch, "text": caption, "schedulingType": "automatic", "mode": "shareNow", "assets": [{"video": {"url": video_url}}],
+                "metadata": {"instagram": {"type": "reel", "shouldShareToFeed": True, "trialReelGraduationStrategy": TRIAL.get(strategy, "automatic")}}}, session)
+    for _ in range(tries):                     # Buffer accepts first and posts after: wait to hear whether Instagram took it
+        time.sleep(pause)
+        try:
+            st = str((call(POST, {"i": {"id": pid}}, session).get("post") or {}).get("status", "")).lower()
+        except (SocialError, Unsure):
+            continue
+        if st == "sent":
+            return pid, "sent"
+        if st == "error":
+            raise SocialError("Instagram did not accept the trial reel")
+    return pid, "pending"
 
 
 def _load():

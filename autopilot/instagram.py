@@ -246,18 +246,35 @@ def publish_due(cfg, ig=None, dry_run=False, max_posts=None, spacing=True):
             if p.get("reel") and as_ != "carousel" and tries < 2 and cfg.get("reels", {}).get("publish_as_reel", False) and hasattr(ig, "post_reel"):
                 trial = trial_mode(cfg, p, pub, now)
                 meta = dict(p, _trial=trial) if trial else p
-                poster = ig
-                if trial and isinstance(ig, WebhookPoster) and cfg.get("trial_reels", {}).get("direct_api", True):
+                poster = ig; mid = None; tried_trial = False
+                from . import social as _S
+                if trial and isinstance(ig, WebhookPoster) and cfg.get("social", {}).get("enabled") and _S._key():
+                    tried_trial = True                   # Make cannot post trial reels; Buffer can
+                    try:
+                        if getattr(ig, "check_live", True):
+                            wait_live([base + p["reel"]], ig.s)
+                        bid, state = _S.trial_reel(base + p["reel"], cap_txt, trial)
+                        mid, link = "buffer:" + bid, ""
+                        if state != "sent":
+                            log_.append(f"CHECK trial reel {p['id']}: Buffer has it but had not confirmed it yet")
+                    except _S.SocialError as e:          # it did not go out: post it the normal way instead
+                        log_.append(f"trial reel through Buffer failed ({str(e)[:120]}); posting it as a normal Reel")
+                        meta, trial = p, None
+                    except _S.Unsure as e:               # it may be out: never send it twice
+                        mid, link = "buffer:unsure", ""
+                        log_.append(f"CHECK trial reel {p['id']}: no clear answer from Buffer, not sent again ({e})")
+                if trial and not tried_trial and isinstance(ig, WebhookPoster) and cfg.get("trial_reels", {}).get("direct_api", True):
                     direct = IG(cfg)                     # trial reels go straight through the Instagram API when its token is set
                     if direct.user and direct.token:
                         poster = direct
-                try:
-                    mid, link = poster.post_reel(base + p["reel"], cap_txt, meta=meta)
-                except IGError as e:
-                    if poster is ig:
-                        raise
-                    log_.append(f"trial reel through the Instagram API failed ({str(e)[:120]}); sent through Make instead")
-                    mid, link = ig.post_reel(base + p["reel"], cap_txt, meta=meta)
+                if mid is None:
+                    try:
+                        mid, link = poster.post_reel(base + p["reel"], cap_txt, meta=meta)
+                    except IGError as e:
+                        if poster is ig:
+                            raise
+                        log_.append(f"trial reel through the Instagram API failed ({str(e)[:120]}); sent through Make instead")
+                        mid, link = ig.post_reel(base + p["reel"], cap_txt, meta=meta)
                 if trial:
                     _trial_log(now, add=True)
             else:
