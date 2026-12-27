@@ -38,12 +38,17 @@ jobs:
                   print(f"::error::{label} FAILED: {str(e)[:250]}")
           if fb:
               try:
-                  d = ig._call("GET", "debug_token", input_token=ig.token)["data"]
-                  end = d.get("expires_at")
-                  when = str(dt.datetime.fromtimestamp(end, dt.timezone.utc).date()) if end else "no expiry date"
-                  print(f"::notice::token expires: {when}; permissions: {', '.join(d.get('scopes', []))}")
+                  perms = ig._call("GET", "me/permissions").get("data", [])
+                  print(f"::notice::token permissions: {', '.join(x['permission'] for x in perms if x.get('status') == 'granted') or 'none'}")
               except Exception as e:
-                  print(f"::warning::could not read the expiry date: {type(e).__name__}")
+                  print(f"::warning::could not list permissions: {str(e)[:200]}")
+              try:
+                  pages = ig._call("GET", "me/accounts", fields="instagram_business_account{id,username}", limit=50).get("data", [])
+                  linked = [x["instagram_business_account"] for x in pages if x.get("instagram_business_account")]
+                  names = ", ".join(f"{i.get('username')} (matches IG_USER_ID: {'yes' if i['id'] == ig.user else 'no'})" for i in linked) or "none"
+                  print(f"::notice::Facebook Pages visible: {len(pages)}; Instagram accounts linked to them: {names}")
+              except Exception as e:
+                  print(f"::warning::could not list Pages: {str(e)[:200]}")
           PY
       - name: Learn from recent posts
         env:
