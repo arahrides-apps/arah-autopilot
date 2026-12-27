@@ -1,6 +1,7 @@
 {
- "generated": "2026-12-26T20:54:25.435619-05:00",
+ "generated": "2026-12-26T21:34:32.674543-05:00",
  "notes": [
+  "Run check · Dec 26 21:34: nothing new to draft, every slot is already filled",
   "Run check · Reels for 2026-12-29: 0 made",
   "Run check · photos used 21 · openverse 289 searches / 30 results, pixabay 289 searches / 14305 results, unsplash 0 searches / 0 results, wikimedia 161 searches / 235 results · stopped early (limit or error): unsplash · Gemini checks answered 29 (from memory 0, paid calls today 126 of 500), not answered 1 (busy 0x): photos it could not check were left out · open-source photo checks (CLIP): 22 photos looked at, 3 left out (plant close-up 1, products 1, gun 1) · 4 number plates removed from web photos · web photos left out: 1× the photo check says: plant close-up, 1× its description mentions something we never show (smoking, drugs ...), 1× the photo check says: products, 1× the photo check says: gun · 3 planned posts became another type (no fitting photo)",
   "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia"
@@ -7590,6 +7591,53 @@
    "status": "pending",
    "story": "media/2026-12-29/2026-12-29_0700_deal_story.jpg",
    "template": "swipe",
+   "sfx": [
+    [
+     0,
+     "boom",
+     1
+    ],
+    [
+     1.25,
+     "thud",
+     0.8
+    ],
+    [
+     1.54,
+     "whoosh",
+     0.8
+    ],
+    [
+     1.8,
+     "pop",
+     0.7
+    ],
+    [
+     3.05,
+     "thud",
+     0.8
+    ],
+    [
+     3.34,
+     "whoosh",
+     0.8
+    ],
+    [
+     3.6,
+     "pop",
+     0.7
+    ],
+    [
+     4.85,
+     "thud",
+     0.8
+    ],
+    [
+     5.14,
+     "whoosh",
+     0.8
+    ]
+   ],
    "reel": "media/2026-12-29/2026-12-29_0700_deal.mp4",
    "reel_kind": "swipe deck template, 8s",
    "trial_reel": false,
