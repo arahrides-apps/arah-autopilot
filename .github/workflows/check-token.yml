@@ -23,14 +23,27 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: |
           python - <<'PY'
+          import datetime as dt
           from autopilot import config
-          from autopilot.instagram import IG
+          from autopilot.instagram import IG, facebook_token
           ig = IG(config.load())
-          for label, path, fields in (("account", "me", "user_id,username"), ("publishing", f"{ig.user}/content_publishing_limit", "quota_usage,config")):
+          fb = facebook_token(ig.token)
+          print(f"::notice::token kind: {'Facebook login' if fb else 'Instagram login'}")
+          checks = [("account", ig.user if fb else "me", "username" if fb else "user_id,username"),
+                    ("publishing", f"{ig.user}/content_publishing_limit", "quota_usage,config")]
+          for label, path, fields in checks:
               try:
                   print(f"::notice::{label} OK: {ig._call('GET', path, fields=fields)}")
               except Exception as e:
                   print(f"::error::{label} FAILED: {str(e)[:250]}")
+          if fb:
+              try:
+                  d = ig._call("GET", "debug_token", input_token=ig.token)["data"]
+                  end = d.get("expires_at")
+                  when = str(dt.datetime.fromtimestamp(end, dt.timezone.utc).date()) if end else "no expiry date"
+                  print(f"::notice::token expires: {when}; permissions: {', '.join(d.get('scopes', []))}")
+              except Exception as e:
+                  print(f"::warning::could not read the expiry date: {type(e).__name__}")
           PY
       - name: Learn from recent posts
         env:
