@@ -219,6 +219,11 @@ def add_reels(cfg, posts, date):
     notes = []; lib = sorted(f for d in ("content/reels", "reels") for f in (Q.ROOT / d).glob("*_9x16.mp4")) if rc.get("library", True) else []
     cand = [p for p in posts if p.get("footage_video") or len(p.get("images", [])) >= 4 and p["type"] in REEL_TYPES and not p.get("single") and not any("Illustration" in f for f in p.get("flags", []))]
     keep = int(rc.get("carousels_per_day", 2))
+    try:                                              # topping up a day: the carousels already on it count, so a single new post can be a Reel
+        mine = {p["id"] for p in posts}
+        keep = max(0, keep - sum(1 for q in (Q.load_day(str(date)) or {"posts": []})["posts"] if q["id"] not in mine and not q.get("reel")))
+    except Exception:
+        pass
     prom = [p for p in posts if p.get("promo") and len(p.get("images", [])) >= 2]       # the sale: every promo post is a Reel
     first = prom + [p for p in cand if p["type"] == "launch"] + [p for p in cand if p.get("footage_video") and p not in prom] + [p for p in cand if p.get("event_reel_src") and p not in prom] + [p for p in cand if p.get("event_reel_flag") and not p.get("event_reel_src") and p not in prom]
     first += [p for p in cand if p.get("extra") and p not in first]                # one-off posts that stand in for a Reel
