@@ -1,97 +1,92 @@
 {
- "elapsed_min": 16.0,
+ "elapsed_min": 9.6,
  "times": {
-  "post deal": {
+  "post launch": {
    "count": 3,
-   "secs": 623
+   "secs": 322
   },
   "download pixabay": {
-   "count": 1289,
-   "secs": 400
-  },
-  "post launch": {
-   "count": 1,
-   "secs": 224
-  },
-  "search pixabay": {
-   "count": 357,
-   "secs": 104
-  },
-  "search wikimedia": {
-   "count": 182,
-   "secs": 78
-  },
-  "download drive": {
-   "count": 90,
-   "secs": 70
-  },
-  "reels": {
-   "count": 1,
-   "secs": 54
-  },
-  "download wikimedia": {
-   "count": 124,
-   "secs": 52
+   "count": 910,
+   "secs": 218
   },
   "post car_hero": {
    "count": 1,
-   "secs": 46
+   "secs": 129
+  },
+  "reels": {
+   "count": 1,
+   "secs": 73
+  },
+  "download drive": {
+   "count": 82,
+   "secs": 50
+  },
+  "search pixabay": {
+   "count": 200,
+   "secs": 37
+  },
+  "search wikimedia": {
+   "count": 68,
+   "secs": 25
+  },
+  "download wikimedia": {
+   "count": 23,
+   "secs": 22
   },
   "search openverse": {
-   "count": 357,
-   "secs": 26
+   "count": 200,
+   "secs": 19
   },
   "search unsplash": {
-   "count": 45,
-   "secs": 10
+   "count": 15,
+   "secs": 6
   },
   "art director checks": {
    "count": 1,
-   "secs": 7
+   "secs": 5
   },
   "render pictures": {
-   "count": 28,
-   "secs": 6
+   "count": 21,
+   "secs": 5
   },
-  "download openverse": {
-   "count": 2,
+  "download unsplash": {
+   "count": 5,
    "secs": 1
   },
   "download local": {
-   "count": 36,
+   "count": 34,
    "secs": 0
   },
-  "download unsplash": {
-   "count": 2,
+  "download openverse": {
+   "count": 3,
    "secs": 0
   }
  },
  "ai": {
-  "ok": 65,
+  "ok": 17,
   "fail": 1,
   "limit": 0,
   "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite",
   "model": "gemini-3.5-flash-lite",
   "streak": 0,
-  "secs": 81,
-  "read": 49,
+  "secs": 19,
+  "read": 12,
   "cached": 1,
   "unread": 1
  },
  "clip": {
-  "checked": 42,
-  "refused": 3,
+  "checked": 9,
+  "refused": 1,
   "why": {
-   "gun": 2,
-   "gift bow": 1
+   "race": 1
   }
  },
  "plates": {
-  "photos": 27,
-  "plates": 5
+  "photos": 8,
+  "plates": 3
  },
  "run": "draft",
  "days_done": [
-  "2026-12-31"
+  "2027-01-01"
  ]
 }

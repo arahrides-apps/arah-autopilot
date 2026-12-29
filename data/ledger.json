@@ -27,6 +27,7 @@
   "carousel:27": "2026-12-28",
   "carousel:28": "2026-12-28",
   "carousel:3": "2026-12-28",
+  "carousel:30": "2027-01-01",
   "carousel:4": "2026-11-21",
   "carousel:5": "2026-12-28",
   "carousel:6": "2026-12-10",
@@ -190,7 +191,7 @@
   "hero:3": "2026-12-29",
   "hero:30": "2026-12-25",
   "hero:31": "2026-12-25",
-  "hero:32": "2026-11-22",
+  "hero:32": "2027-01-01",
   "hero:33": "2026-11-23",
   "hero:34": "2026-12-16",
   "hero:35": "2026-12-31",
@@ -8825,6 +8826,111 @@
    "date": "2026-12-31",
    "h": "96979f9f060f0d0d",
    "id": "drive:1lllOCCsixt7-gqz0HIKQGKwPeGjYQPNr"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "9484ab1ba8f88d8c",
+   "id": "local:arah_listing_162_2_2019-toyota-ch-r"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "9484ab1ba8f88d8c",
+   "id": "local:arah_listing_162_2_2019-toyota-ch-r"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "20e0c2c2c9d8f431",
+   "id": "drive:1DGKvUHx01rvMaU0mP6plHV0EP0KJ5NN8"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "20e0c2c2c9d8f431",
+   "id": "drive:1DGKvUHx01rvMaU0mP6plHV0EP0KJ5NN8"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "4f2d345452441032",
+   "id": "local:arah_b7_4_omoda-c5-white"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "4f2d345452441032",
+   "id": "local:arah_b7_4_omoda-c5-white"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "b2b484e4dcdcf8dc",
+   "id": "drive:1lWo56nSfI-bu03rUKy5d8Fwq147aUW2Y"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "b2b484e4dcdcf8dc",
+   "id": "drive:1lWo56nSfI-bu03rUKy5d8Fwq147aUW2Y"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "0ecbef994fc0373e",
+   "id": "local:arah_b7_1_omoda-c5-white"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "0ecbef994fc0373e",
+   "id": "local:arah_b7_1_omoda-c5-white"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "79f0a7a4d092fcfc",
+   "id": "drive:1oitYoVw5-EAQHolsgER83ReyqiQhsgrK"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "79f0a7a4d092fcfc",
+   "id": "drive:1oitYoVw5-EAQHolsgER83ReyqiQhsgrK"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "f6d8a4e4772f2f7f",
+   "id": "drive:1-tNFN49al1e-x55NNTGvWHsWLJ9dQGWi"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "f6d8a4e4772f2f7f",
+   "id": "drive:1-tNFN49al1e-x55NNTGvWHsWLJ9dQGWi"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "28dccacac8dcd0f6",
+   "id": "drive:1oBumXXG2-O7J--OZ2XKB5kF7WbapsTC1"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "28dccacac8dcd0f6",
+   "id": "drive:1oBumXXG2-O7J--OZ2XKB5kF7WbapsTC1"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "f4a1b1313680c33d",
+   "id": "local:arah_b7_8_gwm-tank-300-grey"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "f4a1b1313680c33d",
+   "id": "local:arah_b7_8_gwm-tank-300-grey"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "8ce3cb88e870b829",
+   "id": "drive:1D3Jan_oEAHOX3IfIvuCeL7BNvujOFJNY"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "8ce3cb88e870b829",
+   "id": "drive:1D3Jan_oEAHOX3IfIvuCeL7BNvujOFJNY"
+  },
+  {
+   "date": "2027-01-01",
+   "h": "40649ecf517980a0",
+   "id": "drive:1SE8LK9ntj43Q8JOKrjwJNHfp-fWR8aqG"
   }
  ],
  "lounge_design": "pass",
@@ -8842,6 +8948,11 @@
   "drive:1-nG6hYW573cZ4TYn4ZZUUEUt13lYyYz5": {
    "first_used": "2026-11-19",
    "last_used": "2026-11-19",
+   "source": "drive"
+  },
+  "drive:1-tNFN49al1e-x55NNTGvWHsWLJ9dQGWi": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
    "source": "drive"
   },
   "drive:10f0mRhAfKdtKPwejEOUAJBCY9-GhQ3CA": {
@@ -9184,9 +9295,19 @@
    "last_used": "2026-11-25",
    "source": "drive"
   },
+  "drive:1D3Jan_oEAHOX3IfIvuCeL7BNvujOFJNY": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
+   "source": "drive"
+  },
   "drive:1D5qCBnJo-cvN3n67gt4KmdQc0YcPUjkt": {
    "first_used": "2026-11-16",
    "last_used": "2026-11-16",
+   "source": "drive"
+  },
+  "drive:1DGKvUHx01rvMaU0mP6plHV0EP0KJ5NN8": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
    "source": "drive"
   },
   "drive:1DoBCro3B6ou2mWtoiRC-wKuFWDU8EWzx": {
@@ -9552,6 +9673,11 @@
   "drive:1RroScv8oeZLF2Gn0dbZK3vA8DPXR6CGz": {
    "first_used": "2026-11-27",
    "last_used": "2026-11-27",
+   "source": "drive"
+  },
+  "drive:1SE8LK9ntj43Q8JOKrjwJNHfp-fWR8aqG": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
    "source": "drive"
   },
   "drive:1SUZoB3m0uwgO-PSIC7fDQ8h2DeBnPIKo": {
@@ -9944,6 +10070,11 @@
    "last_used": "2026-12-27",
    "source": "drive"
   },
+  "drive:1lWo56nSfI-bu03rUKy5d8Fwq147aUW2Y": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
+   "source": "drive"
+  },
   "drive:1lZ8gSSavrYSKo8aX9TRhnGBjh_o9G4JK": {
    "first_used": "2026-11-26",
    "last_used": "2026-11-26",
@@ -10014,6 +10145,11 @@
    "last_used": "2026-12-19",
    "source": "drive"
   },
+  "drive:1oBumXXG2-O7J--OZ2XKB5kF7WbapsTC1": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
+   "source": "drive"
+  },
   "drive:1oDBnpMfabCnzuNcvxyytHHT51ZEL7zOO": {
    "first_used": "2026-12-30",
    "last_used": "2026-12-30",
@@ -10027,6 +10163,11 @@
   "drive:1oed06aibxWRLtDHEo-TxLIAsAacLtgMe": {
    "first_used": "2026-11-16",
    "last_used": "2026-11-16",
+   "source": "drive"
+  },
+  "drive:1oitYoVw5-EAQHolsgER83ReyqiQhsgrK": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
    "source": "drive"
   },
   "drive:1oq5VslnKo1OfIStcr44QktZ1b1cnprOc": {
@@ -10594,6 +10735,11 @@
    "last_used": "2026-11-26",
    "source": "local"
   },
+  "local:arah_b7_1_omoda-c5-white": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
+   "source": "local"
+  },
   "local:arah_b7_2_omoda-c5-white": {
    "first_used": "2026-12-22",
    "last_used": "2026-12-22",
@@ -10604,9 +10750,19 @@
    "last_used": "2026-12-30",
    "source": "local"
   },
+  "local:arah_b7_4_omoda-c5-white": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
+   "source": "local"
+  },
   "local:arah_b7_5_omoda-c5-white": {
    "first_used": "2026-12-28",
    "last_used": "2026-12-28",
+   "source": "local"
+  },
+  "local:arah_b7_8_gwm-tank-300-grey": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
    "source": "local"
   },
   "local:arah_listing_102_1_2020-kia-cerato": {
@@ -10817,6 +10973,11 @@
   "local:arah_listing_161_2_2017-bmw-3-series": {
    "first_used": "2026-12-13",
    "last_used": "2026-12-13",
+   "source": "local"
+  },
+  "local:arah_listing_162_2_2019-toyota-ch-r": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
    "source": "local"
   },
   "local:arah_listing_163_1_2025-kia-soluto": {
@@ -11904,6 +12065,11 @@
    "last_used": "2026-12-29",
    "source": "drive"
   },
+  "name:1f37a48e-12c1-46c5-9a8c-8e4a6724c6d8": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
+   "source": "drive"
+  },
   "name:2": {
    "first_used": "2026-11-18",
    "last_used": "2026-11-18",
@@ -12009,6 +12175,11 @@
    "last_used": "2026-12-31",
    "source": "drive"
   },
+  "name:4479cf13-204e-4f9f-a13d-35cce8f11355": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
+   "source": "drive"
+  },
   "name:465944ab-0199-4d64-97b3-49a647bebb69": {
    "first_used": "2026-12-30",
    "last_used": "2026-12-30",
@@ -12017,6 +12188,11 @@
   "name:54d021e6-fb07-4d06-b0e3-52067272bfca": {
    "first_used": "2026-12-26",
    "last_used": "2026-12-26",
+   "source": "drive"
+  },
+  "name:583b43f9-3fc5-4d36-afcf-3b73902779da": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
    "source": "drive"
   },
   "name:803e561a-333e-4a09-ade6-d4a16a0c5a2f": {
@@ -12604,6 +12780,11 @@
    "last_used": "2026-11-19",
    "source": "drive"
   },
+  "name:a8546fb0-ce3f-41b3-92d4-acd6de5d6e3d": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
+   "source": "drive"
+  },
   "name:aerial_highway_hills": {
    "first_used": "2026-11-14",
    "last_used": "2026-11-14",
@@ -12764,6 +12945,11 @@
    "last_used": "2026-11-26",
    "source": "local"
   },
+  "name:arah_b7_1_omoda-c5-white": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
+   "source": "local"
+  },
   "name:arah_b7_2_omoda-c5-white": {
    "first_used": "2026-12-22",
    "last_used": "2026-12-22",
@@ -12774,9 +12960,19 @@
    "last_used": "2026-12-30",
    "source": "local"
   },
+  "name:arah_b7_4_omoda-c5-white": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
+   "source": "local"
+  },
   "name:arah_b7_5_omoda-c5-white": {
    "first_used": "2026-12-28",
    "last_used": "2026-12-28",
+   "source": "local"
+  },
+  "name:arah_b7_8_gwm-tank-300-grey": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
    "source": "local"
   },
   "name:arah_listing_102_2_2020-kia-cerato": {
@@ -12902,6 +13098,11 @@
   "name:arah_listing_161_2_2017-bmw-3-series": {
    "first_used": "2026-12-13",
    "last_used": "2026-12-13",
+   "source": "local"
+  },
+  "name:arah_listing_162_2_2019-toyota-ch-r": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
    "source": "local"
   },
   "name:arah_listing_164_1_2025-kia-soluto": {
@@ -13424,9 +13625,19 @@
    "last_used": "2026-10-07",
    "source": "seed"
   },
+  "name:d23db0e0-2a67-451b-a5b6-06b8bdff5c13": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
+   "source": "drive"
+  },
   "name:d3d84232-df63-4916-a047-c19b5c546a18": {
    "first_used": "2026-12-01",
    "last_used": "2026-12-01",
+   "source": "drive"
+  },
+  "name:d4577f02-9451-40b9-acb9-97e433610218": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
    "source": "drive"
   },
   "name:d5efeb67-1d65-4988-9551-ae0eb0263866": {
@@ -13482,6 +13693,11 @@
   "name:e3e37d37-6dd8-41f5-89a6-8a702fd1ef66": {
    "first_used": "2026-12-29",
    "last_used": "2026-12-29",
+   "source": "drive"
+  },
+  "name:f485e071-fddd-4e4b-88dd-e444f6e0075f": {
+   "first_used": "2027-01-01",
+   "last_used": "2027-01-01",
    "source": "drive"
   },
   "name:fishing_boats_clear_water": {
@@ -21440,6 +21656,111 @@
    "date": "2026-12-31",
    "id": "drive:1lllOCCsixt7-gqz0HIKQGKwPeGjYQPNr",
    "s": "DSC"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "local:arah_listing_162_2_2019-toyota-ch-r",
+   "s": "listing-162"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "local:arah_listing_162_2_2019-toyota-ch-r",
+   "s": "listing-162"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1DGKvUHx01rvMaU0mP6plHV0EP0KJ5NN8",
+   "s": "4479cf13-204e-4f9f-a13d-35cce8f"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1DGKvUHx01rvMaU0mP6plHV0EP0KJ5NN8",
+   "s": "4479cf13-204e-4f9f-a13d-35cce8f"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "local:arah_b7_4_omoda-c5-white",
+   "s": "omoda-c5-white"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "local:arah_b7_4_omoda-c5-white",
+   "s": "omoda-c5-white"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1lWo56nSfI-bu03rUKy5d8Fwq147aUW2Y",
+   "s": "583b43f9-3fc5-4d36-afcf-3b73902779da"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1lWo56nSfI-bu03rUKy5d8Fwq147aUW2Y",
+   "s": "583b43f9-3fc5-4d36-afcf-3b73902779da"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "local:arah_b7_1_omoda-c5-white",
+   "s": "omoda-c5-white"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "local:arah_b7_1_omoda-c5-white",
+   "s": "omoda-c5-white"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1oitYoVw5-EAQHolsgER83ReyqiQhsgrK",
+   "s": "d4577f02-9451-40b9-acb9-97e"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1oitYoVw5-EAQHolsgER83ReyqiQhsgrK",
+   "s": "d4577f02-9451-40b9-acb9-97e"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1-tNFN49al1e-x55NNTGvWHsWLJ9dQGWi",
+   "s": "d23db0e0-2a67-451b-a5b6-06b8bdff5c"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1-tNFN49al1e-x55NNTGvWHsWLJ9dQGWi",
+   "s": "d23db0e0-2a67-451b-a5b6-06b8bdff5c"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1oBumXXG2-O7J--OZ2XKB5kF7WbapsTC1",
+   "s": "f485e071-fddd-4e4b-88dd-e444f6e0075f"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1oBumXXG2-O7J--OZ2XKB5kF7WbapsTC1",
+   "s": "f485e071-fddd-4e4b-88dd-e444f6e0075f"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "local:arah_b7_8_gwm-tank-300-grey",
+   "s": "gwm-tank-300-grey"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "local:arah_b7_8_gwm-tank-300-grey",
+   "s": "gwm-tank-300-grey"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1D3Jan_oEAHOX3IfIvuCeL7BNvujOFJNY",
+   "s": "a8546fb0-ce3f-41b3-92d4-acd6de5d6e3d"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1D3Jan_oEAHOX3IfIvuCeL7BNvujOFJNY",
+   "s": "a8546fb0-ce3f-41b3-92d4-acd6de5d6e3d"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "drive:1SE8LK9ntj43Q8JOKrjwJNHfp-fWR8aqG",
+   "s": "1f37a48e-12c1-46c5-9a8c-8e4a6724c6d"
   }
  ]
 }
