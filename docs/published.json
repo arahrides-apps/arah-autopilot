@@ -3395,7 +3395,7 @@
  },
  "2026-12-26_1100_footage": {
   "status": "skipped",
-  "at": "2026-12-28T23:55:29.186291-05:00",
+  "at": "2026-12-29T00:00:31.498773-05:00",
   "note": "missed its window"
  },
  "2026-12-26_1400_tip": {
@@ -3514,6 +3514,12 @@
  "2026-12-28_2200_deposits": {
   "status": "published",
   "at": "2026-12-28T22:03:37.690954-05:00",
+  "media_id": "webhook",
+  "permalink": ""
+ },
+ "2026-12-29_0000_car_hero": {
+  "status": "published",
+  "at": "2026-12-29T00:00:31.498773-05:00",
   "media_id": "webhook",
   "permalink": ""
  }
