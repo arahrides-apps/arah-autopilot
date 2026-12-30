@@ -1,11 +1,10 @@
 {
- "generated": "2026-12-30T02:20:15.030858-05:00",
+ "generated": "2026-12-30T04:55:43.631678-05:00",
  "notes": [
-  "Run check · Reels for 2027-01-02: 2 made",
-  "Run check · photos used 26 · openverse 292 searches / 20 results, pixabay 292 searches / 14439 results, unsplash 27 searches / 13 results, wikimedia 113 searches / 729 results · stopped early (limit or error): unsplash · Gemini checks answered 25 (from memory 1, paid calls today 32 of 500), not answered 1 (busy 0x): photos it could not check were left out · open-source photo checks (CLIP): 16 photos looked at, 9 left out (showroom 4, gift bow 2, insect 1, car show 1, race 1) · 2 number plates removed from web photos · web photos left out: 93× taken in another country (foreign streets, plates, weather), 16× its description mentions something we never show (smoking, drugs ...), 4× the photo check says: showroom, 2× the photo check says: gift bow · 2 planned posts became another type (no fitting photo)",
-  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 0 · video libraries on: Pixabay, Wikimedia",
-  "Skipped the 07:00 post on 2027-01-02: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
-  "Skipped the 22:00 post on 2027-01-01: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
+  "Run check · Reels for 2027-01-01: 1 made",
+  "Run check · Reels for 2027-01-02: 0 made · 1 stayed carousels (fewer than 3 real photos)",
+  "Run check · photos used 23 · openverse 131 searches / 83 results, pixabay 134 searches / 6488 results, unsplash 37 searches / 97 results, wikimedia 64 searches / 267 results · Gemini checks answered 16 (from memory 1, paid calls today 49 of 500), not answered 1 (busy 0x): photos it could not check were left out · open-source photo checks (CLIP): 69 photos looked at, 8 left out (car show 4, showroom 2, snow 1, plant close-up 1) · 7 number plates removed from web photos · web photos left out: 48× taken in another country (foreign streets, plates, weather), 11× its description mentions something we never show (smoking, drugs ...), 2× the photo check says: showroom, 2× the photo check says: car show · 1 planned posts became another type (no fitting photo)",
+  "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia"
  ],
  "posts": [
   {
@@ -6887,6 +6886,59 @@
    "music": "afro_coast"
   },
   {
+   "id": "2027-01-01_2200_carousel",
+   "date": "2027-01-01",
+   "slot": "2027-01-01T22:00:00-05:00",
+   "type": "carousel",
+   "flags": [
+    "⚠ Art director check: No car shown. Look closely before approving.",
+    "Photo of negril found online (unsplash)",
+    "Place named in the photo's own title or article",
+    "Slide photo matched to 'Negril': Photo by Angela Loria on Unsplash",
+    "Left out a photo that did not match: Doctor's Cave Beach A swim close to the airport.",
+    "2 of 5 slides have photos",
+    "Storyboard: 1. “Landing at MBJ? Three first drives.” (photo) → 2. “Book in minutes on ArahRides.com” (photo) → 3. “Airport pickup: Montego Bay, Kingston,…” (photo) → end card (book at arahrides.com)",
+    "Goes out as a Reel (hook Reel, about 4s-6s, loops: 3 photos + 0 video clips, cuts on a 120 BPM beat).",
+    "Music: Tropical House (original instrumental, no licence or credit needed)"
+   ],
+   "images": [
+    "media/2027-01-01/2027-01-01_2200_carousel_1.jpg",
+    "media/2027-01-01/2027-01-01_2200_carousel_2.jpg",
+    "media/2027-01-01/2027-01-01_2200_carousel_3.jpg",
+    "media/2027-01-01/2027-01-01_2200_carousel_4.jpg",
+    "media/2027-01-01/2027-01-01_2200_carousel_5.jpg"
+   ],
+   "photo": {
+    "id": "unsplash:7z1TWaPlYoE",
+    "name": "unsplash-7z1TWaPlYoE",
+    "source": "unsplash",
+    "credit": "Photo by Josh Eaton on Unsplash"
+   },
+   "photos_extra": [
+    {
+     "id": "unsplash:hpbIldv0LUQ",
+     "name": "unsplash-hpbIldv0LUQ"
+    }
+   ],
+   "copy_text": "Landing at MBJ? Three first drives. 👉\n\nSwipe for ideas.\n\n• Negril: About 1 to 1.5 hours west for sand and sunset.\n• Martha Brae: Drift on a bamboo raft near Falmouth, about 30 to 45 minutes east.\n• Doctor's Cave Beach: A swim close to the airport.\n• Pick up at MBJ: Choose the car you want to drive at arahrides.com.",
+   "alt": "Carousel: Landing at MBJ? Three first drives.",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "caption": "Landing at MBJ? Three first drives. 👉\n\nSwipe for ideas.\n\n• Negril: About 1 to 1.5 hours west for sand and sunset.\n• Martha Brae: Drift on a bamboo raft near Falmouth, about 30 to 45 minutes east.\n• Doctor's Cave Beach: A swim close to the airport.\n• Pick up at MBJ: Choose the car you want to drive at arahrides.com.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\n📷 Photo by Josh Eaton on Unsplash\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n📞 Call Winston, 24/7: (855) 975-1497\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Angela Loria on Unsplash; Photo by Adam Dillon on Unsplash; Photo by Tokumeigakarinoaoshima, Wikimedia Commons (CC BY-SA 4.0)\n\n#NormanManleyAirport #SelfDriveJamaica #ArahRides #TravelJamaica #AirportPickupJamaica",
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/unsplash/ecead0aadd3837cd.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/unsplash/380180733b5dc452.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/unsplash/82a286e61ba34b40.jpg"
+   ],
+   "status": "pending",
+   "reel_kind": "hook Reel, about 4s-6s, loops: 3 photos + 0 video clips, cuts on a 120 BPM beat",
+   "reel": "media/2027-01-01/2027-01-01_2200_carousel.mp4",
+   "trial_reel": true,
+   "music": "tropical_house"
+  },
+  {
    "id": "2027-01-02_0000_car_hero",
    "date": "2027-01-02",
    "slot": "2027-01-02T00:00:00-05:00",
@@ -6931,6 +6983,44 @@
    ],
    "status": "pending",
    "story": "media/2027-01-02/2027-01-02_0000_car_hero_story.jpg"
+  },
+  {
+   "id": "2027-01-02_0700_journey",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T07:00:00-05:00",
+   "type": "journey",
+   "flags": [
+    "Slide photo from wikimedia (licence-free): Photo by Nigel20, Wikimedia Commons (CC BY-SA 3.0)",
+    "1 of 6 slides have photos",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2027-01-02/2027-01-02_0700_journey_1.jpg",
+    "media/2027-01-02/2027-01-02_0700_journey_2.jpg",
+    "media/2027-01-02/2027-01-02_0700_journey_3.jpg",
+    "media/2027-01-02/2027-01-02_0700_journey_4.jpg",
+    "media/2027-01-02/2027-01-02_0700_journey_5.jpg",
+    "media/2027-01-02/2027-01-02_0700_journey_6.jpg"
+   ],
+   "copy_text": "She landed at 2pm. Grandma was cooking by 4. 🧳\n\nLand. Grab the keys. Your car is waiting at MBJ. No taxi haggling after a long flight.\nThe drive home. Bamboo Avenue, hills, a patty stop. The island says welcome back.\nGrandma sees the grandkids. Hugs at the gate. Dinner is already on. This is why you came.",
+   "alt": "Story: She landed at 2pm. Grandma was cooking by 4. (carousel: swipe for more)",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "She landed at 2pm. Grandma was cooking by 4. 🧳\n\nLand. Grab the keys. Your car is waiting at MBJ. No taxi haggling after a long flight.\nThe drive home. Bamboo Avenue, hills, a patty stop. The island says welcome back.\nGrandma sees the grandkids. Hugs at the gate. Dinner is already on. This is why you came.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental for Mandeville, Jamaica\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n📞 Call Winston, 24/7: (855) 975-1497\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Nigel20, Wikimedia Commons (CC BY-SA 3.0)\n\n#YSFalls #TreasureBeach #Mandeville #AirportPickupJamaica #RentJamaican",
+   "beat_lines": [
+    "Land. Grab the keys.",
+    "The drive home.",
+    "Grandma sees the grandkids.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/23303e36a437932f_noplate.jpg"
+   ],
+   "status": "pending",
+   "reel_format": "POV",
+   "story": "media/2027-01-02/2027-01-02_0700_journey_story.jpg"
   },
   {
    "id": "2027-01-02_1400_footage",

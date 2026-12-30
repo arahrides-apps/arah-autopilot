@@ -48,6 +48,44 @@
    "story": "media/2027-01-02/2027-01-02_0000_car_hero_story.jpg"
   },
   {
+   "id": "2027-01-02_0700_journey",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T07:00:00-05:00",
+   "type": "journey",
+   "flags": [
+    "Slide photo from wikimedia (licence-free): Photo by Nigel20, Wikimedia Commons (CC BY-SA 3.0)",
+    "1 of 6 slides have photos",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2027-01-02/2027-01-02_0700_journey_1.jpg",
+    "media/2027-01-02/2027-01-02_0700_journey_2.jpg",
+    "media/2027-01-02/2027-01-02_0700_journey_3.jpg",
+    "media/2027-01-02/2027-01-02_0700_journey_4.jpg",
+    "media/2027-01-02/2027-01-02_0700_journey_5.jpg",
+    "media/2027-01-02/2027-01-02_0700_journey_6.jpg"
+   ],
+   "copy_text": "She landed at 2pm. Grandma was cooking by 4. 🧳\n\nLand. Grab the keys. Your car is waiting at MBJ. No taxi haggling after a long flight.\nThe drive home. Bamboo Avenue, hills, a patty stop. The island says welcome back.\nGrandma sees the grandkids. Hugs at the gate. Dinner is already on. This is why you came.",
+   "alt": "Story: She landed at 2pm. Grandma was cooking by 4. (carousel: swipe for more)",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "She landed at 2pm. Grandma was cooking by 4. 🧳\n\nLand. Grab the keys. Your car is waiting at MBJ. No taxi haggling after a long flight.\nThe drive home. Bamboo Avenue, hills, a patty stop. The island says welcome back.\nGrandma sees the grandkids. Hugs at the gate. Dinner is already on. This is why you came.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental for Mandeville, Jamaica\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n📞 Call Winston, 24/7: (855) 975-1497\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Nigel20, Wikimedia Commons (CC BY-SA 3.0)\n\n#YSFalls #TreasureBeach #Mandeville #AirportPickupJamaica #RentJamaican",
+   "beat_lines": [
+    "Land. Grab the keys.",
+    "The drive home.",
+    "Grandma sees the grandkids.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/23303e36a437932f_noplate.jpg"
+   ],
+   "status": "pending",
+   "reel_format": "POV",
+   "story": "media/2027-01-02/2027-01-02_0700_journey_story.jpg"
+  },
+  {
    "id": "2027-01-02_1400_footage",
    "date": "2027-01-02",
    "slot": "2027-01-02T14:00:00-05:00",
