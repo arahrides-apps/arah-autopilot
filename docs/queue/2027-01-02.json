@@ -1,0 +1,245 @@
+{
+ "date": "2027-01-02",
+ "posts": [
+  {
+   "id": "2027-01-02_0000_car_hero",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T00:00:00-05:00",
+   "type": "car_hero",
+   "flags": [
+    "Left out 3 slide(s) with no matching photo",
+    "2 of 3 slides have photos",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2027-01-02/2027-01-02_0000_car_hero_1.jpg",
+    "media/2027-01-02/2027-01-02_0000_car_hero_2.jpg",
+    "media/2027-01-02/2027-01-02_0000_car_hero_3.jpg"
+   ],
+   "_deal_k": 0,
+   "photo": {
+    "id": "local:arah_b5_7_jetour-tan",
+    "name": "arah_b5_7_jetour-tan",
+    "source": "local",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Windows down. Plans open. 🚗\n\nYour Jamaica road trip starts at arahrides.com.",
+   "alt": "A rental car in Jamaica. Windows down. Plans open. (carousel: swipe for more)",
+   "location": {
+    "name": "Ocho Rios, Jamaica",
+    "id": "111964835488149"
+   },
+   "caption": "Windows down. Plans open. 🚗\n\nYour Jamaica road trip starts at arahrides.com.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental for Ocho Rios and the north coast\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n📞 Call Winston, 24/7: (855) 975-1497\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by David James, Wikimedia Commons (CC BY-SA 4.0)\n\n#OchoRios #CarRentalJamaica #RentJamaican #SUVRentalJamaica #TravelJamaica",
+   "beat_lines": [
+    "Know the price before you land."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:1_dz6wjdhFZsBlsZfL3A_mab06Uibknzd",
+     "name": "d01e2c19-4304-4ae2-b9fb-bf6230db2da2"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/b8ef51f02cb021d1.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/8a512687a835da6a.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/b2e41723d6be36c7.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2027-01-02/2027-01-02_0000_car_hero_story.jpg"
+  },
+  {
+   "id": "2027-01-02_1400_footage",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T14:00:00-05:00",
+   "type": "footage",
+   "flags": [
+    "⚠ Art director check: No car in the photo. Look closely before approving.",
+    "Your footage: montage Reel about a trip with friends: 5 of your Drive videos, 12.2s long",
+    "1 of 3 slides have photos",
+    "Goes out as a Reel (your own footage, edited).",
+    "Music: Tropical House (original instrumental, no licence or credit needed)"
+   ],
+   "images": [
+    "media/2027-01-02/2027-01-02_1400_footage_1.jpg",
+    "media/2027-01-02/2027-01-02_1400_footage_2.jpg",
+    "media/2027-01-02/2027-01-02_1400_footage_3.jpg"
+   ],
+   "footage": "montage-with-the-crew-2026-12-09",
+   "footage_video": "footage/montage-with-the-crew-2026-12-09.mp4",
+   "hook_line": "Bring the crew. We'll bring the car.",
+   "copy_text": "Bring the crew. We'll bring the car.\n\nPack up the crew and leave town in the rearview. \nFrom the first turn to the final photo stop, Arah have the ride sorted. \nGood friends, full tank, pure vibes.",
+   "alt": "Reel: a trip with friends",
+   "location": {
+    "name": "Kingston, Jamaica",
+    "id": "109489972411518"
+   },
+   "caption": "Pack up the crew and leave town in the rearview. \nFrom the first turn to the final photo stop, Arah have the ride sorted. \nGood friends, full tank, pure vibes.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental in Kingston, Jamaica | Pickup at Norman Manley Airport\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n📞 Call Winston, 24/7: (855) 975-1497\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#KingstonJamaica #CarRentalJamaica #DiscoverTheRealJamaica #JamaicaTravel #SelfDriveJamaica",
+   "raw": [],
+   "status": "pending",
+   "reel_kind": "your own footage, edited",
+   "reel": "footage/montage-with-the-crew-2026-12-09.mp4",
+   "trial_reel": true,
+   "music": "tropical_house"
+  },
+  {
+   "id": "2027-01-02_1900_launch",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T19:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "Left out 1 slide(s) with no matching photo",
+    "3 of 4 slides have photos",
+    "Goes out as a Reel (search bar template, 8s).",
+    "Art director check: cover looks good",
+    "Music: Dancehall Bounce (original instrumental, no licence or credit needed)"
+   ],
+   "images": [
+    "media/2027-01-02/2027-01-02_1900_launch_1.jpg",
+    "media/2027-01-02/2027-01-02_1900_launch_2.jpg",
+    "media/2027-01-02/2027-01-02_1900_launch_3.jpg",
+    "media/2027-01-02/2027-01-02_1900_launch_4.jpg"
+   ],
+   "photo": {
+    "id": "drive:15KGvGQNlvE3z0h9vJHcI9EoX5llTiJgY",
+    "name": "a252067f-6368-423b-bb47-cfb667ff183d",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "photos_extra": [
+    {
+     "id": "local:arah_b7_9_gwm-tank-300-grey",
+     "name": "arah_b7_9_gwm-tank-300-grey"
+    },
+    {
+     "id": "drive:1lgi2WZGnKWo5zbAF-lK_j72FiDT7Nn82",
+     "name": "7811a4a2-67ef-44b6-b5f0-baa4bbb92bb0"
+    }
+   ],
+   "slide_reel": true,
+   "copy_text": "Call or WhatsApp? 📞💬\n\nCall (855) 975-1497 when you want to talk it through. WhatsApp Winston when you want it in writing. Both are open 24/7.",
+   "hook_line": "Two ways to reach Winston.",
+   "beat_lines": [
+    "Call when you want to talk.",
+    "WhatsApp when you want it in writing."
+   ],
+   "alt": "Two ways to reach Winston. Which one is for you? (carousel: swipe for more)",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "Call or WhatsApp? 📞💬\n\nCall (855) 975-1497 when you want to talk it through. WhatsApp Winston when you want it in writing. Both are open 24/7.\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#SangsterAirport #AirportPickupJamaica #RentJamaican #TravelJamaica #JamaicaVacation",
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/af10b10840b29159.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/81f215f38738fda8.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/09afdd6a4c8771e8.jpg"
+   ],
+   "status": "pending",
+   "template": "search",
+   "sfx": [
+    [
+     0.12,
+     "blip",
+     0.22
+    ],
+    [
+     0.26,
+     "blip",
+     0.22
+    ],
+    [
+     0.4,
+     "blip",
+     0.22
+    ],
+    [
+     0.54,
+     "blip",
+     0.22
+    ],
+    [
+     0.68,
+     "blip",
+     0.22
+    ],
+    [
+     0.82,
+     "blip",
+     0.22
+    ],
+    [
+     0.96,
+     "blip",
+     0.22
+    ],
+    [
+     1.1,
+     "blip",
+     0.22
+    ],
+    [
+     1.55,
+     "pop",
+     1
+    ],
+    [
+     1.73,
+     "whoosh",
+     0.8
+    ],
+    [
+     3.58,
+     "whoosh",
+     0.8
+    ]
+   ],
+   "reel_kind": "search bar template, 8s",
+   "reel": "media/2027-01-02/2027-01-02_1900_launch.mp4",
+   "trial_reel": false,
+   "music": "dancehall_bounce"
+  },
+  {
+   "id": "2027-01-02_2200_car_hero",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T22:00:00-05:00",
+   "type": "car_hero",
+   "flags": [
+    "Left out 3 slide(s) with no matching photo",
+    "2 of 3 slides have photos",
+    "Art director check: cover looks good"
+   ],
+   "images": [
+    "media/2027-01-02/2027-01-02_2200_car_hero_1.jpg",
+    "media/2027-01-02/2027-01-02_2200_car_hero_2.jpg",
+    "media/2027-01-02/2027-01-02_2200_car_hero_3.jpg"
+   ],
+   "photo": {
+    "id": "drive:1k2-UV5uvcwPd3b_nY99dpYa74YCig9kD",
+    "name": "b41dbce0-f672-4934-a90a-71d50918f2dc",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Take the long way. It's the best way. 🚗\n\nChoose your dates at arahrides.com.",
+   "alt": "A rental car in Jamaica. Take the long way. It's the best way. (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "Take the long way. It's the best way. 🚗\n\nChoose your dates at arahrides.com.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n📞 Call Winston, 24/7: (855) 975-1497\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#MontegoBayJamaica #SelfDriveJamaica #DiscoverTheRealJamaica #CarRentalJamaica #AirportPickupJamaica",
+   "beat_lines": [
+    "Know the price before you land."
+   ],
+   "photos_extra": [
+    {
+     "id": "local:arah_b7_7_omoda-c5-white",
+     "name": "arah_b7_7_omoda-c5-white"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/059ae030a0274632.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/af4d1532fe2af984.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2027-01-02/2027-01-02_2200_car_hero_story.jpg"
+  }
+ ]
+}

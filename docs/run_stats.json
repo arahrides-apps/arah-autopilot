@@ -1,92 +1,96 @@
 {
- "elapsed_min": 9.6,
+ "elapsed_min": 11.8,
  "times": {
-  "post launch": {
-   "count": 3,
-   "secs": 322
-  },
   "download pixabay": {
-   "count": 910,
-   "secs": 218
+   "count": 1203,
+   "secs": 370
+  },
+  "post launch": {
+   "count": 1,
+   "secs": 185
   },
   "post car_hero": {
-   "count": 1,
-   "secs": 129
+   "count": 2,
+   "secs": 135
+  },
+  "search pixabay": {
+   "count": 292,
+   "secs": 64
+  },
+  "download drive": {
+   "count": 83,
+   "secs": 49
+  },
+  "search wikimedia": {
+   "count": 113,
+   "secs": 37
+  },
+  "search openverse": {
+   "count": 292,
+   "secs": 17
   },
   "reels": {
    "count": 1,
-   "secs": 73
-  },
-  "download drive": {
-   "count": 82,
-   "secs": 50
-  },
-  "search pixabay": {
-   "count": 200,
-   "secs": 37
-  },
-  "search wikimedia": {
-   "count": 68,
-   "secs": 25
+   "secs": 15
   },
   "download wikimedia": {
-   "count": 23,
-   "secs": 22
-  },
-  "search openverse": {
-   "count": 200,
-   "secs": 19
+   "count": 49,
+   "secs": 11
   },
   "search unsplash": {
-   "count": 15,
-   "secs": 6
+   "count": 27,
+   "secs": 9
   },
   "art director checks": {
    "count": 1,
    "secs": 5
   },
   "render pictures": {
-   "count": 21,
-   "secs": 5
+   "count": 17,
+   "secs": 4
   },
   "download unsplash": {
-   "count": 5,
+   "count": 2,
    "secs": 1
   },
   "download local": {
-   "count": 34,
+   "count": 35,
    "secs": 0
   },
-  "download openverse": {
-   "count": 3,
+  "post footage": {
+   "count": 1,
    "secs": 0
   }
  },
  "ai": {
-  "ok": 17,
+  "ok": 25,
   "fail": 1,
   "limit": 0,
   "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite",
   "model": "gemini-3.5-flash-lite",
   "streak": 0,
-  "secs": 19,
-  "read": 12,
+  "secs": 25,
+  "read": 18,
   "cached": 1,
   "unread": 1
  },
  "clip": {
-  "checked": 9,
-  "refused": 1,
+  "checked": 16,
+  "refused": 9,
   "why": {
+   "insect": 1,
+   "car show": 1,
+   "showroom": 4,
+   "gift bow": 2,
    "race": 1
   }
  },
  "plates": {
-  "photos": 8,
-  "plates": 3
+  "photos": 7,
+  "plates": 2
  },
  "run": "draft",
  "days_done": [
-  "2027-01-01"
+  "2027-01-02"
  ]
 }
