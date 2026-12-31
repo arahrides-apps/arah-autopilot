@@ -396,13 +396,29 @@
   "at": "2026-12-30T00:03:29+0000",
   "type": "launch",
   "template": "",
-  "likes": 0,
+  "likes": 2,
   "comments": 0
  },
  "2026-12-30_0000_deal": {
   "media": "18017310111005102",
   "at": "2026-12-30T05:01:56+0000",
   "type": "deal",
+  "template": "",
+  "likes": 0,
+  "comments": 0
+ },
+ "2026-12-30_1900_launch": {
+  "media": "18123395842822483",
+  "at": "2026-12-31T00:04:09+0000",
+  "type": "launch",
+  "template": "search",
+  "likes": 0,
+  "comments": 0
+ },
+ "2026-12-30_1400_footage": {
+  "media": "18159306460552030",
+  "at": "2026-12-30T19:00:40+0000",
+  "type": "footage",
   "template": "",
   "likes": 0,
   "comments": 0
