@@ -3395,7 +3395,7 @@
  },
  "2026-12-26_1100_footage": {
   "status": "skipped",
-  "at": "2026-12-30T23:57:06.602400-05:00",
+  "at": "2026-12-31T00:02:08.585259-05:00",
   "note": "missed its window"
  },
  "2026-12-26_1400_tip": {
@@ -3568,6 +3568,17 @@
  "2026-12-30_2200_deposits": {
   "status": "published",
   "at": "2026-12-30T22:00:57.551036-05:00",
+  "media_id": "webhook",
+  "permalink": ""
+ },
+ "2026-12-30_0700_deal": {
+  "status": "rejected",
+  "at": "2026-12-31T00:02:08.585259-05:00",
+  "note": "not approved in time"
+ },
+ "2026-12-31_0000_deal": {
+  "status": "published",
+  "at": "2026-12-31T00:02:08.585259-05:00",
   "media_id": "webhook",
   "permalink": ""
  }
