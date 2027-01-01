@@ -1,60 +1,64 @@
 {
- "elapsed_min": 11.6,
+ "elapsed_min": 10.3,
  "times": {
   "download pixabay": {
-   "count": 1059,
-   "secs": 339
+   "count": 1249,
+   "secs": 271
   },
   "post car_hero": {
-   "count": 1,
-   "secs": 221
+   "count": 2,
+   "secs": 111
+  },
+  "search pixabay": {
+   "count": 306,
+   "secs": 55
+  },
+  "download drive": {
+   "count": 84,
+   "secs": 47
   },
   "post launch": {
    "count": 1,
-   "secs": 203
-  },
-  "search pixabay": {
-   "count": 250,
-   "secs": 70
-  },
-  "download drive": {
-   "count": 74,
-   "secs": 50
+   "secs": 36
   },
   "search wikimedia": {
-   "count": 88,
-   "secs": 38
-  },
-  "search openverse": {
-   "count": 249,
-   "secs": 16
+   "count": 107,
+   "secs": 33
   },
   "download wikimedia": {
-   "count": 43,
-   "secs": 14
+   "count": 82,
+   "secs": 22
+  },
+  "search openverse": {
+   "count": 306,
+   "secs": 17
   },
   "reels": {
    "count": 1,
-   "secs": 12
+   "secs": 14
   },
   "search unsplash": {
    "count": 15,
    "secs": 4
   },
-  "download unsplash": {
-   "count": 7,
+  "render pictures": {
+   "count": 17,
    "secs": 4
   },
   "art director checks": {
    "count": 1,
-   "secs": 3
+   "secs": 4
   },
-  "render pictures": {
-   "count": 13,
-   "secs": 3
+  "download unsplash": {
+   "count": 4,
+   "secs": 2
+  },
+  "download openverse": {
+   "count": 2,
+   "secs": 1
   },
   "download local": {
-   "count": 33,
+   "count": 30,
    "secs": 0
   },
   "post footage": {
@@ -63,35 +67,37 @@
   }
  },
  "ai": {
-  "ok": 22,
+  "ok": 34,
   "fail": 1,
   "limit": 0,
+  "cached": 1,
+  "unread": 1,
   "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite",
   "model": "gemini-3.5-flash-lite",
   "streak": 0,
-  "secs": 28,
-  "read": 18,
-  "cached": 2,
-  "unread": 1
+  "secs": 29,
+  "read": 25
  },
  "clip": {
-  "checked": 32,
-  "refused": 12,
+  "checked": 55,
+  "refused": 26,
   "why": {
-   "plant close-up": 1,
-   "gift bow": 2,
-   "race": 2,
+   "showroom": 17,
+   "animal close-up": 2,
    "car show": 1,
-   "showroom": 5,
+   "smoking": 1,
+   "gun": 2,
+   "race": 1,
+   "gift bow": 1,
    "snow": 1
   }
  },
  "plates": {
-  "photos": 19,
-  "plates": 4
+  "photos": 28,
+  "plates": 17
  },
  "run": "draft",
  "days_done": [
-  "2027-01-03"
+  "2027-01-04"
  ]
 }

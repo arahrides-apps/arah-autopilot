@@ -2,6 +2,53 @@
  "date": "2027-01-04",
  "posts": [
   {
+   "id": "2027-01-04_0000_car_hero",
+   "date": "2027-01-04",
+   "slot": "2027-01-04T00:00:00-05:00",
+   "type": "car_hero",
+   "flags": [
+    "⚠ Art director check: dark photo; box or label covering a number plate. Look closely before approving.",
+    "Number plate visible (kept sharp on purpose)",
+    "Left out 3 slide(s) with no matching photo",
+    "2 of 3 slides have photos"
+   ],
+   "images": [
+    "media/2027-01-04/2027-01-04_0000_car_hero_1.jpg",
+    "media/2027-01-04/2027-01-04_0000_car_hero_2.jpg",
+    "media/2027-01-04/2027-01-04_0000_car_hero_3.jpg"
+   ],
+   "_deal_k": 0,
+   "photo": {
+    "id": "local:arah_listing_159_2_2018-toyota-yaris",
+    "name": "arah_listing_159_2_2018-toyota-yaris",
+    "source": "local",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Tag your road trip crew. 🚗\n\nThen book the car at arahrides.com.",
+   "alt": "A rental car in Jamaica. Tag your road trip crew. (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "Tag your road trip crew. 🚗\n\nThen book the car at arahrides.com.\n\nSend this to someone who needs a car in Jamaica 🚗 and save it for later 🔖. What would you add to the list? 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n📞 Call Winston, 24/7: (855) 975-1497\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Captainmorlypogi1959, Wikimedia Commons (CC BY-SA 4.0)\n\n#MontegoBayJamaica #JamaicaRentalCar #DiscoverTheRealJamaica #CarRentalJamaica #JamaicaRoadTrip",
+   "beat_lines": [
+    "Know the price before you land."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:1rqV-Yp3JA5JMPoPrTCr5hgQ0ko9NVJ4o",
+     "name": "DSC03626"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/2f6c01626baee90b_noplate.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/local/62d4119131d09723.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/7b7cd5c818d5612d.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2027-01-04/2027-01-04_0000_car_hero_story.jpg"
+  },
+  {
    "id": "2027-01-04_1000_launch_site_boats",
    "date": "2027-01-04",
    "slot": "2027-01-04T10:00:00-05:00",
@@ -18,6 +65,133 @@
    "alt": "Boat and yacht charters on the new ArahRides.com (carousel: swipe for more)",
    "status": "pending",
    "trial_reel": false
+  },
+  {
+   "id": "2027-01-04_1400_footage",
+   "date": "2027-01-04",
+   "slot": "2027-01-04T14:00:00-05:00",
+   "type": "footage",
+   "flags": [
+    "⚠ Art director check: no car visible. Look closely before approving.",
+    "Your footage: montage Reel about a drive along the coast: 5 of your Drive videos, 12.2s long",
+    "1 of 3 slides have photos",
+    "Goes out as a Reel (your own footage, edited).",
+    "Music: Ska Road Trip (original instrumental, no licence or credit needed)"
+   ],
+   "images": [
+    "media/2027-01-04/2027-01-04_1400_footage_1.jpg",
+    "media/2027-01-04/2027-01-04_1400_footage_2.jpg",
+    "media/2027-01-04/2027-01-04_1400_footage_3.jpg"
+   ],
+   "footage": "montage-coast-drive-2026-12-08",
+   "footage_video": "footage/montage-coast-drive-2026-12-08.mp4",
+   "hook_line": "Jamaica's coast is better by car",
+   "copy_text": "Jamaica's coast is better by car\n\nWindows down, sea breeze inna the air, and not a single bus to rush you. \nPull over when the vibes sweet and take in the view on your own time. \nCoast road hit different when you hold the wheel. \nBook the ride, we soon link up.",
+   "alt": "Reel: a drive along the coast",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "caption": "Windows down, sea breeze inna the air, and not a single bus to rush you. \nPull over when the vibes sweet and take in the view on your own time. \nCoast road hit different when you hold the wheel. \nBook the ride, we soon link up.\n\nPlanning Jamaica? Save this post 🔖 and send it to your travel partner. Where is your first stop? 👇\n\nCar rental at Norman Manley Airport, Kingston | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n📞 Call Winston, 24/7: (855) 975-1497\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#NormanManleyAirport #JamaicaRentalCar #RentJamaican #JamaicaRoadTrip #VisitJamaica",
+   "raw": [],
+   "status": "pending",
+   "reel_kind": "your own footage, edited",
+   "reel": "footage/montage-coast-drive-2026-12-08.mp4",
+   "trial_reel": true,
+   "music": "ska_road_trip"
+  },
+  {
+   "id": "2027-01-04_1900_launch",
+   "date": "2027-01-04",
+   "slot": "2027-01-04T19:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "⚠ Art director check: photo not from Jamaica. Look closely before approving.",
+    "⚠ Approve only if the new website is ready to go live tomorrow.",
+    "Web photo of the place: checked by AI",
+    "Web photo checked against its description",
+    "2 of 4 slides have photos",
+    "Goes out as a Reel (launch slides in motion).",
+    "Music: Harbour Chill (original instrumental, no licence or credit needed)"
+   ],
+   "images": [
+    "media/2027-01-04/2027-01-04_1900_launch_1.jpg",
+    "media/2027-01-04/2027-01-04_1900_launch_2.jpg",
+    "media/2027-01-04/2027-01-04_1900_launch_3.jpg",
+    "media/2027-01-04/2027-01-04_1900_launch_4.jpg"
+   ],
+   "photo": {
+    "id": "wikimedia:105868257",
+    "name": "wikimedia-105868257",
+    "source": "wikimedia",
+    "credit": "Photo by Earth Science and Remote Sensing Unit ,   Lyndon B. Johnson , Wikimedia Commons (Public domain)"
+   },
+   "shots": true,
+   "slide_reel": true,
+   "copy_text": "Cars. Airport transfers. Lounge passes. Boats. One place, from tomorrow. 🎉",
+   "hook_line": "The new ArahRides.com.",
+   "beat_lines": [
+    "A fresh look.",
+    "Less to figure out."
+   ],
+   "alt": "The new ArahRides.com. Tomorrow. (carousel: swipe for more)",
+   "location": {
+    "name": "Kingston, Jamaica",
+    "id": "109489972411518"
+   },
+   "caption": "Cars. Airport transfers. Lounge passes. Boats. One place, from tomorrow. 🎉\n\nCar rental in Kingston, Jamaica | Pickup at Norman Manley Airport\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n📞 Call Winston, 24/7: (855) 975-1497\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Earth Science and Remote Sensing Unit ,   Lyndon B. Johnson , Wikimedia Commons (Public domain)\n\n#KingstonJamaica #AirportPickupJamaica #RentJamaican #JamaicaVacation #JamaicaCarRental",
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/4ca334654d523632.jpg"
+   ],
+   "status": "pending",
+   "reel_kind": "launch slides in motion",
+   "reel": "media/2027-01-04/2027-01-04_1900_launch.mp4",
+   "trial_reel": false,
+   "music": "harbour_chill"
+  },
+  {
+   "id": "2027-01-04_2200_car_hero",
+   "date": "2027-01-04",
+   "slot": "2027-01-04T22:00:00-05:00",
+   "type": "car_hero",
+   "flags": [
+    "⚠ Art director check: box covering number plate; blurry photo. Look closely before approving.",
+    "Left out 3 slide(s) with no matching photo",
+    "2 of 3 slides have photos"
+   ],
+   "images": [
+    "media/2027-01-04/2027-01-04_2200_car_hero_1.jpg",
+    "media/2027-01-04/2027-01-04_2200_car_hero_2.jpg",
+    "media/2027-01-04/2027-01-04_2200_car_hero_3.jpg"
+   ],
+   "photo": {
+    "id": "drive:1JXY7wLRNzVNV4KxNfogfWsIzeYjxDYLf",
+    "name": "PHOTO-2024-03-10-22-13-18 2",
+    "source": "drive",
+    "credit": "Arah Rides"
+   },
+   "copy_text": "Skip the highway. Find the back road. 🚗\n\nRent Jamaican. Discover the Real Jamaica.",
+   "alt": "A rental car in Jamaica. Skip the highway. Find the back road. (carousel: swipe for more)",
+   "location": {
+    "name": "Sangster International Airport",
+    "id": "106111078512570"
+   },
+   "caption": "Skip the highway. Find the back road. 🚗\n\nRent Jamaican. Discover the Real Jamaica.\n\nWhich stop would you hit first? Tell us below 👇 Then save this 🔖 and send it to who you're bringing to Jamaica.\n\nCar rental at Sangster Airport, Montego Bay | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n📞 Call Winston, 24/7: (855) 975-1497\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n#SangsterAirport #AirportPickupJamaica #DiscoverTheRealJamaica #CarRentalJamaica #JamaicaTravel",
+   "beat_lines": [
+    "Know the price before you land."
+   ],
+   "photos_extra": [
+    {
+     "id": "drive:1iMeKTNH_oVvfP2YWasa_qlN08CwGjwAU",
+     "name": "DSC03581"
+    }
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/3617743273a0abff.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/drive/2bf9c4e3fdecc652.jpg"
+   ],
+   "status": "pending",
+   "story": "media/2027-01-04/2027-01-04_2200_car_hero_story.jpg"
   }
  ]
 }
