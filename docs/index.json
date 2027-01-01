@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T23:01:52.537119-05:00",
+ "generated": "2026-12-31T23:50:44.605866-05:00",
  "notes": [
   "Run check · Dec 31 04:53: nothing new to draft, every slot is already filled",
   "Run check · Dec 31 22:47: nothing new to draft, every slot is already filled",
@@ -6255,6 +6255,57 @@
    "music": "harbour_chill"
   },
   {
+   "date": "2027-01-01",
+   "type": "launch",
+   "flags": [
+    "Site-launch promo made from real arahrides.com screens and your Drive photos"
+   ],
+   "copy_text": "The new ArahRides.com went live January 1! 🇯🇲 Cars, buses, boats and airport transfers in Jamaica, with clear prices and secure online payment. Pay with card, Apple Pay, Google Pay, Klarna or Affirm. Questions? Call or text Winston any time at (855) 975-1497.",
+   "caption": "The new ArahRides.com went live January 1! 🇯🇲 Cars, buses, boats and airport transfers in Jamaica, with clear prices and secure online payment. Pay with card, Apple Pay, Google Pay, Klarna or Affirm. Questions? Call or text Winston any time at (855) 975-1497.\n\nCheck availability and book at www.arahrides.com or message Winston on WhatsApp.\n\n#JamaicaCarRental #RentACarJamaica #VisitJamaica #JamaicaTravel #ArahRides",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "status": "pending",
+   "trial_reel": false,
+   "id": "2027-01-01_0900_launch_site",
+   "slot": "2027-01-01T09:00:00-05:00",
+   "images": [
+    "media/2027-01-01/2027-01-01_0900_launch_site_1.jpg",
+    "media/2027-01-01/2027-01-01_0900_launch_site_2.jpg",
+    "media/2027-01-01/2027-01-01_0900_launch_site_3.jpg",
+    "media/2027-01-01/2027-01-01_0900_launch_site_4.jpg",
+    "media/2027-01-01/2027-01-01_0900_launch_site_5.jpg",
+    "media/2027-01-01/2027-01-01_0900_launch_site_6.jpg"
+   ],
+   "story": "media/2027-01-01/2027-01-01_0900_launch_site_story.jpg",
+   "alt": "The new ArahRides.com is live: cars, boats, buses and airport transfers in Jamaica (carousel: swipe for more)"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "launch",
+   "flags": [
+    "Site-launch promo made from real arahrides.com screens and your Drive photos",
+    "Goes out as a Reel. Music is a plain placeholder pad: add a trending sound in the Instagram app after it posts."
+   ],
+   "copy_text": "The new ArahRides.com went live January 1! 🇯🇲 Cars, buses, boats and airport transfers in Jamaica, with clear prices and secure online payment. Pay with card, Apple Pay, Google Pay, Klarna or Affirm. Questions? Call or text Winston any time at (855) 975-1497.",
+   "caption": "The new ArahRides.com went live January 1! 🇯🇲 Cars, buses, boats and airport transfers in Jamaica, with clear prices and secure online payment. Pay with card, Apple Pay, Google Pay, Klarna or Affirm. Questions? Call or text Winston any time at (855) 975-1497.\n\nCheck availability and book at www.arahrides.com or message Winston on WhatsApp.\n\n#JamaicaCarRental #RentACarJamaica #VisitJamaica #JamaicaTravel #ArahRides",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "status": "pending",
+   "trial_reel": false,
+   "id": "2027-01-01_1200_launch_site_reel",
+   "slot": "2027-01-01T12:00:00-05:00",
+   "images": [
+    "media/2027-01-01/2027-01-01_1200_launch_site_reel_1.jpg"
+   ],
+   "reel": "media/2027-01-01/2027-01-01_1200_launch_site_reel.mp4",
+   "reel_kind": "site walkthrough",
+   "alt": "Walkthrough of the new ArahRides.com"
+  },
+  {
    "id": "2027-01-01_1400_launch",
    "date": "2027-01-01",
    "slot": "2027-01-01T14:00:00-05:00",
@@ -6601,6 +6652,24 @@
    "story": "media/2027-01-02/2027-01-02_0700_journey_story.jpg"
   },
   {
+   "id": "2027-01-02_1000_launch_site_cars",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T10:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "New-site promo made from real arahrides.com screens"
+   ],
+   "images": [
+    "media/2027-01-02/2027-01-02_1000_launch_site_cars_1.jpg",
+    "media/2027-01-02/2027-01-02_1000_launch_site_cars_2.jpg"
+   ],
+   "copy_text": "Rent a car your way on the new ArahRides.com 🇯🇲",
+   "caption": "Rent a car your way on the new ArahRides.com 🇯🇲\n\nSedans, SUVs, vans and buses. Pick up at MBJ, KIN or OCJ airport. Choose the car you want to drive on arahrides.com.\n\nAvailability changes daily. Check availability and book at www.arahrides.com or with Winston on WhatsApp.\n\n#JamaicaCarRental #RentACarJamaica #VisitJamaica #JamaicaTravel #ArahRides",
+   "alt": "Rent a car your way on the new ArahRides.com (carousel: swipe for more)",
+   "status": "pending",
+   "trial_reel": false
+  },
+  {
    "id": "2027-01-02_1400_footage",
    "date": "2027-01-02",
    "slot": "2027-01-02T14:00:00-05:00",
@@ -6844,6 +6913,28 @@
    "story": "media/2027-01-03/2027-01-03_0000_car_hero_story.jpg"
   },
   {
+   "id": "2027-01-03_1000_launch_site_transfers",
+   "date": "2027-01-03",
+   "slot": "2027-01-03T10:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "New-site promo made from real arahrides.com screens"
+   ],
+   "images": [
+    "media/2027-01-03/2027-01-03_1000_launch_site_transfers_1.jpg",
+    "media/2027-01-03/2027-01-03_1000_launch_site_transfers_2.jpg"
+   ],
+   "copy_text": "Airport transfers, booked ahead on the new ArahRides.com 🇯🇲",
+   "caption": "Airport transfers, booked ahead on the new ArahRides.com 🇯🇲\n\nShuttle, private or deluxe rides between MBJ and your hotel. No car needed. Book your ride before you land.\n\nAvailability changes daily. Check availability and book at www.arahrides.com or with Winston on WhatsApp.\n\n#JamaicaAirportTransfer #MontegoBay #VisitJamaica #JamaicaTravel #ArahRides",
+   "alt": "Airport transfers, booked ahead on the new ArahRides.com (carousel: swipe for more)",
+   "status": "pending",
+   "trial_reel": false,
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   }
+  },
+  {
    "id": "2027-01-03_1400_footage",
    "date": "2027-01-03",
    "slot": "2027-01-03T14:00:00-05:00",
@@ -6934,6 +7025,82 @@
    "reel": "media/2027-01-03/2027-01-03_1900_launch.mp4",
    "trial_reel": false,
    "music": "reggae_sunshine"
+  },
+  {
+   "id": "2027-01-04_1000_launch_site_boats",
+   "date": "2027-01-04",
+   "slot": "2027-01-04T10:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "New-site promo made from real arahrides.com screens"
+   ],
+   "images": [
+    "media/2027-01-04/2027-01-04_1000_launch_site_boats_1.jpg",
+    "media/2027-01-04/2027-01-04_1000_launch_site_boats_2.jpg"
+   ],
+   "copy_text": "Boat and yacht charters on the new ArahRides.com 🇯🇲",
+   "caption": "Boat and yacht charters on the new ArahRides.com 🇯🇲\n\nDay trips on the water from Ocho Rios. See the boats and book on arahrides.com.\n\nAvailability changes daily. Check availability and book at www.arahrides.com or with Winston on WhatsApp.\n\n#JamaicaBoatCharter #OchoRios #VisitJamaica #JamaicaTravel #ArahRides",
+   "alt": "Boat and yacht charters on the new ArahRides.com (carousel: swipe for more)",
+   "status": "pending",
+   "trial_reel": false
+  },
+  {
+   "id": "2027-01-05_1000_launch_site_lounge",
+   "date": "2027-01-05",
+   "slot": "2027-01-05T10:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "New-site promo made from real arahrides.com screens"
+   ],
+   "images": [
+    "media/2027-01-05/2027-01-05_1000_launch_site_lounge_1.jpg",
+    "media/2027-01-05/2027-01-05_1000_launch_site_lounge_2.jpg"
+   ],
+   "copy_text": "VIP airport lounge on the new ArahRides.com 🇯🇲",
+   "caption": "VIP airport lounge on the new ArahRides.com 🇯🇲\n\nClub Mobay and Club Kingston fast track and lounge. Add it to any rental or book it on its own. Start your trip the easy way.\n\nAvailability changes daily. Check availability and book at www.arahrides.com or with Winston on WhatsApp.\n\n#ClubMobay #JamaicaAirport #VisitJamaica #JamaicaTravel #ArahRides",
+   "alt": "VIP airport lounge on the new ArahRides.com (carousel: swipe for more)",
+   "status": "pending",
+   "trial_reel": false,
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   }
+  },
+  {
+   "id": "2027-01-06_1000_launch_site_pay",
+   "date": "2027-01-06",
+   "slot": "2027-01-06T10:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "New-site promo made from real arahrides.com screens"
+   ],
+   "images": [
+    "media/2027-01-06/2027-01-06_1000_launch_site_pay_1.jpg",
+    "media/2027-01-06/2027-01-06_1000_launch_site_pay_2.jpg"
+   ],
+   "copy_text": "Pay your way on the new ArahRides.com 🇯🇲",
+   "caption": "Pay your way on the new ArahRides.com 🇯🇲\n\nCard, Apple Pay, Google Pay, Klarna, Affirm and Link at checkout. The price you see is the price you pay.\n\nAvailability changes daily. Check availability and book at www.arahrides.com or with Winston on WhatsApp.\n\n#JamaicaCarRental #RentACarJamaica #VisitJamaica #JamaicaTravel #ArahRides",
+   "alt": "Pay your way on the new ArahRides.com (carousel: swipe for more)",
+   "status": "pending",
+   "trial_reel": false
+  },
+  {
+   "id": "2027-01-07_1000_launch_site_winston",
+   "date": "2027-01-07",
+   "slot": "2027-01-07T10:00:00-05:00",
+   "type": "launch",
+   "flags": [
+    "New-site promo made from real arahrides.com screens"
+   ],
+   "images": [
+    "media/2027-01-07/2027-01-07_1000_launch_site_winston_1.jpg",
+    "media/2027-01-07/2027-01-07_1000_launch_site_winston_2.jpg"
+   ],
+   "copy_text": "Winston is on call on the new ArahRides.com 🇯🇲",
+   "caption": "Winston is on call on the new ArahRides.com 🇯🇲\n\nCall (855) 975-1497 or message him on WhatsApp for answers and a price. Book online, or let Winston help.\n\nAvailability changes daily. Check availability and book at www.arahrides.com or with Winston on WhatsApp.\n\n#JamaicaCarRental #RentACarJamaica #VisitJamaica #JamaicaTravel #ArahRides",
+   "alt": "Winston is on call on the new ArahRides.com (carousel: swipe for more)",
+   "status": "pending",
+   "trial_reel": false
   }
  ]
 }
