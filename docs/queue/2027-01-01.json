@@ -96,6 +96,57 @@
    "music": "harbour_chill"
   },
   {
+   "date": "2027-01-01",
+   "type": "launch",
+   "flags": [
+    "Site-launch promo made from real arahrides.com screens and your Drive photos"
+   ],
+   "copy_text": "The new ArahRides.com is live! 🇯🇲 Cars, buses, boats and airport transfers in Jamaica, with clear prices and secure online payment. Pay with card, Apple Pay, Google Pay, Klarna or Affirm. Questions? Call or text Winston any time at (855) 975-1497.",
+   "caption": "The new ArahRides.com is live! 🇯🇲 Cars, buses, boats and airport transfers in Jamaica, with clear prices and secure online payment. Pay with card, Apple Pay, Google Pay, Klarna or Affirm. Questions? Call or text Winston any time at (855) 975-1497.\n\nCheck availability and book at www.arahrides.com or message Winston on WhatsApp.\n\n#JamaicaCarRental #RentACarJamaica #VisitJamaica #JamaicaTravel #ArahRides",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "status": "pending",
+   "trial_reel": false,
+   "id": "2027-01-01_0900_launch_site",
+   "slot": "2027-01-01T09:00:00-05:00",
+   "images": [
+    "media/2027-01-01/2027-01-01_0900_launch_site_1.jpg",
+    "media/2027-01-01/2027-01-01_0900_launch_site_2.jpg",
+    "media/2027-01-01/2027-01-01_0900_launch_site_3.jpg",
+    "media/2027-01-01/2027-01-01_0900_launch_site_4.jpg",
+    "media/2027-01-01/2027-01-01_0900_launch_site_5.jpg",
+    "media/2027-01-01/2027-01-01_0900_launch_site_6.jpg"
+   ],
+   "story": "media/2027-01-01/2027-01-01_0900_launch_site_story.jpg",
+   "alt": "The new ArahRides.com is live: cars, boats, buses and airport transfers in Jamaica (carousel: swipe for more)"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "launch",
+   "flags": [
+    "Site-launch promo made from real arahrides.com screens and your Drive photos",
+    "Goes out as a Reel. Music is a plain placeholder pad: add a trending sound in the Instagram app after it posts."
+   ],
+   "copy_text": "The new ArahRides.com is live! 🇯🇲 Cars, buses, boats and airport transfers in Jamaica, with clear prices and secure online payment. Pay with card, Apple Pay, Google Pay, Klarna or Affirm. Questions? Call or text Winston any time at (855) 975-1497.",
+   "caption": "The new ArahRides.com is live! 🇯🇲 Cars, buses, boats and airport transfers in Jamaica, with clear prices and secure online payment. Pay with card, Apple Pay, Google Pay, Klarna or Affirm. Questions? Call or text Winston any time at (855) 975-1497.\n\nCheck availability and book at www.arahrides.com or message Winston on WhatsApp.\n\n#JamaicaCarRental #RentACarJamaica #VisitJamaica #JamaicaTravel #ArahRides",
+   "location": {
+    "name": "Norman Manley International Airport",
+    "id": "583154638527853"
+   },
+   "status": "pending",
+   "trial_reel": false,
+   "id": "2027-01-01_1200_launch_site_reel",
+   "slot": "2027-01-01T12:00:00-05:00",
+   "images": [
+    "media/2027-01-01/2027-01-01_1200_launch_site_reel_1.jpg"
+   ],
+   "reel": "media/2027-01-01/2027-01-01_1200_launch_site_reel.mp4",
+   "reel_kind": "site walkthrough",
+   "alt": "Walkthrough of the new ArahRides.com"
+  },
+  {
    "id": "2027-01-01_1400_launch",
    "date": "2027-01-01",
    "slot": "2027-01-01T14:00:00-05:00",
