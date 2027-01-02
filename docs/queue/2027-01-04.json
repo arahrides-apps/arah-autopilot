@@ -49,6 +49,56 @@
    "story": "media/2027-01-04/2027-01-04_0000_car_hero_story.jpg"
   },
   {
+   "id": "2027-01-04_0700_journey",
+   "date": "2027-01-04",
+   "slot": "2027-01-04T07:00:00-05:00",
+   "type": "journey",
+   "flags": [
+    "⚠ Art director check: no car shown; photo not from Jamaica; photo that does not fit the headline. Look closely before approving.",
+    "Slide photo from wikimedia (licence-free): Photo by Van Atrecht, Wikimedia Commons (CC0)",
+    "Slide photo from wikimedia (licence-free): Photo by Concord, Wikimedia Commons (CC BY-SA 4.0)",
+    "Left out a photo that did not match: Stop for coconut water. Roadside vendors have it ice cold. (",
+    "1 of 6 slides have photos",
+    "Storyboard: 1. “Save this for your Jamaica trip: Beach” (photo) → 2. “Snow at home. Sun here.” (photo) → 3. “Stop for coconut water.” (photo) → 4. “Stay as long as you can.” (photo) → 5. “Know the price before you land.” (photo) → end card (book at arahrides.com)",
+    "Goes out as a Reel (save this Reel, about 6s-8s, loops: 5 photos + 0 video clips, cuts on a 120 BPM beat).",
+    "Music: Ska Road Trip (original instrumental, no licence or credit needed)"
+   ],
+   "images": [
+    "media/2027-01-04/2027-01-04_0700_journey_1.jpg",
+    "media/2027-01-04/2027-01-04_0700_journey_2.jpg",
+    "media/2027-01-04/2027-01-04_0700_journey_3.jpg",
+    "media/2027-01-04/2027-01-04_0700_journey_4.jpg",
+    "media/2027-01-04/2027-01-04_0700_journey_5.jpg",
+    "media/2027-01-04/2027-01-04_0700_journey_6.jpg"
+   ],
+   "copy_text": "Leave the cold. Take the long way to the beach. 🧳\n\nSnow at home. Sun here. Pick up at MBJ and head west.\nStop for coconut water. Roadside vendors have it ice cold.\nStay as long as you can. Stay 7 days or more and ask Winston what your rate looks like.",
+   "alt": "Story: Leave the cold. Take the long way to the beach. (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "Leave the cold. Take the long way to the beach. 🧳\n\nSnow at home. Sun here. Pick up at MBJ and head west.\nStop for coconut water. Roadside vendors have it ice cold.\nStay as long as you can. Stay 7 days or more and ask Winston what your rate looks like.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n📞 Call Winston, 24/7: (855) 975-1497\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Van Atrecht, Wikimedia Commons (CC0); Photo by pismay, Wikimedia Commons (CC BY-SA 3.0); Photo by Concord, Wikimedia Commons (CC BY-SA 4.0)\n\n#MontegoBay #HipStripMontegoBay #MontegoBayJamaica #JamaicaRentalCar #ArahRides",
+   "beat_lines": [
+    "Snow at home. Sun here.",
+    "Stop for coconut water.",
+    "Stay as long as you can.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/f6ee21f0f5af6278.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/c5235498d9737a7f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/aeef63f8a33a00ed.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/23c7779c793b7e47.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/cbff70da2567c81b.jpg"
+   ],
+   "status": "pending",
+   "reel_format": "save this",
+   "reel_kind": "save this Reel, about 6s-8s, loops: 5 photos + 0 video clips, cuts on a 120 BPM beat",
+   "reel": "media/2027-01-04/2027-01-04_0700_journey.mp4",
+   "trial_reel": true,
+   "music": "ska_road_trip"
+  },
+  {
    "id": "2027-01-04_1000_launch_site_boats",
    "date": "2027-01-04",
    "slot": "2027-01-04T10:00:00-05:00",

@@ -1,11 +1,10 @@
 {
- "generated": "2027-01-02T02:11:26.725535-05:00",
+ "generated": "2027-01-02T04:38:49.216597-05:00",
  "notes": [
-  "Run check · Reels for 2027-01-05: 3 made",
-  "Run check · photos used 37 · openverse 331 searches / 77 results, pixabay 331 searches / 16175 results, unsplash 15 searches / 37 results, wikimedia 137 searches / 882 results · stopped early (limit or error): unsplash · Gemini checks answered 33 (from memory 1, paid calls today 46 of 500), not answered 1 (busy 0x): photos it could not check were left out · open-source photo checks (CLIP): 62 photos looked at, 29 left out (showroom 22, gift bow 3, car show 2, snow 1, products 1) · 14 number plates removed from web photos · web photos left out: 177× taken in another country (foreign streets, plates, weather), 27× photographer whose photos were twice wrong for Jamaica, 25× its description mentions something we never show (smoking, drugs ...), 22× the photo check says: showroom · 3 planned posts became another type (no fitting photo)",
+  "Run check · Reels for 2027-01-04: 1 made",
+  "Run check · photos used 26 · openverse 305 searches / 43 results, pixabay 305 searches / 14933 results, unsplash 15 searches / 55 results, wikimedia 125 searches / 552 results · stopped early (limit or error): unsplash · Gemini checks answered 8 (from memory 1, paid calls today 55 of 500), not answered 1 (busy 0x): photos it could not check were left out · open-source photo checks (CLIP): 69 photos looked at, 26 left out (showroom 16, gift bow 3, car show 3, text 2, snow 1, race 1) · 15 number plates removed from web photos · web photos left out: 126× taken in another country (foreign streets, plates, weather), 51× photographer whose photos were twice wrong for Jamaica, 23× its description mentions something we never show (smoking, drugs ...), 16× the photo check says: showroom · 2 planned posts became another type (no fitting photo)",
   "Run check · video clips added to Reels 0 (your Drive clips 0, Pexels 0, Wikimedia 0, Pixabay 0) · Drive clips found 88 · video libraries on: Pixabay, Wikimedia",
   "Skipped the 07:00 post on 2027-01-03: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
-  "Skipped the 07:00 post on 2027-01-04: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 07:00 post on 2027-01-05: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 22:00 post on 2027-01-03: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again).",
   "Skipped the 22:00 post on 2027-01-05: no fresh photo for its cover (the free photo sources ran dry this run; the next run tries again)."
@@ -6144,6 +6143,56 @@
    ],
    "status": "pending",
    "story": "media/2027-01-04/2027-01-04_0000_car_hero_story.jpg"
+  },
+  {
+   "id": "2027-01-04_0700_journey",
+   "date": "2027-01-04",
+   "slot": "2027-01-04T07:00:00-05:00",
+   "type": "journey",
+   "flags": [
+    "⚠ Art director check: no car shown; photo not from Jamaica; photo that does not fit the headline. Look closely before approving.",
+    "Slide photo from wikimedia (licence-free): Photo by Van Atrecht, Wikimedia Commons (CC0)",
+    "Slide photo from wikimedia (licence-free): Photo by Concord, Wikimedia Commons (CC BY-SA 4.0)",
+    "Left out a photo that did not match: Stop for coconut water. Roadside vendors have it ice cold. (",
+    "1 of 6 slides have photos",
+    "Storyboard: 1. “Save this for your Jamaica trip: Beach” (photo) → 2. “Snow at home. Sun here.” (photo) → 3. “Stop for coconut water.” (photo) → 4. “Stay as long as you can.” (photo) → 5. “Know the price before you land.” (photo) → end card (book at arahrides.com)",
+    "Goes out as a Reel (save this Reel, about 6s-8s, loops: 5 photos + 0 video clips, cuts on a 120 BPM beat).",
+    "Music: Ska Road Trip (original instrumental, no licence or credit needed)"
+   ],
+   "images": [
+    "media/2027-01-04/2027-01-04_0700_journey_1.jpg",
+    "media/2027-01-04/2027-01-04_0700_journey_2.jpg",
+    "media/2027-01-04/2027-01-04_0700_journey_3.jpg",
+    "media/2027-01-04/2027-01-04_0700_journey_4.jpg",
+    "media/2027-01-04/2027-01-04_0700_journey_5.jpg",
+    "media/2027-01-04/2027-01-04_0700_journey_6.jpg"
+   ],
+   "copy_text": "Leave the cold. Take the long way to the beach. 🧳\n\nSnow at home. Sun here. Pick up at MBJ and head west.\nStop for coconut water. Roadside vendors have it ice cold.\nStay as long as you can. Stay 7 days or more and ask Winston what your rate looks like.",
+   "alt": "Story: Leave the cold. Take the long way to the beach. (carousel: swipe for more)",
+   "location": {
+    "name": "Montego Bay, Jamaica",
+    "id": "115773858436055"
+   },
+   "caption": "Leave the cold. Take the long way to the beach. 🧳\n\nSnow at home. Sun here. Pick up at MBJ and head west.\nStop for coconut water. Roadside vendors have it ice cold.\nStay as long as you can. Stay 7 days or more and ask Winston what your rate looks like.\n\nTap the bookmark 🔖 so you can find this when you plan your trip. Tag who's coming with you and tell us your pick 👇\n\nCar rental in Montego Bay, Jamaica | Airport pickup\n\nBook your car rental in minutes on ArahRides.com 🚗\n💻 Online: arahrides.com\n📞 Call Winston, 24/7: (855) 975-1497\n💬 WhatsApp Winston, 24/7: https://wa.me/12013713152 (quote, book and pay in one chat)\n💳 Pay your way at checkout: Klarna, Affirm, Link, Google Pay and Apple Pay\n\n📍 Car rental in Jamaica · Airport pickup at Montego Bay (MBJ), Kingston (KIN) and Ocho Rios\n\nAvailability changes daily. Check availability and book your vehicle at www.arahrides.com or with Winston on WhatsApp.\n\n📷 Photos: Photo by Van Atrecht, Wikimedia Commons (CC0); Photo by pismay, Wikimedia Commons (CC BY-SA 3.0); Photo by Concord, Wikimedia Commons (CC BY-SA 4.0)\n\n#MontegoBay #HipStripMontegoBay #MontegoBayJamaica #JamaicaRentalCar #ArahRides",
+   "beat_lines": [
+    "Snow at home. Sun here.",
+    "Stop for coconut water.",
+    "Stay as long as you can.",
+    "Know the price before you land."
+   ],
+   "raw": [
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/f6ee21f0f5af6278.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/c5235498d9737a7f.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/aeef63f8a33a00ed.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/23c7779c793b7e47.jpg",
+    "/home/runner/work/arah-autopilot/arah-autopilot/cache/wikimedia/cbff70da2567c81b.jpg"
+   ],
+   "status": "pending",
+   "reel_format": "save this",
+   "reel_kind": "save this Reel, about 6s-8s, loops: 5 photos + 0 video clips, cuts on a 120 BPM beat",
+   "reel": "media/2027-01-04/2027-01-04_0700_journey.mp4",
+   "trial_reel": true,
+   "music": "ska_road_trip"
   },
   {
    "id": "2027-01-04_1000_launch_site_boats",

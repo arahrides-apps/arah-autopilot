@@ -1,69 +1,61 @@
 {
- "elapsed_min": 15.0,
+ "elapsed_min": 9.9,
  "times": {
   "download pixabay": {
-   "count": 1298,
-   "secs": 373
+   "count": 869,
+   "secs": 260
   },
-  "post car_hero": {
+  "post journey": {
    "count": 1,
-   "secs": 117
-  },
-  "post launch": {
-   "count": 2,
-   "secs": 74
+   "secs": 197
   },
   "search pixabay": {
-   "count": 331,
-   "secs": 71
+   "count": 192,
+   "secs": 54
   },
   "download drive": {
-   "count": 104,
-   "secs": 65
+   "count": 66,
+   "secs": 45
   },
   "reels": {
    "count": 1,
-   "secs": 57
-  },
-  "search wikimedia": {
-   "count": 137,
-   "secs": 45
-  },
-  "download wikimedia": {
-   "count": 121,
    "secs": 37
   },
   "search openverse": {
-   "count": 331,
-   "secs": 19
+   "count": 190,
+   "secs": 21
+  },
+  "search wikimedia": {
+   "count": 65,
+   "secs": 17
+  },
+  "download wikimedia": {
+   "count": 62,
+   "secs": 17
   },
   "search unsplash": {
    "count": 15,
    "secs": 6
   },
   "render pictures": {
-   "count": 19,
-   "secs": 4
+   "count": 7,
+   "secs": 2
+  },
+  "download openverse": {
+   "count": 4,
+   "secs": 2
   },
   "art director checks": {
    "count": 1,
-   "secs": 3
-  },
-  "download openverse": {
-   "count": 5,
-   "secs": 1
-  },
-  "download unsplash": {
-   "count": 4,
    "secs": 1
   },
   "download local": {
-   "count": 36,
+   "count": 29,
    "secs": 0
   }
  },
  "ai": {
-  "ok": 33,
+  "ok": 8,
   "fail": 1,
   "limit": 0,
   "cached": 1,
@@ -71,26 +63,26 @@
   "models": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-2.5-flash-lite",
   "model": "gemini-3.5-flash-lite",
   "streak": 0,
-  "secs": 36,
-  "read": 18
+  "secs": 11,
+  "read": 7
  },
  "clip": {
-  "checked": 62,
-  "refused": 29,
+  "checked": 55,
+  "refused": 20,
   "why": {
-   "gift bow": 3,
-   "showroom": 22,
-   "car show": 2,
+   "gift bow": 2,
    "snow": 1,
-   "products": 1
+   "showroom": 14,
+   "car show": 1,
+   "text": 2
   }
  },
  "plates": {
-  "photos": 20,
-  "plates": 14
+  "photos": 22,
+  "plates": 11
  },
  "run": "draft",
  "days_done": [
-  "2027-01-05"
+  "2027-01-04"
  ]
 }
