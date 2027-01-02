@@ -3395,7 +3395,7 @@
  },
  "2026-12-26_1100_footage": {
   "status": "skipped",
-  "at": "2027-01-02T06:58:21.674576-05:00",
+  "at": "2027-01-02T07:03:23.691776-05:00",
   "note": "missed its window"
  },
  "2026-12-26_1400_tip": {
@@ -3651,6 +3651,12 @@
  "2027-01-02_0000_car_hero": {
   "status": "published",
   "at": "2027-01-02T00:04:20.512440-05:00",
+  "media_id": "webhook",
+  "permalink": ""
+ },
+ "2027-01-02_0700_journey": {
+  "status": "published",
+  "at": "2027-01-02T07:03:23.691776-05:00",
   "media_id": "webhook",
   "permalink": ""
  }
