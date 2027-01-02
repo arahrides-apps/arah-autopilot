@@ -212,8 +212,8 @@ sources:
 # Offers I could not confirm. Posts about them stay OFF until you fill the text and enable them.
 offers:
   lounge_pass:
-    enabled: true
-    pause_until: '2027-01-01'      # no lounge pass posts or wording before this date (paused for the Black Friday / Christmas sales). It comes back by itself on Jan 1
+    enabled: false                  # free lounge pass promo removed Jan 1 2027
+    pause_until: '2099-01-01'      # keeps the free-pass wording out of the wording pools
     text: "Book a rental for 7 days or more and get a Club Mobay or Club Kingston departure pass for 1 guest. Cannot be combined with other promo codes or discounts. Conditions apply."
     buy_url: "https://booking.vipattractions.com/affiliate/8285"     # buy a lounge pass without renting
   black_friday:
